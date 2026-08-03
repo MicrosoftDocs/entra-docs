@@ -3,7 +3,7 @@ metadata:
   title: FAQ for Microsoft-provided SMS and voice retirement
   description: Frequently asked questions about the retirement of Microsoft-provided SMS and voice authentication in Microsoft Entra ID and the move to passkeys.
   ms.topic: faq
-  ms.date: 07/30/2026
+  ms.date: 08/03/2026
   author: marinasanchezz1
   ms.author: marisanchez
   ai-usage: ai-assisted
@@ -35,6 +35,10 @@ sections:
           On September 1, 2026, users enabled for SMS or Voice in the Entra Authentication Methods Policy (AMP) will be auto-enabled for passkeys in AMP. Your Registration Campaign settings will also be updated to Microsoft managed state, and will automatically bring these users into scope.
 
           When these users next sign-in and complete MFA, the registration campaign will nudge them to register a passkey. By default, users will have unlimited snoozes of the nudge prompt. If you do not want this to occur, move users out of SMS or Voice AMP before September 1st.
+      - question: |
+          Will SMS sign-in primary authentication users be prompted to register a passkey in September?
+        answer: |
+          No. Users who only use SMS sign-in as their primary authentication method won't be nudged by the September passkey registration prompt by default because that registration experience is triggered only after a user completes multifactor authentication. Organizations should proactively identify these users and plan their migration to stronger, supported sign-in methods before SMS sign-in is retired.
       - question: |
           What about SSPR (self-service password reset)?
         answer: |
