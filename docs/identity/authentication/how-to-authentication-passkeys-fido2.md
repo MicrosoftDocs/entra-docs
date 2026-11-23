@@ -2,9 +2,9 @@
 title: How to enable passkeys (FIDO2) in Microsoft Entra ID
 description: Learn how to enable passkeys (FIDO2) in Microsoft Entra ID.
 ms.topic: how-to
-ms.date: 03/08/2026
+ms.date: 11/22/2026
 ms.reviewer: kimhana
-ms.custom: sfi-ga-nochange, sfi-image-nochange
+ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1030
 # Customer intent: As a Microsoft Entra Administrator, I want to learn how to enable passkeys (FIDO2) in Microsoft Entra ID.
 ---
 
@@ -266,7 +266,7 @@ Administrator provisioning of security keys is in preview. See [Microsoft Graph 
 
 ### Guest users 
 
-Registration of passkey (FIDO2) credentials isn't supported for internal or external guest users, including B2B collaboration users in the resource tenant.
+Registration of passkey (FIDO2) credentials is supported for internal guest users. Registration isn't supported for external guest users in the resource tenant.
 
 ### UPN changes
 
