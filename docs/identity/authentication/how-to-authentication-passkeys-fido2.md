@@ -266,7 +266,7 @@ Administrator provisioning of security keys is in preview. See [Microsoft Graph 
 
 ### Guest users 
 
-Registration of passkey (FIDO2) credentials is supported for internal guest users. Registration isn't supported for external guest users in the resource tenant.
+Registration of passkey (FIDO2) credentials is supported for internal guest users. Registration isn't supported for external users in the resource tenant.
 
 ### UPN changes
 
