@@ -5,8 +5,8 @@ author: tilarso
 ms.author: tilarso
 contributors: rogulati
 ms.topic: concept-article
-ms.date: 11/10/2026
-ms.custom: msecd-doc-authoring-108
+ms.date: 11/26/2026
+ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-generated
 #customer intent: As an identity architect, I want to understand high assurance scenarios so that I can choose the supported Microsoft Entra capabilities for onboarding, access, and recovery.
 ---
@@ -29,6 +29,12 @@ Use the journey to choose its configuration and policy owner.
 | Account recovery | Verify account ownership when existing authentication methods are unavailable, then register replacement credentials. | [Account recovery overview](../identity/authentication/concept-account-recovery-overview.md). |
 
 Onboarding and recovery establish or restore credentials. They aren't substitutes for ordinary resource-access policies. Conditional Access can add security to those flows through the onboarding and recovery action.
+
+### Protect sensitive Teams meetings
+
+Microsoft Teams extends the verification-for-resource-access journey to individual meetings. Administrators can associate a Conditional Access policy that requires identity verification with an authentication context, then make that context available to meeting organizers. Organizers can select the requirement for sensitive meetings.
+
+Granular Conditional Access for Teams meetings is currently in preview. For setup and supported meeting settings, see [Use Conditional Access to protect Microsoft Teams meetings](/microsoftteams/granular-conditional-access-meetings).
 
 ## Shared verification profiles
 

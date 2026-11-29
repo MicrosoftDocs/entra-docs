@@ -42,6 +42,8 @@
       href: ~/identity/authentication/concept-account-recovery-overview.md
     - name: Verified helpdesk
       href: helpdesk-with-verified-id.md
+    - name: Secure Teams meetings
+      href: /microsoftteams/granular-conditional-access-meetings
   - name: Developer platform
     items:
     - name: Build a verifier web app
