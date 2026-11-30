@@ -59,14 +59,9 @@ Before enabling Microsoft Entra Private Access policies, you should validate you
 1. Select **Download connector service**.
 1. Copy the downloaded package to your connector server (if you didn't download it directly).
 1. On the connector server, run the installer with local administrator privileges.
-1. Complete sign-in when prompted using an account with the Global Admin role.
-
-> [!NOTE]
-> 
-> You only need Global Admin to register the first Private Network Connector in a tenant. Subsequent connector registrations can be done with the Application Admin role.
-
-7. Wait for installation and registration to complete.
-8. Run the Connector Diagnostics to verify proper connectivity and function.
+1. Complete sign-in when prompted using an account with the Application Admin role.
+1. Wait for installation and registration to complete.
+1. Run the Connector Diagnostics to verify proper connectivity and function.
    - Default location is `C:/Program Files/Microsoft Entra Private Network Connector/ConnectorDiagnosticsTool.exe`.
 
 ![Screenshot that shows connector health check results with successful connectivity.](media/tutorial-private-access-connector-setup/connector-health-check.png)
