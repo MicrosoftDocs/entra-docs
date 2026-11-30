@@ -62,7 +62,7 @@ In this tutorial, you configure Quick Access to provide broad network access to 
 1. Select the **Connector group** created in the connector setup tutorial from the dropdown menu.
 1. Select **Save** to create your Quick Access app without any network segments configured yet.
 1. Navigate to **Quick Access** > **Network access properties**.
-1. Select **Create application segment** and enter the following:
+1. Select **Add Quick Access application segment** and enter the following:
     - **Destination type:** Select **IP address range (CIDR)**
     - **Starting address:** Enter the network starting address (for example, `10.0.0.0`)
     - **Network mask:** Enter the CIDR of your network (for example, `/24`)

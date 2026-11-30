@@ -9,6 +9,8 @@ ms.custom:
   - ai-gen-title
   - ai-seo-date:09/02/2025
   - ai-gen-description
+  - msecd-doc-authoring-1032
+ai-usage: ai-assisted
 ---
 # Configure adaptive session lifetime policies
 
@@ -104,7 +106,6 @@ The system accounts for five minutes of clock skew when **every time** is select
 
 * If you configure sign-in frequency for mobile devices: Authentication after each sign-in frequency interval might be slow and can take 30 seconds on average. This issue might also occur across various apps simultaneously.
 * On iOS devices: If an app configures certificates as the first authentication factor and has both sign-in frequency and [Intune mobile application management policies](/mem/intune/apps/app-lifecycle) applied, users are blocked from signing in to the app when the policy triggers.
-* Microsoft Entra Private Access doesn't support setting sign-in frequency to every time. 
 
 ## Next steps
 
