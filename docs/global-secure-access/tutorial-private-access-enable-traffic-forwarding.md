@@ -38,21 +38,21 @@ In this tutorial, you:
 
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com/) as a **Global Secure Access Administrator**.
 1. Browse to **Global Secure Access > Connect > Traffic forwarding**.
-1. Enable the **Private Access profile** by selecting the checkbox.
+1. If the banner **Traffic Forwarding Profiles v2 is here** is visible, select **Switch to v2** then click **Okay** to confirm.
+1. Select **Private access traffic forwarding profile**.
+1. Set **Status** to **Enable** and click **Save**.
 
 ### Step 2: Assign users and groups
 
-1. On the **Traffic forwarding** page, locate the **Private access profile** section.
-1. Under **User and group assignments**, select **View**.
-1. Under **Assigned**, select **0 users, 0 groups assigned**.
-1. Select **Add user/group**.
-1. Search for and select the users or groups you want to include.
-1. Select **Assign**.
+1. Continuing on the **Edit Private access traffic forwarding profile** page, select **Assignments**.
+1. Next to **User and device assignments**, select **View**.
+1. Select **Selected users and devices** then click **Okay**.
+1. Select **0 users, 0 groups, 0 devices assigned**.
+1. Search for and select the users or groups you want to include, then click **Select**.
+1. Click **Save**.
 
 > [!NOTE]
 > For POC testing, consider creating a dedicated security group containing only your test users. 
-
-![Screenshot showing the Private Access traffic forwarding profile assignment page.](media/tutorial-private-access-enable-traffic-forwarding/enable-private-access-profile.png)
 
 > [!NOTE]
 > With the Private Access profile enabled and assigned to users, the GSA client can capture traffic for configured private destinations. Traffic is evaluated by Global Secure Access policies and then brokered through the Private Network Connector to the target internal resource. However, at this point there are no apps configured with network segments so nothing happens. Configure your first app in the next tutorial.
