@@ -32,7 +32,7 @@ In this tutorial, you learn how to:
 >
 > Even if the user is on the corporate network and ILA takes effect, Conditional Access policies for Private Access applications will still apply. This gives you a dual benefit: Zero Trust access continuity for remote users and improved performance for in-office users.
 
-### Step 1: Create a Private Network with ILA configuration
+### Step 1: Create a Private Network
 
 To enable Intelligent Local Access, you need to create a Private Network that defines how the Global Secure Access client identifies it is on the corporate network.
 
@@ -54,7 +54,15 @@ To enable Intelligent Local Access, you need to create a Private Network that de
 > [!TIP]
 > You can create multiple Private Networks with different target resources to control which applications use Intelligent Local Access on which networks based on your organization's requirements.
 
-### Step 2: Verify ILA flow on the client
+### Step 2: Verify Private Network connectivity
+
+The GSA client will indicate if it is currently connected to a configured private network.
+
+1. On your Windows device, click the GSA client icon from the system tray.
+1. On the **Connections** tab verify you see **Connected to a private network**.
+1. Click on **Connected to a private network** to view the list of which private networks the GSA client is connected to.
+
+### Step 3: Validate Intelligent Local Access traffic flow 
 
 To verify that Intelligent Local Access is working correctly, use the **Advanced Diagnostics** tool in the **Global Secure Access** client.
 
