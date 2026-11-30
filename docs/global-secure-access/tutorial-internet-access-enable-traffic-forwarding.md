@@ -36,7 +36,9 @@ When you enable the Internet Access profile, the GSA client intercepts outbound 
 
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com/) as a Global Secure Access administrator.
 1. Browse to **Global Secure Access** > **Connect** > **Traffic forwarding**.
-1. Enable **Internet access profile** by selecting the checkbox.
+1. If the banner **Traffic Forwarding Profiles v2 is here** is visible, select **Switch to v2** then click **Okay** to confirm.
+1. Select **Internet access traffic forwarding profile**.
+1. Set **Status** to **Enable** and click **Save**.
 
 > [!NOTE]
 >
@@ -46,16 +48,14 @@ When you enable the Internet Access profile, the GSA client intercepts outbound 
 
 The Internet Access profile must be assigned to users before it takes effect. You can assign it to all users or scope it to specific users and groups for a phased rollout or proof-of-concept testing.
 
-1. On the **Traffic forwarding** page, locate the **Internet access profile** section.
-1. Under **User and group assignments**, select **View**.
-1. Under **Assigned**, select **0 users, 0 groups assigned**.
-1. Select **Add user/group**.
-1. Search for and select the users or groups that you want to include.
-1. Select **Assign**.
+1. Continuing on the **Edit Internet access traffic forwarding profile** page, select **Assignments**.
+1. Next to **User and device assignments**, select **View**.
+1. Select **Selected users and devices** then click **Okay**.
+1. Select **0 users, 0 groups, 0 devices assigned**.
+1. Search for and select the users or groups you want to include, then click **Select**.
+1. Click **Save**.
 
 Internet traffic is now forwarded from client devices to the Microsoft SSE proxy for users who have the GSA client installed and are assigned to the traffic forwarding profile.
-
-![Screenshot that shows the Internet Access traffic forwarding profile assignment page.](media/tutorial-internet-access-enable-traffic-forwarding/internet-access-traffic-forwarding-profile.png)
 
 With the Internet Access traffic profile enabled and assigned to users, the GSA client begins intercepting web traffic bound for the internet. Instead of sending traffic directly to its destination, the GSA client forwards the traffic to the GSA service where security profiles are enforced. Only if the traffic is allowed does the GSA service then forward the traffic to its intended destination.
 
