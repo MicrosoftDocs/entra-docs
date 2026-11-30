@@ -184,9 +184,9 @@ Because Secure Enclave keys are protected by your local account password, passwo
 
 On a Mac registered with Platform SSO, apps might show sign-in errors such as `4ut1e`, `-42008`, or "Failed to sign the request" after you wake or unlock the device. This can happen when token requests start before macOS unlocks the user's cryptographic keys, causing token decryption or request signing to fail. These errors can also have other causes.
 
-If a Mac is bound to on-premises Active Directory (AD) and users need to sign in with AD accounts at the macOS login window, leave **Use Shared Device Keys** disabled. Enabling it can block first-time AD sign-in and mobile account creation. Users might also lose administrator rights granted through AD groups. To work around the app sign-in error, unlock the Mac and try signing in to the app again.
+On macOS 14 or later, **Use Shared Device Keys** in the Platform SSO configuration can help prevent these app sign-in errors. Enable it only on Macs that don't rely on on-premises Active Directory (AD) for sign-in at the macOS login window. This setting makes device authentication keys available before the user unlocks the device. For configuration details, see [Configure Platform SSO in Intune](/intune/device-configuration/settings-catalog/configure-platform-sso-macos#step-2---create-the-platform-sso-policy-in-intune).
 
-On other Macs running macOS 14 or later, enable **Use Shared Device Keys** in the Platform SSO configuration to help prevent this issue. This setting makes device authentication keys available before the user unlocks the device. For configuration details, see [Configure Platform SSO in Intune](/intune/device-configuration/settings-catalog/configure-platform-sso-macos#step-2---create-the-platform-sso-policy-in-intune).
+On AD-bound Macs that require AD sign-in at the login window, leave the setting disabled. Enabling it can block first-time AD sign-in and mobile account creation. Users might also lose administrator rights granted through AD groups. To work around the app sign-in error without changing the setting, unlock the Mac and try signing in to the app again.
 
 > [!IMPORTANT]
 > Changing this setting in an existing deployment triggers a Platform SSO re-registration.
