@@ -14,7 +14,7 @@ App protection policies apply [mobile application management (MAM)](/mem/intune/
 
 :::::image type="content" source="./media/policy-all-users-windows-app-protection/browser-sign-in-with-edge-profile.png" alt-text="Screenshot of a browser requiring the user to sign in to their Microsoft Edge profile to access an application.":::
 
-[!IMPORTANT] Windows App support for Windows MAM and app protection policies is in preview. Availability and supported environments can differ from generally available scenarios. For more information about the Windows App on Windows public preview, including configuration requirements and supported scenarios, see [Require local client device security compliance](/windows-app/require-device-security-compliance-intune.md).
+[!IMPORTANT] Windows App support for Windows MAM and app protection policies is in preview. Availability and supported environments can differ from generally available scenarios. For more information about the Windows App on Windows public preview, including configuration requirements and supported scenarios, see [Require local client device security compliance](/windows-app/require-device-security-compliance-intune).
 
 ## Prerequisites
 
@@ -54,7 +54,7 @@ Follow these steps to create a Conditional Access policy that requires an app pr
       1. Select **Done**.
    1. **Client apps** set **Configure** to **Yes**.
       1. Select **Browser** only.
-      2. For Windows App preview, select **Mobile apps and desktop clients**. For more information about the Windows App and MAM on Windows preview, including configuration requirements and supported scenarios, see [Require local client device security compliance](/windows-app/require-device-security-compliance-intune.md).
+      2. For Windows App preview, select **Mobile apps and desktop clients**. For more information about the Windows App and MAM on Windows preview, including configuration requirements and supported scenarios, see [Require local client device security compliance](/windows-app/require-device-security-compliance-intune).
 1. Under **Access controls** > **Grant**, select **Grant access**.
    1. Select **Require app protection policy** and **Require device to be marked as compliant**.
    1. **For multiple controls**, select **Require one of the selected controls**
