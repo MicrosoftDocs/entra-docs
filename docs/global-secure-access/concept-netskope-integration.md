@@ -290,7 +290,7 @@ This sample shows an event triggered by an ATP policy with blocked content. Chec
     "trafficType": "Internet",
     "transactionId": "55556666-ffff-7777-aaaa-8888bbbb9999",
     "transportProtocol": "TCP",
-    "userId": "ffffffff-eeee-dddd-cccc-bbbbbbbbbbb0",
+    "userId": "00aa00aa-bb11-cc22-dd33-44ee44ee44ee",
     "userPrincipalName": "user@contoso.com",
     "vendorNames": "Netskope"
 }
