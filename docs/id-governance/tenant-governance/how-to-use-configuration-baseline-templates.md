@@ -33,8 +33,6 @@ To create a reusable baseline template, follow these steps:
 1. Review resource properties and tenant-specific references. If you imported a snapshot, verify that the captured settings represent your intended standard.
 1. Select **Validate + Save**.
 
-:::image type="content" source="../media/tenant-governance-configuration-management/configuration-baseline-templates.png" alt-text="Screenshot of the Templates page with configuration baseline templates and the creation command." lightbox="../media/tenant-governance-configuration-management/configuration-baseline-templates.png":::
-
 ## Edit a template
 
 To update template metadata or its baseline, follow these steps:
