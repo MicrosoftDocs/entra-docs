@@ -3,10 +3,11 @@ metadata:
   title: FAQ for Microsoft-provided SMS and voice retirement
   description: Frequently asked questions about the retirement of Microsoft-provided SMS and voice authentication in Microsoft Entra ID and the move to passkeys.
   ms.topic: faq
-  ms.date: 11/02/2026
+  ms.date: 11/22/2026
   author: marinasanchezz1
   ms.author: marisanchez
   ai-usage: ai-assisted
+  ms.custom: msecd-doc-authoring-1030
 title: Frequently asked questions about SMS and voice retirement
 summary: |
   This article answers frequently asked questions about the retirement of Microsoft-provided SMS and voice authentication in Microsoft Entra ID. For the full timeline and migration guidance, see [Passkeys by default and retirement of Microsoft-provided SMS and voice authentication](concept-sms-voice-retirement.md).
@@ -88,7 +89,9 @@ sections:
       - question: |
           When will passkey support be available for B2B users?
         answer: |
-          Passkey support for B2B users and internal guest users is planned to be available by the end of calendar year 2026. These users are included in the scope of the retirement of Microsoft-provided SMS and voice authentication.
+          Passkey (FIDO2) registration and authentication are generally available for internal guest users. Passkey support for B2B external users (guests and members) is planned to be available in Q1 of calendar year 2027.
+
+          These users are included in the scope of the retirement of Microsoft-provided SMS and voice authentication.
 
           External users follow the July 1, 2027 retirement date. Internal guest users still follow the February 1, 2027 retirement date.
       - question: |
