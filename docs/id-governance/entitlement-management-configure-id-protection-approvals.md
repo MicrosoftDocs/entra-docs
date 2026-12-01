@@ -3,7 +3,9 @@ title: Configure ID Protection-based approvals for access package requests in En
 description: This article describes how to configure ID Protection-based approvals for access package requests.
 ms.subservice: entitlement-management
 ms.topic: how-to #Required; leave this attribute/value as-is
-ms.date: 11/04/2025
+ms.date: 12/01/2026
+ms.custom: msecd-doc-authoring-1026
+ai-usage: ai-assisted
 
 #Customer Intent: As an IT admin, I want to configure ID Protection-based approvals for access package requests so that I can ensure risky users are reviewed before gaining access to sensitive resources.
 ---
@@ -14,11 +16,18 @@ Making sure risky users don’t gain access to sensitive resources is an importa
 
 ## License requirements
 
-[!INCLUDE [active-directory-entra-governance-license.md](~/includes/entra-entra-governance-license.md)]
+This feature requires one of the following license combinations:
+
+- Microsoft Entra Suite or Microsoft 365 E7, with the prerequisites for the selected offering.
+- Both Microsoft Entra ID P2 (required for Microsoft Entra ID Protection user risk signals) and Microsoft Entra ID Governance.
+
+> [!NOTE]
+> If a tenant enables this setting and later no longer has Microsoft Entra ID P2, user risk can't be evaluated and the risk-based approval stage won't be added to requests. Requests then follow the standard access package approval policy.
 
 ## Prerequisites
 
-To use ID-protection with Entitlement management, you must first [deploy ID protection](../id-protection/how-to-deploy-identity-protection.md).
+- [Microsoft Entra ID Protection deployed](~/id-protection/how-to-deploy-identity-protection.md) and user risk detection active.
+- At least one user assigned the [Security Administrator](~/identity/role-based-access-control/permissions-reference.md#security-administrator) role to review requests from risky users.
 
 ## How risk-based approvals work
 
