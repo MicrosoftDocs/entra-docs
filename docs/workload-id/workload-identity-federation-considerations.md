@@ -38,7 +38,7 @@ Resources in this region which need to use federated identity credentials, can d
 
 *Applies to: applications and user-assigned managed identities*
 
-Only issuers that provide tokens signed using the RS256 algorithm are supported for token exchange using workload identity federation.  Exchanging tokens signed with other algorithms may work, but haven't been tested.
+Only issuers that provide tokens signed using the RS256 or ES256 algorithms are supported for token exchange using workload identity federation. Exchanging tokens signed with other algorithms may work, but haven't been tested.
 
 <a name='azure-active-directory-issuers-arent-supported'></a>
 
