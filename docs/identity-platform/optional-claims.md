@@ -3,7 +3,7 @@ title: Configure optional claims
 description: Learn how to configure optional claims and attributes in access tokens issued by Microsoft identity platform; optional claims can add useful user information for your app.
 manager: pmwongera
 ms.custom:
-ms.date: 08/11/2026
+ms.date: 11/30/2026
 ms.reviewer: ludwignick
 ms.service: identity-platform
 ai-usage: ai-assisted
@@ -313,7 +313,11 @@ Configure claims in the manifest:
 
 ## AMR claim
 
-The `amr` (authentication method references) claim identifies how the user authenticated. The `amr` claim is sent by default for Salesforce applications, so no configuration change is required for those apps. For all other SAML applications, the application administrator must add the optional `amr` claim with the `include_granular_amr` additional property to the app registration to request AMR claims. The `multipleauthn` and `mfa` values are emitted only when the user has completed MFA.
+The `amr` (authentication method references) claim identifies how the user authenticated. The `multipleauthn` and `mfa` values are emitted only when the user has completed MFA.
+
+Microsoft Entra ID automatically includes detailed granular authentication information when it issues SAML assertions for the Salesforce and Salesforce Sandbox gallery apps. For other Salesforce integrations, Microsoft Entra ID can also recognize the app by its **Identifier (Entity ID)** if the identifier uses HTTPS and its hostname ends in `.my.salesforce.com`, such as `https://contoso.my.salesforce.com`. Microsoft Entra ID doesn't use the **Reply URL (Assertion Consumer Service URL)** or the **Sign-on URL** for this check.
+
+If your SAML integration doesn't receive this information automatically, open the application manifest for its app registration. Under `optionalClaims.saml2Token`, add or update the `amr` claim and include `include_granular_amr` in the claim's `additionalProperties` array. Preserve any existing optional claims. For a manifest example, see [Configure granular AMR values for a SAML application](#configure-granular-amr-values-for-a-saml-application).
 
 ### Configure granular AMR values for a SAML application
 
