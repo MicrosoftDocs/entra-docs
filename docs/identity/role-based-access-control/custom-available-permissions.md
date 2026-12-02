@@ -11,6 +11,8 @@ ms.custom: it-pro, has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-image-n
 
 This article outlines the app registration permissions available for custom role definitions in Microsoft Entra ID. These permissions allow administrators to manage application registrations with specific access levels, ensuring secure and efficient management of applications within the organization.
 
+For permissions to manage administrative unit membership, including restricted management administrative units, see [Administrative unit permissions for Microsoft Entra custom roles](custom-administrative-unit-permissions.md).
+
 ## License requirements
 
 [!INCLUDE [License requirement for using custom roles in Azure AD](~/includes/entra-p1-license.md)]
