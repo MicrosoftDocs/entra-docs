@@ -5,7 +5,7 @@ author: tilarso
 ms.author: tilarso
 contributors: rogulati
 ms.topic: concept-article
-ms.date: 11/26/2026
+ms.date: 12/02/2026
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-generated
 #customer intent: As an identity architect, I want to understand high assurance scenarios so that I can choose the supported Microsoft Entra capabilities for onboarding, access, and recovery.
@@ -43,6 +43,12 @@ An identity verification profile connects the scenario to its provider, accepted
 The [identity verification profile overview](../identity/authentication/concept-authentication-verified-id.md) is the authoritative home for profile setup and the [credential/scenario matrix](../identity/authentication/concept-authentication-verified-id.md#credential-support-by-scenario). Link to that matrix when planning a journey rather than maintaining separate eligibility tables.
 
 Creating a profile automatically enables tenant-wide collection of users' identity verification history. Review the profile article's [collection prerequisites](../identity/authentication/concept-authentication-verified-id.md#prerequisites) before reviewing status and history.
+
+## My Account Verified ID issuance
+
+My Account lets users get Microsoft Entra Verified ID credentials that their organization makes available to them. The tenant-issued `VerifiedEmployee` credential continues to use existing My Account issuance settings. Other tenant-issued credential types and identity verification provider Verified IDs use ID verification profiles. These profiles must enable self-service issuance and include the user in scope.
+
+Self-service issuance in My Account is separate from inline issuance during a protected sign-in journey. Getting a credential doesn't complete an identity verification request in another service or guarantee that another journey accepts it. For configuration and user guidance, see [Get your Microsoft Entra Verified ID from My Account](how-to-get-verified-id-my-account.md).
 
 ## Verification and credential registration
 
