@@ -1,6 +1,6 @@
 ---
 title: Administrative unit permissions for Microsoft Entra custom roles
-description: Learn how to delegate administrative unit membership management with custom roles, including restricted management administrative units.
+description: Learn which permissions you can use in Microsoft Entra custom roles to create administrative units, read and update their properties, and manage membership.
 ms.topic: reference
 ms.date: 12/02/2026
 ai-usage: ai-generated
@@ -8,13 +8,38 @@ ai-usage: ai-generated
 
 # Administrative unit permissions for Microsoft Entra custom roles
 
-You can use custom roles in Microsoft Entra ID to delegate administrative unit membership management. This article describes the membership update permission and how it applies to restricted management administrative units.
+You can use custom roles in Microsoft Entra ID to delegate administrative unit creation, property management, and membership management. This article describes the available permissions and how the membership update permission applies to restricted management administrative units.
 
 For information about how to create custom roles, see [Create a custom role in Microsoft Entra ID](custom-create.md).
 
 ## License requirements
 
 [!INCLUDE [License requirement for using custom roles in Azure AD](~/includes/entra-p1-license.md)]
+
+## Create administrative units
+
+The following permission is available to create administrative units.
+
+| Permission | Description |
+| --- | --- |
+| `microsoft.directory/administrativeUnits/create` | Create administrative units. |
+
+## Read administrative unit information
+
+The following permissions are available to read basic properties and members of administrative units.
+
+| Permission | Description |
+| --- | --- |
+| `microsoft.directory/administrativeUnits/standard/read` | Read basic properties of administrative units. |
+| `microsoft.directory/administrativeUnits/members/read` | Read members of administrative units. |
+
+## Update administrative unit properties
+
+The following permission is available to update basic properties of administrative units.
+
+| Permission | Description |
+| --- | --- |
+| `microsoft.directory/administrativeUnits/basic/update` | Update basic properties of administrative units. |
 
 ## Update administrative unit membership
 
