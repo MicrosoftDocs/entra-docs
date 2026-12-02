@@ -2,7 +2,7 @@
 title: AI Administrator
 description: AI Administrator
 ms.topic: include
-ms.date: 06/30/2026
+ms.date: 12/02/2026
 ms.custom: include file
 ---
 
@@ -13,6 +13,7 @@ This is a [privileged role](../privileged-roles-permissions.md). Assign the AI A
 - Manage all aspects of Microsoft Copilot
 - Manage AI-related enterprise services, extensibility, and copilot agents from the Integrated apps page in the Microsoft 365 admin center
 - Manage admin consent request policies in Microsoft Entra ID
+- Grant tenant-wide consent for permissions for any API, including Microsoft Graph delegated permissions, but not Microsoft Graph application permissions (app roles). Delegated permissions operate within the signed-in user's authorization context and don't, by themselves, grant the application additional directory-role privileges.
 - Approve and publish line-of-business copilot agents
 - Allow users to install an app or install an app for users in the organization if the app does not require permission
 - Read and configure Azure and Microsoft 365 service health dashboards
