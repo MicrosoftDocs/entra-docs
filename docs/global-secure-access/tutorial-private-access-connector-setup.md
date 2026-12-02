@@ -64,7 +64,7 @@ Before configuring any Microsoft Entra Private Access applications, you should v
 1. Run the Connector Diagnostics to verify proper connectivity and function.
    - You can launch of the Connector Diagnostics from the system tray or directly from `C:/Program Files/Microsoft Entra Private Network Connector/ConnectorDiagnosticsTool.exe`.
 
-![Screenshot that shows connector health check results with successful connectivity.](media/tutorial-private-access-connector-setup/connector-health-check.png)
+:::image type="content" source="media/tutorial-private-access-connector-setup/connector-health-check.png" alt-text="Screenshot of the Connector Diagnostics Health Check tab showing that all eight checks passed." lightbox="media/tutorial-private-access-connector-setup/connector-health-check.png":::
 
 ### Step 3: Verify connector registration in the Microsoft Entra admin center
 

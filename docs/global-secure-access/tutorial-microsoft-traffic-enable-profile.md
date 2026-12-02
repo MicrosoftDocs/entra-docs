@@ -38,8 +38,13 @@ When you enable the Microsoft 365 traffic forwarding profile, the Global Secure 
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com/) as a Global Secure Access Administrator and Application Administrator.
 1. Browse to **Global Secure Access** > **Connect** > **Traffic forwarding**.
 1. If the banner **Traffic Forwarding Profiles v2 is here** is visible, select **Switch to v2** then click **Okay** to confirm.
+
+    :::image type="content" source="media/tutorial-microsoft-traffic/traffic-forwarding-profile-v2.png" alt-text="Screenshot of the Traffic Forwarding Profiles v2 banner with Switch to v2 highlighted." lightbox="media/tutorial-microsoft-traffic/traffic-forwarding-profile-v2.png":::
+
 1. Select **Microsoft 365 traffic forwarding profile**.
 1. Set **Status** to **Enable** and click **Save**.
+
+    :::image type="content" source="media/tutorial-microsoft-traffic/microsoft-365-forwarding-profile-v2.png" alt-text="Screenshot of the Traffic forwarding page with the enabled Microsoft 365 traffic forwarding profile highlighted." lightbox="media/tutorial-microsoft-traffic/microsoft-365-forwarding-profile-v2.png":::
 
 ## Step 2: Assign users and groups
 
