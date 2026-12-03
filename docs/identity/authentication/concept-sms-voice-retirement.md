@@ -2,10 +2,11 @@
 title: Passkeys by default and retirement of Microsoft-provided SMS and voice authentication
 description: Learn how to prepare for the retirement of Microsoft provided SMS and Voice authentication in Microsoft Entra ID and migrate users to passkeys.
 ms.topic: how-to
-ms.date: 09/23/2026
+ms.date: 12/03/2026
 author: marinasanchezz1
 ms.author: marisanchez
 ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1026
 
 #customer intent: As an IT admin, I want to understand the SMS and Voice retirement timeline so that I can migrate my users to passkeys before the deadline.
 ---
@@ -50,9 +51,9 @@ To enable passkeys for your tenant and plan your rollout, see [Plan a passkey de
 To view the full list of passwordless authentication methods that Entra ID supports, see [Microsoft authentication overview](overview-authentication.md).
 
 > [!IMPORTANT]
-> On September 1, 2026, users enabled for SMS or Voice in the Entra Authentication Methods Policy (AMP), or in legacy MFA settings, will be auto-enabled for passkeys in AMP. These in scope users will be put into a passkey profile allowing all types of passkeys. Your Registration Campaign settings will be set to Microsoft Managed state targeting passkeys, and will automatically bring these users into scope.
+> Starting September 1, 2026, users enabled for SMS or voice in the Microsoft Entra Authentication Methods Policy (AMP), or in legacy MFA settings, are automatically enabled for passkeys in AMP. These users are scoped to a passkey profile that allows all types of passkeys. As a one-time change, your registration campaign settings are set to **Microsoft managed** to target passkeys and bring these users into scope.
 >
-> When these users next sign-in and complete MFA, the registration campaign will nudge them to register a passkey. By default, users will have unlimited snoozes of the nudge prompt. If you do not want this to occur, move users out of SMS or Voice in AMP before September 1st.
+> When these users next sign in and complete MFA, the registration campaign nudges them to register a passkey. By default, users have unlimited snoozes of the nudge prompt. If you don't want automatic passkey enablement, use the [temporary opt-out](#temporarily-opt-out-of-the-automatic-passkey-enablement). If the registration campaign already changed to **Microsoft managed**, disable it separately to stop campaign nudges.
 
 #### Proactively drive adoption with a registration campaign
 
@@ -109,7 +110,7 @@ To avoid sign-in disruption, make sure users register a passkey or move to anoth
 
 ## Temporarily opt out of the automatic passkey enablement
 
-A temporary opt-out is available for the September 1, 2026 through February 1, 2027 changes. This lets you delay passkey and Registration Campaign enablement while you complete transition activities, such as configuring a telephony provider or migrating to other authentication methods.
+A temporary opt-out is available for the September 1, 2026 through February 1, 2027 changes. This lets you stop automatic passkey enablement while you complete transition activities, such as configuring a telephony provider or migrating to other authentication methods.
 
 To opt out, you need the Microsoft Graph `Policy.ReadWrite.AuthenticationMethod` permission. Update your authentication methods policy using Microsoft Graph and set the `passkeyDynamicMigration` property to `true`.
 
@@ -126,7 +127,9 @@ Content-Type: application/json
 }
 ```
 
-After this setting is applied, your tenant is excluded from the automatic passkey enablement and Registration Campaign rollout during the opt-out period. Beginning February 1, 2027, standard passkey migration and enforcement timelines apply regardless of this setting for users in scope of the February 1 retirement. Global Administrators and external users instead follow the July 1, 2027 retirement date. Internal guest users remain on the February 1, 2027 retirement date.
+After this setting is applied, your tenant is excluded from automatic passkey enablement during the opt-out period, and you can edit the passkey settings. The opt-out doesn't undo the one-time registration campaign change to **Microsoft managed**. To stop campaign nudges, go to **Entra ID** > **Authentication methods** > **Registration campaign**, select **Edit**, set **State** to **Disabled**, and select **Save**. For more information, see [Configure the registration campaign policy](how-to-mfa-registration-campaign.md#enable-the-registration-campaign-policy-by-using-the-microsoft-entra-admin-center).
+
+Beginning February 1, 2027, standard passkey migration and enforcement timelines apply regardless of this setting for users in scope of the February 1 retirement. Global Administrators and external users instead follow the July 1, 2027 retirement date. Internal guest users remain on the February 1, 2027 retirement date.
 
 If your tenant still has users enabled for Microsoft-managed SMS or voice on their applicable retirement date, and you haven't configured a telephony provider through Microsoft Security Store, those users can no longer use SMS or voice to satisfy MFA requirements and continue signing in.
 
