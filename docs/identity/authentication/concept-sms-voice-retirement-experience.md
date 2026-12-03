@@ -436,12 +436,13 @@ The following answers explain common retirement scenarios and the policy changes
 For a fully migrated tenant, Microsoft doesn't make the following changes because of SMS and voice retirement:
 
 - Automatically enable passkeys or create the **Telephony Retirement Profile**.
-- Automatically enroll migrated users in the Microsoft-managed passkey registration campaign.
 - Require migrated users to register a passkey through the blocking retirement prompt.
+
+The blocking retirement prompt is separate from the registration campaign. Registration campaign settings don't control this prompt.
 
 **Migration must be complete.** Purchasing a provider offer, deploying the integration, or evaluating the provider isn't enough. Route production SMS and voice authentication through your provider for all affected users, and test delivery and sign-in. Users who still rely on Microsoft-provided SMS or voice remain in scope for retirement.
 
-Migration doesn't automatically undo passkey settings, profile assignments, or registration campaign settings already applied, including through the separate rollout that began September 1, 2026. Your organization's own passkey requirements and Conditional Access policies still apply.
+Migration doesn't automatically undo passkey settings or profile assignments already applied. Your organization's own passkey requirements and Conditional Access policies still apply.
 
 For CYOT and BYOT options and setup guidance, see [Choose your own telephony provider](concept-telephony-providers.md).
 
