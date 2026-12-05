@@ -1,17 +1,13 @@
 ---
 title: Configure assignment restriction for user-assigned managed identities (preview)
 description: Learn how to configure assignment restriction for a user-assigned managed identity in the Azure portal to scope it to specific resource providers.
-author: mmacy-msft
-ms.author: marshmacy
 ms.service: entra-id
 ms.subservice: managed-identities
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-10012
 ms.date: 07/10/2026
 ai-usage: ai-assisted
-
 #customer intent: As an Azure administrator, I want to configure assignment restriction for a user-assigned managed identity so that the identity can only be assigned to source resources within an allowed resource provider scope.
-
 ---
 
 # Configure assignment restriction for user-assigned managed identities (preview)

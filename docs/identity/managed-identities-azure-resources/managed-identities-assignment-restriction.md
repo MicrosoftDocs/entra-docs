@@ -1,17 +1,13 @@
 ---
 title: Assignment restriction for managed identities (preview)
 description: Learn how assignment restrictions scope a user-assigned managed identity to one or more resource providers to improve security and resilience.
-author: mmacy-msft
-ms.author: marshmacy
 ms.service: entra-id
 ms.subservice: managed-identities
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-10012
 ms.date: 07/10/2026
 ai-usage: ai-assisted
-
 #customer intent: As an Azure administrator, I want to understand assignment restriction for user-assigned managed identities so that I can scope identity usage to one or more resource providers and reduce security and operational risk.
-
 ---
 
 # Assignment restriction for user-assigned managed identities (preview)
