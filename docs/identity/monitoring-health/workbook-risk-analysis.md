@@ -3,6 +3,7 @@ title: Identity protection risk analysis workbook
 description: Learn how to use the identity protection risk analysis workbook in Microsoft Entra ID to explore trends and gaps in your risk policies.
 ms.topic: how-to
 ms.date: 11/04/2024
+ms.reviewer: chuqiaoshi
 #Customer intent: As an IT admin, I need to use the identity protection risk analysis workbook to explore trends and gaps in my risk policies so I can better protect my organization from identity compromise.
 ---
 # Identity protection risk analysis workbook

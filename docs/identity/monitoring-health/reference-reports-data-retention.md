@@ -3,6 +3,7 @@ title: Microsoft Entra data retention
 description: Learn about the data retention policies for the Microsoft Entra audit, sign-in, and provisioning logs. 
 ms.topic: reference
 ms.date: 01/06/2026
+ms.reviewer: dhanyahk
 ---
 
 # Microsoft Entra data retention

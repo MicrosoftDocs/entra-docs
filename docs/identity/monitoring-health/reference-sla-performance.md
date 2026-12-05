@@ -3,6 +3,7 @@ title: Service Level Agreement performance for Microsoft Entra ID
 description: Learn about the service level agreement performance and attainment for authentication services in Microsoft Entra ID
 ms.topic: reference
 ms.date: 01/06/2026
+ms.reviewer: sarbar
 ---
 
 # SLA performance for Microsoft Entra ID

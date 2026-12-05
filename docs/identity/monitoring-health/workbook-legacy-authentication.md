@@ -3,6 +3,7 @@ title: Sign-ins using legacy authentication workbook
 description: Learn how to use the sign-ins using legacy authentication workbook in Microsoft Entra ID to identify apps using legacy methods.
 ms.topic: how-to
 ms.date: 11/04/2024
+ms.reviewer: besiler
 ms.custom: sfi-image-nochange
 #Customer intent: As an IT admin, I need to use the sign-ins using legacy authentication workbook to determine whether it's safe to turn off legacy authentication in my tenant so I can improve the security of my Microsoft Entra tenant and experience of my users.
 ---

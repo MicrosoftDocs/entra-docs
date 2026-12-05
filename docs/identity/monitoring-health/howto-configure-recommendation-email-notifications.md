@@ -3,6 +3,7 @@ title: How to configure Microsoft Entra recommendation emails
 description: Learn how to configure the automatically generated Microsoft Entra recommendation email notification settings for your tenant.
 ms.topic: how-to
 ms.date: 01/20/2026
+ms.reviewer: jadedsouza
 # Customer intent: As an IT admin, I want to learn how to use Microsoft Entra recommendations to monitor and improve the health of my tenant.
 ---
 

@@ -3,6 +3,7 @@ title: What are Microsoft Entra recommendations?
 description: Provides a general overview of Microsoft Entra recommendations so you can keep your tenant secure and healthy.
 ms.topic: overview
 ms.date: 04/28/2026
+ms.reviewer: jadedsouza
 ms.custom: sfi-ga-nochange
 # Customer intent: As a Microsoft Entra administrator, I want guidance to so that I can keep my Microsoft Entra tenant in a healthy state.
 ---

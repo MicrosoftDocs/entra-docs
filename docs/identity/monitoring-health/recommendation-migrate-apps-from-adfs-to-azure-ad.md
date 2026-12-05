@@ -3,6 +3,7 @@ title: Recommendation to migrate applications away from AD FS
 description: Learn about the recommendation to migrate application authentication from AD FS to Microsoft Entra ID
 ms.topic: how-to
 ms.date: 04/28/2026
+ms.reviewer: jadedsouza
 # Customer intent: As an IT admin, I want to migrate my applications from Active Directory Federated Services (AD FS) to Microsoft Entra ID so that I can take advantage of the security features of Microsoft Entra ID and maximize the value of my applications.
 ---
 # Microsoft Entra recommendation: Migrate apps from ADFS to Microsoft Entra ID 

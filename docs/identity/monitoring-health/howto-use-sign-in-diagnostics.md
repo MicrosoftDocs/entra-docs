@@ -4,6 +4,7 @@ description: How to use the Sign-in diagnostic in tool Microsoft Entra ID to tro
 ms.topic: how-to
 ms.date: 04/02/2026
 ai-usage: ai-assisted
+ms.reviewer: egreenberg
 ms.custom: sfi-image-nochange
 # Customer intent: As a Microsoft Entra administrator, I want a tool that gives me the right level of insights into the sign-in activities in my system so that I can easily diagnose and solve problems when they occur.
 ---

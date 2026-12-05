@@ -3,6 +3,7 @@ title: Microsoft Entra audit log activity reference
 description: Get an overview of the audit activities that can be logged in your audit logs in Microsoft Entra ID.
 ms.topic: reference
 ms.date: 11/16/2026
+ms.reviewer: dhanyahk
 #customer-intent: As a Microsoft Entra administrator, I want to understand all available audit log activities and categories so I can effectively monitor and track changes within my tenant.
 ---
 # Microsoft Entra audit log categories and activities

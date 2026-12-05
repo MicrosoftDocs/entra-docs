@@ -3,6 +3,7 @@ title: How to investigate the Global Secure Access remote network connectivity
 description: Learn how to monitor and troubleshoot remote network connectivity using Microsoft Entra Health monitoring.
 ms.topic: how-to
 ms.date: 09/14/2026
+ms.reviewer: gauthamca
 ai-usage: ai-assisted
 # Customer intent: As an IT admin, I want to learn how to monitor and troubleshoot remote network connectivity using Microsoft Entra Health monitoring.
 ---

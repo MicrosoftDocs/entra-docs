@@ -3,6 +3,7 @@ title: Recommendation to migrate to Microsoft Graph API
 description: Learn about the Microsoft Entra recommendation to migrate from Azure Active Directory Graph APIs to Microsoft Graph APIs.
 ms.topic: how-to
 ms.date: 04/28/2026
+ms.reviewer: krbash
 ms.custom: sfi-image-nochange
 # Customer intent: As an IT admin, I need to make sure that all apps and service principals are no longer using the Azure AD Graph APIs because they are being deprecated.
 ---

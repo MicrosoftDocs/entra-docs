@@ -3,6 +3,7 @@ title: How to investigate why a service principal was created in your tenant
 description: Use new audit log properties to understand why a new service principal was added to your tenant. 
 ms.topic: how-to
 ms.date: 06/05/2026
+ms.reviewer: arielsc
 ai-usage: ai-assisted
 #Customer intent: As an IT admin, I want to learn how to use audit log properties like ServicePrincipalProvisioningType, SubscribedSkus, and AppOwnerOrganizationId so that I can investigate why a service principal was added to my tenant and determine whether it was provisioned by Microsoft, a user, or an external application.
 ---

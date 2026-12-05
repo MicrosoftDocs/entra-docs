@@ -3,6 +3,7 @@ title: Conditional Access gap analyzer workbook
 description: Learn how to use the Conditional Access gap analyzer workbook in Microsoft Entra ID to ensure resources are properly protected.
 ms.topic: how-to
 ms.date: 11/04/2024
+ms.reviewer: sarbar
 #Customer intent: As an IT admin, I need to use the Conditional Access gap analyzer workbook to detect gaps in my Conditional Access implementation so I can ensure that my resources are properly protected.
 ---
 

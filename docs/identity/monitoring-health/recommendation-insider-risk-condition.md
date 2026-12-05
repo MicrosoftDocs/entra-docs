@@ -3,6 +3,7 @@ title: Protect your tenant with Insider Risk in Conditional Access
 description: Learn how you can protect your tenant by enabling the Insider Risk condition in Conditional Access integrated with Microsoft Purview Adaptive Protection.
 ms.topic: how-to
 ms.date: 04/09/2025
+ms.reviewer: poulomib
 # Customer intent: As an IT admin, I need to make sure that high risk users are blocked from certain activities.
 ---
 

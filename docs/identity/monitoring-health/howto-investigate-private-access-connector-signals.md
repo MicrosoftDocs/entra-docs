@@ -3,6 +3,7 @@ title: How to investigate private application access requiring Microsoft Entra P
 description: Learn how to monitor and troubleshoot private application access scenarios that require the Microsoft Entra Private Access connector, using Microsoft Entra Health monitoring tools.
 ms.topic: how-to
 ms.date: 09/14/2026
+ms.reviewer: gauthamca
 ai-usage: ai-assisted
 # Customer intent: As an IT admin, I want to learn how to monitor and troubleshoot private application access scenarios that require the Microsoft Entra Private Access connector, using Microsoft Entra Health monitoring tools.
 ---
