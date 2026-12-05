@@ -1,9 +1,7 @@
 ---
 title: Customize app JSON Web Token (JWT) claims
 description: Learn how to customize the claims issued by Microsoft identity platform in the JSON web token (JWT) token for enterprise applications.
-manager: pmwongera
 ms.date: 05/30/2025
-ms.reviewer: alamaral
 ms.service: identity-platform
 ms.topic: how-to
 ms.custom: sfi-ropc-nochange

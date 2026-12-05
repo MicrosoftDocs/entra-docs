@@ -4,9 +4,7 @@ description: "Learn how to enable Multi-Geo Capability for Microsoft Entra Priva
 ms.topic: how-to
 ms.date: 08/18/2025
 ms.reviewer: katabish
-
 #customer intent: As an IT admin, I want to enable Multi-Geo Capability for Microsoft Entra Private Access so that I can optimize traffic flow from Microsoft Entra Clients to Microsoft Entra Apps.
-
 ---
 # Enable multi-Geo capability for Microsoft Entra Private Access
 Multi-Geo capability can help optimize the traffic flow from Microsoft Entra clients to Microsoft Entra apps through private access. This article explains how to enable the multi-Geo capability for Microsoft Entra Private Access.

@@ -8,7 +8,6 @@ ms.topic: how-to
 ms.custom: msecd-doc-authoring-1030
 ms.date: 10/21/2026
 ai-usage: ai-assisted
-
 #customer intent: As an IT admin, I want to configure Infoblox Threat Defense with Global Secure Access so that private application traffic and DNS security work together.
 ---
 

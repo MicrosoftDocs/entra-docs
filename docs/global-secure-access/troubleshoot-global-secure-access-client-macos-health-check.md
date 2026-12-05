@@ -5,9 +5,7 @@ ms.topic: troubleshooting
 ms.date: 01/16/2026
 ms.reviewer: LuisPFlores
 ms.custom: sfi-image-nochange
-
 # Customer intent: I want to troubleshoot the macOS Global Secure Access client using the Health check tab in the Advanced diagnostics utility.
-
 ---
 # Troubleshoot the Global Secure Access client for macOS: Health check tab
 This article provides troubleshooting guidance for the macOS Global Secure Access client using the **Health check** tab in the Advanced diagnostics utility.

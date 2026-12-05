@@ -1,11 +1,8 @@
 ---
 title: Access tokens in the Microsoft identity platform
 description: Learn about access tokens used in the Microsoft identity platform.
-manager: pmwongera
-ms.custom:
 ms.date: 05/14/2025
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As a developer, I want to understand how to validate access tokens, so that I can ensure the security and integrity of the tokens being used in my application.
 ---

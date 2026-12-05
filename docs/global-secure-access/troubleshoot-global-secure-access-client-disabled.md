@@ -4,8 +4,6 @@ description: This document provides troubleshooting guidance for the Global Secu
 ms.topic: troubleshooting
 ms.date: 03/23/2026
 ms.reviewer: lirazbarak
-
-
 # Customer intent: I want to troubleshoot the Global Secure Access client when I see the "disabled by your organization" error message.
 ---
 # Troubleshoot the Global Secure Access client: disabled by your organization

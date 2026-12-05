@@ -2,11 +2,8 @@
 title: "Quickstart: ASP.NET web app that signs in users"
 description: Download and run a code sample that shows how an ASP.NET web app can sign in Microsoft Entra users.
 ROBOTS: NOINDEX
-manager: dougeby
-ms.custom:
 ms.date: 08/16/2022
 ms.service: identity-platform
-
 ms.topic: quickstart
 #Customer intent: As an application developer, I want to see a sample ASP.NET web app that can sign in Microsoft Entra users.
 ---

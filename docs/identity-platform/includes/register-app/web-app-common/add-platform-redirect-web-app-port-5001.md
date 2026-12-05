@@ -1,11 +1,7 @@
 ---
 title: "Include file - Add a platform and redirect URI for a web application"
-manager: pmwongera
-ms.custom:
 ms.date: 01/18/2024
-ms.reviewer:
 ms.service: identity-platform
-
 ms.topic: include
 ---
 1. Under **Manage**, select **Authentication**.

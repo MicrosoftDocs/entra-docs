@@ -1,10 +1,8 @@
 ---
 title: OnOtpSend event reference
 description: Reference documentation for a custom authentication extension that invokes the OnOtpSend event for External ID customer configurations.
-manager: pmwongera
 ms.date: 05/20/2025
 ms.service: identity-platform
-
 ms.topic: how-to
 titleSuffix: Microsoft identity platform
 #customer intent: As developer creating a custom authentication extension for user sign-up and password rest flows, I want to understand the REST API schema for the OnOtpSend event in order to design and implement a REST API to customize the verification email.

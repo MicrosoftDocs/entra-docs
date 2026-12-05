@@ -6,7 +6,6 @@ ms.subservice: entra-internet-access
 ms.date: 10/27/2026
 ms.custom: it-pro
 ai-usage: ai-generated
-
 # Customer intent: As a Global Secure Access administrator, I want to configure cloud firewall policies for client traffic and verify enforcement.
 ---
 

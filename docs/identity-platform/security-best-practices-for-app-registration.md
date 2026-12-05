@@ -1,9 +1,7 @@
 ---
 title: Security best practices for application properties
 description: Learn about the best practices and general guidance for security related application properties in Microsoft Entra ID.
-manager: pmwongera
 ms.date: 10/01/2026
-ms.reviewer: 
 ms.service: identity-platform
 ms.topic: concept-article
 ms.custom: sfi-ropc-nochange, sfi-image-nochange

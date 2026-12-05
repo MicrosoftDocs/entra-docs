@@ -1,9 +1,7 @@
 ---
 title: Microsoft Identity Platform Glossary
 description: Learn key terms used in Microsoft identity platform documentation, Microsoft Entra admin center, and authentication SDKs like the Microsoft Authentication Library (MSAL).
-manager: pmwongera
 ms.date: 05/12/2025
-ms.reviewer: 
 ms.service: identity-platform
 ms.topic: glossary
 ms.custom: sfi-ga-nochange

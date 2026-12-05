@@ -3,13 +3,11 @@ title: Prepare apps for Microsoft Entra COOP policy
 description: Learn how to make your app compatible with Microsoft Entra Cross-Origin-Opener-Policy and manage policy enforcement while you migrate.
 author: ahmemohamed
 ms.author: ahmemohamed
-manager: pmwongera
 ms.service: identity-platform
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1026
 ms.date: 09/24/2026
 ai-usage: ai-generated
-
 #customer intent: As an application developer, I want to make my apps compatible with Microsoft Entra COOP policy so that users can keep signing in and my apps mitigate popup-based social engineering threats.
 ---
 

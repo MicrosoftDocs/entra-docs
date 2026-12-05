@@ -6,8 +6,6 @@ ms.topic: reference
 ms.date: 11/30/2026
 ms.custom: agent-id-ignite, msecd-doc-authoring-1032
 ai-usage: ai-assisted
-
-
 #customer intent: As an administrator, I want to review Global Secure Access limitations so that I can plan deployments and mitigate known issues.
 ---
 

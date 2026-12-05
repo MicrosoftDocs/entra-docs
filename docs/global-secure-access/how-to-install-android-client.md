@@ -6,7 +6,6 @@ ms.topic: how-to
 ms.date: 02/21/2026
 ms.reviewer: cagautham
 ms.custom: sfi-image-nochange
-
 ---
 
 # Install the Global Secure Access client for Android

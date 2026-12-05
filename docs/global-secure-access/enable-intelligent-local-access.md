@@ -5,7 +5,6 @@ ms.topic: how-to
 ms.date: 06/03/2026
 ms.reviewer: dhruvinshah
 ai-usage: ai-assisted
-
 # Customer intent: As an administrator, I want to enable the Intelligent Local Access (ILA) capability for Microsoft Entra Private Access, to optimize traffic flow for clients accessing Entra apps via private networks.
 ---
 

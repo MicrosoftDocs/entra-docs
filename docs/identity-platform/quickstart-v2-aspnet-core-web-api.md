@@ -2,12 +2,8 @@
 title: "Quickstart: Protect an ASP.NET Core web API with the Microsoft identity platform"
 description: In this quickstart, you download and modify a code sample that demonstrates how to protect an ASP.NET Core web API by using the Microsoft identity platform for authorization.
 ROBOTS: NOINDEX
-manager: pmwongera
-ms.custom:
 ms.date: 04/16/2025
-ms.reviewer: jmprieur
 ms.service: identity-platform
-
 ms.topic: quickstart
 #Customer intent: As an application developer, I want to know how to write an ASP.NET Core web API that uses the Microsoft identity platform to authorize API requests from clients.
 ---
