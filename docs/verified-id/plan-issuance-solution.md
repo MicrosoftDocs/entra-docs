@@ -1,7 +1,6 @@
 ---
 title: Plan your Microsoft Entra Verified ID issuance solution
 description: Learn to plan your end-to-end issuance solution.
-documentationCenter: ''
 ms.topic: how-to
 ms.date: 12/17/2024
 ms.custom: references_regions
