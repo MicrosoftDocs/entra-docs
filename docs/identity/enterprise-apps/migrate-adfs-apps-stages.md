@@ -3,6 +3,7 @@ title: Understand the stages of migrating application authentication from AD FS 
 description: Migrating application authentication from AD FS to Microsoft Entra ID in four stages. Plan your move, test configurations, and secure apps.
 ms.topic: concept-article
 ms.date: 04/29/2025
+ms.reviewer: alamaral
 ms.custom: not-enterprise-apps
 #customer intent: As an IT admin currently using AD FS for application authentication, I want to understand the stages and process of migrating to Microsoft Entra ID, so that I can plan and execute a successful migration and take advantage of the benefits provided by Microsoft Entra ID.
 ---

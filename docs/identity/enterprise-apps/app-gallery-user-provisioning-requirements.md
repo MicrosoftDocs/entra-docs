@@ -7,6 +7,7 @@ ms.subservice: enterprise-apps
 ms.topic: concept-article
 ms.date: 08/26/2026
 ms.author: hkinyunyu
+ms.reviewer: hkinyunyu
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1013
 ai-usage: ai-assisted
 # Customer intent: As an application developer, I want to understand the user provisioning requirements for Microsoft Entra App Gallery so that I can prepare my SCIM integration for validation and publishing.

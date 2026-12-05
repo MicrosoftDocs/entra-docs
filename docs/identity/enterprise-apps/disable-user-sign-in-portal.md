@@ -4,6 +4,7 @@ description: Learn how to prevent users from signing in to an application in Mic
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.date: 10/15/2026
+ms.reviewer: ergreenl
 ms.custom: it-pro, enterprise-apps, no-azure-ad-ps-ref
 ms.collection: M365-identity-device-management
 zone_pivot_groups: enterprise-apps-all

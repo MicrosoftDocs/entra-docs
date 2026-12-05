@@ -4,6 +4,7 @@ description: PowerShell example that exports all apps with secrets and certifica
 ms.custom: no-azure-ad-ps-ref
 ms.topic: sample
 ms.date: 01/23/2025
+ms.reviewer: mifarca
 ---
 
 # PowerShell sample: Export apps with secrets and certificates expiring beyond the required date

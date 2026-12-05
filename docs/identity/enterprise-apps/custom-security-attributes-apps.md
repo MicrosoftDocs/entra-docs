@@ -3,6 +3,7 @@ title: Manage custom security attributes for an application
 description: Assign, update, list, or remove custom security attributes for an application that is registered with your Microsoft Entra tenant.
 ms.topic: how-to
 ms.date: 03/05/2025
+ms.reviewer: rolyon
 zone_pivot_groups: enterprise-apps-minus-legacy-powershell
 ms.custom: not-enterprise-apps, sfi-image-nochange
 #customer intent: As an IT admin troubleshooting issues with user access to Microsoft applications, I want to understand and troubleshoot errors that occur during the process of consenting to an application, so that I can successfully grant the necessary permissions and access the application.

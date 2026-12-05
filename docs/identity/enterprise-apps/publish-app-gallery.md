@@ -7,6 +7,7 @@ ms.subservice: enterprise-apps
 ms.topic: tutorial
 ms.date: 08/24/2026
 ms.author: hkinyunyu
+ms.reviewer: hkinyunyu
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1013
 ai-usage: ai-assisted
 ---

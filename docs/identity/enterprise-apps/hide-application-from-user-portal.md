@@ -3,6 +3,7 @@ title: Hide an enterprise application
 description: How to hide an Enterprise application from user's experience in Microsoft Entra ID access portals or Microsoft 365 launchers.
 ms.topic: how-to
 ms.date: 03/04/2025
+ms.reviewer: ergreenl, lenalepa
 ms.collection: M365-identity-device-management
 zone_pivot_groups: enterprise-apps-all
 ms.custom: enterprise-apps, no-azure-ad-ps-ref, sfi-ga-blocked

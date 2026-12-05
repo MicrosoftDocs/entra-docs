@@ -3,6 +3,7 @@ title: Certificate signing options in a SAML token
 description: Learn how to use advanced certificate signing options in the SAML token for preintegrated apps in Microsoft Entra ID
 ms.topic: concept-article
 ms.date: 07/10/2025
+ms.reviewer: saumadan
 ms.collection: M365-identity-device-management
 ms.custom: enterprise-apps, sfi-image-nochange
 #customer intent: As an administrator managing SAML-based single sign-on in Microsoft Entra ID, I want to change the certificate signing options and signing algorithm for an application, so that I can ensure the security and compatibility of the SAML tokens used for authentication.

@@ -3,6 +3,7 @@ title: Manage app consent policies
 description: Learn how to manage built-in and custom app consent policies to control when consent can be granted.
 ms.topic: how-to
 ms.date: 01/22/2026
+ms.reviewer: ergreenl, phsignor
 ms.custom: enterprise-apps
 zone_pivot_groups: enterprise-apps-minus-portal-aad
 #customer intent: As an IT admin managing app consent policies, I want to view and manage existing app consent policies using Microsoft Graph PowerShell and Microsoft Graph API calls, so that I can control the permissions that apps have to access data in my organization and ensure they meet certain criteria.

@@ -7,6 +7,7 @@ ms.subservice: enterprise-apps
 ms.topic: tutorial
 ms.date: 08/19/2026
 ms.author: hkinyunyu
+ms.reviewer: hkinyunyu
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1013
 ai-usage: ai-assisted
 # Customer intent: As an application developer, I want to validate my application's SAML single sign-on integration by using the Microsoft Entra App Validator so that I can submit my application for Microsoft Entra App Gallery onboarding.

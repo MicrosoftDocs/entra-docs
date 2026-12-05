@@ -3,6 +3,7 @@ title: 'PowerShell sample: Export app registrations with expiring secrets and ce
 description: PowerShell example that exports all app registrations with expiring secrets and certificates for the specified apps in your Microsoft Entra tenant.
 ms.topic: sample
 ms.date: 01/23/2025
+ms.reviewer: mifarca
 ---
 
 # PowerShell sample: Export app registrations with expiring secrets and certificates

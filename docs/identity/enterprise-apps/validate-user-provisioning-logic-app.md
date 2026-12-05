@@ -5,6 +5,7 @@ ms.service: entra-id
 ms.subservice: enterprise-apps
 ms.topic: how-to
 ms.date: 08/26/2026
+ms.reviewer: hsaini
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1023
 ai-usage: ai-generated
 # Customer intent: As an ISV application developer, I want to deploy the validation Logic App in the Azure portal so that I can test my SCIM provisioning integration without using the SCIM onboarding agent.

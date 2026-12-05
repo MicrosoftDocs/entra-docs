@@ -3,6 +3,7 @@ title: Configure restrictions on how applications can be configured
 description: Configure app management policies in Microsoft Entra ID to set restrictions on how apps and service principals in your tenant can be configured. Secure your environment with step‑by‑step guidance.
 ms.topic: how-to
 ms.date: 07/23/2025
+ms.reviewer: arcrowe
 ms.custom: enterprise-apps
 #zone_pivot_groups: enterprise-apps-minus-ps
 #customer intent: As an IT admin, I want to configure app management policies, to prevent applications and service principals in my tenant from being configured insecurely and prevent attack risk.

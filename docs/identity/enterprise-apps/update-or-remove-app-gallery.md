@@ -7,6 +7,7 @@ ms.subservice: enterprise-apps
 ms.topic: tutorial
 ms.date: 08/24/2026
 ms.author: hkinyunyu
+ms.reviewer: hkinyunyu
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1013
 ai-usage: ai-assisted
 #customer intent: As a developer, I want to learn how to update or remove my app from Microsoft Entra application gallery, so that it is not publicly available for users to add to their tenants.

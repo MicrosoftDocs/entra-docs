@@ -4,6 +4,7 @@ description: PowerShell example that exports all secrets and certificates for th
 ai-usage: ai-assisted
 ms.topic: sample
 ms.date: 01/23/2025
+ms.reviewer: mifarca
 ---
 
 # PowerShell sample: Export secrets and certificates for app registrations

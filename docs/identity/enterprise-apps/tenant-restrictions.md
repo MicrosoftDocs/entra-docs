@@ -3,6 +3,7 @@ title: Use tenant restrictions to manage access to SaaS apps
 description: How to use tenant restrictions to manage which users can access apps based on their Microsoft Entra tenant.
 ms.topic: concept-article
 ms.date: 11/30/2026
+ms.reviewer: vranganathan
 ms.collection: M365-identity-device-management
 ms.custom: enterprise-apps-article
 #customer intent: As an IT admin responsible for managing access to cloud services, I want to restrict access to approved resources for users in my organization, so that I can ensure security and compliance.

@@ -5,6 +5,7 @@ ms.service: entra-id
 ms.subservice: enterprise-apps
 ms.topic: how-to
 ms.date: 08/26/2026
+ms.reviewer: hsaini
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1023
 ai-usage: ai-generated
 # Customer intent: As an ISV application developer, I want to validate my SCIM provisioning integration so that I can submit the results and publish my application to Microsoft Entra App Gallery.

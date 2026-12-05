@@ -5,6 +5,7 @@ ms.service: entra-id
 ms.subservice: enterprise-apps
 ms.topic: troubleshooting
 ms.date: 08/26/2026
+ms.reviewer: hsaini
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1023
 ai-usage: ai-generated
 # Customer intent: As an ISV application developer, I want to diagnose failed validation tests so that I can fix my SCIM endpoint and submit passing results for Microsoft Entra App Gallery.

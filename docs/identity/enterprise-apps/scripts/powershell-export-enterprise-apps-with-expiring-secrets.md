@@ -3,6 +3,7 @@ title: 'PowerShell sample: Export enterprise apps with expiring secrets and cert
 description: PowerShell example that exports all enterprise apps with expiring secrets and certificates for the specified enterprise apps in your Microsoft Entra tenant.
 ms.topic: sample
 ms.date: 01/23/2025
+ms.reviewer: mifarca
 ---
 
 # PowerShell sample: Export enterprise apps with expiring secrets and certificates

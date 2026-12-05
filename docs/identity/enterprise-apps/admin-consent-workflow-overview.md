@@ -3,6 +3,7 @@ title: Overview of Admin Consent Workflow
 description: Learn how to manage the admin consent workflow, email notifications, and audit logs related to consent requests.
 ms.topic: concept-article
 ms.date: 11/29/2024
+ms.reviewer: ergreenl
 ms.collection: M365-identity-device-management
 ms.custom: enterprise-apps
 #customer intent: As an admin, I want to understand how the admin consent workflow works, so that I can configure it to allow users to request access to applications and track and respond to those requests through the Microsoft Entra admin center.

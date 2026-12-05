@@ -3,6 +3,7 @@ title: Manage access to apps
 description: Describes how Microsoft Entra ID enables organizations to specify the apps to which each user has access.
 ms.topic: concept-article
 ms.date: 08/25/2024
+ms.reviewer: ergreenl
 ms.custom: enterprise-apps
 #customer intent: As an IT administrator responsible for managing access to applications, I want a solution that allows me to easily assign users and groups to applications, so that I can efficiently control access and ensure the right users have the appropriate permissions.
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Tutorial: Manage application access and security"
 description: In this tutorial, you learn how to manage access to an application in Microsoft Entra ID and make sure it's secure.
+ms.reviewer: ergreenl
 ms.topic: tutorial
 ms.date: 07/18/2022
 ms.custom: enterprise-apps

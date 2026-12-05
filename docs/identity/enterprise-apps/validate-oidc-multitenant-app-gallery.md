@@ -7,6 +7,7 @@ ms.subservice: enterprise-apps
 ms.topic: how-to
 ms.date: 10/19/2026
 ms.author: hkinyunyu
+ms.reviewer: hkinyunyu
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1013
 ai-usage: ai-assisted
 # Customer intent: As an ISV application developer, I want to validate my single-tenant or multitenant OIDC application using the Microsoft Entra App Validator browser extension so I can generate a Test ID and publish my app to the Microsoft Entra app gallery.

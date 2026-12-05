@@ -3,6 +3,7 @@ title: End-user experiences for applications
 description: Learn about the customizable ways to deploy applications to end users in your organization with Microsoft Entra ID.
 ms.topic: concept-article
 ms.date: 09/04/2026
+ms.reviewer: lenalepa
 ms.custom: enterprise-apps
 ai-usage: ai-assisted
 #customer intent: As an IT admin with Microsoft Entra ID, I want to deploy applications to end users in my organization, so that they can access the applications through the app launchers such as My Apps and Microsoft 365.

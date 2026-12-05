@@ -3,6 +3,7 @@ title: Application consent management and evaluation of consent requests
 description: Understand consent request evaluation and tenant-wide admin consent in Microsoft Entra ID. Essential guidance for administrators managing application permissions and security.
 ms.topic: concept-article
 ms.date: 07/20/2025
+ms.reviewer: phsignor
 ms.custom: enterprise-apps
 #customer intent: As an administrator, I want to manage consent to applications and evaluate consent requests, so that I can ensure that only apps from verified publishers and selected permissions are allowed. This helps to minimize security risks and prevent the use of unmanaged accounts in third-party applications.
 ---

@@ -3,6 +3,7 @@ title: Your sign-in was blocked
 description: Troubleshoot a blocked sign-in to the Microsoft Application Network portal. 
 ms.topic: troubleshooting
 ms.date: 04/29/2025
+ms.reviewer: jeedes
 ms.custom: enterprise-apps
 #Customer intent: As an IT admin, I want to troubleshoot the issue of a guest user experiencing a blocked sign-in to the Microsoft Application Network portal. I want to remediate the user risk by resetting or changing the secured password at the home tenant, so that the guest user can regain access to the resources.
 ---
