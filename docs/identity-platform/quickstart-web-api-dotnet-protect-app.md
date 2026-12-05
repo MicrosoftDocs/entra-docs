@@ -1,12 +1,8 @@
 ---
 title: "Quickstart: Call a web API that is protected by the Microsoft identity platform"
 description: In this quickstart, you download and modify a code sample that demonstrates how to protect an ASP.NET web API by using the Microsoft identity platform for authorization.
-manager: pmwongera
-ms.custom:
 ms.date: 04/03/2025
-ms.reviewer: jmprieur
 ms.service: identity-platform
-
 ms.topic: quickstart
 #Customer intent: As an application developer, I want to know how to write an ASP.NET web API that uses the Microsoft identity platform to authorize API requests from clients.
 ---

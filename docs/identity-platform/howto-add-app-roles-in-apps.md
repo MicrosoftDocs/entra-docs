@@ -1,9 +1,7 @@
 ---
 title: Add app roles and get them from a token
 description: Learn how to add app roles to an application registered in Microsoft Entra ID. Assign users and groups to these roles, and receive them in the 'roles' claim in the token.
-manager: pmwongera
 ms.date: 09/25/2026
-ms.reviewer: jmprieur
 ms.service: identity-platform
 ms.topic: how-to
 ms.custom: sfi-image-nochange

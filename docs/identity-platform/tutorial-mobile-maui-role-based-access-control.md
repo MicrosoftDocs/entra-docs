@@ -1,10 +1,8 @@
 ---
 title: "Tutorial: Use role-based access control in your .NET MAUI mobile app using the Microsoft identity platform"
 description: This tutorial demonstrates how to add app roles to .NET Multi-platform App UI (.NET MAUI) and receive them in the ID token.
-manager: pmwongera
 ms.service: identity-platform
 ms.topic: tutorial
-ms.custom:
 ms.date: 03/12/2025
 ---
 

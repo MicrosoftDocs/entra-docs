@@ -1,10 +1,7 @@
 ---
 title: Expose scopes in a protected web API 
 description: Learn how to expose scopes in a protected web API.
-manager: pmwongera
-ms.custom: 
 ms.date: 05/28/2024
-ms.reviewer: jmprieur
 ms.service: identity-platform
 ms.subservice: workforce
 ms.topic: how-to

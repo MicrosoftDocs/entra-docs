@@ -1,9 +1,7 @@
 ---
 title: Update an app's requested permissions in Microsoft Entra ID
 description: Learn how developers can stop applications from requesting unnecessary permissions and also add new permissions for applications in the Microsoft identity platform.
-manager: pmwongera
 ms.date: 10/01/2024
-ms.reviewer: yuhko, ergreenl
 ms.service: identity-platform
 ms.topic: how-to
 zone_pivot_groups: enterprise-apps-with-ms-graph

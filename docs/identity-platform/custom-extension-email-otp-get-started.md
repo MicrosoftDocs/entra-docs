@@ -1,8 +1,6 @@
 ---
 title: Configure a custom email provider for the OnOtpSend event
 description: Learn how to configure and set up a custom email provider with the OnOtpSend event.
-manager: pmwongera
-ms.reviewer: 
 ms.date: 06/25/2025
 ms.service: identity-platform
 ms.topic: how-to

@@ -1,11 +1,8 @@
 ---
 title: Updates and breaking changes
 description: Learn about changes to the Microsoft identity platform that can impact your application.
-manager: pmwongera
 ms.date: 04/10/2024
-ms.reviewer: ludwignick
 ms.service: identity-platform
-
 ms.topic: reference
 #Customer intent: As a developer, I want to stay updated on the changes and updates to the Microsoft identity platform, so that I can ensure the security, usability, and compliance of my applications.
 ---

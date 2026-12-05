@@ -1,12 +1,9 @@
 ---
 title: Best practices for the Microsoft identity platform
 description: Learn about best practices, recommendations, and common oversights when integrating with the Microsoft identity platform.
-manager: pmwongera
 ms.custom: has-adal-ref
 ms.date: 11/22/2023
-ms.reviewer: sureshja
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As an application developer, I want to learn about best practices so I can integrate my application with the Microsoft identity platform.
 ---
