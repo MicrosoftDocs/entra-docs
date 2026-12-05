@@ -5,7 +5,6 @@ ms.service: entra-id
 ms.subservice: conditional-access
 ms.topic: concept-article
 ms.date: 08/14/2026
-ms.reviewer: sgrandhi
 ms.custom:
   - sfi-image-nochange
   - ai-gen-docs-bap

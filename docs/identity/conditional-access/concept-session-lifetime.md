@@ -5,7 +5,6 @@ ms.service: entra-id
 ms.subservice: conditional-access
 ms.topic: concept-article
 ms.date: 11/01/2026
-ms.reviewer: inbarc, sreyanthmora
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-assisted
 # Customer intent: As an administrator, I want to understand sign-in frequency controls so that I can require fresh authentication for sensitive applications.

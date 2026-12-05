@@ -3,7 +3,6 @@ title: Enforcement for baseline scopes in Conditional Access
 description: Learn about the Conditional Access enforcement behavior for baseline scopes when targeting all resources with resource exclusions.
 ms.topic: concept-article
 ms.date: 06/19/2026
-ms.reviewer: kvenkit
 ai-usage: ai-assisted
 ---
 

@@ -5,7 +5,6 @@ ms.service: entra-id
 ms.subservice: conditional-access
 ms.topic: how-to
 ms.date: 09/21/2026
-ms.reviewer: sgrandhi
 ---
 # Token Protection Deployment Guide - Windows
 

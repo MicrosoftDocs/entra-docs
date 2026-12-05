@@ -3,7 +3,6 @@ title: Restrict device code flow for Microsoft Teams devices with Conditional Ac
 description: Use Conditional Access to block device code flow by default and grant persistent, account-based exceptions for Microsoft Teams device resource accounts.
 ms.topic: how-to
 ms.date: 05/27/2026
-ms.reviewer: swethar
 ai-usage: ai-assisted
 ---
 # Restrict device code flow for Microsoft Teams devices with Conditional Access

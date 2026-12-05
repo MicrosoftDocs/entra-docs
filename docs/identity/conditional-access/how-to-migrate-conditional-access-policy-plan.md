@@ -1,15 +1,12 @@
 ---
 title: Migrate Conditional Access policies to a policy plan (preview)
 description: Learn how to consolidate existing Conditional Access policies into a policy plan and validate the new rules before enforcement.
-
 ms.service: entra-id
 ms.subservice: conditional-access
 ms.topic: how-to
 ms.date: 10/21/2026
-
 ms.author: etbasser
 author: ebasseri
-ms.reviewer: celested
 ai-usage: ai-assisted
 #customer intent: As a Conditional Access administrator, I want to migrate related policies into a policy plan so that I can consolidate shared targeting and validate access behavior before retiring the original policies.
 ---

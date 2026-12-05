@@ -8,7 +8,6 @@ ms.author: tilarso
 ms.custom: msecd-doc-authoring-108
 ai-usage: ai-assisted
 #customer intent: As an administrator, I want to choose a user-risk remediation policy so that risky users can regain access through an appropriate remediation flow.
-ms.reviewer: lhuangnorth, cokoopma
 ---
 # Require remediation for risky users
 

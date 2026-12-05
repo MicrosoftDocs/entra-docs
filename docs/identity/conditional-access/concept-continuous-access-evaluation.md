@@ -5,7 +5,6 @@ ms.service: entra-id
 ms.subservice: conditional-access
 ms.topic: concept-article
 ms.date: 04/08/2026
-ms.reviewer: sreyanthmora
 ms.custom:
   - has-adal-ref
   - ai-gen-docs-bap

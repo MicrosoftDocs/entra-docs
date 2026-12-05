@@ -4,7 +4,6 @@ description: Learn how to configure Conditional Access policies to target specif
 ms.topic: concept-article
 ms.date: 03/24/2026
 ai-usage: ai-assisted
-ms.reviewer: kvenkit
 ms.custom:
   - has-azure-ad-ps-ref
   - ai-gen-docs-bap

@@ -3,7 +3,6 @@ title: Block unsupported platforms with Conditional Access
 description: Create a custom Conditional Access policy blocking unsupported platforms.
 ms.topic: how-to
 ms.date: 03/24/2026
-ms.reviewer: lhuangnorth
 ---
 # Block unknown or unsupported device platform
 

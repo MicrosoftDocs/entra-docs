@@ -6,7 +6,6 @@ ms.author: gracenagy
 ms.service: entra-id
 ms.topic: how-to
 ms.date: 07/31/2026
-ms.reviewer: kvenkit
 ms.custom: msecd-doc-authoring-1017
 ai-usage: ai-assisted
 ---
