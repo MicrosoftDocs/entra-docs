@@ -1,6 +1,7 @@
 ---
 title: Microsoft Entra Conditional Access Optimization Agent settings
 description: Explore the settings available for the Microsoft Entra Conditional Access Optimization Agent with Microsoft Security Copilot.
+ms.reviewer: jodah
 ms.date: 05/22/2026
 ms.update-cycle: 180-days
 ms.service: entra-id

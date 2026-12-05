@@ -1,6 +1,7 @@
 ---
 title: Enterprise user management with Microsoft Security Copilot
 description: Use Microsoft Security Copilot in the Microsoft Entra admin center to manage users, tenants, groups, using natural language queries.
+ms.reviewer: ptyagi
 ms.date: 09/23/2025
 ms.update-cycle: 180-days
 ms.topic: how-to

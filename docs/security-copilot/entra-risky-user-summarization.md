@@ -1,6 +1,7 @@
 ---
 title: Investigate risky users with Copilot
 description: Use Copilot in Microsoft Entra to quickly respond to identity threats by summarizing the risk level for a user and receiving insights relevant to the incident.
+ms.reviewer: ptyagi
 ms.date: 09/23/2025
 ms.update-cycle: 180-days
 ms.topic: how-to
