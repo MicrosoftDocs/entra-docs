@@ -3,6 +3,7 @@ title: Federate a SPIFFE/SPIRE workload identity
 description: Configure workload identity federation so a SPIFFE/SPIRE workload can exchange its JWT-SVID for a Microsoft Entra token and reach Azure resources without secrets.
 ms.topic: tutorial
 ms.date: 08/12/2026
+ms.reviewer: hosamsh
 ms.custom: aaddev
 ai-usage: ai-assisted
 #Customer intent: As a platform engineer, I want to federate a SPIFFE/SPIRE workload identity with Microsoft Entra ID so that my Kubernetes workloads can access Microsoft Entra protected resources without storing secrets.

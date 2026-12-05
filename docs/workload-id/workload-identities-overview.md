@@ -3,6 +3,7 @@ title: Workload identities
 description: Understand the concepts and supported scenarios for using workload identity in Microsoft Entra.
 ms.topic: overview
 ms.date: 05/08/2026
+ms.reviewer: ilanas, hosamsh
 ms.custom: aaddev
 #Customer intent: As a developer, I want workload identities so I can authenticate with Microsoft Entra ID and access Microsoft Entra protected resources.
 ---

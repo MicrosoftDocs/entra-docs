@@ -4,6 +4,7 @@ description: Learn how to use a built-in Azure Policy to block workload identity
 ms.topic: how-to
 ms.date: 03/09/2023
 ms.custom: aaddev
+ms.reviewer: cbrooks, udayh, vakarand
 #Customer intent: As an application developer or administrator, I want to block the creation of a federated credential on a managed identity so I can block everyone from using workload identity federation.
 ---
 

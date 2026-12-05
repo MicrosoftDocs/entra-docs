@@ -4,6 +4,7 @@ description: Important considerations and restrictions for creating a federated 
 ms.service: identity-platform
 ms.topic: include
 ms.date: 09/26/2022
+ms.reviewer: shkhalid, udayh, vakarand
 ms.custom: aaddev
 ---
 

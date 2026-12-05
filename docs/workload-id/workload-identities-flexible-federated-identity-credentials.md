@@ -4,6 +4,7 @@ description: Learn how Microsoft Entra Workload ID flexible federated identity c
 ms.topic: concept-article
 ms.date: 09/18/2026
 ms.custom: msecd-doc-authoring-1018
+ms.reviewer: ludwignick
 ai-usage: ai-assisted
 #customer intent: As an application or managed identity administrator, I want to understand flexible federated identity credentials so that I can manage trust for external workloads.
 ---

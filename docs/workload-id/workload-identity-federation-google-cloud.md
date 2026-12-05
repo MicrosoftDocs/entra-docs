@@ -3,6 +3,7 @@ title: Federate a Google Cloud workload identity
 description: Configure workload identity federation so a Google Cloud workload exchanges its Google token for a Microsoft Entra token and reaches Azure resources without secrets.
 ms.topic: tutorial
 ms.date: 08/12/2026
+ms.reviewer: hosamsh
 ms.custom: aaddev
 ai-usage: ai-assisted
 #customer intent: As a developer, I want to federate a Google Cloud service account with Microsoft Entra ID so that my Google Cloud workload can access Microsoft Entra protected resources without storing secrets.

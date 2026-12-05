@@ -3,6 +3,7 @@ title: Workload identity federation for app considerations
 description: Important considerations and restrictions for creating a federated identity credential on an app.
 ms.topic: concept-article
 ms.date: 02/28/2024
+ms.reviewer: shkhalid
 ms.custom: aaddev, references_regions
 ---
 
