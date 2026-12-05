@@ -1,10 +1,12 @@
 ---
 title: Troubleshoot user provisioning validation for Microsoft Entra App Gallery (preview)
 description: Diagnose failed tests in the Azure Logic Apps validation template and fix common SCIM endpoint issues before you submit your gallery submission.
+author: himanshusainig
 ms.service: entra-id
 ms.subservice: enterprise-apps
 ms.topic: troubleshooting
 ms.date: 08/26/2026
+ms.author: hsaini
 ms.reviewer: hsaini
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1023
 ai-usage: ai-generated

@@ -1,10 +1,12 @@
 ---
 title: Validate user provisioning for Microsoft Entra App Gallery (preview)
 description: Validate your SCIM provisioning integration with the Azure Logic Apps template, then submit the results for Microsoft Entra App Gallery onboarding.
+author: himanshusainig
 ms.service: entra-id
 ms.subservice: enterprise-apps
 ms.topic: how-to
 ms.date: 08/26/2026
+ms.author: hsaini
 ms.reviewer: hsaini
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1023
 ai-usage: ai-generated
