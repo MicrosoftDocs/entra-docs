@@ -4,9 +4,7 @@ description: Learn how to Install the Windows client to acquire Microsoft traffi
 ms.topic: quickstart
 ms.date: 03/13/2026
 ai-usage: ai-assisted
-
 #customer intent: As an administrator, I want learn how to install the client so that I can begin acquiring Microsoft traffic in Global Secure Access.
-
 ---
   
 # Quickstart: Install the Windows client to acquire Microsoft traffic

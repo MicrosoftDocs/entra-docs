@@ -5,7 +5,6 @@ ms.topic: how-to
 ms.date: 11/07/2025
 ms.reviewer: abhijeetsinha
 ai-usage: ai-assisted
-
 #customer intent: As an IT administrator, I want to configure Advanced Threat Protection and Data Loss Prevention policies so that I can protect my organization from malware and data leaks.
 ---
 # Global Secure Access integration with Netskope's Advanced Threat Protection and Data Loss Prevention

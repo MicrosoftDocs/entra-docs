@@ -5,9 +5,7 @@ ms.topic: best-practice
 ms.date: 09/02/2025
 ms.reviewer: abhijeetsinha
 ai-usage: ai-assisted
-
 #customer intent: As a network administrator, I want to improve remote network resilience so that users can maintain connectivity during disruptions.
-
 ---
 
 # Best practices for Global Secure Access remote network resilience

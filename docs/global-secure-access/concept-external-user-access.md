@@ -6,9 +6,7 @@ ms.date: 04/09/2026
 ms.reviewer: cagautham
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
-
 # Customer intent: As a Global Secure Access administrator, I want to understand how to enable External User access for partners using the Global Secure Access client and Azure Virtual Desktop with enhanced security controls.
-
 ---
 
 # Overview of external user access with Global Secure Access

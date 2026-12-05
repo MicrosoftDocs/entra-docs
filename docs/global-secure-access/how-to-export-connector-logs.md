@@ -4,8 +4,6 @@ description: Extract connector logs and send those logs to the Log Analytics wor
 ms.topic: how-to
 ms.date: 12/03/2024
 ms.reviewer: sumeetmittal
-
-
 # Customer intent: As an administrator, I want to extract private network connector logs from on-premises connector machines deployed on the customer's network and send those logs to the Log Analytics workspace in the customer’s Azure subscription.
 ---
 # Export private network connector logs to the Log Analytics workspace

@@ -5,9 +5,7 @@ ms.topic: overview
 ms.date: 12/08/2025
 ms.reviewer: kerenSemel
 ai-usage: ai-assisted
-
 #customer intent: As an IT admin, I want to understand the types of Global Secure Access alerts so that I can identify and respond to potential security issues effectively.
-
 ---
 
 # What are Global Secure Access alerts?

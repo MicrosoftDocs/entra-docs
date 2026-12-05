@@ -4,9 +4,7 @@ description: Use this PowerShell script to create a TLS certificate using Active
 ms.topic: sample
 ms.date: 09/09/2025
 ms.reviewer: teresayao
-
 #customer intent: As an admin, I want to automate the creation of TLS certificates using PowerShell so that I can streamline my testing process.
-
 ---
 
 # Use PowerShell to generate and sign TLS certificates using Active Directory Certificate Services
