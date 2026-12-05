@@ -6,7 +6,6 @@ ms.author: potturiakhil
 ms.topic: overview
 ms.date: 11/02/2026
 ms.custom: it-pro, msecd-doc-authoring-1032
-ms.reviewer: hafowler
 ai-usage: ai-assisted
 #customer intent: As a development, DevOps, or IT admin, I want to understand what cross-tenant synchronization is so that I can manage Microsoft Entra B2B collaboration across tenants in my organization.
 ---
