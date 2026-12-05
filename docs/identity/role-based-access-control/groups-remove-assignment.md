@@ -3,9 +3,7 @@ title: Remove Microsoft Entra role assignments
 description: Remove role assignments in Microsoft Entra ID using the Microsoft Entra admin center, Microsoft Graph PowerShell, or Microsoft Graph API.
 ms.topic: how-to
 ms.date: 05/25/2025
-ms.reviewer: vincesm
 ms.custom: it-pro, has-azure-ad-ps-ref, azure-ad-ref-level-one-done
-
 ---
 
 # Remove Microsoft Entra role assignments

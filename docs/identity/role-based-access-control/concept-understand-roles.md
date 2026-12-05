@@ -3,7 +3,6 @@ title: Understand Microsoft Entra role concepts
 description: Learn how to understand Microsoft Entra built-in and custom roles with resource scope in Microsoft Entra ID.
 ms.topic: concept-article
 ms.date: 07/30/2024
-ms.reviewer: vincesm
 ms.custom: it-pro, has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-ga-nochange
 ---
 

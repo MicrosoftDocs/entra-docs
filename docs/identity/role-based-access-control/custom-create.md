@@ -1,7 +1,6 @@
 ---
 title: Create a custom role in Microsoft Entra ID
 description: Learn how to create a custom role to manage access to Microsoft Entra resources using the Microsoft Entra admin center, Microsoft Graph PowerShell, or Microsoft Graph API
-ms.reviewer: vincesm
 ms.date: 06/27/2026
 ms.topic: how-to
 ms.custom: it-pro, has-azure-ad-ps-ref, azure-ad-ref-level-one-done

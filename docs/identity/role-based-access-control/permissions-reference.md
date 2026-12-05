@@ -3,7 +3,6 @@ title: Microsoft Entra Built-in Roles
 description: Learn what each Microsoft Entra built-in role can do, from Global Administrator to Reports Reader. Find role descriptions, permissions, and template IDs.
 ms.topic: reference
 ms.date: 11/03/2026
-ms.reviewer: abhijeetsinha
 ms.custom: generated, it-pro, fasttrack-edit, has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-ga-nochange
 ai-usage: ai-assisted
 ---

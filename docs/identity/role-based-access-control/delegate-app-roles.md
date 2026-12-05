@@ -3,7 +3,6 @@ title: Delegate application and agent management administrator permissions
 description: Grant permissions for application and agent access management in Microsoft Entra ID
 ms.topic: how-to
 ms.date: 10/12/2026
-ms.reviewer: vincesm
 ms.custom: it-pro, sfi-image-nochange
 #Customer intent: As a Microsoft Entra administrator, I want to reduce overusing highly-privileged administrator roles by delegating app access management to lower-privilege roles.
 ---

@@ -4,7 +4,6 @@ metadata:
   description: Learn some common questions and troubleshooting tips for assigning roles to groups in Microsoft Entra ID.  
   ms.topic: faq
   ms.date: 03/16/2026
-  ms.reviewer: vincesm
   ms.custom: it-pro, has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-ga-nochange
   
   

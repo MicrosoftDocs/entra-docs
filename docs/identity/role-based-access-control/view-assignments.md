@@ -3,7 +3,6 @@ title: List Microsoft Entra role assignments
 description: Learn how to list Microsoft Entra role assignments using the Microsoft Entra admin center, Microsoft Graph PowerShell, or Microsoft Graph API.
 ms.topic: how-to
 ms.date: 01/03/2025
-ms.reviewer: vincesm
 ms.custom: it-pro, has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-ga-nochange, sfi-image-nochange
 ---
 

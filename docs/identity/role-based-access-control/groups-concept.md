@@ -5,9 +5,7 @@ ms.service: entra-id
 ms.subservice: role-based-access-control
 ms.topic: concept-article
 ms.date: 03/16/2026
-ms.reviewer: vincesm
 ms.custom: it-pro
-
 ---
 
 # Use Microsoft Entra groups to manage role assignments
