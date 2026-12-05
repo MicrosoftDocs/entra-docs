@@ -4,7 +4,6 @@ description: Learn how to configure a flexible federated identity credential for
 ms.topic: how-to
 ms.date: 09/18/2026
 ms.custom: msecd-doc-authoring-1018
-ms.reviewer: ludwignick
 ai-usage: ai-assisted
 #customer intent: As an application or managed identity administrator, I want to configure a flexible federated identity credential so that an external workload can authenticate with Microsoft Entra ID.
 ---

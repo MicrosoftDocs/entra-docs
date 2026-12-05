@@ -1,10 +1,8 @@
 ---
 title: Frequently asked questions about Microsoft Entra Workload ID
 description: Learn about Microsoft Entra Workload ID license plans, features, and capabilities.
-manager: martinco
 ms.topic: faq
 ms.date: 03/18/2025
-ms.reviewer: gasinh
 ms.custom: aaddev
 #Customer intent: I want to know about Microsoft Entra Workload ID licensing plans.
 ---

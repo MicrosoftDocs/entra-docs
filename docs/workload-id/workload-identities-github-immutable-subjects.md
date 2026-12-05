@@ -1,15 +1,11 @@
 ---
 title: Migrate GitHub Actions federated credentials to immutable subjects
 description: Learn how to migrate a Microsoft Entra federated identity credential for GitHub Actions from a mutable subject to GitHub's immutable subject format.
-author: ahmed-mohamed-msft
-ms.author: ahmed.m
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1018
 ms.date: 07/28/2026
 ai-usage: ai-generated
-
 #customer intent: As an administrator, I want to migrate my GitHub Actions federated identity credential to an immutable subject so that my trust relationship resists subject recycling.
-
 ---
 
 # Migrate GitHub Actions federated credentials to immutable subjects

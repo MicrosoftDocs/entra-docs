@@ -1,15 +1,11 @@
 ---
 title: Mutable subjects in federated identity credentials
 description: Learn how mutable OIDC subject claims expose Microsoft Entra federated identity credentials to subject recycling, and how immutable claims reduce the risk.
-author: ahmed-mohamed-msft
-ms.author: ahmed.m
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1018
 ms.date: 07/28/2026
 ai-usage: ai-generated
-
 #customer intent: As an administrator, I want to understand mutable subjects in federated identity credentials so that I can configure trust in a way that resists subject recycling.
-
 ---
 
 # Mutable subjects in federated identity credentials
