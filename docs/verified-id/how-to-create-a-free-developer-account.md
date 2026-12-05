@@ -2,7 +2,8 @@
 title: Create a Microsoft Entra developer tenant
 description: Learn how to create a developer tenant for testing Microsoft Entra Verified ID.
 ms.topic: how-to
-ms.date: 03/09/2026
+ms.date: 12/05/2026
+ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-assisted
 # Customer intent: As a developer, I want to learn how to create a developer Microsoft Entra account so I can test verifiable credentials.
 ---
@@ -41,7 +42,7 @@ If you have a qualifying subscription or program membership and decide to sign u
 
 1. Enter the security information needed to protect the administrator account of your new tenant. This step sets up multifactor authentication for the account.
 
-At this point, you've created a tenant with 25 E5 user licenses. The E5 licenses include Microsoft Entra ID P2 licenses. Optionally, you can add sample data packs with users, groups, mail, and SharePoint to help you test in your development environment. For the verifiable credential issuing service, these data packs aren't required.
+Optionally, you can add sample data packs with users, groups, mail, and SharePoint to help you test in your development environment. For the verifiable credential issuing service, these data packs aren't required.
 
 ## Next steps
 
