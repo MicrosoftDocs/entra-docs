@@ -3,6 +3,7 @@ title: Kerberos Constrained Delegation for single sign-on (SSO) to your apps wit
 description: "Configure Kerberos-based SSO for on-premises applications using Kerberos Constrained Delegation (KCD) with Microsoft Entra application proxy."
 ms.topic: how-to
 ms.date: 03/25/2026
+ms.reviewer: KaTabish
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
 ---

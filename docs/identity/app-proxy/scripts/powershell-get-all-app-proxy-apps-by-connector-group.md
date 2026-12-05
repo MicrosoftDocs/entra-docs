@@ -3,6 +3,7 @@ title: List Microsoft Entra private network connector groups for apps
 description: PowerShell example that lists all Microsoft Entra private network connector groups with the assigned applications.
 ms.topic: sample
 ms.date: 03/11/2026
+ms.reviewer: ashishj
 ai-usage: ai-assisted
 ---
 

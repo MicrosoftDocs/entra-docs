@@ -3,6 +3,7 @@ title: PowerShell sample - Replace certificate in Microsoft Entra application pr
 description: PowerShell example that bulk replaces a certificate across Microsoft Entra application proxy applications.
 ms.topic: sample
 ms.date: 03/11/2026
+ms.reviewer: ashishj
 ai-usage: ai-assisted
 ---
 

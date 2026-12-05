@@ -3,6 +3,7 @@ title: Use application proxy to integrate on-premises apps with Defender for Clo
 description: Integrate Microsoft Defender for Cloud Apps with on-premises apps published through Microsoft Entra application proxy to monitor and control user sessions.
 ms.topic: how-to
 ms.date: 05/26/2026
+ms.reviewer: KaTabish
 ai-usage: ai-assisted
 ---
 

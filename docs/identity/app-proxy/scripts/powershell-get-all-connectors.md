@@ -3,6 +3,7 @@ title: PowerShell sample - List all Microsoft Entra private network connector gr
 description: PowerShell example that lists all Microsoft Entra private network connector groups and connectors in your directory.
 ms.topic: sample
 ms.date: 03/11/2026
+ms.reviewer: ashishj
 ai-usage: ai-assisted
 ---
 

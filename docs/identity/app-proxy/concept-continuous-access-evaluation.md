@@ -3,6 +3,7 @@ title: Learn about Continuous Access Evaluation (CAE) for Application Proxy
 description: Learn how Continuous Access Evaluation (CAE) works with Application Proxy to enforce near-real-time access policies for on-premises applications.
 ms.topic: concept-article
 ms.date: 04/01/2026
+ms.reviewer: KaTabish
 ai-usage: ai-assisted
 ---
 

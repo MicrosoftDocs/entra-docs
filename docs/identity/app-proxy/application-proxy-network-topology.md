@@ -3,6 +3,7 @@ title: Network topology considerations for Microsoft Entra application proxy
 description: "Optimize traffic flow and connector placement for Microsoft Entra application proxy. Covers bandwidth, latency, and network patterns including ExpressRoute and multi-region deployments."
 ms.topic: how-to
 ms.date: 03/25/2026
+ms.reviewer: KaTabish
 ai-usage: ai-assisted
 ---
 

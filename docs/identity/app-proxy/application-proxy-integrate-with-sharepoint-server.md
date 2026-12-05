@@ -3,6 +3,7 @@ title: Enable remote access to SharePoint - Microsoft Entra application proxy
 description: "Configure Microsoft Entra application proxy to enable secure external access to on-premises SharePoint Server using Kerberos Constrained Delegation for single sign-on."
 ms.topic: how-to
 ms.date: 03/25/2026
+ms.reviewer: KaTabish
 ai-usage: ai-assisted
 ---
 

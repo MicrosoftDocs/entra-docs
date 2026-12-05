@@ -3,6 +3,7 @@ title: PowerShell sample - List basic info for application proxy apps
 description: PowerShell example that lists Microsoft Entra application proxy applications along with the application ID (AppId), name (DisplayName), and object ID (ObjId).
 ms.topic: sample
 ms.date: 03/11/2026
+ms.reviewer: ashishj
 ai-usage: ai-assisted
 ---
 

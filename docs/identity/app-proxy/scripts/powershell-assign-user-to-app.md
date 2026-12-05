@@ -3,6 +3,7 @@ title: PowerShell sample - Assign user to a Microsoft Entra application proxy ap
 description: PowerShell example that assigns a user to a Microsoft Entra application proxy application.
 ms.topic: sample
 ms.date: 03/11/2026
+ms.reviewer: ashishj
 ai-usage: ai-assisted
 ---
 

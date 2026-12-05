@@ -3,6 +3,7 @@ title: PowerShell sample - List users & groups for a Microsoft Entra application
 description: PowerShell example that lists all the users and groups assigned to a specific Microsoft Entra application proxy application.
 ms.topic: sample
 ms.date: 03/11/2026
+ms.reviewer: ashishj
 ai-usage: ai-assisted
 ---
 

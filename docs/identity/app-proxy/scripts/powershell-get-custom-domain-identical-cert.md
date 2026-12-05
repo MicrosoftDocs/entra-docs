@@ -3,6 +3,7 @@ title: PowerShell sample - Microsoft Entra application proxy apps with identical
 description: PowerShell example that lists all Microsoft Entra application proxy applications that are published with the identical certificate.
 ms.topic: sample
 ms.date: 03/11/2026
+ms.reviewer: ashishj
 ai-usage: ai-assisted
 ---
 

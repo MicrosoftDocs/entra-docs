@@ -3,6 +3,7 @@ title: Publish Remote Desktop with Microsoft Entra application proxy
 description: "Publish Remote Desktop Services (RDS) deployments through Microsoft Entra application proxy for secure external access to remote desktops and RemoteApps."
 ms.topic: how-to
 ms.date: 03/25/2026
+ms.reviewer: KaTabish
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
 ---

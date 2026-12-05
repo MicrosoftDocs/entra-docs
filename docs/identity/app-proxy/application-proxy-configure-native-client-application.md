@@ -4,6 +4,7 @@ description: "Publish native client applications through Microsoft Entra applica
 ms.custom: devx-track-dotnet
 ms.topic: how-to
 ms.date: 03/25/2026
+ms.reviewer: KaTabish
 ai-usage: ai-assisted
 ---
 

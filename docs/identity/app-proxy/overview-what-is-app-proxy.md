@@ -3,6 +3,7 @@ title: Publish on-premises apps with Microsoft Entra application proxy
 description: Learn about the architecture, connectors, authentication methods, and security benefits of Microsoft Entra application proxy.
 ms.topic: article
 ms.date: 03/10/2026
+ms.reviewer: KaTabish
 ai-usage: ai-assisted
 #customer intent: As an IT admin, I want to securely publish on-premises web applications externally so that remote users can access them without a VPN.  
 ---
