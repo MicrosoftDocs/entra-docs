@@ -3,7 +3,6 @@ title: Passwordless security key sign-in to on-premises resources
 description: Learn how to enable passwordless security key sign-in to on-premises resources by using Microsoft Entra ID
 ms.topic: how-to
 ms.date: 07/13/2025
-ms.reviewer: calui
 ms.custom: sfi-ga-nochange
 ---
 # Enable passwordless security key sign-in to on-premises resources by using Microsoft Entra ID 

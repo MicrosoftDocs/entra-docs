@@ -3,7 +3,6 @@ title:  Migrate from federation to Microsoft Entra CBA
 description: Learn how to migrate from Federated server to Microsoft Entra ID
 ms.topic: how-to
 ms.date: 03/04/2025
-ms.reviewer: vimrang
 ms.custom: has-adal-ref
 ---
 

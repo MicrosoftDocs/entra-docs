@@ -3,7 +3,6 @@ title: Combined registration for SSPR and Microsoft Entra multifactor authentica
 description: Learn about the combined registration experience for Microsoft Entra ID to let users register for both Microsoft Entra multifactor authentication and self-service password reset
 ms.topic: concept-article
 ms.date: 09/11/2026
-ms.reviewer: tilarso
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
 ---

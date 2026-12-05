@@ -3,7 +3,6 @@ title: Microsoft Entra multifactor authentication versions and consumption plans
 description: Learn about the Microsoft Entra multifactor authentication client and different methods and versions available.
 ms.topic: concept-article
 ms.date: 03/04/2025
-ms.reviewer: michmcla
 ms.custom: sfi-ga-nochange
 ---
 # Features and licenses for Microsoft Entra multifactor authentication

@@ -3,7 +3,6 @@ title: FIDO2 Security Key Sign-in to Windows
 description: Learn how to enable passwordless security key sign-in to Windows with Microsoft Entra ID using FIDO2 security keys. Find out about the requirements for your devices.
 ms.topic: how-to
 ms.date: 07/05/2026
-ms.reviewer: librown, aakapo
 ms.custom: msecd-doc-authoring-1013
 ai-usage: ai-assisted
 ---

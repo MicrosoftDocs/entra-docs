@@ -5,7 +5,6 @@ ms.topic: how-to
 ms.date: 11/23/2026
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1012
-ms.reviewer: xueca
 # Customer intent: As an authentication administrator, I want to identify and resolve CYOT authentication, integration, and telephony delivery issues.
 ---
 

@@ -3,7 +3,6 @@ title: Prevent Attacks Using Smart Lockout
 description: Learn how Microsoft Entra smart lockout helps protect your organization from brute-force attacks that try to guess user passwords.
 ms.topic: how-to
 ms.date: 06/03/2026
-ms.reviewer: rogoya
 ms.custom: sfi-image-nochange
 ai-usage: ai-assisted
 ---

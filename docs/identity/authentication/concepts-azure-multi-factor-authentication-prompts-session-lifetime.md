@@ -4,7 +4,6 @@ description: Learn about the recommended configuration for reauthentication prom
 ms.custom: has-azure-ad-ps-ref
 ms.topic: concept-article
 ms.date: 03/04/2025
-ms.reviewer: inbarc
 ---
 
 # Reauthentication prompts and session lifetime for Microsoft Entra multifactor authentication

@@ -3,7 +3,6 @@ title: How to migrate to the Authentication methods policy
 description: Learn about how to centrally manage multifactor authentication and self-service password reset (SSPR) settings in the Authentication methods policy.
 ms.topic: upgrade-and-migration-article
 ms.date: 01/15/2026
-ms.reviewer: jpettere, tilarso
 ms.custom: sfi-image-nochange
 # Customer intent: As an identity administrator, I want to understand what authentication options are available in Microsoft Entra ID and how I can manage them.
 ---

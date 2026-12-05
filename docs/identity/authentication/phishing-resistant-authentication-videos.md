@@ -3,7 +3,6 @@ title: Phishing resistant authentication in Microsoft Entra ID
 description: Use this video series to learn about phishing-resistant authentication methods with Microsoft Entra ID. 
 ms.topic: concept-article
 ms.date: 03/04/2025
-ms.reviewer: gasinh
 ---
 
 # Phishing-resistant authentication in Microsoft Entra ID 

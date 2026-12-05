@@ -3,7 +3,6 @@ title: Password protection agent release history
 description: Documents version release and behavior change history
 ms.topic: release-notes
 ms.date: 03/04/2025
-ms.reviewer: jsimmons
 ---
 # Microsoft Entra Password Protection agent version history
 

@@ -4,7 +4,6 @@ metadata:
   description: Frequently asked questions and answers related to Microsoft Entra multifactor authentication. 
   ms.topic: faq
   ms.date: 10/12/2026
-  ms.reviewer: jpettere
 title: Frequently asked questions about Microsoft Entra multifactor authentication
 summary: |
   This FAQ answers common questions about Microsoft Entra multifactor authentication and using the multifactor authentication service. It's broken down into questions about the service in general, billing models, user experiences, and troubleshooting.

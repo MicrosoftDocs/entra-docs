@@ -3,7 +3,6 @@ title: Troubleshoot on-premises Microsoft Entra Password Protection
 description: Learn how to troubleshoot Microsoft Entra Password Protection for an on-premises Active Directory Domain Services environment
 ms.topic: troubleshooting
 ms.date: 03/04/2025
-ms.reviewer: jsimmons
 ---
 # Troubleshoot: On-premises Microsoft Entra Password Protection
 

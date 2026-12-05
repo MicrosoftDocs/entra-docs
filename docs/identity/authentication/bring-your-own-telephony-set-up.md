@@ -4,7 +4,6 @@ description: Deploy your provider's published BYOT integration and configure SMS
 ms.topic: how-to
 ms.date: 11/23/2026
 ai-usage: ai-assisted
-
 # Customer intent: As an identity administrator, I want to deploy my provider's BYOT integration and configure SMS and voice authentication by using APIs.
 ---
 

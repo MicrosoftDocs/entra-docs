@@ -3,7 +3,6 @@ title: Windows smart card sign-in using Microsoft Entra certificate-based authen
 description: Learn how to enable Windows smart card sign-in using Microsoft Entra certificate-based authentication
 ms.topic: how-to
 ms.date: 03/04/2025
-ms.reviewer: vimrang
 ms.custom: has-adal-ref
 ---
 # Windows smart card sign-in using Microsoft Entra certificate-based authentication

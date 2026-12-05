@@ -3,7 +3,6 @@ title: How to use the MFA Server Migration Utility to migrate to Microsoft Entra
 description: Step-by-step guidance to migrate MFA server settings to Microsoft Entra ID using the MFA Server Migration Utility.
 ms.topic: how-to
 ms.date: 03/04/2025
-ms.reviewer: jpettere
 ms.custom: sfi-image-nochange
 ---
 # MFA Server migration 

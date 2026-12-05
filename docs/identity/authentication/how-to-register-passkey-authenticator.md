@@ -3,7 +3,6 @@ title: Register passkeys in Authenticator on Android and iOS devices
 description: Learn how to register passkeys in Microsoft Authenticator on Android and iOS. Sign in to the app, use Security info, or register cross-device.
 ms.topic: how-to
 ms.date: 07/05/2026
-ms.reviewer: hanki77, tilarso
 ms.collection: M365-identity-device-management
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1013
 ai-usage: ai-assisted

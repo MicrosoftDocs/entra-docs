@@ -3,7 +3,6 @@ title: FAQs for hybrid FIDO2 security key deployment
 description: Learn about some frequently asked questions for passwordless hybrid FIDO2 security key sign-in using Microsoft Entra ID
 ms.topic: faq
 ms.date: 03/04/2025
-ms.reviewer: aakapo
 ---
 # Deployment frequently asked questions (FAQs) for hybrid FIDO2 security keys in Microsoft Entra ID
 

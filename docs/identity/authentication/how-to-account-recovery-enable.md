@@ -1,7 +1,6 @@
 ---
 title: Configure account recovery settings in Microsoft Entra ID
 description: Enable the Account recovery policy in Microsoft Entra ID and configure actions after recovery, including Temporary Access Pass issuance and stale credential cleanup.
-ms.reviewer: tilarso
 ms.service: entra-id
 ms.topic: how-to
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-108, msecd-doc-authoring-1012, msecd-doc-authoring-1026

@@ -3,7 +3,6 @@ title: Configure the Microsoft Entra multifactor authentication NPS extension
 description: After you install the NPS extension, use these steps for advanced configuration like allowed IP lists and UPN replacement.
 ms.topic: how-to
 ms.date: 03/04/2025
-ms.reviewer: michmcla
 ---
 # Advanced configuration options for the NPS extension for multifactor authentication
 

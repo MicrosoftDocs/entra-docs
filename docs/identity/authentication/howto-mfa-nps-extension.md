@@ -3,7 +3,6 @@ title: Use Microsoft Entra multifactor authentication with NPS
 description: Learn how to use Microsoft Entra multifactor authentication capabilities with your existing Network Policy Server (NPS) authentication infrastructure
 ms.topic: how-to
 ms.date: 03/04/2025
-ms.reviewer: jupetter
 ms.custom: has-azure-ad-ps-ref
 ---
 # Integrate your existing Network Policy Server (NPS) infrastructure with Microsoft Entra multifactor authentication

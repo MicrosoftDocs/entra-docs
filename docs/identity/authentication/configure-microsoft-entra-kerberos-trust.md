@@ -1,12 +1,10 @@
 ---
 title: Configure Microsoft Entra Kerberos trust
 description: Learn how to configure and manage Microsoft Entra Kerberos trust between Microsoft Entra ID and Active Directory Domain Services.
-manager: pmwongera
 ms.service: entra-id
 ms.subservice: authentication
 ms.topic: how-to
 ms.date: 10/22/2026
-ms.reviewer: Vimala, vimrang, barclayn
 ms.custom: msecd-doc-authoring-1012
 ai-usage: ai-assisted
 # Customer intent: As an IT admin, I want to configure Microsoft Entra Kerberos trust so that users can access resources by using modern credentials.

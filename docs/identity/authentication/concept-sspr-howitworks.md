@@ -3,7 +3,6 @@ title: Self-service password reset deep dive
 description: How does self-service password reset work
 ms.topic: concept-article
 ms.date: 11/09/2026
-ms.reviewer: tilarso, marisanchez
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1026
 ai-usage: ai-assisted
 ---

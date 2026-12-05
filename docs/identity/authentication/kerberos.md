@@ -3,7 +3,6 @@ title: Introduction to Microsoft Entra Kerberos
 description: Get an overview of the Microsoft Entra Kerberos protocol.
 ms.topic: concept-article
 ms.date: 10/22/2026
-ms.reviewer: Vimala
 ai-usage: ai-assisted
 ---
 

@@ -5,7 +5,6 @@ author: shivani-gupta7
 ms.author: guptashi
 ms.topic: how-to
 ms.date: 11/18/2026
-ms.reviewer: mjsantani, guptashi
 ms.collection: M365-identity-device-management
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-108
 ai-usage: ai-assisted

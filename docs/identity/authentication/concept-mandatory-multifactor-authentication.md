@@ -3,7 +3,6 @@ title: Plan for mandatory Microsoft Entra multifactor authentication (MFA)
 description: Learn about mandatory multifactor authentication (MFA) enforcement for Azure, Microsoft 365, and other admin portals, and how to prepare your tenant.
 ms.topic: concept-article
 ms.date: 04/03/2026
-ms.reviewer: shahjoy, nehakulkarni
 ms.custom: sfi-ga-nochange, msecd-doc-authoring-106
 # Customer intent: As an identity administrator, I want to plan for mandatory MFA for users who sign in to Azure portal so that my organization is prepared before enforcement begins.
 ---

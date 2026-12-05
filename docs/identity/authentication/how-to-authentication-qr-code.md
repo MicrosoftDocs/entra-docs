@@ -4,8 +4,6 @@ description: Learn about how to enable QR code authentication method in Microsof
 ms.topic: how-to
 ms.date: 06/24/2025
 contributors: minatoruan
-ms.reviewer: anjusingh
-
 # Customer intent: As an identity administrator, I want to understand how to enable QR code authentication in Microsoft Entra ID to improve and secure user sign-in events for frontline workers
 ---
 

@@ -4,7 +4,6 @@ description: Integrate your Remote Desktop Gateway infrastructure with Microsoft
 ms.custom: has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-ga-nochange, sfi-image-nochange
 ms.topic: how-to
 ms.date: 03/04/2025
-ms.reviewer: jpettere
 ---
 # Integrate your Remote Desktop Gateway infrastructure using the Network Policy Server (NPS) extension and Microsoft Entra ID
 

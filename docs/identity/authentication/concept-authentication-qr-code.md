@@ -4,8 +4,6 @@ description: Learn about using QR code authentication method in Microsoft Entra 
 ms.topic: concept-article
 ms.date: 06/26/2026
 contributors: minatoruan
-ms.reviewer: anjusingh
-
 # Customer intent: As an identity administrator, I want to understand how to use QR code authentication in Microsoft Entra ID to improve and secure user sign-in events for frontline workers
 ---
 

@@ -3,8 +3,6 @@ title: Monitor on-premises Microsoft Entra Password Protection
 description: Learn how to monitor and review logs for Microsoft Entra Password Protection for an on-premises Active Directory Domain Services environment
 ms.topic: how-to
 ms.date: 03/04/2025
-ms.reviewer: jsimmons
-ms.custom:
 ---
 # Monitor and review logs for on-premises Microsoft Entra Password Protection environments
 

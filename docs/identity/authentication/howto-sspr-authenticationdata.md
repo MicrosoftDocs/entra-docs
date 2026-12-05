@@ -5,7 +5,6 @@ author: tilarso
 ms.author: tilarso
 ms.topic: how-to
 ms.date: 11/05/2026
-ms.reviewer: tilarso
 ms.custom: has-azure-ad-ps-ref, sfi-image-nochange
 ai-usage: ai-assisted
 ---

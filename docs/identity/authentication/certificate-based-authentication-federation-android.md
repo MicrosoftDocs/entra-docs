@@ -4,7 +4,6 @@ description: Learn about the supported scenarios and the requirements for config
 ms.custom: has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-ropc-nochange
 ms.topic: how-to
 ms.date: 03/04/2025
-ms.reviewer: annaba
 ---
 # Microsoft Entra certificate-based authentication with federation on Android
 

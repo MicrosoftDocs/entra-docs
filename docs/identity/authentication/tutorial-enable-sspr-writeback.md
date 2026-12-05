@@ -3,7 +3,6 @@ title: Enable Microsoft Entra Password Writeback
 description: In this tutorial, you learn how to enable Microsoft Entra self-service password reset writeback using Microsoft Entra Connect to synchronize changes back to an on-premises Active Directory Domain Services environment.
 ms.topic: tutorial
 ms.date: 05/27/2026
-ms.reviewer: tilarso
 ms.custom: msecd-doc-authoring-106
 adobe-target: true
 ai-usage: ai-assisted

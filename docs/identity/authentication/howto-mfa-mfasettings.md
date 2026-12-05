@@ -3,7 +3,6 @@ title: Configure Microsoft Entra multifactor authentication
 description: Learn how to configure settings for Microsoft Entra multifactor authentication
 ms.topic: how-to
 ms.date: 02/27/2026
-ms.reviewer: lhuangnorth
 ms.custom: sfi-image-nochange
 ---
 # Configure Microsoft Entra multifactor authentication settings
