@@ -1,10 +1,8 @@
 ---
 title: PowerShell sample - Microsoft Entra application proxy apps using default domain
 description: PowerShell example that lists all Microsoft Entra application proxy applications that are using default domains (.msappproxy.net).
-ms.custom: 
 ms.topic: sample
 ms.date: 03/11/2026
-ms.reviewer: ashishj
 ai-usage: ai-assisted
 ---
 

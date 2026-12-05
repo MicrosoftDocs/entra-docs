@@ -3,7 +3,6 @@ title: Header-based single sign-on (SSO) for on-premises apps with Microsoft Ent
 description: "Configure header-based single sign-on for on-premises applications published through Microsoft Entra application proxy. Pass user identity attributes as HTTP headers."
 ms.topic: how-to
 ms.date: 03/25/2026
-ms.reviewer: KaTabish
 ai-usage: ai-assisted
 ---
 

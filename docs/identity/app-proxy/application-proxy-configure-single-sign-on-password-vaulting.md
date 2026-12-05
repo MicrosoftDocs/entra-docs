@@ -3,7 +3,6 @@ title: Password vaulting for single sign-on with application proxy
 description: Turn on single sign-on for your published on-premises applications with Microsoft Entra application proxy in the Microsoft Entra admin center.
 ms.topic: how-to
 ms.date: 03/25/2026
-ms.reviewer: KaTabish
 ai-usage: ai-assisted
 ---
 

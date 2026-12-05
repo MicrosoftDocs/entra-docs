@@ -1,10 +1,8 @@
 ---
 title: PowerShell sample - List all Microsoft Entra application proxy apps with a policy
 description: PowerShell example that lists all Microsoft Entra application proxy applications in your directory that have a lifetime token policy.
-ms.custom: 
 ms.topic: sample
 ms.date: 03/11/2026
-ms.reviewer: ashishj
 ai-usage: ai-assisted
 ---
 

@@ -3,7 +3,6 @@ title: Use Microsoft Entra application proxy with a Network Device Enrollment Se
 description: "Secure NDES certificate enrollment for mobile devices using Microsoft Entra application proxy. Includes connector setup and certificate request validation."
 ms.topic: how-to
 ms.date: 03/25/2026
-ms.reviewer: KaTabish
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
 ---

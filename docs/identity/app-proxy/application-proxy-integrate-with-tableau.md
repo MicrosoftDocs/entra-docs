@@ -3,7 +3,6 @@ title: Microsoft Entra application proxy and Tableau
 description: "Publish Tableau Server through Microsoft Entra application proxy to provide secure remote access with preauthentication and Conditional Access."
 ms.topic: how-to
 ms.date: 03/25/2026
-ms.reviewer: KaTabish
 ai-usage: ai-assisted
 ---
 

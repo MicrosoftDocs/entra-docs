@@ -3,7 +3,6 @@ title: Access on-premises Application Programming Interface (API) with Microsoft
 description: Use Microsoft Entra application proxy to provide secure access to an Application Programming Interface (API) hosted in a private cloud or on premises.
 ms.topic: how-to
 ms.date: 03/25/2026
-ms.reviewer: KaTabish
 ms.custom: has-adal-ref
 ai-usage: ai-assisted
 ---
