@@ -3,6 +3,7 @@ title: Combined Security Information Registration
 description: Learn how to simplify the user experience with combined Microsoft Entra multifactor authentication and self-service password reset registration.
 ms.topic: how-to
 ms.date: 03/04/2025
+ms.reviewer: tilarso
 ---
 # Combined security information registration in Microsoft Entra ID
 

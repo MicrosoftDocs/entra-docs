@@ -3,6 +3,7 @@ title: Passkeys (FIDO2) authentication method in Microsoft Entra ID
 description: Learn about using passkey (FIDO2) authentication in Microsoft Entra ID to help improve and secure sign-in events
 ms.topic: concept-article
 ms.date: 11/10/2026
+ms.reviewer: kimhana
 ms.custom: sfi-image-nochange, msecd-doc-authoring-108
 author: tilarso
 ms.author: tilarso

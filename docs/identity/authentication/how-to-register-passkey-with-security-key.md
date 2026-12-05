@@ -3,6 +3,7 @@ title: Register a passkey with a FIDO2 security key
 description: Learn how to register a passkey with a FIDO2 security key in Microsoft Entra ID. Use Security info or a prompted sign-in flow.
 ms.topic: how-to
 ms.date: 07/05/2026
+ms.reviewer: kimhana
 ms.collection: M365-identity-device-management
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013

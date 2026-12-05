@@ -3,6 +3,7 @@ title: Troubleshoot self-service password reset writeback
 description: Learn how to troubleshoot common problems and resolution steps for self-service password reset writeback in Microsoft Entra ID
 ms.topic: troubleshooting
 ms.date: 03/04/2025
+ms.reviewer: tilarso
 ms.custom: sfi-image-nochange
 ---
 # Troubleshoot self-service password reset writeback in Microsoft Entra ID

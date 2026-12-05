@@ -3,6 +3,7 @@ title: Authentication methods policy
 description: Learn about the Authentication methods policy, user method usability, passkey provenance, identity verification history, and legacy policy migration.
 ms.topic: concept-article
 ms.date: 11/10/2026
+ms.reviewer: jpettere
 ms.custom: sfi-image-nochange, msecd-doc-authoring-108
 author: tilarso
 ms.author: tilarso

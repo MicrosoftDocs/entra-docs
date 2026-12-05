@@ -3,6 +3,7 @@ title: Enable synced passkeys in Microsoft Entra ID
 description: Learn about synced passkeys in Microsoft Entra ID, including how to configure, register, and sign in with synced passkeys.
 ms.topic: how-to
 ms.date: 07/05/2026
+ms.reviewer: kimhana
 ms.collection: M365-identity-device-management
 ms.custom: msecd-doc-authoring-1013
 ai-usage: ai-assisted

@@ -3,6 +3,7 @@ title: Configure optional group SID claims for Microsoft Entra Kerberos tickets 
 description: Learn how to select the group SID categories and group membership scope included in Microsoft Entra Kerberos service tickets.
 ms.topic: how-to
 ms.date: 10/22/2026
+ms.reviewer: Vimala
 ai-usage: ai-assisted
 # Customer intent: As an application administrator, I want to control which group SIDs Microsoft Entra ID includes in Kerberos service tickets.
 ---

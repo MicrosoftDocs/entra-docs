@@ -3,6 +3,7 @@ title: Transfer Microsoft Authenticator to a new phone
 description: Learn how to back up and restore Microsoft Authenticator account entries when you switch to a new phone, including passkey setup steps.
 ms.topic: how-to
 ms.date: 07/02/2026
+ms.reviewer: matursca
 ms.collection: M365-identity-device-management
 # Customer intent: As a user, I want to transfer my Microsoft Authenticator accounts and passkeys to a new phone so I can continue using secure sign-in methods without losing access.
 ---

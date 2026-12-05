@@ -3,6 +3,7 @@ title: Microsoft Entra Password Protection
 description: Ban weak passwords in on-premises Active Directory Domain Services environments by using Microsoft Entra Password Protection
 ms.topic: how-to
 ms.date: 03/04/2025
+ms.reviewer: jsimmons
 ms.custom: sfi-image-nochange
 ---
 

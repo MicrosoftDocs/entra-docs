@@ -3,6 +3,7 @@ title: Configure app passwords for Microsoft Entra multifactor authentication
 description: Learn how to configure and use app passwords for legacy applications in Microsoft Entra multifactor authentication
 ms.topic: how-to
 ms.date: 03/04/2025
+ms.reviewer: michmcla
 ---
 # Enforce Microsoft Entra multifactor authentication with legacy applications using app passwords
 

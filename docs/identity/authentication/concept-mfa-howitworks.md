@@ -3,6 +3,7 @@ title: Microsoft Entra multifactor authentication overview
 description: Learn how Microsoft Entra multifactor authentication helps safeguard access to data and applications while meeting user demand for a simple sign-in process.
 ms.topic: concept-article
 ms.date: 03/04/2025
+ms.reviewer: michmcla
 ---
 # How it works: Microsoft Entra multifactor authentication
 

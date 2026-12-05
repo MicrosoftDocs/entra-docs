@@ -3,6 +3,7 @@ title: Password protection in Microsoft Entra ID
 description: Learn how to dynamically ban weak passwords from your environment with Microsoft Entra Password Protection
 ms.topic: how-to
 ms.date: 03/04/2025
+ms.reviewer: miminans
 ms.custom: sfi-image-nochange
 ---
 # Eliminate bad passwords using Microsoft Entra Password Protection

@@ -4,6 +4,7 @@ description: Learn about deployment considerations and strategy for successful i
 ms.custom: no-azure-ad-ps-ref
 ms.topic: how-to
 ms.date: 11/02/2025
+ms.reviewer: jpettere
 ---
 # Plan a Microsoft Entra multifactor authentication deployment 
 

@@ -3,6 +3,7 @@ title: How to enable passkeys (FIDO2) in Microsoft Entra ID
 description: Learn how to enable passkeys (FIDO2) in Microsoft Entra ID.
 ms.topic: how-to
 ms.date: 11/22/2026
+ms.reviewer: kimhana
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1030
 # Customer intent: As a Microsoft Entra Administrator, I want to learn how to enable passkeys (FIDO2) in Microsoft Entra ID.
 ---

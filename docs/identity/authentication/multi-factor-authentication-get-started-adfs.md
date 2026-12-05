@@ -3,6 +3,7 @@ title: Two-step verification Microsoft Entra multifactor authentication and ADFS
 description: This is the Microsoft Entra multifactor authentication page that describes how to get started with Microsoft Entra multifactor authentication and AD FS.
 ms.topic: get-started
 ms.date: 03/04/2025
+ms.reviewer: michmcla
 ---
 # Getting started with Microsoft Entra multifactor authentication and Active Directory Federation Services
 

@@ -4,6 +4,7 @@ description: Learn how to configure certificate-based authentication with federa
 ms.custom: has-azure-ad-ps-ref, sfi-image-nochange
 ms.topic: how-to
 ms.date: 03/04/2025
+ms.reviewer: vraganathan
 ---
 # Get started with certificate-based authentication in Microsoft Entra ID with federation
 

@@ -3,6 +3,7 @@ title: Configure custom Microsoft Entra password protection lists
 description: In this tutorial, you learn how to configure custom banned password protection lists for Microsoft Entra ID to restrict common words in your environment.
 ms.topic: tutorial
 ms.date: 03/04/2025
+ms.reviewer: rogoya
 ms.custom: sfi-image-nochange
 # Customer intent: As a Microsoft Entra Administrator, I want to learn how to configure custom banned passwords to prevent users in my organization from using common insecure passwords.
 ---

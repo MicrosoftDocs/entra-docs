@@ -4,6 +4,7 @@ description: Learn about the combined password policy and check for weak passwor
 ms.custom: has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-ga-nochange
 ms.topic: concept-article
 ms.date: 03/04/2025
+ms.reviewer: tilarso
 ---
 # Combined password policy and check for weak passwords in Microsoft Entra ID
 

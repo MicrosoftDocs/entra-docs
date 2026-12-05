@@ -4,6 +4,7 @@ description: Learn about using OATH tokens in Microsoft Entra ID to help improve
 services: active-directory
 ms.topic: concept-article
 ms.date: 03/04/2025
+ms.reviewer: lvandenende
 ms.collection: M365-identity-device-management
 ms.custom: sfi-image-nochange
 # Customer intent: As an identity administrator, I want to understand how to use OATH tokens in Microsoft Entra ID to improve and secure user sign-in events.

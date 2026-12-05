@@ -3,6 +3,7 @@ title: Troubleshoot self-service password reset
 description: Learn how to troubleshoot common problems and resolution steps for self-service password reset in Microsoft Entra ID
 ms.topic: troubleshooting
 ms.date: 06/06/2025
+ms.reviewer: tilarso
 ---
 # Troubleshoot self-service password reset in Microsoft Entra ID
 

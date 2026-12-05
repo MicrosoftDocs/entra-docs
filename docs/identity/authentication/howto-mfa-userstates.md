@@ -3,6 +3,7 @@ title: Enable per-user multifactor authentication
 description: Learn how to enable per-user Microsoft Entra multifactor authentication by changing the user state
 ms.topic: how-to
 ms.date: 07/13/2025
+ms.reviewer: lvandenende
 ms.custom: has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-image-nochange
 ---
 # Enable per-user Microsoft Entra multifactor authentication to secure sign-in events

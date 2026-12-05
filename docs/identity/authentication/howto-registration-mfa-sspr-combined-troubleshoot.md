@@ -4,6 +4,7 @@ description: Troubleshoot Microsoft Entra multifactor authentication and self-se
 ms.custom: no-azure-ad-ps-ref, sfi-image-nochange
 ms.topic: troubleshooting
 ms.date: 03/04/2025
+ms.reviewer: tilarso
 ---
 # Troubleshoot combined security information registration
 

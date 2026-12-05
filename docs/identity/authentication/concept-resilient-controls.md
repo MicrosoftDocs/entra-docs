@@ -5,6 +5,7 @@ tags: azuread
 ms.custom: has-azure-ad-ps-ref
 ms.topic: how-to
 ms.date: 03/04/2025
+ms.reviewer: martinco
 ---
 # Create a resilient access control management strategy with Microsoft Entra ID
 

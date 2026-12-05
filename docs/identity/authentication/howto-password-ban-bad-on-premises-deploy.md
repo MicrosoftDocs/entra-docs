@@ -3,6 +3,7 @@ title: Deploy on-premises Microsoft Entra Password Protection
 description: Learn how to plan and deploy Microsoft Entra Password Protection in an on-premises Active Directory Domain Services environment
 ms.topic: how-to
 ms.date: 03/04/2025
+ms.reviewer: mimanans
 ms.custom: sfi-ga-nochange
 ---
 # Plan and deploy on-premises Microsoft Entra Password Protection

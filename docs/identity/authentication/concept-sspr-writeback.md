@@ -3,6 +3,7 @@ title: On-premises password writeback with self-service password reset
 description: Learn how password change or reset events in Microsoft Entra ID can be written back to an on-premises directory environment
 ms.topic: concept-article
 ms.date: 11/11/2026
+ms.reviewer: tilarso
 ---
 # How does self-service password reset writeback work in Microsoft Entra ID?
 

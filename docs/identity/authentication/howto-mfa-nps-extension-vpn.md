@@ -3,6 +3,7 @@ title: VPN with Microsoft Entra multifactor authentication using the NPS extensi
 description: Integrate your VPN infrastructure with Microsoft Entra multifactor authentication by using the Network Policy Server extension for Microsoft Azure.
 ms.topic: how-to
 ms.date: 03/04/2025
+ms.reviewer: michmcla
 ms.custom: sfi-ga-nochange, sfi-image-nochange
 ---
 # Integrate your VPN infrastructure with Microsoft Entra multifactor authentication by using the Network Policy Server extension for Azure

@@ -3,6 +3,7 @@ title: Microsoft Entra feature availability in Azure for US Government
 description: Learn which Microsoft Entra features are available in Azure for US Government. 
 ms.topic: reference
 ms.date: 01/15/2026
+ms.reviewer: mattsmith
 ---
 
 # Microsoft Entra feature availability

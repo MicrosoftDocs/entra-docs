@@ -3,6 +3,7 @@ title: License self-service password reset
 description: Learn about the difference Microsoft Entra self-service password reset licensing requirements
 ms.topic: concept-article
 ms.date: 03/04/2025
+ms.reviewer: tilarso
 ---
 # Licensing requirements for Microsoft Entra self-service password reset
 

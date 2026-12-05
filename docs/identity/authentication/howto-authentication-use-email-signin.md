@@ -4,6 +4,7 @@ description: Learn how to enable users to sign in to Microsoft Entra ID with the
 ms.custom: no-azure-ad-ps-ref, sfi-image-nochange
 ms.topic: how-to
 ms.date: 04/17/2025
+ms.reviewer: rahulnagraj
 ---
 # Sign-in to Microsoft Entra ID with email as an alternate login ID (Preview)
 

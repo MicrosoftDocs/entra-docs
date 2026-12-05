@@ -3,6 +3,7 @@ title: Sign in with a FIDO2 security key
 description: Learn how to sign in to Microsoft Entra ID with a FIDO2 security key. Sign in to web apps, Windows, and on-premises resources.
 ms.topic: how-to
 ms.date: 07/05/2026
+ms.reviewer: kimhana
 ms.collection: M365-identity-device-management
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013

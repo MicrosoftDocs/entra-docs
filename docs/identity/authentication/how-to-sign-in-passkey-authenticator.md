@@ -3,6 +3,7 @@ title: Sign in with passkeys in Authenticator for Android and iOS devices
 description: Learn how to sign in with passkeys in Microsoft Authenticator for Android and iOS. Use same-device, cross-device, or native app authentication.
 ms.topic: how-to
 ms.date: 07/05/2026
+ms.reviewer: mjsantani, calui
 ms.collection: M365-identity-device-management
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013

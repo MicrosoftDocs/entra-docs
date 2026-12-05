@@ -3,6 +3,7 @@ title: Authentication Methods Activity
 description: Overview of the authentication methods that users register to sign in and reset passwords.
 ms.topic: how-to
 ms.date: 11/09/2026
+ms.reviewer: dawoo
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-108
 author: tilarso
 ms.author: tilarso

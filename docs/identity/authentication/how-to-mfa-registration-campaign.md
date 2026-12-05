@@ -3,6 +3,7 @@ title: Run a Registration Campaign to Set Up a Passkey or Microsoft Authenticato
 description: Learn how to run a registration campaign in Microsoft Entra ID to nudge users toward passkeys or Microsoft Authenticator for stronger sign-in security.
 ms.topic: how-to
 ms.date: 12/03/2026
+ms.reviewer: marisanchez
 ai-usage: ai-assisted
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1030
 #customer intent: As an identity administrator, I want to configure a registration campaign for passkeys or Microsoft Authenticator so that I can improve user sign-in security in Microsoft Entra ID.

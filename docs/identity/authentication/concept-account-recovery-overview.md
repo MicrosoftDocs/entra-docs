@@ -1,6 +1,7 @@
 ---
 title: Account Recovery Overview in Microsoft Entra ID
 description: Account recovery in Microsoft Entra ID enables users to regain access through identity verification when all authentication methods are lost. Learn how it works.
+ms.reviewer: tilarso
 ms.service: entra-id
 ms.topic: concept-article
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1026

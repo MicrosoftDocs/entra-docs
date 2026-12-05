@@ -3,6 +3,7 @@ title: Self-service password reset policies
 description: Learn about Microsoft Entra self-service password reset (SSPR) policy options, including password complexity requirements, administrator reset policies, and password expiration settings.
 ms.topic: concept-article
 ms.date: 05/26/2026
+ms.reviewer: tilarso
 ms.custom: has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-ga-nochange
 ---
 # Password policies and account restrictions in Microsoft Entra ID

@@ -3,6 +3,7 @@ title: Self-service password reset reports
 description: Reporting on Microsoft Entra self-service password reset events
 ms.topic: how-to
 ms.date: 03/04/2025
+ms.reviewer: tilarso
 ms.custom: sfi-ga-nochange
 ---
 # Reporting options for Microsoft Entra password management

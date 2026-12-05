@@ -3,6 +3,7 @@ title: Sign in with a synced passkey (FIDO2)
 description: Learn how to sign in to Microsoft Entra ID with a synced passkey (FIDO2) for your work or school account by using a browser on Windows, iOS, or Android.
 ms.topic: how-to
 ms.date: 07/05/2026
+ms.reviewer: kimhana
 ms.collection: M365-identity-device-management
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013

@@ -3,6 +3,7 @@ title: Enable Microsoft Entra multifactor authentication
 description: In this tutorial, you learn how to enable Microsoft Entra multifactor authentication for a group of users and test the secondary factor prompt during a sign-in event.
 ms.topic: tutorial
 ms.date: 03/04/2025
+ms.reviewer: jupetter
 # Customer intent: As a Microsoft Entra Administrator, I want to learn how to enable and use Microsoft Entra multifactor authentication so that the user accounts in my organization are secured and require an additional form of verification during a sign-in event.
 ---
 # Tutorial: Secure user sign-in events with Microsoft Entra multifactor authentication

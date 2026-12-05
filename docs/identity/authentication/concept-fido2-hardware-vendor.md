@@ -2,6 +2,7 @@
 title: Microsoft Entra ID attestation for FIDO2 security key vendors
 description: Learn about requirements to prepare FIDO2 hardware for attestation with Microsoft Entra ID.
 ms.date: 11/18/2026
+ms.reviewer: kimhana
 ms.topic: concept-article
 ---
 

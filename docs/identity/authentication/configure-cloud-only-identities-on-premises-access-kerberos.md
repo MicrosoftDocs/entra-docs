@@ -3,6 +3,7 @@ title: Configure on-premises resource access for cloud-only identities with Micr
 description: Learn how to configure Microsoft Entra Kerberos so cloud-only users and agent users can access Kerberos-protected on-premises resources.
 ms.topic: how-to
 ms.date: 11/06/2026
+ms.reviewer: Vimala
 ai-usage: ai-assisted
 # Customer intent: As an identity administrator, I want cloud-only identities to access Kerberos-protected on-premises resources by using Microsoft Entra Kerberos.
 ---

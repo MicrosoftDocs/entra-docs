@@ -3,6 +3,7 @@ title: SMS-based user sign-in for Microsoft Entra ID
 description: Learn how to configure and enable users to sign-in to Microsoft Entra ID using SMS
 ms.topic: how-to
 ms.date: 10/29/2026
+ms.reviewer: anjusingh
 ms.custom: sfi-ga-nochange, sfi-image-nochange
 ---
 

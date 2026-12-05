@@ -1,6 +1,7 @@
 ---
 title: Verified ID identity verification overview in Microsoft Entra ID
 description: Learn how centralized identity verification profiles, profile purposes, and modes support onboarding, recovery, and access verification in Microsoft Entra ID.
+ms.reviewer: tilarso
 ms.service: entra-id
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-108

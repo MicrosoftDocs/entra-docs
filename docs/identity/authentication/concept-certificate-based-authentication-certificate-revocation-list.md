@@ -5,6 +5,7 @@ ms.service: entra-id
 ms.subservice: authentication
 ms.topic: how-to
 ms.date: 08/26/2025
+ms.reviewer: vranganathan, vimrang
 ms.custom: has-adal-ref, sfi-image-nochange
 ms.localizationpriority: high
 ---

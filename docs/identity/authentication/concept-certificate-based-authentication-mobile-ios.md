@@ -3,6 +3,7 @@ title: Microsoft Entra certificate-based authentication on Apple devices
 description: Learn about Microsoft Entra certificate-based authentication on Apple devices that run macOS or iOS
 ms.topic: how-to
 ms.date: 03/04/2025
+ms.reviewer: vimrang
 ms.custom: has-adal-ref
 ---
 # Microsoft Entra certificate-based authentication on iOS and macOS

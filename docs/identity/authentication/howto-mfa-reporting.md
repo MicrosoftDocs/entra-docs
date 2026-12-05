@@ -3,6 +3,7 @@ title: Sign-in event details for Microsoft Entra multifactor authentication
 description: Learn how to view sign-in activity for Microsoft Entra multifactor authentication events and status messages.
 ms.topic: how-to
 ms.date: 06/24/2025
+ms.reviewer: michmcla
 ms.custom: has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-image-nochange
 ---
 # Use the sign-in logs to review Microsoft Entra multifactor authentication events
