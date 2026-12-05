@@ -1,7 +1,6 @@
 ---
 title: Microsoft Security Copilot scenarios in Microsoft Entra overview
 description: Learn about the Microsoft Security Copilot scenarios across Microsoft Entra products and services.
-ms.reviewer: ptyagi
 ms.date: 09/23/2025
 ms.update-cycle: 180-days
 ms.topic: concept-article

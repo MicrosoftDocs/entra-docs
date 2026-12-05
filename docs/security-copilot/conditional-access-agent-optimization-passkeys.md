@@ -1,7 +1,6 @@
 ---
 title: Deploy passkeys with the Microsoft Entra Conditional Access Optimization Agent
 description: Learn how to use the Conditional Access Optimization Agent to safely deploy a passkey program to roll out phishing-resistant authentication methods.
-ms.reviewer: jodahl
 ms.date: 05/22/2026
 ms.update-cycle: 180-days
 ms.service: entra-id
@@ -10,7 +9,6 @@ ms.topic: how-to
 ms.custom: security-copilot
 ms.collection: msec-ai-copilot
 #customer intent: As an IT Admin, I want to use the Conditional Access Optimization Agent to safely deploy a campaign to enroll my users in phishing-resistant authentication.
-
 ---
 
 # Deploy passkey adoption campaigns with the Conditional Access Optimization Agent

@@ -1,7 +1,6 @@
 ---
 title: Logs and metrics for the Conditional Access Optimization Agent
 description: Learn about the Security Copilot for Microsoft Entra Conditional Access Optimization Agent metrics and events in audit logs.
-ms.reviewer: jodah
 ms.date: 03/16/2026
 ms.update-cycle: 180-days
 ms.service: entra-id

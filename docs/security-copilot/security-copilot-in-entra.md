@@ -1,7 +1,6 @@
 ---
 title: Security Copilot in Microsoft Entra
 description: Use Security Copilot in Microsoft Entra to investigate identity risks and troubleshoot identity tasks quickly.
-ms.reviewer: ptyagi
 ms.date: 04/23/2026
 ms.update-cycle: 180-days
 ms.topic: concept-article

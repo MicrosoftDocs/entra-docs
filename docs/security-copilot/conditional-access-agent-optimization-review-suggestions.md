@@ -1,7 +1,6 @@
 ---
 title: Review suggestions from the Conditional Access Optimization Agent
 description: Learn how to review and apply suggestions provided by the Security Copilot for Microsoft Entra optimization agent.
-ms.reviewer: jodah
 ms.date: 06/30/2026
 ms.update-cycle: 180-days
 ms.service: entra-id
