@@ -1,7 +1,6 @@
 ---
 title: Configure F5’s BIG-IP Easy Button for header-based SSO for Single sign-on with Microsoft Entra ID
 description: Learn how to Configure SSO between Microsoft Entra ID and F5’s BIG-IP Easy Button for header-based SSO.
-ms.reviewer: celested
 ms.topic: how-to
 ms.date: 03/25/2025
 ms.custom: sfi-image-nochange

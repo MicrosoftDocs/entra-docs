@@ -1,12 +1,10 @@
 ---
 title: Automate User provisioning into Slack with Microsoft Entra ID
 description: Learn how to configure Microsoft Entra ID to automatically provision and deprovision user accounts to Slack.
-
 ms.topic: how-to
 ms.date: 10/30/2026
 ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-assisted
-
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to Slack so that I can streamline the user management process and ensure that users have the appropriate access to Slack.
 ---
 

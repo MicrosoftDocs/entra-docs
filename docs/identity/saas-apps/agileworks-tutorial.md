@@ -1,7 +1,6 @@
 ---
 title: Configure AgileWorksクラウド版 for single sign-on with Microsoft Entra ID
 description: Learn how to configure single sign-on between Microsoft Entra ID and AgileWorksクラウド版 so users can sign in with their Microsoft Entra accounts.
-ms.reviewer: jomondi
 ms.topic: how-to
 ms.date: 03/18/2026
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1012

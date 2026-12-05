@@ -1,7 +1,6 @@
 ---
 title: FortiGate deployment guide
 description: Set up and work with the Fortinet FortiGate next-generation firewall product.
-ms.reviewer: celested
 ms.topic: how-to
 ms.date: 11/21/2022
 ms.custom: sfi-image-nochange

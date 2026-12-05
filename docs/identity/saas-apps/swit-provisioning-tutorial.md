@@ -5,7 +5,6 @@ ms.topic: how-to
 ms.date: 10/30/2026
 ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-assisted
-
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to Swit so that I can streamline the user management process and ensure that users have the appropriate access to Swit.
 --- 
 

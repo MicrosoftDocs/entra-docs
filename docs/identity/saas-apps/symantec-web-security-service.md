@@ -3,7 +3,6 @@ title: Configure Symantec Web Security Service (WSS) for automatic user provisio
 description: Learn how to configure Microsoft Entra ID to automatically provision and de-provision user accounts to Symantec Web Security Service (WSS).
 ms.topic: how-to
 ms.date: 05/20/2025
-ms.reviewer: jeedes
 ms.custom: sfi-image-nochange
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to Symantec Web Security Service (WSS) so that I can streamline the user management process and ensure that users have the appropriate access to Symantec Web Security Service (WSS).
 --- 

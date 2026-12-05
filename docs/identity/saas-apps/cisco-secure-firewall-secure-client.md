@@ -1,8 +1,6 @@
 ---
 title: Configure Cisco Secure Firewall - Secure Client for Single sign-on with Microsoft Entra ID
 description: Learn how to configure single sign-on between Microsoft Entra ID and Cisco Secure Firewall - Secure Client.
-
-ms.reviewer: celested
 ms.topic: how-to
 ms.date: 10/01/2026
 ai-usage: ai-assisted
