@@ -3,6 +3,7 @@ title: Extend API-driven provisioning to sync custom attributes
 description: Learn how to extend API-driven inbound provisioning to sync custom attributes.
 ms.topic: how-to
 ms.date: 03/04/2025
+ms.reviewer: cmmdesai
 ms.custom: sfi-image-nochange
 ---
 

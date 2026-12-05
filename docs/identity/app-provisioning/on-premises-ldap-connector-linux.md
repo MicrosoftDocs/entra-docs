@@ -4,6 +4,7 @@ description: This document describes how to configure Microsoft Entra ID to prov
 ms.custom: linux-related-content, sfi-ga-nochange
 ms.topic: how-to
 ms.date: 04/09/2025
+ms.reviewer: arvinh
 ---
 
 # Configuring Microsoft Entra ID to provision users into an LDAP directory for Linux authentication

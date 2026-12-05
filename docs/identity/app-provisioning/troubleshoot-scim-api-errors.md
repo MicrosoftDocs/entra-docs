@@ -5,6 +5,7 @@ ms.topic: troubleshooting
 ms.service: entra-id
 ms.subservice: app-provisioning
 ms.date: 03/31/2026
+ms.reviewer: chmutali
 ai-usage: ai-assisted
 #customer-intent: As a developer, I want to understand common SCIM API errors and their solutions so I can quickly resolve integration issues.
 ---

@@ -3,6 +3,7 @@ title: Understand how Application Provisioning in Microsoft Entra ID
 description: Understand how Application Provisioning works in Microsoft Entra ID.
 ms.topic: how-to
 ms.date: 11/03/2026
+ms.reviewer: arvinh
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
 ---

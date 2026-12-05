@@ -4,6 +4,7 @@ description: Learn how to troubleshoot user update issues with HR provisioning
 ms.topic: troubleshooting
 ai-usage: ai-assisted
 ms.date: 08/20/2026
+ms.reviewer: chmutali
 ---
 
 # Troubleshoot HR user update issues

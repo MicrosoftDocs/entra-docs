@@ -3,6 +3,7 @@ title: Quickstart for API-driven inbound provisioning with cURL
 description: This tutorial provides step-by-step instructions so you can get started with API-driven inbound provisioning using cURL.
 ms.topic: how-to
 ms.date: 03/04/2025
+ms.reviewer: cmmdesai
 ---
 
 # Quickstart: Get started with API-driven inbound provisioning using cURL

@@ -3,6 +3,7 @@ title: Provisioning users into SQL based applications using the ECMA Connector h
 description: Provisioning users into SQL based applications using the ECMA Connector host
 ms.topic: how-to
 ms.date: 04/09/2025
+ms.reviewer: arvinh
 ---
 
 # Provisioning users into SQL based applications

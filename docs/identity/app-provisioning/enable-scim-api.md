@@ -5,6 +5,7 @@ ms.service: entra-id
 ms.subservice: app-provisioning
 ms.topic: how-to
 ms.date: 09/04/2026
+ms.reviewer: chmutali
 ai-usage: ai-assisted
 #customer intent: As an IT administrator, I want to enable the SCIM Provisioning API in Microsoft Entra ID so that I can use SCIM 2.0 to programmatically manage users and groups in my tenant.
 ---

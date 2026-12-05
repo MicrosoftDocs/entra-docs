@@ -3,6 +3,7 @@ title: Microsoft Entra provisioning into SAP ERP Central Component (SAP ECC, for
 description: This document describes how to configure Microsoft Entra ID to provision users into SAP ERP Central Component (SAP ECC, formerly SAP R/3) with NetWeaver AS ABAP 7.0 or later.
 ms.topic: how-to
 ms.date: 04/09/2025
+ms.reviewer: arvinh
 ---
 
 # Configuring Microsoft Entra ID to provision users into SAP ECC with NetWeaver AS ABAP 7.0 or later

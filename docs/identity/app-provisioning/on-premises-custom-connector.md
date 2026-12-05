@@ -3,6 +3,7 @@ title: Microsoft Entra provisioning to applications using custom connectors
 description: This document describes how to configure Microsoft Entra ID to provision users with external systems that offer REST and SOAP APIs.
 ms.topic: how-to
 ms.date: 04/09/2025
+ms.reviewer: arvinh
 ---
 
 

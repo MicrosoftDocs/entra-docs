@@ -4,6 +4,7 @@ description: Learn how to troubleshoot InsufficientAccessRights error when provi
 ms.topic: troubleshooting
 ms.workload: identity
 ms.date: 03/04/2025
+ms.reviewer: chmutali
 ---
 
 # Troubleshoot insufficient access rights error

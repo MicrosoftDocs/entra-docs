@@ -3,6 +3,7 @@ title: Enable automatic user provisioning for multitenant applications in Micros
 description: A guide for independent software vendors for enabling automated provisioning in Microsoft Entra ID
 ms.topic: reference
 ms.date: 03/04/2025
+ms.reviewer: zhchia, arvinh
 ai-usage: ai-assisted
 ---
 

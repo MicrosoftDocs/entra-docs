@@ -3,6 +3,7 @@ title: Skip deletion of out of scope users in Microsoft Entra Application Provis
 description: Learn how to override the default behavior of deprovisioning out of scope users in Microsoft Entra ID.
 ms.topic: how-to
 ms.date: 03/04/2025
+ms.reviewer: arvinh
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
 ---

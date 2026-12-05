@@ -4,6 +4,7 @@ description: Troubleshoot common issues faced when a user isn't appearing in a M
 #customer intent: As an IT admin, I want to troubleshoot why users aren't being provisioned in a Microsoft Entra Gallery Application so that I can resolve the issue and ensure proper user access.  
 ms.topic: how-to
 ms.date: 04/15/2025
+ms.reviewer: arvinh
 ai-usage: ai-assisted
 ---
 

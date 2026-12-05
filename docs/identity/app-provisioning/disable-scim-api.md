@@ -5,6 +5,7 @@ ms.service: entra-id
 ms.subservice: app-provisioning
 ms.topic: how-to
 ms.date: 03/31/2026
+ms.reviewer: chmutali
 ai-usage: ai-assisted
 #customer intent: As an IT administrator, I want to disable the SCIM Provisioning API in Microsoft Entra ID so that I can stop all programmatic SCIM access and billing.
 ---

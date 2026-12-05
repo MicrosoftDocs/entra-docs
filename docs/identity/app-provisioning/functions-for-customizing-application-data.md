@@ -3,6 +3,7 @@ title: Reference for writing expressions for attribute mappings in Microsoft Ent
 description: Learn how to use expression mappings to transform attribute values into an acceptable format during automated provisioning of SaaS app objects in Microsoft Entra ID. Includes a reference list of functions.
 ms.topic: reference
 ms.date: 10/02/2026
+ms.reviewer: arvinh
 ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-assisted
 ---

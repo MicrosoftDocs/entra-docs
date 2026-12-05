@@ -3,6 +3,7 @@ title: API-driven inbound provisioning with Azure Logic Apps
 description: Learn how to implement API-driven inbound provisioning with Azure Logic Apps.
 ms.topic: how-to
 ms.date: 03/04/2025
+ms.reviewer: cmmdesai
 ms.custom: sfi-image-nochange
 ---
 

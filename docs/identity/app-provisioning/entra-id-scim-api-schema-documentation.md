@@ -5,6 +5,7 @@ ms.service: entra-id
 ms.subservice: app-provisioning
 ms.topic: how-to
 ms.date: 09/04/2026
+ms.reviewer: chmutali
 ai-usage: ai-assisted
 #customer intent: As a developer or IT administrator, I want to understand how to integrate with Microsoft Entra ID using the SCIM v2.0 protocol so that I can programmatically provision, manage, and synchronize users and groups between my application and Microsoft Entra ID.
 ---

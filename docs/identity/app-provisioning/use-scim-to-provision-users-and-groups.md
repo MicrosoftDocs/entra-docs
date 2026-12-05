@@ -3,6 +3,7 @@ title: Tutorial - Develop a SCIM endpoint for user provisioning to apps from Mic
 description: System for Cross-domain Identity Management (SCIM) standardizes automatic user provisioning. In this tutorial, you learn to develop a SCIM endpoint, integrate your SCIM API with Microsoft Entra ID, and start automating provisioning users and groups into your cloud applications.
 ms.topic: tutorial
 ms.date: 09/15/2026
+ms.reviewer: arvinh
 ai-usage: ai-assisted
 ---
 # Tutorial: Develop and plan provisioning for a SCIM endpoint in Microsoft Entra ID

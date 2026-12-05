@@ -3,6 +3,7 @@ title: Learn how Provisioning logs integrate with Azure Monitor
 description: Learn how to integrate Microsoft Entra Provisioning logs with Azure Monitor logs and use the associated workbooks.
 ms.topic: how-to
 ms.date: 03/04/2025
+ms.reviewer: arvinh
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
 ---

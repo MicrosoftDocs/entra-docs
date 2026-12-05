@@ -3,6 +3,7 @@ title: Microsoft Entra ID and Workday integration reference
 description: Technical deep dive into Workday-HR driven provisioning in Microsoft Entra ID
 ms.topic: reference
 ms.date: 08/20/2026
+ms.reviewer: chmutali
 ai-usage: ai-assisted
 ---
 

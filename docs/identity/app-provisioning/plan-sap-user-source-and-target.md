@@ -4,6 +4,7 @@ description: Learn how to bring identities from SAP SuccessFactors and other sou
 editor: markwahl-msft
 ms.topic: how-to
 ms.date: 03/04/2025
+ms.reviewer: mwahl
 ---
 
 # Plan deploying Microsoft Entra for user provisioning with SAP source and target apps

@@ -3,6 +3,7 @@ title: What is automated app user provisioning in Microsoft Entra ID
 description: An introduction to how you can use Microsoft Entra ID to automatically provision, deprovision, and continuously update user accounts across multiple third-party applications.
 ms.topic: overview
 ms.date: 04/01/2026
+ms.reviewer: arvinh
 ai-usage: ai-assisted
 #customer intent: As an IT admin, I want to understand app provisioning in Microsoft Entra ID so that I can automate user account management across applications.  
 ---

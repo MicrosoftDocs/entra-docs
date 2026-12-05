@@ -7,6 +7,7 @@ ms.service: entra-id
 ms.topic: reference
 ms.custom: msecd-doc-authoring-1030
 ms.date: 10/22/2026
+ms.reviewer: cmmdesai
 ai-usage: ai-generated
 #customer intent: As an application administrator, I want to identify the source and target attributes for my provisioning scenario so that I can retrieve or remove the correct object connection.
 ---

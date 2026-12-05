@@ -3,6 +3,7 @@ title: Provision custom security attributes from HR sources
 description: Learn how to provision custom security attributes from HR sources.
 ms.topic: troubleshooting
 ms.date: 06/24/2025
+ms.reviewer: chmutali
 ---
 
 # Provision custom security attributes from HR sources
