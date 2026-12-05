@@ -2,10 +2,8 @@
 title: "Quickstart: Call an ASP.NET web API that is protected by the Microsoft identity platform"
 description: In this quickstart, learn how to call an ASP.NET web API that's protected by the Microsoft identity platform from a Windows Desktop (WPF) application.
 ROBOTS: NOINDEX
-manager: pmwongera
 ms.custom:
 ms.date: 01/11/2022
-ms.reviewer: jmprieur
 ms.service: identity-platform
 
 ms.topic: quickstart

@@ -2,10 +2,8 @@
 title: Restrict a Microsoft Entra app to a set of users
 description: Learn how to restrict access to your apps registered in Microsoft Entra ID to a selected set of users.
 
-manager: pmwongera
 ms.custom: 
 ms.date: 07/19/2024
-ms.reviewer: jmprieur
 ms.service: identity-platform
 
 ms.topic: how-to

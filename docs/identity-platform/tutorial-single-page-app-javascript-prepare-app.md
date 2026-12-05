@@ -1,7 +1,6 @@
 ---
 title: "Tutorial: Prepare a JavaScript single-page app (SPA) for authentication"
 description: Learn how to prepare a JavaScript single-page app (SPA) for authentication using the Microsoft identity platform.
-manager: pmwongera
 ms.service: identity-platform
 ms.custom:
 ms.topic: tutorial

@@ -2,7 +2,6 @@
 title: Acquire an access token in your Node.js web app
 description: Learn how to acquire an access token for calling an API in your own Node.js web application.
  
-manager: dougeby
 ms.service: identity-platform
 ms.topic: how-to
 ms.date: 03/16/2025

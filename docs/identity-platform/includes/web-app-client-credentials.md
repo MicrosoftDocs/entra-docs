@@ -9,7 +9,6 @@ ms.service: identity-platform
 
 ms.topic: include
 ms.date: 05/08/2023
-ms.reviewer: jmprieur
 ms.custom: 
 ---
 

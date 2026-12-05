@@ -1,10 +1,8 @@
 ---
 title: Configurable Token Lifetimes
 description: Learn how to configure token lifetimes for access, SAML, and ID tokens in Microsoft Identity Platform to enhance security.
-manager: pmwongera
 ms.custom: 
 ms.date: 04/08/2026
-ms.reviewer: sreyanthmora
 ms.service: identity-platform
 
 ms.topic: concept-article

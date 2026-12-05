@@ -1,10 +1,8 @@
 ---
 title: "Web API app registration and API permissions"
 description: In this quickstart, you learn how to configure app registration and API permissions for a Web API, and how to grant admin consent to these permissions. 
-manager: pmwongera
 ms.custom:
 ms.date: 01/27/2025
-ms.reviewer: sureshja
 ms.service: identity-platform
 
 ms.topic: how-to

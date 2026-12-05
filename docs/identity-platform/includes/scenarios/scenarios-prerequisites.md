@@ -8,7 +8,6 @@ ms.service: identity-platform
 ms.topic: include
 
 ms.date: 09/25/2020
-ms.reviewer: jmprieur
 ms.custom: include file
 ---
 

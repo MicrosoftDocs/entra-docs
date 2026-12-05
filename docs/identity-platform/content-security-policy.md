@@ -1,7 +1,6 @@
 ---
 title: Content Security Policy (CSP) rollout in Microsoft Entra ID
 description: Learn how Microsoft Entra ID enforces CSP headers to protect sign-in pages from Cross-Site Scripting (XSS) attacks and how to prepare for phased rollout.
-manager: pmwongera
 ms.service: identity-platform
 ms.topic: concept-article
 ms.date: 11/13/2025

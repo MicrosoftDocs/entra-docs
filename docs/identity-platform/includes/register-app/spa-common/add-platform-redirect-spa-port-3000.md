@@ -3,7 +3,6 @@ title: "Include file - Add a platform and redirect URI for a single-page applica
 manager: pmwongera
 ms.custom:
 ms.date: 12/13/2023
-ms.reviewer:
 ms.service: identity-platform
 
 ms.topic: include

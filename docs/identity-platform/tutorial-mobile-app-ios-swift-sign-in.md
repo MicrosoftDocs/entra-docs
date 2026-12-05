@@ -2,7 +2,6 @@
 title: Sign in users in iOS (Swift) app for authentication
 description: The tutorials provide a step-by-step guide on how to sign in users in iOS (Swift) app for authentication.
 
-manager: pmwongera
 
 ms.service: identity-platform
 

@@ -2,7 +2,6 @@
 title: "Quickstart: Call Microsoft Graph from a Python daemon"
 description: In this quickstart, you learn how a Python process can get an access token and call an API protected by Microsoft identity platform, using the app's own identity
 ROBOTS: NOINDEX
-manager: pmwongera
 ms.custom:
 ms.date: 09/24/2024
 ms.service: identity-platform

@@ -1,7 +1,6 @@
 ---
 title: ID token claims reference
 description: Learn the details of the claims included in ID tokens issued by the Microsoft identity platform.
-manager: pmwongera
 ms.custom:
 ms.date: 05/30/2023
 ms.service: identity-platform

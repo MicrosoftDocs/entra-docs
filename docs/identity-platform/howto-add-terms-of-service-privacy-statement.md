@@ -1,10 +1,8 @@
 ---
 title: Terms of Service and privacy statement for apps
 description: Learn how you can configure the terms of service and privacy statement for apps registered to use Microsoft Entra ID.
-manager: pmwongera
 ms.custom:
 ms.date: 12/15/2023
-ms.reviewer: sureshja
 ms.service: identity-platform
 
 ms.topic: how-to

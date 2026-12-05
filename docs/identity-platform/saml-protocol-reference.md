@@ -1,10 +1,8 @@
 ---
 title: How the Microsoft identity platform uses the SAML protocol
 description: This article provides an overview of the single sign-on and Single Sign-Out SAML profiles in Microsoft Entra ID.
-manager: pmwongera
 ms.custom:
 ms.date: 11/4/2022
-ms.reviewer: 
 ms.service: identity-platform
 
 ms.topic: reference

@@ -3,9 +3,7 @@
 metadata:
   title: Set token lifetimes
   description: Learn how to configure token lifetimes for access, SAML, or ID tokens issued by Microsoft identity platform. Improve security and authentication management.
-  manager: pmwongera
   ms.date: 04/08/2026
-  ms.reviewer: sreyanthmora
   ms.service: identity-platform
   ms.custom:
     - ge-structured-content-pilot

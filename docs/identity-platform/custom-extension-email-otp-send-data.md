@@ -1,7 +1,6 @@
 ---
 title: OnOtpSend event reference
 description: Reference documentation for a custom authentication extension that invokes the OnOtpSend event for External ID customer configurations.
-manager: pmwongera
 ms.date: 05/20/2025
 ms.service: identity-platform
 

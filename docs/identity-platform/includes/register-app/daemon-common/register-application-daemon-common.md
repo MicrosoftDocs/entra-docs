@@ -3,7 +3,6 @@ title: "Include file - Register a daemon in the Microsoft identity platform"
 manager: pmwongera
 ms.custom: sfi-image-nochange
 ms.date: 01/18/2024
-ms.reviewer: 
 ms.service: identity-platform
 ms.topic: include
 ---

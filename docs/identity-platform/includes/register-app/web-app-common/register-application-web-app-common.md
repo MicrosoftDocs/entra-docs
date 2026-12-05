@@ -3,7 +3,6 @@ title: "Include file - Register a web application in the Microsoft identity plat
 manager: pmwongera
 ms.custom: sfi-image-nochange
 ms.date: 01/18/2024
-ms.reviewer: 
 ms.service: identity-platform
 ms.topic: include
 ---

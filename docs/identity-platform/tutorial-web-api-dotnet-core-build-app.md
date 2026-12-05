@@ -1,7 +1,6 @@
 ---
 title: "Tutorial: Build and secure an ASP.NET Core web API with the Microsoft identity platform"
 description: Protect the endpoint of an API, then run it to ensure it's listening for HTTP requests.
-manager: dougeby
 ms.date: 03/18/2025
 ms.service: identity-platform
 

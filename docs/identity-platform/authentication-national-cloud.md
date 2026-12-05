@@ -1,10 +1,8 @@
 ---
 title: Microsoft Entra authentication & national clouds
 description: Learn about app registration and authentication endpoints for national clouds.
-manager: pmwongera
 ms.custom: references_regions
 ms.date: 01/15/2025
-ms.reviewer: negoe
 ms.service: identity-platform
 
 ms.topic: concept-article

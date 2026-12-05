@@ -1,7 +1,6 @@
 ---
 title: Call a protected web API in an Android app using the Microsoft identity platform
 description: The tutorials provide a step-by-step guide on how to call a protected web API in Android app for authentication. 
-manager: pmwongera
 ms.service: identity-platform
 ms.topic: tutorial
 ms.date: 01/27/2025

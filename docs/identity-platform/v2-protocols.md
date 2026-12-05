@@ -1,9 +1,7 @@
 ---
 title: OAuth 2.0 and OpenID Connect protocols 
 description: Learn about OAuth 2.0 and OpenID Connect in Microsoft identity platform. Explore authentication flows, endpoints, and secure user authentication.
-manager: pmwongera
 ms.date: 06/23/2026
-ms.reviewer: nickludwig
 ms.service: identity-platform
 
 ms.topic: concept-article

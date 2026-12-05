@@ -1,10 +1,8 @@
 ---
 title: Issues on Internet Explorer & Microsoft Edge (MSAL.js)
 description: Learn about know issues when using the Microsoft Authentication Library for JavaScript (MSAL.js) with Internet Explorer and Microsoft Edge browsers.
-manager: pmwongera
 ms.custom:
 ms.date: 05/18/2020
-ms.reviewer: 
 ms.service: identity-platform
 
 ms.topic: troubleshooting

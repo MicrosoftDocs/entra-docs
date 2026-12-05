@@ -9,7 +9,6 @@ ms.service: identity-platform
 
 ms.topic: include
 ms.date: 06/25/2021
-ms.reviewer: ludwignick
 ms.custom: 
 ---
 

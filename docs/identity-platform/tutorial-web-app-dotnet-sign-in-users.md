@@ -1,7 +1,6 @@
 ---
 title: "Configure an ASP.NET Core web app for authorization and authentication"
 description: Learn how to install identity packages and sign-in components to an ASP.NET Core application and enable user authentication.
-manager: pmwongera
 ms.date: 01/18/2024
 ms.service: identity-platform
 

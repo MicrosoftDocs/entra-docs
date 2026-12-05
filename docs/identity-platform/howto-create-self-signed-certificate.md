@@ -1,10 +1,8 @@
 ---
 title: Create a self-signed public certificate to authenticate your application
 description: Create a self-signed public certificate to authenticate your application.
-manager: pmwongera
 ms.custom:
 ms.date: 01/14/2025
-ms.reviewer: jmprieur, sureshja, ludwignick
 ms.service: identity-platform
 
 ms.topic: how-to

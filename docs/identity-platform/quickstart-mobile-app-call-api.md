@@ -1,7 +1,6 @@
 ---
 title: Quickstart - Sign in users and call a web API in sample app
 description: Quickstart for configuring a sample mobile app to sign in users and call web API with Microsoft identity platform.
-manager: pmwongera
 ms.service: identity-platform
 ms.topic: quickstart
 ms.date: 10/30/2024

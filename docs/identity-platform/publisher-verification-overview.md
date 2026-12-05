@@ -1,9 +1,7 @@
 ---
 title: Publisher verification overview
 description: Learn about benefits, program requirements, and frequently asked questions in the publisher verification program for the Microsoft identity platform.
-manager: dougeby
 ms.date: 08/13/2024
-ms.reviewer:
 ms.service: identity-platform
 
 ms.topic: concept-article

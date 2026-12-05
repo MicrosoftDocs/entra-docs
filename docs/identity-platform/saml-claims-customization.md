@@ -1,10 +1,8 @@
 ---
 title: Customize SAML token claims
 description: Learn how to customize the claims issued by Microsoft identity platform in the SAML token for enterprise applications.
-manager: pmwongera
 ms.custom:
 ms.date: 05/14/2025
-ms.reviewer: alamaral
 ms.service: identity-platform
 
 ms.topic: how-to

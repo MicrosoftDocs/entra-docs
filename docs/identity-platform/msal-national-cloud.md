@@ -1,10 +1,8 @@
 ---
 title: Use MSAL in a national cloud app
 description: The Microsoft Authentication Library (MSAL) enables application developers to acquire tokens in order to call secured web APIs. These web APIs can be Microsoft Graph, other Microsoft APIs, partner web APIs, or your own web API. MSAL supports multiple application architectures and platforms.
-manager: pmwongera
 ms.custom: 
 ms.date: 09/21/2021
-ms.reviewer: negoe,
 ms.service: identity-platform
 
 ms.topic: concept-article

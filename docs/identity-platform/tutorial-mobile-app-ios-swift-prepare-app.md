@@ -2,7 +2,6 @@
 title: Prepare your iOS (Swift) app for authentication
 description: The tutorials provide a step-by-step guide on how to prepare your iOS (Swift) app for authentication.
 
-manager: pmwongera
 
 ms.service: identity-platform
 ms.topic: tutorial

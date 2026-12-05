@@ -2,10 +2,8 @@
 title: "Quickstart: Get token & call Microsoft Graph in a console app"
 description: In this quickstart, you learn how a .NET sample app can use the client credentials flow to get a token and call Microsoft Graph.
 ROBOTS: NOINDEX
-manager: pmwongera
 ms.custom:
 ms.date: 09/24/2024
-ms.reviewer: jmprieur
 ms.service: identity-platform
 
 ms.topic: concept-article

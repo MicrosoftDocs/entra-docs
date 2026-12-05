@@ -5,7 +5,6 @@ manager: pmwongera
 ms.service: identity-platform
 ms.topic: include
 ms.date: 04/10/2024
-ms.reviewer: stsoneff
 ms.custom:
 ---
 

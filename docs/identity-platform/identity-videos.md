@@ -1,10 +1,8 @@
 ---
 title: Microsoft identity platform videos
 description: A list of videos about modern authentication and the Microsoft identity platform
-manager: pmwongera
 ms.custom: has-adal-ref
 ms.date: 01/06/2023
-ms.reviewer:
 ms.service: identity-platform
 
 ms.topic: concept-article

@@ -1,7 +1,6 @@
 ---
 title: OnAttributeCollectionSubmit event reference
 description: Reference documentation for a custom authentication extension that invokes the OnAttributeCollectionSubmit event for External ID customer configurations.
-manager: pmwongera
 ms.date: 09/16/2025
 ms.service: identity-platform
 

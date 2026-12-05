@@ -1,10 +1,8 @@
 ---
 title: Prompt behavior with MSAL.js
 description: Learn to customize prompt behavior using the Microsoft Authentication Library for JavaScript (MSAL.js).
-manager: pmwongera
 ms.custom:
 ms.date: 04/24/2019
-ms.reviewer: 
 ms.service: identity-platform
 
 ms.topic: how-to

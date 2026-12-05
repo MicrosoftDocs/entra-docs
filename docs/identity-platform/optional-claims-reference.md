@@ -1,10 +1,8 @@
 ---
 title: Optional claims reference
 description: Claims reference with details on the optional claims that can be included in tokens in the Microsoft identity platform.
-manager: pmwongera
 ms.custom:
 ms.date: 07/22/2026
-ms.reviewer: ludwignick
 ms.service: identity-platform
 ai-usage: ai-assisted
 

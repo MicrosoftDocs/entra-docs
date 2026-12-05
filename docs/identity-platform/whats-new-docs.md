@@ -1,7 +1,6 @@
 ---
 title: "What's new in the Microsoft identity platform docs"
 description: "New and updated articles in the Microsoft identity platform documentation."
-manager: pmwongera
 ms.date: 01/10/2026
 ms.service: identity-platform
 
