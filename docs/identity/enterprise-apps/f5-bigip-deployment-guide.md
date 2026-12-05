@@ -1,10 +1,8 @@
 ---
 title: Secure hybrid access with F5 deployment guide
 description: Tutorial to deploy F5 BIG-IP Virtual Edition (VE) VM in Azure IaaS for Secure hybrid access
-manager: martinco
 ms.topic: how-to
 ms.date: 11/07/2024
-ms.reviewer: gasinh, miccohen
 ms.collection: M365-identity-device-management
 ms.custom: not-enterprise-apps, sfi-ropc-nochange, sfi-image-nochange
 #customer intent: As an IT admin deploying F5 BIG-IP Virtual Edition (VE) in Azure, I want to follow a step-by-step tutorial to ensure a successful deployment, so that I can model a secure hybrid access (SHA) proof-of-concept and test new system updates and hotfixes.

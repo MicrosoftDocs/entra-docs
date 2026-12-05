@@ -5,8 +5,6 @@ ms.topic: concept-article
 ms.date: 10/20/2026
 ai-usage: ai-assisted
 ms.custom: template-concept, enterprise-apps-article
-ms.reviewer: tilarso
-
 #Customer intent: As an IT administrator responsible for securing cloud services, I want to understand what consent phishing is and how to mitigate it, so that I can protect my organization's data and prevent unauthorized access to cloud applications.
 ---
 

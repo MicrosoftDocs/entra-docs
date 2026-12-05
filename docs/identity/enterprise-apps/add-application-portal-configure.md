@@ -2,13 +2,10 @@
 title: Configure enterprise application properties
 description: Learn how to configure the properties of an enterprise to how users access and interact with the application.
 ms.topic: how-to
-
 ms.date: 06/10/2025
-ms.reviewer: ergreenl
 zone_pivot_groups: enterprise-apps-minus-legacy-powershell
 ms.custom: enterprise-apps
 ai-usage: ai-assisted
-
 #customer intent: As a Microsoft Entra admin, I want to configure the properties of an enterprise application, so that I can control how the application is represented and accessed by users.
 ---
 

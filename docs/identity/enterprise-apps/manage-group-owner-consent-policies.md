@@ -3,10 +3,7 @@ title: Manage app consent policies for group owners
 description: Learn how to manage built-in and custom app consent policies for group owner to control when consent can be granted.
 ms.topic: how-to
 ms.date: 05/16/2025
-ms.reviewer: phsignor, yuhko
-ms.custom: 
 zone_pivot_groups: enterprise-apps-minus-portal-aad
-
 #customer intent: As an IT admin managing app consent policies for group owners, I want to view and manage group owner consent policies using Microsoft Graph and Microsoft Graph PowerShell, so that I can control what apps users can consent to and ensure that apps meet certain criteria before accessing data.
 ---
 

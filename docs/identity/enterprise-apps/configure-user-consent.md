@@ -3,11 +3,8 @@ title: Configure How Users Consent to Applications
 description: Configure user consent settings in Microsoft Entra ID to control when and how users grant permissions to your organization's data. Secure your environment with step‑by‑step guidance.
 ms.topic: how-to
 ms.date: 06/15/2025
-ms.reviewer: phsignor, ergreenl
 ms.custom: enterprise-apps
 zone_pivot_groups: enterprise-apps-minus-legacy-powershell
-
-
 #customer intent: As an IT admin, I want to configure user consent settings for applications, so that I can control the level of access users have to my organization's data and reduce the risk of malicious applications.
 ---
 

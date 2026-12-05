@@ -1,11 +1,9 @@
 ---
 title: "Tutorial: Manage application access and security"
 description: In this tutorial, you learn how to manage access to an application in Microsoft Entra ID and make sure it's secure.
-ms.reviewer: ergreenl
 ms.topic: tutorial
 ms.date: 07/18/2022
 ms.custom: enterprise-apps
-
 # Customer intent: As an IT administrator managing application access and security, I want to learn how to grant consent for an application on behalf of all users, enable multifactor authentication, communicate terms of use, and create a collection in the My Apps portal, so that I can ensure secure and efficient access to the application for all users in the organization.
 ---
 

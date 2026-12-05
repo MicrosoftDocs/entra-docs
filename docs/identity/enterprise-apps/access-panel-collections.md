@@ -1,13 +1,10 @@
 ---
 title: Create collections on the My Apps portal
 description: Use My Apps collections to Customize My Apps pages for a simpler My Apps experience for your users. Organize applications into groups with separate tabs.
-
 ms.topic: how-to
 ms.date: 09/30/2024
 ms.collection: M365-identity-device-management
-ms.reviewer: lenalepa
 ms.custom: enterprise-apps
-
 #customer intent: As an admin managing the My Apps portal, I want to create collections to better organize the applications available to users, so that they can easily find and access the applications that are relevant to their job role, task, or project.
 ---
 

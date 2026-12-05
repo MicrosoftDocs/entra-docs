@@ -1,15 +1,11 @@
 ---
 title: Secure hybrid access with Microsoft Entra ID and Silverfort
 description: In this tutorial, learn how to integrate Silverfort with Microsoft Entra ID for secure hybrid access (SHA).
-manager: martinco
 ms.topic: how-to
 ms.date: 04/18/2024
-ms.reviewer: gasinh
 ms.collection: M365-identity-device-management
 ms.custom: not-enterprise-apps
-
 #customer intent: I'm an IT admin, and I want to configure secure hybrid access (SHA) with Microsoft Entra ID and Silverfort. I need to apply identity protection, visibility, and create a positive user experience across on-premises and cloud environments. This work needs to help prevent threats.
-
 ---
 
 # Tutorial: Configure Secure Hybrid Access with Microsoft Entra ID and Silverfort  

@@ -3,7 +3,6 @@ title: Configure sign-in auto-acceleration
 description: Learn how to force federated IdP auto-acceleration for an application using Home Realm Discovery policy.
 ms.topic: how-to
 ms.date: 11/29/2024
-ms.reviewer: ludwignick
 ms.collection: M365-identity-device-management
 zone_pivot_groups: enterprise-apps-minus-portal-aad
 ms.custom: enterprise-apps, no-azure-ad-ps-ref, sfi-ropc-nochange

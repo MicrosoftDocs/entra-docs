@@ -3,9 +3,7 @@ title: PowerShell samples in Application Management
 description: These PowerShell samples are used for apps you manage in your Microsoft Entra tenant. You can use these sample scripts to find expiration information about secrets and certificates.
 ms.topic: sample
 ms.date: 01/23/2025
-ms.reviewer: mifarca
 ms.custom: enterprise-apps, no-azure-ad-ps-ref
-
 #customer intent: As an IT admin managing application registrations and enterprise apps in Microsoft Entra ID, I want to export secrets and certificates for app registrations and enterprise apps in my Microsoft Entra tenant, so that I can ensure their security and manage expiring credentials.
 ---
 

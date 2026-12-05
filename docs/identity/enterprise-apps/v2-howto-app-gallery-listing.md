@@ -3,10 +3,8 @@ title: Prerequisites to validate and publish your app
 description: Review the shared prerequisites for validating and publishing an application in Microsoft Entra App Gallery.
 ms.topic: how-to
 ms.date: 09/02/2026
-ms.reviewer: hkinyunyu
 ms.custom: kr2b-contr-experiment, enterprise-apps-article
 ai-usage: ai-assisted
-
 # Customer intent: As a developer, I want to understand the prerequisites for submitting my application to Microsoft Entra App Gallery so that customers can add it to their tenants.
 ---
 

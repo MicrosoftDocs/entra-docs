@@ -3,10 +3,8 @@ title: An app page shows an error message after the user signs in
 description: How to resolve issues with Microsoft Entra sign-in when the app returns an error message.
 ms.topic: troubleshooting
 ms.date: 04/29/2025
-ms.reviewer: ergreenl
 ms.collection: M365-identity-device-management
 ms.custom: enterprise-apps
-
 #customer intent: As an IT admin managing applications in Microsoft Entra ID, I want to learn how to troubleshoot issues with Microsoft Entra sign-in when the app returns an error message, so that I can effectively manage and secure applications in my organization.
 ---
 

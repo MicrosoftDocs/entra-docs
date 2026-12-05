@@ -3,7 +3,6 @@ title: Enforce signed SAML authentication requests
 description: Learn how to enforce signed SAML authentication requests.
 ms.topic: how-to
 ms.date: 07/10/2025
-ms.reviewer: alamaral
 ms.collection: M365-identity-device-management
 ms.custom: enterprise-apps, sfi-image-nochange
 #customer intent: As an IT Admin, I want to enable and disable the enforcement of signed authentication requests and upload public keys for validation, so that I can ensure the security and integrity of the requests made to Microsoft Entra ID.

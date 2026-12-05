@@ -1,7 +1,6 @@
 ---
 title: Restrict multitenant Microsoft Entra apps
 description: Require multitenant apps to explicitly list the tenants they'll operate in for increased security
-ms.reviewer: arcrowe
 ms.date: 11/24/2026
 ms.topic: how-to
 ms.localizationpriority: medium

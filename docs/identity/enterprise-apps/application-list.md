@@ -3,9 +3,7 @@ title: Viewing apps using your tenant for identity management
 description: Understand how to view all applications using your Microsoft Entra tenant for identity management.
 ms.topic: reference
 ms.date: 07/14/2023
-ms.reviewer: alamaral
 ms.custom: enterprise-apps
-
 #customer intent: As an IT admin managing applications in Microsoft Entra ID, I want to understand why a specific application appears in my all applications list, so that I can effectively manage and troubleshoot application integrations in my tenant.
 ---
 

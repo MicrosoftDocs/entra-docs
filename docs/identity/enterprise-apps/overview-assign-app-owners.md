@@ -3,9 +3,7 @@ title: Overview of Enterprise Application Ownership
 description: Learn about application ownership in Microsoft Entra ID, including default assignments, managing configurations, and handling ownerless apps effectively.
 ms.topic: concept-article
 ms.date: 12/06/2024
-ms.reviewer: saibandaru
 ms.custom: enterprise-apps
-
 #customer intent: As an owner of an enterprise application in Microsoft Entra ID, I want to be able to manage the organization-specific configuration of the application, add or remove other owners, and have the same permissions as application administrators, so that I can effectively manage and secure the application within my organization.
 ---
 

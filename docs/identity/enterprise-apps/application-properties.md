@@ -4,9 +4,7 @@ description: Learn about the properties of an enterprise application in Microsof
 ms.topic: concept-article
 ai-usage: ai-assisted
 ms.date: 10/20/2026
-ms.reviewer: ergreenl
 ms.custom: enterprise-apps
-
 #Customer intent: As an administrator managing enterprise applications in Microsoft Entra ID, I want to configure the properties of an application, so that I can control user access, customize the application name and logo, and manage assignment requirements.
 ---
 

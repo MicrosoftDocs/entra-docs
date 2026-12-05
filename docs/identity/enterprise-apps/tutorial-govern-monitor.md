@@ -3,9 +3,7 @@ title: "Tutorial: Govern and monitor applications"
 description: Learn how to govern and monitor an application in Microsoft Entra ID, including access reviews and integrating logs with Azure Monitor.
 ms.topic: tutorial
 ms.date: 12/04/2024
-ms.reviewer: saibandaru
 ms.custom: enterprise-apps
-
 # Customer intent: As an IT administrator, I want to govern and monitor applications in Microsoft Entra ID, so that I can ensure appropriate access, track user activities through audit logs and sign-ins reports, and send logs to Azure Monitor for storage and analysis.
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: Restrict password usage on Microsoft Entra apps
 description: Block the addition of passwords on Microsoft Entra apps to improve security
-ms.reviewer: arcrowe
 ms.date: 11/24/2026
 ms.topic: how-to
 ms.localizationpriority: medium

@@ -4,7 +4,6 @@ description: Learn how to deactivate an app registration in Microsoft Entra ID t
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.date: 10/15/2026
-ms.reviewer: ariels
 ms.custom: enterprise-apps, no-azure-ad-ps-ref, sfi-image-nochange
 #Customer intent: As an IT admin, I want to immediately stop a suspicious or unused application from accessing resources in my organization while keeping all its settings intact so I can investigate potential security issues and easily restore access if needed.
 ---

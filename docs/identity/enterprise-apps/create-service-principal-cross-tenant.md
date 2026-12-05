@@ -1,15 +1,11 @@
 ---
 title: Create an enterprise application from a multitenant application
 description: Create an enterprise application using the client ID for a multitenant application.
-manager: CelesteD
 ms.topic: how-to
 ms.date: 07/10/2025
-ms.reviewer: karavar
 ms.custom: mode-other, devx-track-azurecli
 zone_pivot_groups: enterprise-apps-cli
 #Customer intent: As an IT admin managing a Microsoft Entra tenant, I want to create an enterprise application from a multitenant application, so that I can grant tenant-wide admin consent and add the application to my tenant.
-
-
 ---
 
 # Create an enterprise application from a multitenant application

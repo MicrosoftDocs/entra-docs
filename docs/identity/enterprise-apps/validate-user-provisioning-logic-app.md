@@ -1,17 +1,12 @@
 ---
 title: Set up the validation Logic App in the Azure portal (preview)
 description: Create the ISV Onboarding app and deploy the Azure Logic Apps validation template to test your SCIM provisioning integration for Microsoft Entra App Gallery.
-author: himanshusainig
-manager: msteele
 ms.service: entra-id
 ms.subservice: enterprise-apps
 ms.topic: how-to
 ms.date: 08/26/2026
-ms.author: hsaini
-ms.reviewer: hsaini
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1023
 ai-usage: ai-generated
-
 # Customer intent: As an ISV application developer, I want to deploy the validation Logic App in the Azure portal so that I can test my SCIM provisioning integration without using the SCIM onboarding agent.
 ---
 

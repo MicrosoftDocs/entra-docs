@@ -3,10 +3,8 @@ title: Assign enterprise application owners
 description: Learn how to assign an owner to an enterprise application in Microsoft Entra ID, manage configurations, and streamline user access efficiently.
 ms.topic: how-to
 ms.date: 12/06/2024
-ms.reviewer: saibandaru
 zone_pivot_groups: enterprise-apps-minus-legacy-powershell
 ms.custom: enterprise-apps
-
 #Customer intent: As an administrator, I want to assign an owner to an enterprise application in Microsoft Entra, so that the owner can manage the organization-specific configuration of the application and perform tasks such as single sign-on, provisioning, and user assignments.
 ---
 

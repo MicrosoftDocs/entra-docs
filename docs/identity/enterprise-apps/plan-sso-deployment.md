@@ -3,10 +3,8 @@ title: Plan a single sign-on deployment
 description: 'Plan your single sign‑on deployment in Microsoft Entra ID. Streamline role assignments, certificate management, and licensing to ensure uninterrupted access.'
 ms.topic: concept-article
 ms.date: 04/30/2025
-ms.reviewer: alamaral
 ms.collection: M365-identity-device-management
 ms.custom: has-adal-ref, enterprise-apps
-
 # Customer intent: As an IT admin planning a single sign-on deployment in Microsoft Entra ID, I want to understand the administrative roles required, certificate renewal process, communication plan, licensing requirements, and options for SSO deployment, so that I can effectively plan and implement SSO for my organization's applications.
 ---
 
