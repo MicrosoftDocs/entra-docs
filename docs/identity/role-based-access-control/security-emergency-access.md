@@ -4,6 +4,7 @@ description: This article describes how to use emergency access accounts to help
 ms.date: 06/04/2026
 ms.topic: how-to
 ms.custom: it-pro, sfi-ga-nochange, sfi-image-nochange
+ms.reviewer: mwahl
 ai-usage: ai-assisted
 ---
 

@@ -3,6 +3,7 @@ title: Administrative units in Microsoft Entra ID
 description: Use administrative units for more granular delegation of permissions in Microsoft Entra ID.
 ms.topic: overview
 ms.date: 10/29/2024
+ms.reviewer: anandy
 ms.custom: oldportal;it-pro;
 ---
 

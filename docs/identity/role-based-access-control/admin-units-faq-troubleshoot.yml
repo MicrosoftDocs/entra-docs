@@ -4,6 +4,7 @@ metadata:
   description: Investigate administrative units to grant permissions with restricted scope in Microsoft Entra ID.  
   ms.topic: faq
   ms.date: 10/29/2024
+  ms.reviewer: anandy
   ms.custom: oldportal;it-pro;
   
 title: "Microsoft Entra administrative units: Troubleshooting and FAQ"

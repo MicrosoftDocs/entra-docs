@@ -3,6 +3,7 @@ title: App permissions for custom roles in Microsoft Entra ID
 description: Enterprise app permissions for custom Microsoft Entra roles in the Microsoft Entra admin center, PowerShell, or Graph API.
 ms.topic: overview
 ms.date: 03/30/2025
+ms.reviewer: vincesm
 ms.custom: it-pro, has-azure-ad-ps-ref, azure-ad-ref-level-one-done
 ---
 

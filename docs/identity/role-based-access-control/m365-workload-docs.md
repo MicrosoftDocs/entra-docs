@@ -3,6 +3,7 @@ title: Roles across Microsoft services
 description: Find content, API references, and audit and monitoring references related to role-based access control (RBAC) for Microsoft 365 and other services
 ms.topic: reference
 ms.date: 08/31/2024
+ms.reviewer: vincesm
 ms.custom: it-pro, sfi-ga-nochange
 #Customer intent: As a Microsoft Entra administrator, to delegate permissions across Microsoft 365 services quickly and accurately I want to know where the content is for admin roles.
 ---

@@ -3,6 +3,7 @@ title: Prerequisites to use PowerShell or Graph Explorer for Microsoft Entra rol
 description: Prerequisites to use PowerShell or Graph Explorer for Microsoft Entra roles.
 ms.topic: how-to
 ms.date: 03/30/2025
+ms.reviewer: anandy
 ms.custom: oldportal, it-pro, has-azure-ad-ps-ref, azure-ad-ref-level-one-done
 ---
 

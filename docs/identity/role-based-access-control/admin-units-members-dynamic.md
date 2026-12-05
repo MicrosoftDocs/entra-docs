@@ -3,6 +3,7 @@ title: Manage users or devices for an administrative unit with rules for dynamic
 description: Manage users or devices for an administrative unit with rules for dynamic membership groups in Microsoft Entra ID
 ms.topic: how-to
 ms.date: 01/03/2025
+ms.reviewer: anandy
 ms.custom: oldportal, it-pro, has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-image-nochange
 ---
 

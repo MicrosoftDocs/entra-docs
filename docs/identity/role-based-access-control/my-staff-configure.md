@@ -3,6 +3,7 @@ title: Use My Staff to delegate user management
 description: Delegate user management using My Staff and administrative units
 ms.topic: how-to
 ms.date: 09/04/2026
+ms.reviewer: lenalepa
 ms.custom: oldportal;it-pro;, sfi-image-nochange
 ai-usage: ai-assisted
 ---

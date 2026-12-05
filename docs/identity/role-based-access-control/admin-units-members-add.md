@@ -3,6 +3,7 @@ title: Add users, groups, or devices to an administrative unit
 description: Add users, groups, or devices to an administrative unit in Microsoft Entra ID
 ms.topic: how-to
 ms.date: 03/04/2026
+ms.reviewer: anandy
 ms.custom: oldportal;it-pro;, sfi-image-nochange
 ---
 
