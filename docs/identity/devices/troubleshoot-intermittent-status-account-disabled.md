@@ -3,7 +3,6 @@ title: Troubleshoot STATUS_ACCOUNT_DISABLED in Microsoft Entra
 description: Learn how to diagnose intermittent STATUS_ACCOUNT_DISABLED errors on Microsoft Entra hybrid joined Windows devices and restore user sign-in.
 ms.topic: troubleshooting
 ms.date: 09/01/2026
-ms.reviewer: mozmaili
 ms.custom: has-adal-ref, sfi-ropc-nochange, sfi-image-nochange, msecd-doc-authoring-1018
 ai-usage: ai-assisted
 #customer intent: As an IT administrator, I want to diagnose intermittent STATUS_ACCOUNT_DISABLED errors on Microsoft Entra hybrid joined devices so that users can restore access and I can understand the underlying cause.

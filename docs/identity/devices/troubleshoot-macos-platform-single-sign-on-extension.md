@@ -1,13 +1,9 @@
 ---
 title: macOS Platform single sign-on known issues and troubleshooting
 description: Identify and resolve known issues with macOS Platform single sign-on (PSSO).
-
 ms.topic: troubleshooting
 ms.date: 11/30/2026
 ai-usage: ai-assisted
-
-manager: pmwongera
-ms.reviewer: brianmel, miepping
 #Customer intent: As a customer, I want to understand how to troubleshoot macOS Platform single sign-on (PSSO) issues, have some frequently asked questions answered, and understand different scenarios to validate.
 ---
 

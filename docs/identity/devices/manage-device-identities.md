@@ -3,7 +3,6 @@ title: Manage devices in Microsoft Entra ID using the Microsoft Entra admin cent
 description: This article describes how to use the Microsoft Entra admin center to manage device identities and monitor related event information.
 ms.topic: how-to
 ms.date: 11/12/2026
-ms.reviewer: myra-ramdenbourg
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1030
 ---
 # Manage device identities using the Microsoft Entra admin center

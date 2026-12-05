@@ -3,8 +3,6 @@ title: Join a Mac device with Microsoft Entra ID during the out of box experienc
 description: How users can set up a Microsoft Entra with a new Mac device with macOS Platform Single Sign-on
 ms.topic: tutorial
 ms.date: 12/19/2024
-manager: pmwongera
-ms.reviewer: brianmel
 ms.custom: sfi-image-nochange
 #Customer intent: As a user I want to understand how to set up a Mac device with macOS Platform Single Sign-on (PSSO) during the out of box experience. I want to know the difference between setting up with secure enclave, smart card, or password based authentication methods.
 ---

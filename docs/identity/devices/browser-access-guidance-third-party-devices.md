@@ -3,8 +3,6 @@ title: Browser access guidance for third party mobile device management provider
 description: As an MDM provider, I want to update my Android Device policy to enable browser access during device registration so that my customers can access CA-protected resources seamlessly.
 ms.topic: reference
 ms.date: 10/15/2025
-ms.reviewer: zhvolosh
-
 ---
 
 

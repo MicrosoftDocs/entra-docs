@@ -3,8 +3,6 @@ title: Understanding Tokens in Microsoft Entra ID
 description: To protect against token theft and replay attacks, explore the types of tokens used in Microsoft Entra, their role in authentication, and strategies.
 ms.topic: concept-article
 ms.date: 05/01/2025
-
-ms.reviewer: jbley 
 ---
 
 # Understanding tokens in Microsoft Entra ID

@@ -3,7 +3,6 @@ title: Troubleshoot registered, hybrid, and Microsoft Entra joined Windows machi
 description: This article helps you troubleshoot Microsoft Entra hybrid joined Windows 10 and Windows 11 devices.
 ms.topic: troubleshooting
 ms.date: 07/27/2025
-ms.reviewer: jogro
 ms.custom: sfi-image-nochange
 ---
 # Troubleshooting Windows devices in Microsoft Entra ID

@@ -1,13 +1,9 @@
 ---
 title: Troubleshoot primary refresh token issues on Windows devices
 description: Troubleshoot primary refresh token issues during authentication through Microsoft Entra credentials on Microsoft Entra joined Windows devices.
-
-
 ms.topic: troubleshooting
 ms.date: 02/23/2026
-
 editor: v-jsitser
-ms.reviewer: gudlapreethi, bemey, filuz, robgarcia, v-leedennis
 ---
 # Troubleshoot primary refresh token issues on Windows devices
 

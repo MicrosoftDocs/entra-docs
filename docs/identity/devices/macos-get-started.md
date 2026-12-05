@@ -3,7 +3,6 @@ title: Add Your Work or School Account to a macOS Device
 description: Learn how to add your work or school account to a macOS device for seamless access to organizational resources, enhanced security, and device management.
 ms.topic: how-to #Required; leave this attribute/value as-is
 ms.date: 01/22/2026
-
 ---
 
 
