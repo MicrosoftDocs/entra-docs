@@ -3,6 +3,7 @@ title: Join a Mac device with Microsoft Entra ID and configure it for shared dev
 description: How users can set up a Microsoft Entra Joined Mac that supports multiple users for shared device scenarios with macOS Platform Single Sign-on
 ms.topic: tutorial
 ms.date: 02/23/2026
+ms.reviewer: jploegert
 ms.custom: sfi-image-nochange
 #Customer intent: As a user I want to understand how to set up a Mac device with macOS Platform Single Sign-on (PSSO) and configure it to support multiple user login. I want to configure this device for student lab scenarios or similar multi-user Mac scenarios for shared devices.
 ---

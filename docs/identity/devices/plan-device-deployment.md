@@ -3,6 +3,7 @@ title: Plan your Microsoft Entra device deployment
 description: Choose the Microsoft Entra device integration strategies that meet your organizational needs.
 ms.topic: how-to
 ms.date: 11/25/2024
+ms.reviewer: sandeo, gasinh
 #Customer intent: As an IT admin, I want to choose the best device integration methods for my organization.
 ---
 # Plan your Microsoft Entra device deployment

@@ -3,6 +3,7 @@ title: What is a Microsoft Entra joined device?
 description: Microsoft Entra joined devices can help you to manage devices accessing resources in your environment.
 ms.topic: concept-article
 ms.date: 06/27/2025
+ms.reviewer: sandeo
 ---
 
 # Microsoft Entra joined devices

@@ -3,6 +3,7 @@
 metadata:
   title: Verify Microsoft Entra hybrid join state
   description: Verify configurations for Microsoft Entra hybrid joined devices
+  ms.reviewer: sandeo
   ms.date: 11/25/2024
   ms.service: entra-id
   ms.subservice: devices

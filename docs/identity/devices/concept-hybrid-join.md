@@ -5,6 +5,7 @@ ms.topic: concept-article
 ms.date: 10/06/2026
 ms.custom: msecd-doc-authoring-1023
 ai-usage: ai-assisted
+ms.reviewer: sandeo
 #customer intent: As an IT administrator, I want to understand how Microsoft Entra hybrid joined devices work so that I can choose and manage the right device identity configuration.
 ---
 

@@ -3,6 +3,7 @@ title: Plan your Microsoft Entra hybrid join deployment
 description: Explains the steps that are required to implement Microsoft Entra hybrid joined devices in your environment.
 ms.topic: concept-article
 ms.date: 06/27/2025
+ms.reviewer: sandeo
 ---
 
 # Plan your Microsoft Entra hybrid join implementation

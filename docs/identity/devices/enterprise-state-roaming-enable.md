@@ -3,6 +3,7 @@ title: Migrate Microsoft Entra Enterprise State Roaming
 description: Learn how to migrate Enterprise State Roaming management from Microsoft Entra ID to Windows settings backup and restore policies.
 ms.topic: how-to
 ms.date: 09/14/2026
+ms.reviewer: sempofu, micrider
 ms.custom: references_regions, sfi-ga-blocked, msecd-doc-authoring-1028
 ai-usage: ai-assisted
 #customer intent: As an IT administrator, I want to migrate Enterprise State Roaming management so that users can continue to sync supported Windows settings across devices.
