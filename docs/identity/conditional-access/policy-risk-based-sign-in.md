@@ -3,6 +3,7 @@ title: Sign-in risk-based multifactor authentication
 description: Protect your organization by implementing Conditional Access policies that address sign-in risks using Microsoft Entra ID Protection.
 ms.topic: how-to
 ms.date: 03/24/2026
+ms.reviewer: lhuangnorth, cokoopma
 ms.custom: msecd-doc-authoring-108
 ai-usage: ai-assisted
 ---

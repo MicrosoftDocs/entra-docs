@@ -7,6 +7,7 @@ ms.topic: how-to
 ms.date: 10/21/2026
 ms.author: etbasser
 author: ebasseri
+ms.reviewer: celested
 ai-usage: ai-assisted
 #customer intent: As a Conditional Access administrator, I want to migrate related policies into a policy plan so that I can consolidate shared targeting and validate access behavior before retiring the original policies.
 ---

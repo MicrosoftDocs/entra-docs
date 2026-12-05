@@ -3,6 +3,7 @@ title: Conditional Access - Require app protection policy for Windows
 description: Create a Conditional Access policy to require app protection policy for Windows.
 ms.topic: how-to
 ms.date: 11/16/2026
+ms.reviewer: lhuangnorth, jogro
 ms.custom: sfi-image-nochange
 ---
 # Require an app protection policy on Windows devices

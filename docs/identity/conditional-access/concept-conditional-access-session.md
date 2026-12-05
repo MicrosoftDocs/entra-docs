@@ -5,6 +5,7 @@ ms.service: entra-id
 ms.subservice: conditional-access
 ms.topic: concept-article
 ms.date: 11/04/2026
+ms.reviewer: joflore
 ai-usage: ai-assisted
 ---
 # Conditional Access: Session

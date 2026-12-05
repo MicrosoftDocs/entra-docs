@@ -3,6 +3,7 @@ title: How to Use Conditions in Conditional Access Policies
 description: Explore Conditional Access conditions, including risk, device, network, and agent execution environment signals, to secure your organization's resources with tailored policies.
 ms.topic: concept-article
 ms.date: 06/02/2026
+ms.reviewer: lhuangnorth, sandeo
 ai-usage: ai-assisted
 ---
 # Conditional Access: Conditions

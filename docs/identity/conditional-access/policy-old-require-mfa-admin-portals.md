@@ -3,6 +3,7 @@ title: Require multifactor authentication for Microsoft admin portals
 description: Create a Conditional Access policy requiring multifactor authentication for admins accessing Microsoft admin portals.
 ms.topic: how-to
 ms.date: 03/24/2026
+ms.reviewer: lhuangnorth
 ---
 # Require multifactor authentication for admins accessing Microsoft admin portals
 

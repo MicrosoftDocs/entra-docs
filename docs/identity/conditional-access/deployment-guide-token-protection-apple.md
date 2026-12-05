@@ -5,6 +5,7 @@ ms.service: entra-id
 ms.subservice: conditional-access
 ms.topic: how-to
 ms.date: 08/14/2026
+ms.reviewer: sgrandhi
 ---
 # Token Protection Deployment Guide - Apple Platforms
 ## Overview

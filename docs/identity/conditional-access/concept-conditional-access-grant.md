@@ -7,6 +7,7 @@ author: tilarso
 ms.author: tilarso
 ai-usage: ai-assisted
 #customer intent: As an administrator, I want to understand Conditional Access grant controls so that I can choose appropriate requirements for resource access.
+ms.reviewer: lhuangnorth, jogro
 ms.custom:
   - sfi-image-nochange
   - ai-gen-docs-bap

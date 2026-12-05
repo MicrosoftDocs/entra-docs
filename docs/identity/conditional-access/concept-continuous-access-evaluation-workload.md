@@ -4,6 +4,7 @@ description: Learn how continuous access evaluation for workload identities enfo
 ai-usage: ai-assisted
 ms.topic: concept-article
 ms.date: 04/22/2026
+ms.reviewer: sreyanthmora
 ms.custom:
   - ai-gen-docs-bap
   - ai-gen-title

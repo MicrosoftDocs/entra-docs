@@ -7,6 +7,7 @@ ms.topic: how-to
 ms.date: 10/21/2026
 ms.author: etbasser
 author: ebasseri
+ms.reviewer: celested
 ai-usage: ai-assisted
 #customer intent: As a Conditional Access administrator, I want to create a policy plan so that I can manage shared targeting and exclusions across related rules.
 ---

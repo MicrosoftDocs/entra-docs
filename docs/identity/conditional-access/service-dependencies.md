@@ -3,6 +3,7 @@ title: Conditional Access service dependencies
 description: Learn about service dependencies in Microsoft Entra Conditional Access and how they affect policy enforcement.
 ms.topic: concept-article
 ms.date: 05/12/2026
+ms.reviewer: kvenkit
 ---
 # Service dependencies in Microsoft Entra Conditional Access
 

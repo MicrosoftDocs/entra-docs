@@ -7,6 +7,7 @@ ms.topic: how-to
 ms.date: 08/06/2026
 author: anfield27
 ms.author: sgrandhi
+ms.reviewer: sgrandhi
 ai-usage: ai-assisted
 ---
 # Token Protection deployment guide - Web apps (Preview)

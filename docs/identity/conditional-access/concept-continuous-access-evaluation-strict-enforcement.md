@@ -5,6 +5,7 @@ ms.service: entra-id
 ms.subservice: conditional-access
 ms.topic: how-to
 ms.date: 03/24/2026
+ms.reviewer: sreyanthmora
 ms.custom: sfi-image-nochange
 ---
 # Strictly enforce location policies using continuous access evaluation (preview)

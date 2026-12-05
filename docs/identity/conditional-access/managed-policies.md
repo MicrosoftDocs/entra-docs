@@ -5,6 +5,7 @@ ms.service: entra-id
 ms.subservice: conditional-access
 ms.topic: concept-article
 ms.date: 05/28/2026
+ms.reviewer: swethar
 ms.custom: sfi-image-nochange
 ai-usage: ai-assisted
 ---

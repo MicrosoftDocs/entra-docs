@@ -7,6 +7,7 @@ ms.topic: concept-article
 ms.date: 11/05/2026
 ms.author: etbasser
 author: ebasseri
+ms.reviewer: celested
 ai-usage: ai-assisted
 #customer intent: As a Conditional Access administrator, I want to understand policy plans so that I can organize related rules and manage their shared targeting and exclusions.
 ---

@@ -4,6 +4,7 @@ description: Learn how authentication transfer connects users to apps across des
 ai-usage: ai-assisted
 ms.topic: concept-article
 ms.date: 04/22/2026
+ms.reviewer: anjusingh, ludwignick
 ---
 # Conditional Access: Authentication transfer (preview)
 
