@@ -1,7 +1,6 @@
 ---
 title: Web API that calls web APIs
 description: 'Build a web API that calls other APIs using the Microsoft identity platform. Learn how to acquire tokens and make secure API calls.  '
-ms.custom:
 ms.date: 03/21/2025
 ms.service: identity-platform
 ms.subservice: workforce

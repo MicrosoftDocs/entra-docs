@@ -5,7 +5,6 @@ ms.service: identity-platform
 
 ms.topic: how-to
 ms.date: 11/02/2023
-ms.custom:
 #Customer intent: As a developer, I want to customize the claims emitted in tokens for a specific app in my tenant using PowerShell.
 ---
 

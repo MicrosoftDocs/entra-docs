@@ -1,7 +1,6 @@
 ---
 title: Configure a web API that calls web APIs
 description: Learn how to build a web API that calls web APIs (app's code configuration)
-ms.custom: 
 ms.date: 07/19/2024
 ms.service: identity-platform
 ms.subservice: workforce

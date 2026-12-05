@@ -2,7 +2,6 @@
 title: "Tutorial: Authenticate users to your WPF desktop application"
 description: Learn how to sign in and sign out user to your WPF desktop app.
 ms.service: identity-platform
-ms.custom:
 ms.topic: tutorial
 ms.date: 04/16/2025
 ---

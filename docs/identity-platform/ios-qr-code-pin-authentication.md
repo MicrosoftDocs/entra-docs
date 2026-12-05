@@ -2,7 +2,6 @@
 title: Set up QR Code and PIN Authentication in iOS/macOS App
 description: Learn how to configure your iOS app to use QR code and PIN authentication using the Microsoft Authentication Library for iOS and macOS.
 ms.service: identity-platform
-ms.subservice:
 ms.topic: concept-article
 ms.date: 07/24/2025
 

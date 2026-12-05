@@ -1,7 +1,6 @@
 ---
 title: Validation differences by supported account types
 description: Learn about the validation differences of various properties for different supported account types when registering your app with the Microsoft identity platform.
-ms.custom: 
 ms.date: 09/25/2026
 ms.service: identity-platform
 

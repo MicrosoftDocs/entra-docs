@@ -2,7 +2,6 @@
 title: "Quickstart: Sign in users and call Microsoft Graph in a Universal Windows Platform app"
 description: In this quickstart, learn how a Universal Windows Platform (UWP) application can get an access token and call an API protected by Microsoft identity platform.
 ROBOTS: NOINDEX
-ms.custom:
 ms.date: 08/18/2022
 ms.service: identity-platform
 

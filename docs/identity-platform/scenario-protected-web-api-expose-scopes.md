@@ -1,7 +1,6 @@
 ---
 title: Expose scopes in a protected web API 
 description: Learn how to expose scopes in a protected web API.
-ms.custom: 
 ms.date: 05/28/2024
 ms.service: identity-platform
 ms.subservice: workforce

@@ -4,7 +4,6 @@ description: This article demonstrates how to customize claims in Microsoft Entr
 ms.service: identity-platform
 ms.topic: how-to
 ms.date: 06/11/2024
-ms.custom: 
 #Customer intent: As an identity admin, I want to customize the claims emitted in tokens.
 ---
 

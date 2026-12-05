@@ -1,6 +1,5 @@
 ---
 title: "Include file - Register a single-page application in the Microsoft identity platform"
-manager: pmwongera
 ms.date: 01/02/2024
 ms.service: identity-platform
 ms.topic: include

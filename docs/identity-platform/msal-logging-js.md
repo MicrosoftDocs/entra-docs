@@ -1,7 +1,6 @@
 ---
 title: Logging errors and exceptions in MSAL.js
 description: Learn how to log errors and exceptions in MSAL.js
-ms.custom:
 ms.date: 12/19/2023
 ms.service: identity-platform
 

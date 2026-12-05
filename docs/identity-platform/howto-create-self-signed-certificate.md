@@ -1,7 +1,6 @@
 ---
 title: Create a self-signed public certificate to authenticate your application
 description: Create a self-signed public certificate to authenticate your application.
-ms.custom:
 ms.date: 01/14/2025
 ms.service: identity-platform
 

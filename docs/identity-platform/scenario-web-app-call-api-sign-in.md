@@ -5,7 +5,6 @@ ms.date: 03/21/2025
 ms.service: identity-platform
 ms.subservice: workforce
 ms.topic: how-to
-ms.custom:
 #Customer intent: As an application developer, I want to know how to write a web app that calls web APIs by using the Microsoft identity platform.
 ---
 

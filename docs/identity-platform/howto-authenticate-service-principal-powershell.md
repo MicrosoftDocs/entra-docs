@@ -1,7 +1,6 @@
 ---
 title: Create an Azure app identity (PowerShell)
 description: Describes how to use Azure PowerShell to create a Microsoft Entra application and service principal, and grant it access to resources through role-based access control. It shows how to authenticate application with a certificate.
-ms.custom:
 ms.date: 04/16/2025
 ms.service: identity-platform
 ms.topic: how-to

@@ -1,7 +1,6 @@
 ---
 title: Best practices to protect frontline workers
 description: Learn about the best practices and general guidance for protecting frontline workers in an organization
-ms.custom:
 ms.date: 02/14/2025
 ms.service: identity-platform
 ms.topic: concept-article

@@ -1,10 +1,8 @@
 ---
 title: Tutorial - Build a secure web app on Azure App Service
 description: In this tutorial, you learn how to build a web app by using Azure App Service, sign in users to the web app, call Azure Storage, and call Microsoft Graph. 
-ms.custom:
 ms.date: 02/07/2024
 ms.service: identity-platform
-ms.subservice:
 ms.topic: tutorial
 #Customer intent: As an application developer, I want to learn how to secure access to a web app running on Azure App Service.
 ---

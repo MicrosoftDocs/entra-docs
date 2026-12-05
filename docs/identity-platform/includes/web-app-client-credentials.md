@@ -2,14 +2,12 @@
 title: Client credentials for web apps and web APIs calling downstream APIs
 description: Include file with a common configuration in web apps and web APIs calling downstream web APIs (ASP.NET Core and ASP.NET OWIN).
 
-manager: pmwongera
 
 ms.service: identity-platform
 
 
 ms.topic: include
 ms.date: 05/08/2023
-ms.custom: 
 ---
 
 Given that your web app now calls a downstream web API, provide a client secret or client certificate in the *appsettings.json* file. You can also add a section that specifies:

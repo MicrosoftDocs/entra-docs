@@ -1,7 +1,6 @@
 ---
 title: Secure access control using groups in Microsoft Entra ID
 description: Learn about how groups are used to securely control access to resources in Microsoft Entra ID.
-ms.custom:
 ms.date: 08/25/2024
 ms.service: identity-platform
 

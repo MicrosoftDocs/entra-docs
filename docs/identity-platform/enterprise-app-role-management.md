@@ -1,7 +1,6 @@
 ---
 title: Configure the role claim
 description: Learn how to configure the role claim issued in the SAML token for enterprise applications in Microsoft Entra ID.
-ms.custom: 
 ms.date: 06/09/2023
 ms.service: identity-platform
 

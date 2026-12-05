@@ -1,7 +1,6 @@
 ---
 ms.date: 10/22/2020
 ms.service: identity-platform
-manager: pmwongera 
 ms.topic: include
 
 ms.topic: include

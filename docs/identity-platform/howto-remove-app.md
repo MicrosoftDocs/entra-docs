@@ -1,7 +1,6 @@
 ---
 title: "How to: Remove a registered app from the Microsoft identity platform"
 description: Learn how to remove an application registered with the Microsoft identity platform.
-ms.custom: 
 ms.date: 06/21/2023
 ms.service: identity-platform
 

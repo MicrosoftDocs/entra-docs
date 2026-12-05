@@ -1,7 +1,6 @@
 ---
 title: Microsoft Enterprise SSO plug-in for Apple devices
 description: Learn about the Microsoft Entra SSO plug-in for Apple devices using iOS, iPadOS, and macOS devices.
-ms.custom:
 ms.date: 01/28/2025
 ms.service: identity-platform
 

@@ -1,7 +1,6 @@
 ---
 title: Issues on Internet Explorer (MSAL.js)
 description: Use the Microsoft Authentication Library for JavaScript (MSAL.js) with Internet Explorer browser.
-ms.custom:
 ms.date: 12/01/2021
 ms.service: identity-platform
 

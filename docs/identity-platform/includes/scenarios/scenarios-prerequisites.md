@@ -2,7 +2,6 @@
 title: include file
 description: include file
 
-manager: pmwongera
 
 ms.service: identity-platform
 ms.topic: include

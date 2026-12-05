@@ -1,7 +1,6 @@
 ---
 title: Avoid page reloads (MSAL.js)
 description: Learn how to avoid page reloads when acquiring and renewing tokens silently using the Microsoft Authentication Library for JavaScript (MSAL.js).
-ms.custom:
 ms.date: 05/29/2019
 ms.service: identity-platform
 

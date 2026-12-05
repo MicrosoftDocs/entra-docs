@@ -1,7 +1,6 @@
 ---
 title: OnTokenIssuanceStart event reference
 description: REST API schema and claims mapping policy reference for the OnTokenIssuanceStart event.
-ms.custom: 
 ms.date: 05/25/2025
 ms.service: identity-platform
 

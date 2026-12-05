@@ -1,7 +1,6 @@
 ---
 title: Microsoft identity platform UserInfo endpoint
 description: Learn about the UserInfo endpoint on the Microsoft identity platform.
-ms.custom: 
 ms.date: 12/19/2023
 ms.service: identity-platform
 

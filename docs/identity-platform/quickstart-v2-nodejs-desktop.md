@@ -2,7 +2,6 @@
 title: "Quickstart: Call Microsoft Graph from a Node.js desktop app"
 description: In this quickstart, you learn how a Node.js Electron desktop application can sign-in users and get an access token to call an API protected by a Microsoft identity platform endpoint
 ROBOTS: NOINDEX
-ms.custom:
 ms.date: 01/14/2022
 ms.service: identity-platform
 

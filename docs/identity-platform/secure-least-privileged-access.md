@@ -1,7 +1,6 @@
 ---
 title: "Increase application security with the principle of least privilege"
 description: Learn how the principle of least privilege can help increase the security of an application and its data.
-ms.custom:
 ms.date: 01/06/2023
 ms.service: identity-platform
 

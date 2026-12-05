@@ -4,7 +4,6 @@ description: Learn how to call a protected API in your Node.js web application u
 ms.service: identity-platform
 ms.topic: how-to
 ms.date: 03/16/2025
-ms.custom:
 #Customer intent: As a developer, I want to learn about how to call a web API that is protected by Microsoft Entra External ID by using an access token.
 ---
 

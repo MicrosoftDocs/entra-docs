@@ -1,7 +1,6 @@
 ---
 title: App sign-in flow with the Microsoft identity platform
 description: Learn about the sign-in flow of web, desktop, and mobile apps in Microsoft identity platform.
-ms.custom:
 ms.date: 08/11/2023
 ms.service: identity-platform
 

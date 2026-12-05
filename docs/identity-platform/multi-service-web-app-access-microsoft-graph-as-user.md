@@ -1,10 +1,8 @@
 ---
 title: Tutorial - Web app accesses Microsoft Graph as the user
 description: In this tutorial, you learn how to access data in Microsoft Graph from a web app for a signed-in user.
-ms.custom:
 ms.date: 09/15/2023
 ms.service: identity-platform
-ms.subservice:
 ms.topic: tutorial
 #Customer intent: As an application developer, I want to learn how to access data in Microsoft Graph from a web app for a signed-in user.
 ---

@@ -1,7 +1,6 @@
 ---
 title: "How to: Restore or remove a recently deleted application with the Microsoft identity platform"
 description: In this how-to, you learn how to restore or permanently delete a recently deleted application registered with the Microsoft identity platform.
-ms.custom: 
 ms.date: 06/21/2023
 ms.service: identity-platform
 

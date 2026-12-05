@@ -1,7 +1,6 @@
 ---
 title: Claims customization
 description: Learn about the custom claims policy and claims mapping policy types, which are used to modify the claims emitted in tokens in the Microsoft identity platform.
-ms.custom:
 ms.date: 06/02/2023
 ms.service: identity-platform
 ms.topic: reference

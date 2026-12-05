@@ -1,7 +1,6 @@
 ---
 title: Configure optional claims
 description: Learn how to configure optional claims and attributes in access tokens issued by Microsoft identity platform; optional claims can add useful user information for your app.
-ms.custom:
 ms.date: 11/30/2026
 ms.service: identity-platform
 ai-usage: ai-assisted

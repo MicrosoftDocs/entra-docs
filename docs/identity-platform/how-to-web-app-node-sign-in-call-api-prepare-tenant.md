@@ -4,7 +4,6 @@ description: Learn how to prepare your external tenant to sign in users and call
 ms.service: identity-platform
 ms.topic: how-to
 ms.date: 03/16/2025
-ms.custom: 
 #Customer intent: As a developer, devops or IT admin, I want to learn about how to configure my external tenant so that I can call a web API that is protected by Microsoft Entra External ID. 
 ---
 

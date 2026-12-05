@@ -1,7 +1,6 @@
 ---
 title: Single sign-on SAML (Security Assertion Markup Language) protocol
 description: This article describes the single sign-on (SSO) SAML protocol in Microsoft Entra ID.
-ms.custom:
 ms.date: 11/30/2026
 ms.service: identity-platform
 ai-usage: ai-assisted

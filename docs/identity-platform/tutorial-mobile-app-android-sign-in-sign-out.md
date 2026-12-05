@@ -4,7 +4,6 @@ description: Learn how to add sign-in in your Android app with an external tenan
 ms.service: identity-platform
 ms.topic: tutorial
 ms.date: 01/27/2025
-ms.custom:
 
 #Customer intent: As a developer, I want to authenticate users from a sample Android mobile app so that I can experience how Microsoft Entra External ID
 ---

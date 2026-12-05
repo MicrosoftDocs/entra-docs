@@ -1,7 +1,6 @@
 ---
 title: Microsoft identity platform admin consent protocols
 description: A description of authorization in the Microsoft identity platform, including scopes, permissions, and consent.
-ms.custom:
 ms.date: 11/08/2023
 ms.service: identity-platform
 

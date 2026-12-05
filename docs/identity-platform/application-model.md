@@ -1,7 +1,6 @@
 ---
 title: Application model
 description: Learn about the process of registering your application so it can integrate with the Microsoft identity platform.
-ms.custom:
 ms.date: 04/26/2024
 ms.service: identity-platform
 

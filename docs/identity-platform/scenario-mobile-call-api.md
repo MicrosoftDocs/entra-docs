@@ -1,7 +1,6 @@
 ---
 title: Call a web API from a mobile app
 description: Learn how to build a mobile app that calls web APIs. (Call a web API.)
-ms.custom: 
 ms.date: 05/18/2020
 ms.service: identity-platform
 ms.subservice: workforce

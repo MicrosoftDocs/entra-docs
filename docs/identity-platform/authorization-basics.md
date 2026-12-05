@@ -1,7 +1,6 @@
 ---
 title: Authorization basics
 description: Learn about the basics of authorization in the Microsoft identity platform.
-ms.custom:
 ms.date: 08/25/2024
 ms.service: identity-platform
 

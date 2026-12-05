@@ -4,7 +4,6 @@ description: Learn how to authenticate users in a sample Node.js Command Line In
 ms.service: identity-platform
 ms.topic: quickstart
 ms.date: 11/20/2024
-ms.custom:
 #Customer intent: As a dev, devops, I want to learn how to authenticate users in a sample Node.js Command Line Interface (CLI) application in your external tenant
 ---
 

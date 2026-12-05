@@ -1,7 +1,6 @@
 ---
 title: Authentication vs. authorization
 description: Understand the fundamentals of authentication, authorization, and how the Microsoft identity platform simplifies these processes for developers.
-ms.custom:
 ms.date: 03/21/2025
 ms.service: identity-platform
 

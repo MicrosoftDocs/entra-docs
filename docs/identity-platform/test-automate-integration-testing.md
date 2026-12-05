@@ -1,7 +1,6 @@
 ---
 title: Run automated integration tests
 description: Learn how to run automated integration tests as a user against APIs protected by the Microsoft identity platform. Use the Resource Owner Password Credential Grant (ROPC) auth flow to sign in as a user instead of automating the interactive sign-in prompt UI.
-ms.custom: 
 ms.date: 06/11/2025
 ms.service: identity-platform
 

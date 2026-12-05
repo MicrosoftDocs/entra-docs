@@ -4,7 +4,6 @@ description: Learn how to prepare your Node.js client web app to call a protecte
 ms.service: identity-platform
 ms.topic: how-to
 ms.date: 03/16/2025
-ms.custom:
 #Customer intent: As a developer, I want to learn about how to start building my Node.js web app so that I can call a web API 
 ---
 

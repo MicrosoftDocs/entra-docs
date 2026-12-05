@@ -1,7 +1,6 @@
 ---
 title: Use MSAL.js with Azure AD B2C
 description: The Microsoft Authentication Library for JavaScript (MSAL.js) enables applications to work with Azure AD B2C and acquire tokens to call secured web APIs. These web APIs can be Microsoft Graph, other Microsoft APIs, web APIs from others, or your own web API.
-ms.custom:
 ms.date: 03/07/2023
 ms.service: identity-platform
 

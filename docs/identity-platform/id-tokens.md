@@ -1,7 +1,6 @@
 ---
 title: ID tokens in the Microsoft identity platform
 description: Learn about ID tokens used in the Microsoft identity platform.
-ms.custom:
 ms.date: 05/14/2025
 ms.service: identity-platform
 

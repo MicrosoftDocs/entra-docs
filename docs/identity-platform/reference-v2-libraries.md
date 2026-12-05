@@ -1,7 +1,6 @@
 ---
 title: Microsoft identity platform authentication libraries
 description: List of client libraries and middleware compatible with the Microsoft identity platform. Use these libraries to add support for user sign-in (authentication) and protected web API access (authorization) to your applications.
-ms.custom: 
 ms.date: 10/28/2022
 ms.service: identity-platform
 

@@ -1,7 +1,5 @@
 ---
 title: "Include file - Create a client secret"
-manager: pmwongera
-ms.custom:
 ms.date: 03/28/2024
 ms.service: identity-platform
 

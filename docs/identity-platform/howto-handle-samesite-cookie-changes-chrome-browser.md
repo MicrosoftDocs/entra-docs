@@ -1,7 +1,6 @@
 ---
 title: How to handle SameSite cookie changes in Chrome browser
 description: Learn how to handle SameSite cookie changes in Chrome browser.
-ms.custom:
 ms.date: 02/09/2024
 ms.service: identity-platform
 

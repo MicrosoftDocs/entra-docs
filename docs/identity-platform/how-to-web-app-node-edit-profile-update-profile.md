@@ -4,7 +4,6 @@ description: Learn how to edit profile with multifactor authentication protectio
 ms.service: identity-platform
 ms.topic: how-to
 ms.date: 03/14/2025
-ms.custom: 
 #Customer intent: As a developer, I want to learn how to add edit profile to a Node.js web app so that customer users can update their profile after a successful sign-in to external-facing app.
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: Handle errors and exceptions in MSAL.js
 description: Learn how to handle errors and exceptions, Conditional Access claims challenges, and retries in MSAL.js applications.
-ms.custom:
 ms.date: 12/19/2023
 ms.service: identity-platform
 

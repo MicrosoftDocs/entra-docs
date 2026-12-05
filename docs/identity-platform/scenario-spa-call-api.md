@@ -1,7 +1,6 @@
 ---
 title: Build single-page app calling a web API
 description: Learn how to build a single-page application that calls a web API
-ms.custom: 
 ms.date: 05/12/2025
 ms.service: identity-platform
 ms.subservice: workforce

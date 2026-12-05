@@ -1,5 +1,4 @@
 ---
-author: cilwerner
 ms.service: entra-external-id
 ms.subservice: external
 ms.topic: include

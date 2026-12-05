@@ -1,7 +1,6 @@
 ---
 title: Custom claims provider overview
 description: Conceptual article describing the custom claims provider as part of the custom authentication extension framework.
-ms.custom: 
 ms.date: 09/16/2025
 ms.service: identity-platform
 
