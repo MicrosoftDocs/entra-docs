@@ -3,7 +3,6 @@ title: Microsoft Entra provisioning to applications via PowerShell
 description: This document describes how to configure Microsoft Entra ID to provision users with external systems that offer Windows PowerShell based APIs.
 ms.topic: how-to
 ms.date: 04/09/2025
-ms.reviewer: arvinh
 ms.custom: sfi-image-nochange
 ---
 # Provisioning users into applications using PowerShell

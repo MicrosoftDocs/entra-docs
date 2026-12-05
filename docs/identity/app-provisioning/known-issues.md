@@ -3,7 +3,6 @@ title: Known issues for provisioning in Microsoft Entra ID
 description: Learn about known issues when you work with automated application provisioning or cross-tenant synchronization in Microsoft Entra ID.
 ms.topic: troubleshooting
 ms.date: 11/09/2026
-ms.reviewer: arvinh
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
 zone_pivot_groups: app-provisioning-cross-tenant-synchronization

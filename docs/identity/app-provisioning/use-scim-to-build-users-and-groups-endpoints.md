@@ -3,7 +3,6 @@ title: Build a SCIM endpoint for user provisioning to apps from Microsoft Entra 
 description: Learn to develop a SCIM endpoint, integrate your SCIM API with Microsoft Entra ID, and automatically provision users and groups into your cloud applications.
 ms.topic: tutorial
 ms.date: 04/27/2026
-ms.reviewer: arvinh
 ai-usage: ai-assisted
 ---
 

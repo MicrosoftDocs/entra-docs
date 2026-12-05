@@ -3,7 +3,6 @@ title: Enable accidental deletions prevention in the Microsoft Entra provisionin
 description: Enable accidental deletions prevention in the Microsoft Entra provisioning service for applications and cross-tenant synchronization.
 ms.topic: how-to
 ms.date: 03/04/2025
-ms.reviewer: arvinh
 zone_pivot_groups: app-provisioning-cross-tenant-synchronization
 ai-usage: ai-assisted
 ---

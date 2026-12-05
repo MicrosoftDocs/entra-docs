@@ -3,7 +3,6 @@ title: Known issues with System for Cross-Domain Identity Management (SCIM) 2.0 
 description: How to solve common protocol compatibility issues faced when adding a non-gallery application that supports SCIM 2.0 to Microsoft Entra ID
 ms.topic: reference
 ms.date: 08/25/2025
-ms.reviewer: arvinh
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
 #customer intent: As an IT admin, I want to understand SCIM 2.0 compliance issues so that I can troubleshoot provisioning problems with non-gallery applications.  

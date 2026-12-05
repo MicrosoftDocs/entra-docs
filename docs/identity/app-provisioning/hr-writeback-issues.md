@@ -4,7 +4,6 @@ description: This article provides potential issues and resolutions so you can t
 ms.topic: troubleshooting
 ms.workload: identity
 ms.date: 03/04/2025
-ms.reviewer: chmutali
 ---
 
 # Troubleshoot HR writeback issues with HR user provisioning

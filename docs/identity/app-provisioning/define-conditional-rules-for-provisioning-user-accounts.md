@@ -3,7 +3,6 @@ title: Scoping users or groups to be provisioned with scoping filters in Microso
 description: Learn how to use scoping filters to define attribute-based rules that determine which users or groups are provisioned in Microsoft Entra ID.
 ms.topic: how-to
 ms.date: 08/06/2026
-ms.reviewer: arvinh
 zone_pivot_groups: app-provisioning-cross-tenant-synchronization
 ai-usage: ai-assisted
 ---

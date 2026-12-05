@@ -3,7 +3,6 @@ title: Tutorial - Customize Microsoft Entra attribute mappings in Application Pr
 description: Learn about attribute mappings for Software as a Service (SaaS) apps in Microsoft Entra Application Provisioning. Learn what attributes are and how you can modify them to address your business needs.
 ms.topic: tutorial
 ms.date: 08/06/2026
-ms.reviewer: arvinh
 ai-usage: ai-assisted
 ---
 

@@ -3,7 +3,6 @@ title: Understand how expression builder works with Application Provisioning in 
 description: Understand how expression builder works with Application Provisioning in Microsoft Entra ID.
 ms.topic: concept-article
 ms.date: 08/06/2026
-ms.reviewer: arvinh
 ai-usage: ai-assisted
 ---
 

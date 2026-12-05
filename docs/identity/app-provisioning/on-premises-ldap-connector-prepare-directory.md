@@ -3,7 +3,6 @@ title: Preparing for Microsoft Entra provisioning to Active Directory Lightweigh
 description: This document describes how to configure Microsoft Entra ID to provision users into Active Directory Lightweight Directory Services as an example of an LDAP directory.
 ms.topic: how-to
 ms.date: 04/09/2025
-ms.reviewer: arvinh
 ---
 
 # Prepare Active Directory Lightweight Directory Services for provisioning from Microsoft Entra ID

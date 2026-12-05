@@ -4,7 +4,6 @@ description: The Microsoft Entra provisioning service matches users in Microsoft
 editor: markwahl-msft
 ms.topic: how-to
 ms.date: 03/04/2025
-ms.reviewer: mwahl
 ms.custom: sfi-ga-nochange
 ---
 

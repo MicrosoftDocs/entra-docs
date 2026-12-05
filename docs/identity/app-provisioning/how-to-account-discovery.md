@@ -3,13 +3,10 @@ title: Discover identities in target applications with account discovery
 description: Learn how to use account discovery to find and categorize existing users and groups in target applications, match them to Microsoft Entra ID identities, and prepare for provisioning governance.
 ms.topic: how-to
 ms.date: 08/11/2026
-ms.reviewer: arvinh
 ms.service: entra-id
 ms.subservice: app-provisioning
 ai-usage: ai-assisted
-
 #Customer intent: As an IT administrator, I want to discover existing users and groups in target applications and match them to Microsoft Entra ID identities so I can identify unmanaged accounts and bring them under governance.
-
 ---
 
 # Discover identities in target applications with account discovery 

@@ -4,7 +4,6 @@ description: This tutorial describes how to use the Microsoft Entra SCIM Validat
 ms.topic: tutorial
 ms.date: 10/06/2025
 ms.custom: template-tutorial, sfi-image-nochange, msecd-doc-authoring-1023
-ms.reviewer: arvinh
 ai-usage: ai-assisted
 ---
 

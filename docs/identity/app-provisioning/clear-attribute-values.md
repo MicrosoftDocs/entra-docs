@@ -3,7 +3,6 @@ title: Clear attribute values
 description: Learn how to clear target attribute values when a source attribute has a null or empty value in Microsoft Entra provisioning.
 ms.topic: how-to
 ms.date: 08/20/2026
-ms.reviewer: cmmdesai
 ai-usage: ai-assisted
 ---
 

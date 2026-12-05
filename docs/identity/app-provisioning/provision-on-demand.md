@@ -3,7 +3,6 @@ title: Provision a user or group on demand using the Microsoft Entra provisionin
 description: Learn how to provision users on demand in Microsoft Entra ID.
 ms.topic: how-to
 ms.date: 03/04/2025
-ms.reviewer: arvinh
 zone_pivot_groups: app-provisioning-cross-tenant-synchronization
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange

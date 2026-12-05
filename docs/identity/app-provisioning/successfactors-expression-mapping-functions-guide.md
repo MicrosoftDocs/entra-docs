@@ -3,7 +3,6 @@ title: 'SuccessFactors Expression Mapping Functions for Microsoft Entra ID Provi
 description: A comprehensive guide to commonly used expression mapping functions when configuring SuccessFactors to Microsoft Entra ID user provisioning. These functions help transform and map data from SuccessFactors to create appropriate user attributes in Microsoft Entra ID.
 ms.topic: reference
 ms.date: 08/12/2025
-ms.reviewer: chmutali
 ai-usage: ai-assisted
 ---
 
