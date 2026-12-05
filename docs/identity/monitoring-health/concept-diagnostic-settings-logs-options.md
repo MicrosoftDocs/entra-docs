@@ -3,8 +3,6 @@ title: Logs available for streaming from Microsoft Entra ID
 description: Learn about the Microsoft Entra logs available for streaming to an endpoint for storage, analysis, or monitoring.
 ms.topic: concept-article
 ms.date: 04/16/2025
-ms.reviewer: egreenberg14
-
 # Customer Intent: As an IT admin, I want to know what logs are available for streaming to an endpoint from Microsoft Entra ID so that I can choose the best option for my organization.
 ---
 

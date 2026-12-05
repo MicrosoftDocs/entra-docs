@@ -3,7 +3,6 @@ title: How to use Microsoft Entra recommendations
 description: Learn how to use the Microsoft Entra recommendations to monitor and improve the health of your tenant.
 ms.topic: how-to
 ms.date: 08/22/2025
-ms.reviewer: jadedsouza
 ms.custom: sfi-image-nochange
 # Customer intent: As an IT admin, I want to learn how to use Microsoft Entra recommendations to monitor and improve the health of my tenant.
 ---

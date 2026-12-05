@@ -3,7 +3,6 @@ title: Stream Microsoft Entra logs to an event hub
 description: Learn how to stream Microsoft Entra activity logs to an event hub for SIEM tool integration and analysis.
 ms.topic: how-to
 ms.date: 09/27/2024
-ms.reviewer: egreenberg
 ms.custom: sfi-image-nochange
 # Customer intent: As an IT admin, I want to learn how to stream Microsoft Entra activity logs to an event hub for SIEM tool integration and analysis.
 ---

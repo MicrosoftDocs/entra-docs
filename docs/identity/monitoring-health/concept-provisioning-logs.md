@@ -3,7 +3,6 @@ title: User provisioning logs in Microsoft Entra ID
 description: Learn about the details included in the user provisioning logs in Microsoft Entra ID when a non-Microsoft service provisions users.
 ms.topic: troubleshooting-general
 ms.date: 03/17/2025
-ms.reviewer: arvinh
 ms.custom: sfi-image-nochange
 # Customer intent: As an IT admin, I need to know what information is included in the Microsoft Entra user provisioning logs so I know what to look for when I need to troubleshoot an issue.
 ---

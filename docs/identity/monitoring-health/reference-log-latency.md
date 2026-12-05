@@ -3,7 +3,6 @@ title: Log latency for Microsoft Entra ID
 description: Reference information for the factors that drive sign-in and audit log latency in Microsoft Entra ID
 ms.topic: reference
 ms.date: 09/27/2024
-ms.reviewer: egreenberg14
 ms.custom: sfi-image-nochange
 ---
 

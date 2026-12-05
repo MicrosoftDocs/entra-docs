@@ -3,8 +3,6 @@ title: Conditional Access block policy health scenario
 description: Learn about the Microsoft Entra Health signals and alerts for Conditional Access block policy health scenarios
 ms.topic: how-to
 ms.date: 06/06/2025
-ms.reviewer: sarbar
-
 # Customer intent: As an IT admin, I want to understand the health of my tenant through identity related signals and alerts so I can proactively address issues and maintain a healthy tenant.
 ---
 

@@ -3,9 +3,7 @@ title: How to investigate the internet applications blocked by Entra Internet Ac
 description: Learn how to monitor and investigate scenarios where internet applications are blocked by Microsoft Entra Internet Access policies, using Microsoft Entra Health monitoring tools.
 ms.topic: how-to
 ms.date: 09/14/2026
-ms.reviewer: gauthamca
 ai-usage: ai-assisted
-
 # Customer intent: As an IT admin, I want to learn how to monitor and investigate scenarios where internet applications are blocked by Microsoft Entra Internet Access policies, using Microsoft Entra Health monitoring tools.
 ---
 

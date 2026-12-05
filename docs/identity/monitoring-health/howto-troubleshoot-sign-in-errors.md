@@ -3,7 +3,6 @@ title: How to troubleshoot sign-in errors
 description: Learn how to troubleshoot sign-in errors using Microsoft Entra reports in the Microsoft Entra admin center
 ms.topic: troubleshooting
 ms.date: 11/11/2024
-ms.reviewer: egreenberg
 ms.custom: sfi-image-nochange
 # Customer intent: As an IT admin, I want to learn how to troubleshoot sign-in errors for various scenarios and using different tools so that I can resolve sign-in issues quickly.
 ---

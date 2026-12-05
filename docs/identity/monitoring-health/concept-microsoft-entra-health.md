@@ -3,7 +3,6 @@ title: Learn about Microsoft Entra Health monitoring
 description: Monitor the health of your tenant through several identity scenarios and authentication availability rates with Microsoft Entra Health
 ms.topic: how-to
 ms.date: 02/09/2026
-ms.reviewer: sarbar
 ---
 
 # What is Microsoft Entra Health monitoring?

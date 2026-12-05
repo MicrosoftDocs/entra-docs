@@ -3,7 +3,6 @@ title: Usage and insights report
 description: Learn about the information you can explore using the Usage and insights report in Microsoft Entra ID.
 ms.topic: concept-article
 ms.date: 10/29/2026
-ms.reviewer: madansr7
 ms.custom: sfi-image-nochange
 ai-usage: ai-assisted
 # Customer intent: As an IT admin, I want to understand how my users are using Microsoft Entra ID so that I can make informed decisions about my organization's security posture.

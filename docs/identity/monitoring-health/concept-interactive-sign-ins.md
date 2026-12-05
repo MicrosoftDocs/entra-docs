@@ -3,7 +3,6 @@ title: Interactive user sign-in logs
 description: Learn about the type of information captured in the interactive user sign-in logs in Microsoft Entra monitoring and health.
 ms.topic: troubleshooting-general
 ms.date: 02/09/2026
-ms.reviewer: egreenberg14
 ms.custom: sfi-image-nochange
 # Customer intent: As an IT admin, I need to know what information is captured in the interactive sign-in logs so that I can use the logs to monitor the health of my tenant and troubleshoot issues.
 ---

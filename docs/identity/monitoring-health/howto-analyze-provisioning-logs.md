@@ -3,7 +3,6 @@ title: How to analyze the Microsoft Entra provisioning logs
 description: Learn how to view, download, and analyze Microsoft Entra provisioning logs by using the admin center, Microsoft Graph, and Microsoft MCP Server for Enterprise.
 ms.topic: how-to
 ms.date: 08/03/2026
-ms.reviewer: arvinh
 ms.custom: sfi-image-nochange
 # Customer intent: As an IT admin, I want to download, view, and analyze the details in the provisioning logs from Microsoft Entra ID.
 ---

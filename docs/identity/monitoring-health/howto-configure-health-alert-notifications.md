@@ -3,10 +3,7 @@ title: How to configure Health notifications (preview)
 description: Learn how to configure the Microsoft Entra health monitoring email and webhook notifications to monitor and improve the health of your tenant.
 ms.topic: how-to
 ms.date: 07/31/2025
-ms.reviewer: sarbar
-
 # Customer intent: As an IT admin, I want configure email notifications for when my tenant receives a Microsoft Entra Health alert.
-
 ---
 
 # How to configure notifications for Microsoft Entra Health monitoring alerts (preview)

@@ -3,7 +3,6 @@ title: Recommendation to remove unused apps
 description: Learn how the Microsoft Entra recommendation to remove unused apps works and why you should follow the guidance.
 ms.topic: how-to
 ms.date: 01/07/2026
-ms.reviewer: saumadan
 # Customer intent: As an IT Admin I need to know what applications haven't been used so I can remove them to improve security.
 ---
 # Microsoft Entra recommendation: Remove unused applications (preview)

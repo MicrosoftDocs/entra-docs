@@ -3,7 +3,6 @@ title: Analyze activity logs using Log Analytics
 description: Learn how to analyze audit, sign-in, and provisioning logs Microsoft Entra ID using Log Analytics queries.
 ms.topic: how-to
 ms.date: 02/27/2026
-ms.reviewer: egreenberg
 ms.custom: sfi-image-nochange
 # Customer intent: As an IT admin, I want to integrate Microsoft Entra activity logs with Azure Monitor logs so that I can analyze the logs with Log Analytics.
 ---

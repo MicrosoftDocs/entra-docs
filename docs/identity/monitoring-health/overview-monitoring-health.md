@@ -3,9 +3,7 @@ title: What is Microsoft Entra monitoring and health?
 description: Learn about the features and capabilities of the logs and reports in Microsoft Entra monitoring and health.
 ms.topic: concept-article
 ms.date: 11/07/2025
-ms.reviewer: egreenberg
 ms.custom: agent-id-ignite
-
 # Customer intent: As an IT admin, I want to understand the features and capabilities of Microsoft Entra monitoring and health so I can monitor and troubleshoot user activity in my organization.
 ---
 

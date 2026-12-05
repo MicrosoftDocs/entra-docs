@@ -3,8 +3,6 @@ title: How to configure Microsoft Entra diagnostic settings
 description: Learn how to configure Microsoft Entra diagnostic settings to integrate activity logs with SIEM tools.
 ms.topic: how-to
 ms.date: 06/16/2025
-ms.reviewer: egreenberg
-
 # Customer intent: As an IT admin, I want to learn how to configure diagnostic settings so I can stream Microsoft Entra activity logs to the endpoint I need.
 ---
 
