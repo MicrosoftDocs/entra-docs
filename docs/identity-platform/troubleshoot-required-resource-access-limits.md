@@ -3,7 +3,6 @@ title: Troubleshooting the configured permissions limits
 description: Learn why some apps may exceed the limits on configured permissions and how to address this issue.
 ms.date: 04/10/2024
 ms.service: identity-platform
-
 ms.topic: troubleshooting
 #Customer intent:As an application developer, I want to troubleshoot and resolve the issue of exceeding the configured permissions limit for my app, so that I can ensure that my app can continue to add new permissions and function properly within the limits set by the platform.
 ---

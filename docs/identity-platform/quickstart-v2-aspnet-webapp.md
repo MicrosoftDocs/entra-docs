@@ -4,7 +4,6 @@ description: Download and run a code sample that shows how an ASP.NET web app ca
 ROBOTS: NOINDEX
 ms.date: 04/16/2025
 ms.service: identity-platform
-
 ms.topic: quickstart
 #Customer intent: As an application developer, I want to see a sample ASP.NET web app that can sign in Microsoft Entra users.
 ---

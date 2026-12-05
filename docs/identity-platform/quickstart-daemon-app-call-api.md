@@ -5,7 +5,6 @@ ms.service: identity-platform
 ms.topic: quickstart
 ms.date: 11/20/2024
 zone_pivot_groups: entra-tenants
-
 #Customer intent: As a developer, I want to configure a sample daemon to acquire an access token so thar it can call a web API by using Microsoft identity platform.
 ---
 

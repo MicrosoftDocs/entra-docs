@@ -5,7 +5,6 @@ ms.date: 05/04/2025
 ms.service: identity-platform
 ms.topic: how-to
 zone_pivot_groups: custom-auth-extension
-
 #Customer intent: As a developer, I want to create an Azure Function app with for a token issuance start event using the Azure Functions client library for .NET, and deploy it to the Azure portal, or create the app directly on the Azure portal.
 ---
 

@@ -3,7 +3,6 @@ title: "Tutorial: Call a protected ASP.NET Core web API"
 description:  Learn how to call a web API whose endpoints are protected using the Microsoft identity platform 
 ms.date: 03/18/2025
 ms.service: identity-platform
-
 ms.topic: tutorial
 #Customer intent: As an application developer I want to test the security and functionality of my ASP.NET Core web API endpoints to ensure they're properly protected and responsive to HTTP requests.
 ---

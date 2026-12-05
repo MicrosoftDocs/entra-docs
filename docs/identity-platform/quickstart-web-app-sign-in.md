@@ -5,7 +5,6 @@ ms.service: identity-platform
 ms.topic: quickstart
 ms.date: 03/10/2025
 zone_pivot_groups: entra-tenants
-
 #Customer intent: As a developer, I want to configure a sample web app so that I can sign in my employees or customers by using Microsoft identity platform.
 ---
 

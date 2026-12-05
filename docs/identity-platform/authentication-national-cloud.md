@@ -4,7 +4,6 @@ description: Learn about app registration and authentication endpoints for natio
 ms.custom: references_regions
 ms.date: 01/15/2025
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As a developer building an application for a specific national cloud instance, I want to understand the separate environments and endpoints for each national cloud, so that I can register my application correctly and make requests to the appropriate region-specific base URLs.
 ---

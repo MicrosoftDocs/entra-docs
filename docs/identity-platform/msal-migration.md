@@ -4,7 +4,6 @@ description: Learn about the differences between the Microsoft Authentication Li
 ms.custom: has-adal-ref
 ms.date: 02/27/2025
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As an application developer, I want to learn about MSAL so I can migrate my ADAL applications to MSAL.
 ---

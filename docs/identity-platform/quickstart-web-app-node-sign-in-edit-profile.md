@@ -1,7 +1,6 @@
 ---
 title: Quickstart - Edit profile in a sample Node.js web app
 description: Learn how to configure a sample web app to edit user's profile. The edit profile operation requires a customer user to complete multifactor authentication (MFA)
- 
 ms.service: identity-platform
 ms.topic: quickstart
 ms.date: 11/28/2024

@@ -4,7 +4,6 @@ description: In this quickstart, you learn how a Python process can get an acces
 ROBOTS: NOINDEX
 ms.date: 09/24/2024
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As an application developer, I want to learn how my Python app can get an access token and call an API that's protected by the Microsoft identity platform using client credentials flow.
 ---

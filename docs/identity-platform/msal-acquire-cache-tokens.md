@@ -4,7 +4,6 @@ description: Learn about acquiring and caching tokens using MSAL.
 ms.date: 05/14/2025
 ms.service: identity-platform
 ms.topic: concept-article
-
 #Customer intent: As an application developer, I want to learn about acquiring and caching tokens so my app can support authentication and authorization.
 ---
 

@@ -3,9 +3,7 @@ title: "Increase application security using Zero Trust principles"
 description: Learn how using Zero Trust principles can help increase the security of your application and its data.
 ms.date: 01/06/2023
 ms.service: identity-platform
-
 ms.topic: concept-article
-
 #Customer intent: As an application developer, I want to increase the security of my applications using Zero Trust principles, so that I can minimize the damage caused by security breaches and meet the security requirements of my customers and users.
 ---
 

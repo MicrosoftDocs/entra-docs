@@ -3,7 +3,6 @@ title: Support passwordless authentication with FIDO2 keys in apps you develop
 description: This deployment guide explains how to support passwordless authentication with FIDO2 security keys in the applications you develop
 ms.date: 1/29/2021
 ms.service: identity-platform
-
 ms.topic: reference
 #Customer intent: As a developer, I want to know how to support FIDO2 authentication in my apps
 ---

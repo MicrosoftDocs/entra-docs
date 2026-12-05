@@ -3,9 +3,7 @@ title: Directory extension attributes in claims
 description: Describes directory extension attributes that are used for sending user data to applications in token claims.
 ms.date: 05/26/2023
 ms.service: identity-platform
-
 ms.topic: concept-article
-
 #Customer intent: As a developer integrating user data into applications, I want to understand how to use directory extension attributes for sending user data to applications in token claims, so that I can customize the claims emitted in tokens and retrieve the necessary data for my application.
 ---
 # Directory extension attributes in claims

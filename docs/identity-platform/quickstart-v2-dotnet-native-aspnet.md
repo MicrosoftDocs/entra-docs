@@ -4,7 +4,6 @@ description: In this quickstart, learn how to call an ASP.NET web API that's pro
 ROBOTS: NOINDEX
 ms.date: 01/11/2022
 ms.service: identity-platform
-
 ms.topic: quickstart
 #Customer intent: As an application developer, I want to know how to set up OpenId Connect authentication in a web application that's built by using Node.js with Express.
 ---

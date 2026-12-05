@@ -3,7 +3,6 @@ title: Application model
 description: Learn about the process of registering your application so it can integrate with the Microsoft identity platform.
 ms.date: 04/26/2024
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As an application developer, I want to understand how to register an application so it can integrate with the Microsoft identity platform.
 ---

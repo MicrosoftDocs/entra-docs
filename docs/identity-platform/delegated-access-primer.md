@@ -3,9 +3,7 @@ title: Microsoft identity platform delegated access scenario
 description: Learn about when and how to use delegated access in the Microsoft identity platform endpoint.
 ms.date: 11/07/2024
 ms.service: identity-platform
-
 ms.topic: concept-article
-
 #Customer intent: As a developer integrating with Microsoft Entra ID, I want to understand how delegated access works, so that I can properly authorize my client app and ensure that the signed-in user has the necessary permissions to access resources on their behalf.
 ---
 # Understanding delegated access

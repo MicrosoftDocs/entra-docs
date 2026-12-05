@@ -1,10 +1,7 @@
 ---
 title: Sign in users in iOS (Swift) app for authentication
 description: The tutorials provide a step-by-step guide on how to sign in users in iOS (Swift) app for authentication.
-
-
 ms.service: identity-platform
-
 ms.topic: tutorial
 ms.date: 05/09/2024
 zone_pivot_groups: entra-tenants

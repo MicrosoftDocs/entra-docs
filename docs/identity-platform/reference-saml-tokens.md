@@ -3,7 +3,6 @@ title: SAML 2.0 token claims reference
 description: Claims reference with details on the claims included in SAML 2.0 tokens issued by the Microsoft identity platform, including their JWT equivalents.
 ms.date: 01/19/2023
 ms.service: identity-platform
-
 ms.topic: reference
 #Customer intent: As a developer integrating with the Microsoft identity platform, I want to understand the format and contents of SAML tokens, so that I can properly handle and validate them in my application.
 ---

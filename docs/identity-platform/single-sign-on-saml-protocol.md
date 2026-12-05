@@ -4,7 +4,6 @@ description: This article describes the single sign-on (SSO) SAML protocol in Mi
 ms.date: 11/30/2026
 ms.service: identity-platform
 ai-usage: ai-assisted
-
 ms.topic: reference
 #Customer intent: As a cloud service provider, I want to understand the SAML 2.0 authentication requests and responses supported by Microsoft Entra ID for single sign-on, so that I can implement secure and seamless authentication for my users.
 ---

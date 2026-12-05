@@ -4,7 +4,6 @@ description: The tutorials provide a step-by-step guide on how to call a protect
 ms.service: identity-platform
 ms.topic: tutorial
 ms.date: 01/27/2025
-
 #Customer intent: As a developer, I want to authenticate users from a sample Android mobile app so that I can experience how Microsoft Entra External ID
 ---
 

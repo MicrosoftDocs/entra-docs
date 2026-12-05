@@ -4,7 +4,6 @@ description: In this quickstart, you learn how a .NET sample app can use the cli
 ROBOTS: NOINDEX
 ms.date: 09/24/2024
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As an application developer, I want to learn how my .NET app can get an access token and call an API that's protected by the Microsoft identity platform by using the client credentials flow.
 ---

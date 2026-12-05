@@ -3,7 +3,6 @@ title: Microsoft Enterprise SSO plug-in for Apple devices
 description: Learn about the Microsoft Entra SSO plug-in for Apple devices using iOS, iPadOS, and macOS devices.
 ms.date: 01/28/2025
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As an IT admin managing Apple devices in my organization, I want to enable single sign-on (SSO) for Microsoft Enterprise accounts on macOS, iOS, and iPadOS, so that users can have a seamless authentication experience across all applications that support Apple's enterprise SSO feature.
 ---

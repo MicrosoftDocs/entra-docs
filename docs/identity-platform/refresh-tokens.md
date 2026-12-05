@@ -3,7 +3,6 @@ title: Refresh tokens in the Microsoft identity platform
 description: Learn about refresh tokens that are used in the Microsoft identity platform.
 ms.date: 11/05/2025
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As a developer integrating with the Microsoft identity platform, I want to understand how refresh tokens work, so that I can securely manage access to protected resources and obtain new access tokens when needed.
 ---

@@ -4,7 +4,6 @@ description: In this quickstart, you download and run a code sample that shows h
 ROBOTS: NOINDEX
 ms.date: 01/10/2022
 ms.service: identity-platform
-
 ms.topic: quickstart
 #Customer intent: As an application developer, I want to learn how my Node.js app can get an access token and call an API that is protected by a Microsoft identity platform endpoint using client credentials flow.
 ---

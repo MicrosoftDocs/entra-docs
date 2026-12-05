@@ -3,7 +3,6 @@ title: Code samples for authentication and authorization
 description: An index of identity platform code samples, grouped by app types, languages, and frameworks, shows how these libraries enable app authentication and authorization.
 ms.date: 01/27/2025
 ms.service: identity-platform
-
 ms.topic: sample
 #Customer intent: As a developer working with the Microsoft identity platform, I want to access code samples that demonstrate how to implement authentication and authorization scenarios in different application types and languages, so that I can understand how to integrate the Microsoft identity platform into my own applications.
 ---

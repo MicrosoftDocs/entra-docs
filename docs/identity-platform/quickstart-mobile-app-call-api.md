@@ -4,7 +4,6 @@ description: Quickstart for configuring a sample mobile app to sign in users and
 ms.service: identity-platform
 ms.topic: quickstart
 ms.date: 10/30/2024
-
 #Customer intent: As a developer, I want to configure a sample mobile app so that I can sign in my users and call web API by using Microsoft identity platform.
 ---
 

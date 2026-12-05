@@ -3,7 +3,6 @@ title: Understanding the app manifest (Azure AD Graph format)
 description: Describes the Microsoft Entra app manifest, which represents an application's identity configuration in a Microsoft Entra tenant.
 ms.date: 04/15/2025
 ms.service: identity-platform
-
 ms.topic: reference
 #Customer intent: As an application developer, I want to configure the attributes of an application in the Microsoft Entra admin center or programmatically, so that I can update the application object and define permissions and roles for the app.
 ---

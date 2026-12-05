@@ -3,7 +3,6 @@ title: Create a self-signed public certificate to authenticate your application
 description: Create a self-signed public certificate to authenticate your application.
 ms.date: 01/14/2025
 ms.service: identity-platform
-
 ms.topic: how-to
 #Customer intent: As an application developer, I want to understand the basic concepts of authentication and authorization in the Microsoft identity platform.
 ---

@@ -3,7 +3,6 @@ title: Mark an app as publisher verified
 description: Describes how to mark an app as publisher verified. When an application is marked as publisher verified, it means that the publisher (application developer) verified the authenticity of their organization using a Cloud Partner Program (CPP) account that completed the verification process and associated this CPP account with that application registration.
 ms.date: 05/31/2024
 ms.service: identity-platform
-
 ms.topic: how-to
 #Customer intent: As a developer integrating my app with the Microsoft identity platform, I want to complete the publisher verification process for my app registration, so that users can see that my app is publisher verified and trust its authenticity.
 ---

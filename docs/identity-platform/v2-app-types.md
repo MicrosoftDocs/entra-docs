@@ -3,7 +3,6 @@ title: Application types for the Microsoft identity platform
 description: The types of apps and scenarios supported by the Microsoft identity platform.
 ms.date: 01/04/2025
 ms.service: identity-platform
-
 ms.topic: reference
 #Customer intent: As a developer or admin in the Microsoft identity platform, I want to understand the different types of applications supported by the Microsoft identity platform, so that I can choose the right type of application for my scenario.
 ---

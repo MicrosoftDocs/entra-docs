@@ -2,7 +2,6 @@
 title: "Include file - Create a client secret"
 ms.date: 03/28/2024
 ms.service: identity-platform
-
 ms.topic: include
 ---
 

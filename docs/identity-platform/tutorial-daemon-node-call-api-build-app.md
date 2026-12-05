@@ -4,7 +4,6 @@ description: Learn about how to prepare your Node.js client daemon app, then con
 ms.service: identity-platform
 ms.topic: tutorial
 ms.date: 08/27/2024
-
 #Customer intent: As a developer, devops, I want to learn about how to call a web API from my own daemon app with an external tenant
 ---
 

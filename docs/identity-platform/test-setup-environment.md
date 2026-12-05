@@ -3,7 +3,6 @@ title: Set up a test environment for your app
 description: Learn how to set up a Microsoft Entra test environment so you can test your application integrated with Microsoft identity platform. Evaluate whether you need a separate tenant for testing or if you can use your production tenant.
 ms.date: 01/24/2025
 ms.service: identity-platform
-
 ms.topic: how-to
 #Customer intent: As a developer, I want to set up a test environment so that I can test my app integrated with Microsoft identity platform.
 ---

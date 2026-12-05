@@ -4,7 +4,6 @@ description: In this quickstart, you learn how to implement authentication with 
 ROBOTS: NOINDEX
 ms.date: 08/16/2022
 ms.service: identity-platform
-
 ms.topic: quickstart
 #Customer intent: As an application developer, I want to know how to set up authentication in a web application built using Node.js and MSAL Node.
 ---

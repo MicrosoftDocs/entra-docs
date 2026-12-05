@@ -4,7 +4,6 @@ description: Learn how to configure your Android app to use QR code and PIN auth
 ms.service: identity-platform
 ms.topic: concept-article
 ms.date: 02/05/2025
-
 #Customer intent: As a developer, I want to learn how to configure your Android app to have optimized QR code authentication experience using the Microsoft Authentication Library for Android 
 ---
 

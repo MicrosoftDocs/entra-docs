@@ -4,7 +4,6 @@ description: In this quickstart, learn how a JavaScript Angular single-page appl
 ROBOTS: NOINDEX
 ms.date: 08/16/2022
 ms.service: identity-platform
-
 ms.topic: quickstart
 #Customer intent: As an app developer, I want to learn how to get access tokens and refresh tokens by using the Microsoft identity platform so that my JavaScript Angular app can sign in users of personal accounts, work accounts, and school accounts.
 ---

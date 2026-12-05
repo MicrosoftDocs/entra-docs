@@ -3,7 +3,6 @@ title: How and why apps are added to Microsoft Entra ID
 description: What does it mean for an application to be added to Microsoft Entra ID and how do they get there?
 ms.date: 10/26/2022
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As an IT admin, I want to understand how and why applications are added to Microsoft Entra ID and the differences between application objects and service principals, so that I can effectively manage and configure applications in the directory.
 ---

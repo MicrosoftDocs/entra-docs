@@ -4,7 +4,6 @@ description: In this quickstart, learn how a Python web app can sign in users, g
 ROBOTS: NOINDEX
 ms.date: 12/19/2023
 ms.service: identity-platform
-
 ms.topic: quickstart
 #Customer intent: As a Python web app developer, I want to add sign-in with Microsoft functionality to my application, so that users can sign in with their Microsoft accounts and access the Microsoft Graph API.
 ---

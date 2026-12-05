@@ -4,7 +4,6 @@ description: Learn about best practices, recommendations, and common oversights 
 ms.custom: has-adal-ref
 ms.date: 11/22/2023
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As an application developer, I want to learn about best practices so I can integrate my application with the Microsoft identity platform.
 ---

@@ -3,7 +3,6 @@ title: Microsoft identity platform token exchange scenario with SAML and OIDC/OA
 description: Learn about common token exchange scenarios when working with SAML and OIDC/OAuth in Microsoft Entra ID.
 ms.date: 05/14/2025
 ms.service: identity-platform
-
 ms.topic: how-to
 #Customer intent:As a developer working with a SAML app that needs to call the Graph API, I want to understand how to add OIDC/OAuth functionality to my app, so that I can authenticate and use the Graph API seamlessly.
 ---

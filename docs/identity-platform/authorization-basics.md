@@ -3,7 +3,6 @@ title: Authorization basics
 description: Learn about the basics of authorization in the Microsoft identity platform.
 ms.date: 08/25/2024
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As a developer or application architect, I want to understand the different approaches to authorization, so that I can choose the most appropriate method for implementing access control in my application.
 ---

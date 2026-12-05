@@ -4,7 +4,6 @@ description: Learn how Microsoft Entra ID enforces CSP headers to protect sign-i
 ms.service: identity-platform
 ms.topic: concept-article
 ms.date: 11/13/2025
-
 #customer intent: As a security administrator, I want to understand CSP enforcement in Entra ID so that I can prepare my organization for rollout and mitigate impact.
 ---
 

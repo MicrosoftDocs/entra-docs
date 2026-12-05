@@ -3,9 +3,7 @@ title: Configure app multi-instancing
 description: Learn about multi-instancing, which is needed for configuring multiple instances of the same application within a tenant.
 ms.date: 06/09/2023
 ms.service: identity-platform
-
 ms.topic: how-to
-
 #Customer intent: As an IT admin responsible for managing multiple instances of the same application within a tenant, I want to configure app multi-instancing, so that I can handle instance-specific claims mapping and roles assignment for each instance.
 ---
 

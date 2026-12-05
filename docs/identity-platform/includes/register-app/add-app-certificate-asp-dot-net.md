@@ -1,7 +1,6 @@
 ---
 ms.date: 11/06/2024
 ms.service: identity-platform
-
 ms.topic: include
 ---
 

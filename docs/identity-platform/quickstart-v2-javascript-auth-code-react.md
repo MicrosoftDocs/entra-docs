@@ -4,7 +4,6 @@ description: In this quickstart, learn how a JavaScript React single-page applic
 ROBOTS: NOINDEX
 ms.date: 02/27/2024
 ms.service: identity-platform
-
 ms.topic: quickstart
 #Customer intent: As an app developer, I want to learn how to login, logout, conditionally render components to authenticated users, and acquire an access token for a protected resource such as Microsoft Graph by using the Microsoft identity platform so that my JavaScript React app can sign in users of personal accounts, work accounts, and school accounts.
 ---

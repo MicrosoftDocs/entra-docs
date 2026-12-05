@@ -1,7 +1,6 @@
 ---
 title: "Tutorial: Call Microsoft Graph API from a Python Flask web app"
 description: Call Microsoft Graph API from a Python Flask web app
-
 ms.date: 02/24/2025
 ms.service: identity-platform
 ms.topic: tutorial

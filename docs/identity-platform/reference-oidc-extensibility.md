@@ -5,7 +5,6 @@ ms.service: identity-platform
 ms.topic: reference
 ms.date: 06/23/2026
 ai-usage: ai-assisted
-
 #customer intent: As a developer or analyst evaluating the Microsoft identity platform, I want one page that lists every OIDC extensibility surface and the Microsoft Graph API resource that configures it so that I can compare integration depth without searching across articles.
 ---
 

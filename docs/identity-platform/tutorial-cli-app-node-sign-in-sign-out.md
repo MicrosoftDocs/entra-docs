@@ -4,7 +4,6 @@ description: Learn how to authenticate users in a Node.js CLI application regist
 ms.service: identity-platform
 ms.topic: tutorial
 ms.date: 04/16/2025
-
 #Customer intent: As a dev, devops, I want to learn how to authenticate users in a Node.js CLI application registered in an external tenant
 ---
 

@@ -1,11 +1,7 @@
 ---
 title: Client credentials for web apps and web APIs calling downstream APIs
 description: Include file with a common configuration in web apps and web APIs calling downstream web APIs (ASP.NET Core and ASP.NET OWIN).
-
-
 ms.service: identity-platform
-
-
 ms.topic: include
 ms.date: 05/08/2023
 ---

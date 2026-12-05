@@ -4,7 +4,6 @@ description: Learn the benefits of integrating your application with the Microso
 ROBOTS: NOINDEX
 ms.date: 11/06/2024
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As a developer, I want to integrate my application with the Microsoft identity platform, so that I can provide my users with a streamlined sign-in experience and conform to IT policies.
 ---

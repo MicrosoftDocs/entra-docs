@@ -3,7 +3,6 @@ title: Single and multitenant apps in Microsoft Entra ID
 description: Learn about the features and differences between single-tenant and multitenant apps in Microsoft Entra ID.
 ms.date: 03/13/2025
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As a developer, I want to understand the concept of tenancy in Microsoft Entra ID, so that I can configure my app to be either single-tenant or multi-tenant during app registration and determine who can sign in to my app.
 ---

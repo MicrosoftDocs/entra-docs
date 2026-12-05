@@ -3,7 +3,6 @@ title: ID token claims reference
 description: Learn the details of the claims included in ID tokens issued by the Microsoft identity platform.
 ms.date: 05/30/2023
 ms.service: identity-platform
-
 ms.topic: reference
 #Customer intent: As a developer integrating authentication into my application, I want to understand the differences between v1.0 and v2.0 ID tokens, and the different claims in ID tokens.
 ---

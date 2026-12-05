@@ -4,7 +4,6 @@ description: The Microsoft Authentication Library (MSAL) enables application dev
 ms.custom: has-adal-ref
 ms.date: 11/13/2024
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As an application developer, I want to learn about the Microsoft Authentication Library so I can decide if this platform meets my application development needs and requirements.
 ---

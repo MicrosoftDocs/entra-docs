@@ -2,7 +2,6 @@
 title: "Include file - Add a platform and redirect URI for a single-page application"
 ms.date: 12/13/2023
 ms.service: identity-platform
-
 ms.topic: include
 #Customer intent:
 ---

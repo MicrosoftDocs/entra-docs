@@ -1,7 +1,6 @@
 ---
 title: Microsoft Entra ID Windows Account Manager API reference
 description: Comprehensive guide for the Microsoft Entra ID Windows Account Manager (WAM) API, detailing its usage, parameters, and integration in Windows applications.
-
 ms.service: identity-platform
 ms.topic: how-to
 ms.date: 03/19/2024

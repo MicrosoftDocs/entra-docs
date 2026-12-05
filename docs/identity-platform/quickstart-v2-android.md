@@ -4,7 +4,6 @@ description: In this quickstart, learn how Android applications can call an API 
 ROBOTS: NOINDEX
 ms.date: 01/14/2022
 ms.service: identity-platform
-
 ms.topic: quickstart
 #Customer intent: As an application developer, I want to learn how Android native apps can call protected APIs that require login and access tokens using the Microsoft identity platform.
 ---

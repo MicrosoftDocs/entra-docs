@@ -3,7 +3,6 @@ title: Restrictions on identifier URIs of Microsoft Entra applications
 description: Understand why an app management policy may block the addition of an identifier URI, and learn more about the policy and the restrictions it enforces on identifier URIs
 ms.date: 1/29/2025
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As a developer integrating with the Microsoft identity platform, I want to understand why an app management policy blocked the addition of an identifier URI I tried to add, and learn more about the policy and the restrictions it enforces on identifier URIs.
 ---

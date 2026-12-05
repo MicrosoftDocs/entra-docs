@@ -3,7 +3,6 @@ title: Microsoft identity platform admin consent protocols
 description: A description of authorization in the Microsoft identity platform, including scopes, permissions, and consent.
 ms.date: 11/08/2023
 ms.service: identity-platform
-
 ms.topic: reference
 #Customer intent: As an application developer, I want to use the admin consent endpoint in my app, so that the user can request permissions from the organization's admin if needed.
 ---

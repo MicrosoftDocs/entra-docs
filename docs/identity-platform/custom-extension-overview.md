@@ -3,10 +3,8 @@ title: Custom authentication extensions overview
 description: Use Microsoft Entra custom authentication extensions to customize your user's sign-in experience by using REST APIs or outbound webhooks.
 ms.date: 06/25/2025
 ms.service: identity-platform
-
 ms.topic: concept-article
 titleSuffix: Microsoft identity platform
-
 #Customer intent: As a developer integrating external systems with Microsoft Entra ID, I want to create custom authentication extensions using a REST API, so that I can customize the authentication experience and add business logic based on event types and HTTP response payloads.
 ---
 

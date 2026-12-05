@@ -3,7 +3,6 @@ title: How to handle SameSite cookie changes in Chrome browser
 description: Learn how to handle SameSite cookie changes in Chrome browser.
 ms.date: 02/09/2024
 ms.service: identity-platform
-
 ms.topic: how-to
 #Customer intent: As a web app developer, I want to handle SameSite cookie changes in the Chrome browser, so that I can ensure authentication works correctly and prevent CSRF attacks in my web applications.
 ---

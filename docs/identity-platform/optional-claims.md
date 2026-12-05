@@ -4,7 +4,6 @@ description: Learn how to configure optional claims and attributes in access tok
 ms.date: 11/30/2026
 ms.service: identity-platform
 ai-usage: ai-assisted
-
 ms.topic: how-to
 #Customer intent: As an application developer, I want to configure optional claims for my application, so that I can customize the claims returned in ID tokens, access tokens, and SAML tokens based on my specific requirements and scenarios.
 ---

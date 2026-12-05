@@ -3,7 +3,6 @@ title: Pass custom state in authentication requests (MSAL.js)
 description: Learn how to pass a custom state parameter value in authentication request using the Microsoft Authentication Library for JavaScript (MSAL.js).
 ms.date: 01/09/2026
 ms.service: identity-platform
-
 ms.topic: how-to
 #Customer intent: As an application developer, I want to learn about passing custom state in authentication requests so I can create more robust applications.
 ---

@@ -3,9 +3,7 @@ title: Configure the role claim
 description: Learn how to configure the role claim issued in the SAML token for enterprise applications in Microsoft Entra ID.
 ms.date: 06/09/2023
 ms.service: identity-platform
-
 ms.topic: how-to
-
 #Customer intent: As a Cloud Application Administrator, I want to customize the role claim in the access token for an enterprise application, so that I can define custom roles and assign them to user accounts.
 ---
 

@@ -4,7 +4,6 @@ description: In this quickstart, you learn how a Java app can get an access toke
 ROBOTS: NOINDEX
 ms.date: 04/16/2025
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As an application developer, I want to learn how my Java app can get an access token and call an API that's protected by Microsoft identity platform endpoint using client credentials flow.
 ---

@@ -4,7 +4,6 @@ description: Learn about the best practices and general guidance for protecting 
 ms.date: 02/14/2025
 ms.service: identity-platform
 ms.topic: concept-article
-
 #Customer intent: As an IT administrator, I want to implement the best practices for protecting frontline workers' access to corporate resources so that I can ensure their work and personal data remain secure while optimizing their productivity across various devices and access scenarios.
 ---
 

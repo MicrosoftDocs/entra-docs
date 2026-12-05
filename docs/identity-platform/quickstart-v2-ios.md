@@ -4,7 +4,6 @@ description: In this quickstart, learn how an iOS or macOS app can sign in users
 ROBOTS: NOINDEX
 ms.date: 01/14/2022
 ms.service: identity-platform
-
 ms.topic: quickstart
 #Customer intent: As an application developer, I want to learn how to sign in users and call Microsoft Graph from my iOS or macOS application.
 ---

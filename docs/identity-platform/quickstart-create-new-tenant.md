@@ -3,7 +3,6 @@ title: "Create a Microsoft Entra tenant"
 description: In this quickstart, you learn how to create a Microsoft Entra tenant for use in developing applications that use the Microsoft identity platform for authentication and authorization.
 ms.date: 04/16/2025
 ms.service: identity-platform
-
 ms.topic: how-to
 #Customer intent: As an application developer, I need to create a Microsoft identity environment so I can use it to register applications.
 ---

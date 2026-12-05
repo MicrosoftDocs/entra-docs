@@ -3,7 +3,6 @@ title: Signing Key Rollover in Microsoft identity platform
 description: This article discusses the best practices for signing key rollover in Microsoft Entra ID.
 ms.date: 10/28/2024
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As a developer using the Microsoft identity platform for authentication in my web application, I want to ensure that my application can handle public key rollover automatically, so that my application will continue to validate token signatures without manual intervention.
 ---
