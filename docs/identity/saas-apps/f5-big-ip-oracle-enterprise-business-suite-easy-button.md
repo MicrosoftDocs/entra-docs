@@ -1,6 +1,7 @@
 ---
 title: Configure F5 BIG-IP Easy Button for SSO to Oracle Enterprise Business Suite
 description: Learn to implement SHA with header-based SSO to Oracle Enterprise Business Suite using F5's BIG-IP Easy Button guided configuration
+ms.reviewer: celested
 ms.topic: how-to
 ms.date: 03/25/2025
 ms.custom: sfi-image-nochange
