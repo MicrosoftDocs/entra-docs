@@ -1,7 +1,6 @@
 ---
 title: Tutorial to configure Secure Hybrid Access with Microsoft Entra ID and Datawiza
 description: Learn to use Datawiza and Microsoft Entra ID to authenticate users and give them access to on-premises and cloud apps.
-manager: martinco
 ms.topic: tutorial
 ms.date: 01/30/2024
 ms.reviewer: gasinh

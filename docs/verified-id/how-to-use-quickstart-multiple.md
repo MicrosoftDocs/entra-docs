@@ -1,7 +1,6 @@
 ---
 title: Create verifiable credentials with multiple attestations
 description: Learn how to use a quickstart to create custom credentials with multiple attestations.
-documentationCenter: ''
 ms.topic: how-to
 ms.date: 01/17/2025
 ms.custom: sfi-image-nochange

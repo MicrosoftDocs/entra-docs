@@ -1,12 +1,10 @@
 ---
 title: Understand why a service principal was created in your tenant
 description: Learn why a Microsoft Entra service principal was created in your tenant and who or what triggered the event through new properties that have been added audit log activity. 
-
 ms.topic: reference
 ms.date: 01/26/2026
 ms.reviewer: arishorr1
 ai-usage: ai-assisted
-
 #Customer intent: As an IT admin or security analyst, I want to understand the new audit log properties for service principal creation events so that I can quickly identify why a service principal was created, who or what triggered it, and reduce my dependency on additional API calls during investigations.
 ---
 

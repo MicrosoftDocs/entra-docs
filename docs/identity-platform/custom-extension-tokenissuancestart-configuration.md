@@ -1,9 +1,7 @@
 ---
 title: Configure a custom claims provider for the OnTokenIssuanceStart event
 description: Learn how to configure a custom claims provider for a token issuance start event in Microsoft Entra ID. You can add custom claims to a token before it's issued.
-manager: pmwongera
 ms.date: 05/04/2025
-ms.reviewer: stsoneff
 ms.service: identity-platform
 ms.topic: how-to
 ms.custom: sfi-image-nochange

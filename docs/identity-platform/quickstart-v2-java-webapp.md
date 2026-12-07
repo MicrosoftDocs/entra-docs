@@ -2,7 +2,6 @@
 title: "Quickstart: Add sign-in with Microsoft to a Java web app"
 description: In this quickstart, you'll learn how to add sign-in with Microsoft to a Java web application by using OpenID Connect.
 ROBOTS: NOINDEX
-manager: dougeby
 ms.date: 11/22/2023
 ms.service: identity-platform
 ms.topic: quickstart

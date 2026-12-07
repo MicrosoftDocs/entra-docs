@@ -4,7 +4,6 @@ description: This article has terminology definitions, describes Trusted Platfor
 ms.service: entra
 ms.subservice: standards
 ms.topic: how-to
-manager: martinco
 author: janicericketts
 ms.author: jricketts
 ms.reviewer: martinco, gasinh

@@ -4,9 +4,7 @@ description: Learn how to troubleshoot application access problems with the Glob
 ms.topic: troubleshooting-general
 ms.date: 12/03/2025
 ms.reviewer: andresc, jricketts
-
 #CustomerIntent: As an IT admin, I want troubleshoot application access for the Global Secure Access Windows client so that I can ensure its proper operation.
-
 ---
 # Troubleshoot application access
 

@@ -3,7 +3,6 @@ title: Configure MURAL Identity for automatic user provisioning with Microsoft E
 description: Learn how to automatically provision and de-provision user accounts from Microsoft Entra ID to MURAL Identity.
 ms.topic: how-to
 ms.date: 04/20/2026
-
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to MURAL Identity so that I can streamline the user management process and ensure that users have the appropriate access to MURAL Identity.
 --- 
 

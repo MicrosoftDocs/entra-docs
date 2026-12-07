@@ -4,7 +4,6 @@ description: Learn how to create and work with Microsoft Entra workbooks, for id
 ms.topic: overview
 ms.date: 02/25/2025
 ms.reviewer: tspring
-
 # Customer intent: As a Microsoft Entra administrator, I want a visualization tool that I can customize for my tenant.
 ---
 

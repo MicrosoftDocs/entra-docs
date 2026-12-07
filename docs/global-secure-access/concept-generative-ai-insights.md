@@ -5,7 +5,6 @@ ms.topic: concept-article
 ms.date: 06/04/2026
 ms.reviewer: kerenSemel
 ai-usage: ai-assisted
-
 #customer intent: As a security admin, I want unified visibility into Generative AI prompt requests and Model Context Protocol traffic flowing through Global Secure Access so I can monitor AI activity, investigate sensitive interactions, and detect shadow MCP servers.
 ---
 

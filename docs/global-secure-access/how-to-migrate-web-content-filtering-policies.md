@@ -5,7 +5,6 @@ ms.topic: how-to
 ms.date: 08/14/2026
 ms.subservice: entra-internet-access
 ai-usage: ai-assisted
-
 #customer intent: As a Global Secure Access administrator, I want to migrate my existing web content filtering (V1) policies to the web filtering (V2) model so that I can manage filtering with a single policy and consistent authoring experience.
 ---
 

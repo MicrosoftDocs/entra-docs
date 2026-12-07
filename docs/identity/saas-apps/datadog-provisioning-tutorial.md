@@ -1,16 +1,19 @@
 ---
 title: Configure Datadog for automatic user provisioning with Microsoft Entra ID
 description: Learn how to automatically provision and de-provision user accounts from Microsoft Entra ID to Datadog.
-
 ms.topic: how-to
-ms.date: 03/05/2026
-
+ms.date: 12/02/2026
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to Datadog so that I can streamline the user management process and ensure that users have the appropriate access to Datadog.
 --- 
 
 # Configure Datadog for automatic user provisioning with Microsoft Entra ID
 
 This article describes the steps you need to perform in both Datadog and Microsoft Entra ID to configure automatic user provisioning. When configured, Microsoft Entra ID automatically provisions and de-provisions users to [Datadog](https://www.datadog.com/) using the Microsoft Entra provisioning service. For important details on what this service does, how it works, and frequently asked questions, see [Automate user provisioning and deprovisioning to SaaS applications with Microsoft Entra ID](~/identity/app-provisioning/user-provisioning.md). 
+
+> [!IMPORTANT]
+
+>To improve the security posture of application provisioning, Microsoft is retiring the **OAuth 2.0 Authorization Code Grant** for this application. **Migrate affected provisioning jobs to Workload Identity based
+authentication by March 31, 2027**, to avoid disruption to provisioning. After this date, provisioning jobs that continue to use Authorization Code Grant might stop working and could eventually be removed from the service. **This change doesn't affect SSO.** Existing provisioned users can continue signing in, but new users won't be provisioned and changes to existing users and groups won't be synchronized while provisioning isn't functioning.
 
 
 ## Supported capabilities
@@ -22,6 +25,7 @@ Datadog supports the following provisioning and access capabilities:
 > * Remove users in Datadog when they don't require access anymore.
 > * Keep user attributes synchronized between Microsoft Entra ID and Datadog.
 > * [Single sign-on](datadog-tutorial.md) to Datadog (recommended).
+> * long lived bearer token and workload identity federation (WIF) authentication supported.
 
 ## Prerequisites
 
@@ -81,7 +85,20 @@ The following procedure explains how to configure the Microsoft Entra provisioni
 
 	![Screenshot of Provisioning tab automatic.](common/application-provisioning.png)
 
-1. In the **Tenant URL** field, input your Datadog Tenant URL and Secret Token. Select **Test Connection** to ensure Microsoft Entra ID can connect to Datadog. If the connection fails, ensure your Datadog account has the required admin permissions and try again.
+1.  Under **Authentication** method, choose the **workload identity based authentication** option.
+
+	![Screenshot of showing the workload identity based authentication.](./media/datadog-provisioning-tutorial/authentication.png)
+
+1. In the **Application API URL**, paste the application API URL value.
+1. Register a new workload identity or select one already configured for this integration.
+1. Keep the Entra configuration open. Copy the **Token Issuer**, **JWKS URL**, **Subject** **Audience**, and **Authorized Party** values from it into Datadog.
+
+1. In the **OAuth token endpoint** and **Client identifier** fields, please input their respective values, please refer to the [Microsoft’s
+workload identity setup guide](https://github.com/AzureAD/SCIMReferenceCode/blob/master/Workload-Identity-Federation-for-SCIM-Provisioning.md#wif-configuration-flow-3-step-admin-setup).
+
+1. Select **Test Connection** to ensure Microsoft Entra ID can connect to Datadog for Business. If the connection fails, ensure your Datadog for Business account has Admin permissions and try again.
+
+1. For **Long lived bearer token** authentication method, in the **Tenant URL** field, input your Datadog Tenant URL and Secret Token. Select **Test Connection** to ensure Microsoft Entra ID can connect to Datadog. If the connection fails, ensure your Datadog account has the required admin permissions and try again.
 
    ![Screenshot of Provisioning test connection.](common/provisioning-test-connection.png)
 

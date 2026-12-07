@@ -1,7 +1,6 @@
 ---
 title: PowerShell sample - List extended info for Microsoft Entra application proxy apps
 description: PowerShell example that lists all Microsoft Entra application proxy applications along with the application ID (AppId), name (DisplayName), external URL (ExternalUrl), internal URL (InternalUrl), and authentication type (ExternalAuthenticationType).
-ms.custom: 
 ms.topic: sample
 ms.date: 03/11/2026
 ms.reviewer: ashishj

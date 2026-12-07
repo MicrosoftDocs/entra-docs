@@ -1,9 +1,7 @@
 ---
 title: "Tutorial: Sign in and sign out of a JavaScript single-page app (SPA)"
 description: Learn how to test sign-in and sign-out in a JavaScript single-page app (SPA) using the Microsoft identity platform.
-manager: pmwongera
 ms.service: identity-platform
-ms.custom:
 ms.topic: tutorial
 ms.date: 02/11/2024
 #Customer intent: As a developer, I want to learn how to configure JavaScript single-page app (SPA) to sign in and sign out using the Microsoft identity platform.

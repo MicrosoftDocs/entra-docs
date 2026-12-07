@@ -3,7 +3,7 @@ title: What happens when Microsoft-provided SMS and voice retire
 description: Understand the SMS and voice retirement experience for users and administrators, including sign-in, password reset, NPS, and apps that don't support passkeys.
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1026
-ms.date: 11/16/2026
+ms.date: 12/03/2026
 ai-usage: ai-generated
 # Customer intent: As an IT administrator, I want to understand retirement behavior so that I can prepare users, authentication policies, and recovery paths before enforcement.
 ---
@@ -102,7 +102,7 @@ This verification step isn't a general exception for password reset, NPS/RADIUS,
 
 ### Scenario 3: The user has been migrated to a telephony provider
 
-If your organization needs to retain SMS or voice, configure a supported telephony provider through Microsoft Security Store and migrate the users who need those methods.
+If your organization needs to retain SMS or voice, configure a supported telephony provider through Choose Your Own Telephony Provider (CYOT) or Bring Your Own Telephony Provider (BYOT). Complete migration for the users who need those methods.
 
 Users migrated before their retirement date can continue using SMS or voice in supported scenarios under your policies. They don't receive the blocking retirement prompt solely because they use that provider.
 
@@ -220,7 +220,9 @@ The SMS settings page displays a banner stating that Microsoft-provided SMS and 
 
 ### Passkey settings and the retirement profile
 
-At retirement enforcement, a one-time migration turns on passkeys and creates the **Telephony Retirement Profile** from the groups targeted by SMS and voice. This enables users who relied only on those methods to register a passkey at their next sign-in.
+At retirement enforcement, a one-time migration turns on passkeys and creates the **Telephony Retirement Profile** from the groups targeted by Microsoft-provided SMS and voice. This enables users who relied only on those methods to register a passkey at their next sign-in.
+
+Tenants that complete migration to CYOT or BYOT before retirement reaches them aren't subject to these retirement-driven changes. See [the CYOT and BYOT migration FAQ](#does-retirement-affect-my-organization-after-we-fully-migrate-to-cyot-or-byot).
 
 The profile:
 
@@ -426,6 +428,23 @@ The following answers explain common retirement scenarios and the policy changes
 | Why can a user sign in but not reset their password? | Sign-in and SSPR eligibility are independent. Check the remaining eligible recovery methods and the policy's method requirement. |
 | Why is a user still blocked after registering a passkey? | Check whether a required custom authentication strength excludes passkeys (FIDO2) and whether the original browser or device session supports passkeys. Registration doesn't override policy or add compatibility. |
 | Why doesn't a registered passkey fix a VPN connection? | NPS doesn't support passkeys or passkey registration. Register and test a supported alternative outside the NPS flow, or configure and test supported customer-managed telephony. |
+
+### Does retirement affect my organization after we fully migrate to CYOT or BYOT?
+
+**No. Fully migrated CYOT or BYOT users aren't affected by Microsoft-provided SMS and voice retirement.** Complete migration before retirement reaches your tenant. Migrated users can continue using SMS or voice through your provider in supported scenarios under your organization's policies.
+
+For a fully migrated tenant, Microsoft doesn't make the following changes because of SMS and voice retirement:
+
+- Automatically enable passkeys or create the **Telephony Retirement Profile**.
+- Require migrated users to register a passkey through the blocking retirement prompt.
+
+The blocking retirement prompt is separate from the registration campaign. Registration campaign settings don't control this prompt.
+
+**Migration must be complete.** Purchasing a provider offer, deploying the integration, or evaluating the provider isn't enough. Route production SMS and voice authentication through your provider for all affected users, and test delivery and sign-in. Users who still rely on Microsoft-provided SMS or voice remain in scope for retirement.
+
+Migration doesn't automatically undo passkey settings or profile assignments already applied. Your organization's own passkey requirements and Conditional Access policies still apply.
+
+For CYOT and BYOT options and setup guidance, see [Choose your own telephony provider](concept-telephony-providers.md).
 
 ### What if I want my users to register only a specific type of passkey?
 

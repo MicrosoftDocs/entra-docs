@@ -1,13 +1,9 @@
 ---
 title: Best practices to protect frontline workers
 description: Learn about the best practices and general guidance for protecting frontline workers in an organization
-manager: dougeby
-ms.custom:
 ms.date: 02/14/2025
-ms.reviewer: akgoel
 ms.service: identity-platform
 ms.topic: concept-article
-
 #Customer intent: As an IT administrator, I want to implement the best practices for protecting frontline workers' access to corporate resources so that I can ensure their work and personal data remain secure while optimizing their productivity across various devices and access scenarios.
 ---
 

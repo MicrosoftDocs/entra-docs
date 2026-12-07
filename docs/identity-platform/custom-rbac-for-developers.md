@@ -1,12 +1,8 @@
 ---
 title: Custom role-based access control for application developers
 description: Learn about what custom RBAC is and why it's important to implement in applications.
-manager: pmwongera
-ms.custom:
 ms.date: 01/06/2023
-ms.reviewer:
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As a developer, I want to learn about custom RBAC and why I need to use it in my application.
 ---

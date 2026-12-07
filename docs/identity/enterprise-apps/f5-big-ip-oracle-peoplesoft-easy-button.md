@@ -1,7 +1,6 @@
 ---
 title: Tutorial to configure F5 BIG-IP Easy Button for SSO to Oracle PeopleSoft
 description: Implement secure hybrid access with header-based SSO to PeopleSoft using F5 BIG-IP Easy Button Guided Configuration 16.1.
-manager: martinco
 ms.topic: tutorial
 ms.date: 05/03/2023
 ms.reviewer: gasinh

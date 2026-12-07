@@ -1,13 +1,9 @@
 ---
 title: Optional claims reference
 description: Claims reference with details on the optional claims that can be included in tokens in the Microsoft identity platform.
-manager: pmwongera
-ms.custom:
 ms.date: 07/22/2026
-ms.reviewer: ludwignick
 ms.service: identity-platform
 ai-usage: ai-assisted
-
 ms.topic: reference
 #Customer intent: As a developer integrating with the Microsoft identity platform, I want a list of the different optional claims and their uses, so that I can select the specific claims to include in tokens for my application and customize the behavior of certain claims.
 ---

@@ -4,7 +4,6 @@ description: Use the Microsoft Entra admin center to set up your telephony integ
 ms.topic: how-to
 ms.date: 10/30/2026
 ai-usage: ai-assisted
-
 # Customer intent: As an identity administrator, I want to use the Microsoft Entra admin center to configure and test SMS and voice with my telephony provider.
 ---
 

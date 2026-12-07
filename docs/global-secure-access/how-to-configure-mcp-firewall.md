@@ -6,9 +6,7 @@ ms.date: 08/06/2026
 ms.reviewer: katabish
 ms.custom: sfi-image-nochange
 ai-usage: ai-assisted
-
 #customer intent: As an IT admin, I want to configure the Global Secure Access MCP firewall so that I can inspect and control Model Context Protocol traffic between AI agents and remote MCP servers.
-
 ---
 
 # Configure Global Secure Access MCP firewall to secure MCP traffic (preview)

@@ -4,7 +4,6 @@ description: Learn about endpoint detection and response and antivirus solution 
 ms.reviewer: jricketts
 ms.topic: concept-article
 ms.date: 03/28/2025
-
 #CustomerIntent: As an administrator, I want to configure endpoint detection and response and antivirus solution coexistence with Global Secure Access client so that I can improve system performance.
 ---
 # Configure endpoint detection and response and antivirus solution coexistence with Global Secure Access client

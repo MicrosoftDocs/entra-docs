@@ -1,13 +1,9 @@
 ---
 title: Developer’s Guide to Requesting Permissions and Consent in Microsoft Identity Platform
 description: Learn how developers can request for permissions through consent in the Microsoft identity platform endpoint.
-manager: pmwongera
 ms.date: 05/21/2025
-ms.reviewer: jawoods, ludwignick, phsignor
 ms.service: identity-platform
-
 ms.topic: concept-article
-
 #Customer intent: As a developer building an application that requires user consent for accessing resources or APIs, I want to understand the different types of consent available (static, incremental, dynamic) and how to request permissions through consent, so that I can implement the appropriate consent approach in my application and provide a better user experience.
 ---
 # Developer’s guide to requesting permissions and consent in Microsoft Identity Platform

@@ -1,11 +1,9 @@
 ---
 title: include file
 description: include file for confidential client scenario landing pages (daemon, web app, web API)
-manager: pmwongera
 ms.service: identity-platform
 ms.topic: include
 ms.date: 08/14/2020
-ms.reviewer: jmprieur
 ---
 
 ## Add a client secret or certificate
