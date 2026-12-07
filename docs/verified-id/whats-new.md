@@ -6,7 +6,6 @@ ms.date: 11/26/2026
 ai-usage: ai-assisted
 ms.custom: references_regions, msecd-doc-authoring-1026
 #customer intent: As a Microsoft Entra Verified ID issuer, verifier, or developer, I want to review product updates so that I can use new capabilities as they become available.
-
 ---
 
 # What's new in Microsoft Entra Verified ID
