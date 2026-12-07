@@ -10,7 +10,6 @@ ms.topic: how-to
 ms.custom: security-copilot
 ms.collection: msec-ai-copilot
 #customer intent: As an IT Admin, I want to use the Conditional Access Optimization Agent to safely deploy a campaign to enroll my users in phishing-resistant authentication.
-
 ---
 
 # Deploy passkey adoption campaigns with the Conditional Access Optimization Agent
