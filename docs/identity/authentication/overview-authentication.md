@@ -9,9 +9,7 @@ ms.date: 10/08/2026
 author: tilarso
 ms.author: tilarso
 ai-usage: ai-assisted
-
 #customer intent: As an identity administrator, I want to understand the authentication methods available in Microsoft Entra ID so that I can choose the right methods for my organization's security and user experience requirements.
-
 ---
 
 # Microsoft Entra authentication overview

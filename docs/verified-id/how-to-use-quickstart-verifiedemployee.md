@@ -4,7 +4,6 @@ description: In this tutorial, you learn how to issue verifiable credentials, fr
 ms.topic: tutorial
 ms.date: 01/31/2025
 # Customer intent: As an enterprise, we want to enable customers to manage information about themselves by using verifiable credentials.
-
 ---
 
 

@@ -5,7 +5,6 @@ ms.topic: concept-article
 ms.date: 11/22/2026
 ms.reviewer: kerenSemel
 ai-usage: ai-assisted
-
 #customer intent: As a security admin, I want to discover the AI agents that reach the internet from my environment, including custom and unclassified agents, so I can see who uses them and decide which agents to control.
 ---
 

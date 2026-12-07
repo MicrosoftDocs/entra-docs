@@ -4,9 +4,7 @@ description: Install the Global Secure Access Windows client as a proof of conce
 ms.topic: sample
 ms.date: 11/18/2025
 ms.reviewer: JeffBley
-
 #customer intent: As an IT admin, I want to automate the installation of the Global Secure Access Windows client so that I can save time during proof-of-concept deployments.
-
 ---
 
 # Use PowerShell to install the Global Secure Access Windows client as a proof of concept

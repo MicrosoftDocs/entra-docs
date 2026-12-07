@@ -5,7 +5,6 @@ ms.reviewer: chmutali
 ms.topic: how-to
 ms.date: 07/18/2025
 ai-usage: ai-assisted
-
 # Customer intent: As an IT administrator, I want to learn how to provision current users from SAP Human Capital Management (HCM) to Microsoft Entra ID so that I can streamline identity management and enhance security.
 --- 
 

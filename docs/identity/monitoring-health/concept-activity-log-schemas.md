@@ -4,7 +4,6 @@ description: Learn how to interpret the details found in the Microsoft Entra aud
 ms.topic: concept-article
 ms.date: 05/27/2025
 ms.reviewer: egreenberg
-
 # Customer intent: As an IT admin, I want to understand the schema of the Microsoft Entra audit and sign-in logs so that I can interpret the data in the logs and use it to monitor and troubleshoot my organization's identity and access management.
 ---
 

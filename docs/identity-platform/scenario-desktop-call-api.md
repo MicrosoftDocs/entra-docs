@@ -1,10 +1,7 @@
 ---
 title: Call web APIs from a desktop app
 description: Learn how to build a desktop app that calls web APIs
-manager: pmwongera
-ms.custom: 
 ms.date: 10/30/2019
-ms.reviewer: jmprieur
 ms.service: identity-platform
 ms.subservice: workforce
 ms.topic: how-to

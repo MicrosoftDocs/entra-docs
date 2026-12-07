@@ -4,9 +4,7 @@ description: Learn about Web browser cookies used in Microsoft Entra authenticat
 ms.topic: overview
 ms.date: 03/04/2025
 ms.reviewer: sahenry, michmcla, custorod
-
 # Customer intent: As a Microsoft Entra administrator, I want to understand which weh browser cookies are used for Microsoft Entra ID.
-
 ---
 
 # Web browser cookies used in Microsoft Entra authentication

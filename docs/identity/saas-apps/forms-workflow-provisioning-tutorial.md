@@ -3,7 +3,6 @@ title: Configure Granicus Forms & Workflow for automatic user provisioning with 
 description: Learn how to automatically provision and de-provision user accounts from Microsoft Entra ID to Forms & Workflow.
 ms.topic: how-to
 ms.date: 04/21/2026
-
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to Forms & Workflow so that I can streamline the user management process and ensure that users have the appropriate access to Forms & Workflow.
 --- 
 

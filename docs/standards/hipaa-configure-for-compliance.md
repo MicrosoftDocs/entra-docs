@@ -4,7 +4,6 @@ description: Introduction for guidance on how to configure Microsoft Entra ID fo
 ms.service: entra
 ms.subservice: standards
 ms.topic: how-to
-manager: martinco
 author: janicericketts
 ms.author: jricketts
 ms.reviewer: martinco, jricketts

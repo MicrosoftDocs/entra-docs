@@ -1,7 +1,6 @@
 ---
 title: "Add and manage app credentials in Microsoft Entra ID"
 description: Learn to configure certificates, client secrets, and federated credentials in Microsoft Entra for secure app authentication.
-manager: pmwongera
 ms.custom: msecd-doc-authoring-1030
 ms.date: 11/12/2026
 ms.service: identity-platform

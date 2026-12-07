@@ -1,7 +1,6 @@
 ---
 title: Configure F5 BIG-IP SSL-VPN solution in Microsoft Entra ID
 description: Tutorial to configure F5 BIG-IP based secure socket layer virtual private network (SSL-VPN) solution with Microsoft Entra ID for secure hybrid access (SHA).
-manager: martinco
 ms.topic: how-to
 ms.date: 04/19/2024
 ms.collection: M365-identity-device-management

@@ -1,10 +1,8 @@
 ---
 title: OAuth 2.0 client credentials flow on the Microsoft identity platform
 description: Build web applications by using the Microsoft identity platform implementation of the OAuth 2.0 authentication protocol.
-manager: pmwongera
 ms.date: 01/30/2026
 ms.service: identity-platform
-ms.reviewer: jmprieur, ludwignick
 ms.topic: reference
 ms.custom: sfi-image-nochange
 #Customer intent: As a developer building a web service, I want to understand how to implement the OAuth 2.0 client credentials flow, so that I can authenticate my web service when calling another web service without impersonating a user.

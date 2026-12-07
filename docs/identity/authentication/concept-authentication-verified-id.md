@@ -9,9 +9,7 @@ ms.date: 11/03/2026
 author: tilarso
 ms.author: tilarso
 ai-usage: ai-assisted
-
 #customer intent: As an identity administrator, I want to understand how Verified ID identity verification works in Microsoft Entra ID so that I can evaluate how identity verification profiles apply to users in my organization.
-
 ---
 
 # Verified ID identity verification overview

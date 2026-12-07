@@ -1,15 +1,12 @@
 ---
 title: Restore revoked permissions granted to applications in Microsoft Entra ID
 description: Learn how to review and restore revoked permissions for an application in Microsoft Entra ID.
-
-
 ms.topic: how-to
 ms.date: 07/05/2023
 ms.reviewer: phsignor, jawoods
 ms.collection: M365-identity-device-management
 zone_pivot_groups: delegated-app-permissions
 ms.custom: enterprise-apps
-
 #customer intent: As an IT admin, I want to restore previously revoked permissions granted to applications, so that I can ensure that the applications have the necessary access to my organization's data and can act on behalf of users.
 ---
 

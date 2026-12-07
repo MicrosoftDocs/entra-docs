@@ -1,7 +1,6 @@
 ---
 title: Configure CMMC Level 2 Access Control (AC) controls
 description: Learn how to configure Microsoft Entra identities to meet CMMC Level 2 Access Control (AC) requirements.
-manager: martinco
 ms.service: entra
 ms.subservice: standards
 ms.topic: concept-article

@@ -6,7 +6,6 @@ ms.date: 11/03/2026
 ms.reviewer: lirazbarak
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
-
 # Customer intent: As a Windows user, I want to download and install the Global Secure Access client so that I can enhance network security.
 ---
 # Install the Global Secure Access client for Windows

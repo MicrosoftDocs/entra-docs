@@ -3,7 +3,6 @@ title: Introduction to Microsoft Entra Verified ID
 description: An overview of Microsoft Entra Verified ID.
 ms.topic: overview
 ms.date: 06/25/2025
-ms.reviewer: 
 ---
 
 # Introduction to Microsoft Entra Verified ID

@@ -1,9 +1,7 @@
 ---
 title: Configure protected web API apps
 description: Learn how to build a protected web API and configure your application's code.
-manager: pmwongera
 ms.date: 04/14/2025
-ms.reviewer: jmprieur
 ms.service: identity-platform
 ms.subservice: workforce
 ms.topic: how-to

@@ -1,11 +1,9 @@
 ---
 title: Set up a Node.js web application for profile editing
 description: Learn how to set up your Node.js web application for profile editing with multifactor authentication protection in your external tenant
-manager: dougeby
 ms.service: identity-platform
 ms.topic: how-to
 ms.date: 03/16/2025
-ms.custom:
 #Customer intent: As a developer, I want to set up my Node.js web app for profile editing so that customer users can update their profile after a successful sign-in.
 ---
 

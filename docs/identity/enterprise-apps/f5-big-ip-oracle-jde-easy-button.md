@@ -1,7 +1,6 @@
 ---
 title: Configure F5 BIG-IP Easy Button for SSO to Oracle JDE
 description: Implement secure hybrid access with header-based SSO to Oracle JD Edwards using F5 BIG-IP Easy Button Guided Configuration 16.1.
-manager: martinco
 ms.topic: how-to
 ms.date: 05/03/2023
 ms.reviewer: gasinh

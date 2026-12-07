@@ -5,7 +5,6 @@ ms.topic: concept-article
 ms.date: 08/25/2024
 ms.reviewer: gasinh
 ms.collection: M365-identity-device-management
-
 #customer intent: As an IT admin responsible for app migration, I want to classify and prioritize apps based on business criticality, usage, and lifespan, so that I can plan a successful pilot and migration strategy.
 ---
 

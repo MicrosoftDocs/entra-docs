@@ -8,7 +8,6 @@ ms.reviewer: ergreenl
 ms.custom: it-pro, enterprise-apps, no-azure-ad-ps-ref
 ms.collection: M365-identity-device-management
 zone_pivot_groups: enterprise-apps-all
-
 #customer intent: As an IT administrator, I want to disable user sign-in for an application, so that I can prevent users from accessing the application and issuing tokens.
 ---
 # Disable user sign-in for an application

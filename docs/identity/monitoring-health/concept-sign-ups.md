@@ -4,7 +4,6 @@ description: Learn about the sign-up logs that are available in Microsoft Entra 
 ms.topic: troubleshooting-general
 ms.date: 06/30/2025
 ms.reviewer: pmwongera
-
 # Customer intent: As an IT admin for an external tenant, I need to know what information is available in the sign-up logs so that I can use the logs to monitor all sign-up attempts and troubleshoot issues.
 ---
 # External ID sign-up logs (preview)

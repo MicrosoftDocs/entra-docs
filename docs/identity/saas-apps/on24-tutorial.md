@@ -1,7 +1,6 @@
 ---
 title: Configure ON24 Virtual Environment SAML Connection for Single sign-on with Microsoft Entra ID
 description: Learn how to configure single sign-on between Microsoft Entra ID and ON24 Virtual Environment SAML Connection.
-
 ms.topic: how-to
 ms.date: 03/25/2025
 # Customer intent: As an IT administrator, I want to learn how to configure single sign-on between Microsoft Entra ID and ON24 Virtual Environment SAML Connection so that I can control who has access to ON24 Virtual Environment SAML Connection, enable automatic sign-in with Microsoft Entra accounts, and manage my accounts in one central location.
