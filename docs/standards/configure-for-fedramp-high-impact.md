@@ -4,7 +4,6 @@ description: Overview of how you can meet a FedRAMP High Impact level for your o
 ms.service: entra
 ms.subservice: standards
 ms.topic: how-to
-manager: martinco
 author: janicericketts
 ms.author: jricketts
 ms.reviewer: martinco, gasinh

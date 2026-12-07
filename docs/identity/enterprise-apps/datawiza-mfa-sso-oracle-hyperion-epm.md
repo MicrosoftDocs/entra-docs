@@ -1,7 +1,6 @@
 ---
 title: Tutorial to configure Datawiza to enable Microsoft Entra multifactor authentication  and single sign-on to Oracle Hyperion EPM
 description: Enable Microsoft Entra multifactor authentication and single sign-on for an Oracle Hyperion EPM using Datawiza Access Proxy (DAP)
-manager: martinco
 ms.topic: tutorial
 ms.date: 11/01/2023
 ms.reviewer: gasinh

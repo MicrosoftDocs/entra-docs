@@ -1,7 +1,6 @@
 ---
 title: Configure Isolation Scope For User Assigned Managed Identities
 description: Learn how to configure isolation scope for user-assigned managed identities to improve security and resilience.
-ms.reviewer: arluca
 ms.topic: how-to
 ms.date: 07/17/2025
 ---

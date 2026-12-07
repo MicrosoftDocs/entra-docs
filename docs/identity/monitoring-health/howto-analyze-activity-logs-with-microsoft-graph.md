@@ -4,9 +4,7 @@ description: Learn how to access and analyze Microsoft Entra sign-in and audit l
 ms.topic: how-to
 ms.date: 06/30/2025
 ms.reviewer: egreenberg
-
 # Customer intent: As an IT admin, I want to be able to view and analyze sign-in and audit logs with the Microsoft Graph API so I can monitor and troubleshoot user activity in my organization programmatically.
-
 ---
 # How to analyze activity logs with Microsoft Graph
 

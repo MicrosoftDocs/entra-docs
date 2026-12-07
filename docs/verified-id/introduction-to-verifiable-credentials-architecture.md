@@ -1,7 +1,6 @@
 ---
 title: Microsoft Entra Verified ID architecture overview
 description: Learn foundational information to plan and design your solution
-documentationCenter: ''
 ms.topic: how-to
 ms.date: 12/16/2024
 ms.custom: sfi-image-nochange

@@ -1,7 +1,6 @@
 ---
 title: Configure identity access controls to meet CMMC Level 2
 description: Learn how to configure Microsoft Entra identities to meet CMMC Level 2 requirements.
-manager: martinco
 ms.service: entra
 ms.subservice: standards
 ms.topic: concept-article

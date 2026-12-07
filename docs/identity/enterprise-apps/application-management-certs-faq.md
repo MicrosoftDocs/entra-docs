@@ -5,7 +5,6 @@ ms.topic: faq
 ms.date: 05/21/2025
 ms.reviewer: sureshja, saumadan
 ms.custom: enterprise-apps
-
 #customer intent: As an Application Administrator managing certificates for apps using Microsoft Entra ID as an Identity Provider, I want to generate a list of expiring SAML signing certificates, so that I can proactively renew them before they expire.
 ---
 

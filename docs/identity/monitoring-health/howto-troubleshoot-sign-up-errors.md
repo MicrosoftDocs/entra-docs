@@ -4,7 +4,6 @@ description: Learn how to troubleshoot sign-up errors using Microsoft Entra repo
 ms.topic: troubleshooting
 ms.date: 06/30/2025
 # Customer intent: As an IT admin, I want to learn how to troubleshoot sign-up errors for various scenarios and using different tools so that I can resolve sign-up issues quickly.
-
 ---
 
 # How to troubleshoot Microsoft Entra sign-up errors

@@ -4,7 +4,6 @@ description: Discover how to configure agent identities for enterprise applicati
 ms.topic: how-to
 ms.date: 11/19/2025
 ms.reviewer: mwahl
-
 #customer intent: As an IT admin, I want to assign agent identities to enterprise applications so that agents can interact with those applications securely.
 ---
 
