@@ -112,6 +112,8 @@ In the **Approval** section, you specify whether an approval is required when id
 - Approval from every selected approver isn't required for single-stage or two-stage approval.
 - The approval decision is based on whichever approver reviews the request first.
 
+You can also select **Catalog owner**, **Access package manager**, or **Access package assignment manager** as an approver (preview). These options route requests to users assigned the selected role in the access package's catalog. For more information about these catalog-specific roles, see [Delegation and roles in entitlement management](~/id-governance/entitlement-management-delegate.md#entitlement-management-roles).
+
 For a demonstration of how to add approvers to a request policy, watch the following video:
 
 >[!VIDEO https://learn-video.azurefd.net/vod/player?id=15df4213-d77d-4c88-b5c4-9ccfb261eefa]
