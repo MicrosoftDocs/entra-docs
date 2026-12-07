@@ -4,7 +4,6 @@ description: Learn how CYOT and BYOT work, how to select a telephony provider, a
 ms.topic: concept-article
 ms.date: 10/30/2026
 ai-usage: ai-assisted
-
 # Customer intent: As an identity administrator, I want to understand Choose Your Own Telephony Provider so that I can plan continued use of SMS or voice authentication.
 ---
 
