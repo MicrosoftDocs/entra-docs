@@ -1,12 +1,9 @@
 ---
 title: Configure Nulab Pass (Backlog and Cacoo) for Single sign-on with Microsoft Entra ID
 description: Learn how to configure single sign-on between Microsoft Entra ID and Nulab Pass (Backlog and Cacoo).
-
 ms.topic: how-to
 ms.date: 07/01/2024
-
 # Customer intent: As an IT administrator, I want to learn how to configure single sign-on between Microsoft Entra ID and Nulab Pass (Backlog and Cacoo) so that I can control who has access to Nulab Pass (Backlog and Cacoo), enable automatic sign-in with Microsoft Entra accounts, and manage my accounts in one central location.
-
 --- 
 
 # Configure Nulab Pass (Backlog and Cacoo) for Single sign-on with Microsoft Entra ID

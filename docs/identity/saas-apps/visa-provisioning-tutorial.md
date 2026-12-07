@@ -1,21 +1,12 @@
 ---
 title: Configure Visa Spend Clarity for Enterprise for automatic user provisioning with Microsoft Entra ID
 description: Learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to Visa Spend Clarity for Enterprise.
-
-
-author: jeevansd
-manager: jeedes
-
 ms.service: entra-id
 ms.subservice: saas-apps
-
-
 ms.topic: how-to
 ms.date: 06/09/2026
-ms.author: jeedes
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
-
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to Visa Spend Clarity for Enterprise so that I can streamline the user management process and ensure that users have the appropriate access to Visa Spend Clarity for Enterprise.
 ---
 
