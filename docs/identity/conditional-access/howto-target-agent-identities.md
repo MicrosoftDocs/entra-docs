@@ -9,7 +9,6 @@ ms.date: 07/31/2026
 ms.reviewer: kvenkit
 ms.custom: msecd-doc-authoring-1017
 ai-usage: ai-assisted
-
 #customer intent: As an identity administrator, I want to target agents in Conditional Access policies so that each policy applies to the correct agent identity or agent user account.
 ---
 
