@@ -4,7 +4,6 @@ description: Guidance on meeting enterprise-wide identity management system requ
 ms.service: entra
 ms.subservice: standards
 ms.topic: how-to
-manager: martinco
 author: janicericketts
 ms.author: jricketts
 ms.reviewer: martinco, gasinh
