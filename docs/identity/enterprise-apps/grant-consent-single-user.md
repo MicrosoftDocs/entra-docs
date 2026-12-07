@@ -6,7 +6,6 @@ ms.date: 12/12/2024
 ms.reviewer: phsignor
 zone_pivot_groups: enterprise-apps-ms-graph-ms-powershell
 ms.custom: enterprise-apps
-
 #customer intent: As an IT admin, I want to grant consent on behalf of a single user by using PowerShell, so that I can manage access to applications and APIs for that user.
 ---
 

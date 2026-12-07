@@ -6,7 +6,6 @@ ms.date: 05/27/2022
 ms.reviewer: ergreenl
 ms.collection: M365-identity-device-management
 ms.custom: enterprise-apps
-
 #customer intent: As a user of the Microsoft Entra admin consent workflow, I want to understand the functionality and troubleshooting steps, so that I can effectively enable and manage access requests for applications in my organization.
 ---
 

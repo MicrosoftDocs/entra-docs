@@ -1,7 +1,6 @@
 ---
 title: Secure hybrid access with F5 deployment guide
 description: Tutorial to deploy F5 BIG-IP Virtual Edition (VE) VM in Azure IaaS for Secure hybrid access
-manager: martinco
 ms.topic: how-to
 ms.date: 11/07/2024
 ms.reviewer: gasinh, miccohen

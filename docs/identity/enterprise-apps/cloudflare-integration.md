@@ -1,7 +1,6 @@
 ---
 title: Configure Cloudflare with Microsoft Entra ID for secure hybrid access
 description: In this tutorial, learn how to integrate Cloudflare with Microsoft Entra ID for secure hybrid access
-manager: martinco
 ms.topic: how-to
 ms.date: 05/21/2025
 ms.reviewer: gasinh
