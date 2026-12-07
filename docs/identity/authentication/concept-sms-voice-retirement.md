@@ -7,7 +7,6 @@ author: marinasanchezz1
 ms.author: marisanchez
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1026
-
 #customer intent: As an IT admin, I want to understand the SMS and Voice retirement timeline so that I can migrate my users to passkeys before the deadline.
 ---
 

@@ -8,7 +8,6 @@ ms.collection: M365-identity-device-management
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
 # Customer intent: As an identity administrator, I want to understand how users will sign in with a passkey.
-
 ---
 # Sign in with a synced passkey (FIDO2)
 
