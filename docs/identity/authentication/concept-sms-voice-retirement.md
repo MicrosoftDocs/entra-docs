@@ -16,6 +16,8 @@ To help enterprises adopt AI at scale, it is imperative for users to use secure 
 
 Starting September 1, 2026, passkeys become the default authentication experience and will be automatically enabled for users enabled for SMS or voice. From February 1, 2027, Microsoft-provided telephony delivery for SMS and voice will be retired for all users except Global Administrators and external users. For Global Administrators and external users, Microsoft-provided SMS and voice authentication will be retired on July 1, 2027. Customers who still require these methods should configure a telephony provider through Microsoft Security Store. Soprano and Telesign are the initial providers available during the private preview, and more providers will become available by general availability. For provider and offer information, see [Choose a telephony provider for SMS and voice authentication](concept-telephony-providers.md).
 
+If your organization uses SMS-based single-factor authentication (SMS 1F), where users sign in with an SMS code instead of a password, plan to migrate those users to passkeys. If passkeys aren't suitable, choose another supported authentication method that meets your organization's security and sign-in requirements.
+
 Users who already sign in with passkeys, Windows Hello for Business, or another phishing-resistant method can continue using those methods. However, users who remain enabled for SMS or voice might still receive prompts to register passkeys on eligible devices. The July 1, 2027 retirement date applies to Global Administrators and external users. Internal guest users aren't included in that July 1 group and still follow the February 1, 2027 retirement date. To check who in your tenant still uses SMS or Voice, see [Find active SMS or Voice users in your tenant](#1-find-users-enabled-for-sms-or-voice).
 
 ## Retirement timeline
@@ -67,6 +69,9 @@ To configure a registration campaign for passkeys:
 1. Set **State** to **Microsoft Managed** and target the security group of SMS and Voice users you created in step 1.
 
 ### 3. Evaluate a telephony provider in Microsoft Security Store for operational needs
+
+> [!IMPORTANT]
+> Choose Your Own Telephony Provider (CYOT) won't support SMS-based single-factor authentication (SMS 1F). Organizations using SMS 1F should migrate users to passkeys or another supported authentication method. Configuring a CYOT provider won't enable users to continue using SMS 1F after retirement.
 
 Microsoft recommends passkeys as the primary migration path for all users where possible. If you operate in a regulated industry or have an operational need for a telephony channel — for example, specific compliance regimes that require an out-of-band SMS, or scenarios where no other method is workable — you can use a telephony provider available through Microsoft Security Store for those user segments.
 

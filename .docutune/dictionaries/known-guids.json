@@ -4137,5 +4137,10 @@
   "Azure Communication Services Clients": "2a04943b-b6a7-4f65-8786-2bb6131b59f6",
   "Work IQ": "fdcc1f02-fc51-4226-8753-f668596af7f7",
   "AI Services community forum": "09041fae-0b25-ec11-b6e6-000d3a4f0858",
-  "Microsoft Copilot desktop app ID": "0ec893e0-5785-4de6-99da-4ed124e5296c"
+  "Microsoft Copilot desktop app ID": "0ec893e0-5785-4de6-99da-4ed124e5296c",
+  "Azure AKS Compute Sandbox Groups": "1eeacc2b-ec4a-4b1e-977a-2b5fef2131c6",
+  "Azure Machine Learning resource provider": "0736f41a-0425-4b46-bdb5-1563eff02385",
+  "Azure DevOps MCP": "2a72489c-aab2-4b65-b93a-a91edccf33b8",
+  "Azure Managed Grafana sign-in app": "6f2d169c-08f3-4a4c-a982-bcaf2d038c45",
+  "CloudNativeTesting":"847bd4c1-7486-4241-a783-f9bda69241c1"
 } 
