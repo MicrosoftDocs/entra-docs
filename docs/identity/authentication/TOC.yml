@@ -137,8 +137,6 @@
       href: configure-optional-group-claims-kerberos.md
     - name: Configure on-premises resource access for cloud-only identities
       href: configure-cloud-only-identities-on-premises-access-kerberos.md
-    - name: Kerberos server key rotation
-      href: kerberos-server-key-rotation.md
     - name: Configure Microsoft Entra Kerberos trust
       href: configure-microsoft-entra-kerberos-trust.md
     - name: Enable Kerberos channel binding
