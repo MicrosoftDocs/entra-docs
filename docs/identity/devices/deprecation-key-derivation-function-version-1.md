@@ -1,7 +1,6 @@
 ---
 title: Security update to remove support for KDFv1 algorithm for authentication
 description: Removal of Key Derivation Function version 1 algorithm and proactive guidance for device administrators.
-
 ms.topic: troubleshooting
 ms.date: 06/27/2025
 ms.reviewer: sgrandhi
