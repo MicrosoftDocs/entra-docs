@@ -4,7 +4,6 @@ description: Learn to harness AI-powered insights and automation and demonstrate
 ms.topic: best-practice
 ms.reviewer: gasinh
 ms.date: 03/19/2026
-
 #customer intent: As an administrator I want a structured approach to accelerate testing and value realization for Security Copilot in Entra
 ---
 # Microsoft Security Copilot in Microsoft Entra proof-of-concept guide

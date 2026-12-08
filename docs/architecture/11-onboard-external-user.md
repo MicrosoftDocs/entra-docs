@@ -4,7 +4,6 @@ description: Learn how to onboard external users to line of business application
 ms.topic: how-to
 ms.date: 08/25/2024
 ms.reviewer: gasinh
-
 ms.subservice: architecture
 ---
 

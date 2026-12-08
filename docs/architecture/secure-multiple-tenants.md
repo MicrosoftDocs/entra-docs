@@ -4,7 +4,6 @@ description: Introduction to resource isolation with multiple tenants in Microso
 ms.topic: concept-article
 ms.date: 7/5/2022
 ms.reviewer: gasinh
-
 ms.subservice: architecture
 ---
 
