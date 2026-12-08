@@ -1,7 +1,6 @@
 ---
 title: 'What is the provisioning agent?'
 description: This article describes the provisioning agent used by cloud sync and on-premsises app provisioning.
-
 ms.topic: concept-article
 ms.tgt_pltfrm: na
 ms.date: 04/09/2025

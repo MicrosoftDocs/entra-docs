@@ -1,7 +1,6 @@
 ---
 title: 'Microsoft Entra Connect cloud provisioning agent: Automatic upgrade'
 description: This article describes the built-in automatic upgrade feature in the Microsoft Entra Connect cloud provisioning agent.
-
 ms.topic: how-to
 ms.tgt_pltfrm: na
 ms.date: 04/09/2025

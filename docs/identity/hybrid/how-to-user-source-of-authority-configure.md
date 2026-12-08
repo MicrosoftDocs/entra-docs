@@ -6,7 +6,6 @@ ms.topic: how-to #Required; leave this attribute/value as-is
 ms.date: 11/02/2026
 ms.reviewer: dhanyahk
 ai-usage: ai-assisted
-
 #CustomerIntent: As a user administrator, I want to change the source of authority for a synced hybrid user so that their attributes can be fully managed in the cloud.
 ---
 
