@@ -6,7 +6,6 @@ ms.topic: concept-article
 ms.date: 11/03/2026
 ms.reviewer: dastrock
 ai-usage: ai-assisted
-
 #customer-intent: As a developer or IT administrator, I want to understand how agent service principals work and how they differ from traditional service principals, so that I can effectively implement authentication, and permissions for agent applications in my organization.
 ---
 

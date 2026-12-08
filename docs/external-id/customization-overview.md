@@ -1,6 +1,5 @@
 ---
 title: Microsoft Entra External ID Customization
-titleSuffix: ""
 description: Help your users recognize your brand and understand their next step with content, styling, and custom HTML in Microsoft Entra External ID.
 ms.topic: overview
 ms.date: 11/16/2026

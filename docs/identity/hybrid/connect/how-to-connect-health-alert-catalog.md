@@ -1,7 +1,6 @@
 ---
 title: Microsoft Entra Connect Health - Alert Catalog
 description: This document shows the catalog of all alerts in Microsoft Entra Connect Health.
-
 ms.subservice: hybrid-connect
 ms.tgt_pltfrm: na
 ms.topic: how-to

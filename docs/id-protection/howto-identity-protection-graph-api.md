@@ -1,7 +1,6 @@
 ---
 title: Microsoft Graph PowerShell SDK and Microsoft Entra ID Protection
 description: Query Microsoft Graph risk detections and associated information from Microsoft Entra ID
-
 ms.topic: how-to
 ms.date: 05/27/2025
 ms.reviewer: chuqiaoshi

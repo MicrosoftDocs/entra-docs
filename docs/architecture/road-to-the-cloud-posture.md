@@ -1,7 +1,6 @@
 ---
 title: Road to the cloud - Determine cloud transformation posture when moving identity and access management from Active Directory to Microsoft Entra ID
 description: Determine your cloud transformation posture when planning your migration of IAM from Active Directory to Microsoft Entra ID.
-documentationCenter: ''
 ms.topic: how-to
 ms.date: 07/27/2023
 ms.custom: references_regions

@@ -1,7 +1,6 @@
 ---
 title: 'Microsoft Entra Connect Sync: Understanding the architecture - Azure'
 description: This topic describes the architecture of Microsoft Entra Connect Sync and explains the terms used.
-
 ms.assetid: 465bcbe9-3bdd-4769-a8ca-f8905abf426d
 ms.tgt_pltfrm: na
 ms.topic: concept-article

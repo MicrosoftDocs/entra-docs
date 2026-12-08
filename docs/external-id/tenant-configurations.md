@@ -6,7 +6,6 @@ ms.subservice: external
 ms.topic: concept-article
 ms.date: 05/20/2025
 ms.custom: it-pro
-
 #customer intent: As a dev, DevOps, or IT admin, I want to learn about features supported in a CIAM tenant so that I can configure tenants according to my organization's needs. 
 ---
 # Workforce and external tenant configurations in Microsoft Entra External ID

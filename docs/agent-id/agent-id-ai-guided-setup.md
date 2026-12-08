@@ -3,7 +3,6 @@ title: AI-guided setup for Microsoft Entra Agent ID
 description: Use an AI coding assistant to provision a fleet blueprint and agent identities, review permissions, verify objects, and plan separate runtime integration.
 ms.topic: how-to
 ms.date: 11/05/2026
-ms.reviewer: arluca
 ai-usage: ai-assisted
 ---
 

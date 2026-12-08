@@ -6,7 +6,6 @@ ms.topic: how-to
 ms.date: 11/05/2026
 ms.reviewer: dastrock
 ai-usage: ai-assisted
-
 #customer-intent: As a developer building an agent hosting platform, I want to configure one blueprint for my fleet so that the runtime can provision agent identities and acquire tokens for each agent.
 ---
 

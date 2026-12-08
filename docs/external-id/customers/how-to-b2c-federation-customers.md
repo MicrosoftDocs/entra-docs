@@ -5,7 +5,6 @@ ms.topic: how-to
 ms.date: 05/20/2025
 ms.reviewer: brozbab
 ms.custom: it-pro
-
 #Customer intent: As a dev, devops, or it admin, I want to learn how to configure an Azure AD B2C tenant as an identity provider for my external tenant.
 ---
 # Add Azure AD B2C tenant as an OpenID Connect identity provider

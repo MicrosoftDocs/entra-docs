@@ -6,7 +6,6 @@ ms.subservice: external
 ms.topic: how-to
 ms.date: 11/11/2026
 ms.custom: it-pro, msecd-doc-authoring-1030
-
 #Customer intent: As a dev, devops, or it admin, I want to learn about how to enable sign in with alias/username through the Microsoft Entra admin center and Graph API.
 ---
 # Sign in with an alias or username

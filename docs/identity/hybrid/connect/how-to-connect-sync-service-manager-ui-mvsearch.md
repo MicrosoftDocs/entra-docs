@@ -1,7 +1,6 @@
 ---
 title: The Microsoft Entra Connect Sync Service Manager Metaverse Search| Microsoft Docs'
 description: Understand the Metaverse Search tab in the Synchronization Service Manager for Microsoft Entra Connect.
-
 ms.assetid: 20234dd4-3328-4817-b7ff-268f953d376d
 ms.tgt_pltfrm: na
 ms.topic: how-to

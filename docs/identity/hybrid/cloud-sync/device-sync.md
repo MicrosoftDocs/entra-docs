@@ -9,7 +9,6 @@ ms.topic: how-to
 ms.custom: msecd-doc-authoring-1028
 ms.date: 10/21/2026
 ai-usage: ai-generated
-
 #customer intent: As a hybrid identity administrator, I want to synchronize Active Directory computer objects to Microsoft Entra ID so that devices can become Microsoft Entra hybrid joined.
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: Troubleshoot entitlement management
 description: Learn about some items you should check to help you troubleshoot Microsoft Entra entitlement management.
-editor: markwahl-msft
+author: markwahl-msft
 ms.subservice: entitlement-management
 ms.topic: troubleshooting
 ms.date: 06/02/2025

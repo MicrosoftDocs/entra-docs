@@ -1,7 +1,6 @@
 ---
 title: Factors influencing the performance of Microsoft Entra Connect
 description: This document explains how various factors influence the Microsoft Entra Connect provisioning engine. These factors help organizations to plan their Microsoft Entra Connect deployment to make sure it meets their sync requirements.
-
 tags: azuread
 ms.subservice: hybrid-connect
 ms.topic: concept-article

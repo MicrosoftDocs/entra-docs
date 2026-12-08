@@ -6,7 +6,6 @@ ms.topic: concept-article
 ms.date: 11/05/2026
 ms.reviewer: dastrock
 ai-usage: ai-assisted
-
 #customer-intent: As a developer building an agent hosting platform, I want to understand how to provision and use an agent identity for each agent in my fleet so that every agent authenticates with its own identity.
 ---
 

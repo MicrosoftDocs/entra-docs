@@ -1,7 +1,6 @@
 ---
 title: 'Microsoft Entra Connect Sync: Enable AD recycle bin'
 description: This topic recommends the use of AD Recycle Bin feature with Microsoft Entra Connect.
-
 keywords: AD Recycle Bin, accidental deletion, source anchor
 ms.assetid: afec4207-74f7-4cdd-b13a-574af5223a90
 ms.tgt_pltfrm: na

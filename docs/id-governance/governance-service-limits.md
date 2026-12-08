@@ -3,7 +3,6 @@ title: Microsoft Entra ID Governance service limits
 description: This article details service limits for offerings within Microsoft Entra ID Governance
 ms.topic: concept-article
 ms.date: 12/10/2024
-
 #Customer Intent: As a customer, I want to become informed on service limits for offerings within Microsoft Entra ID Governance so that restraints are understood and can be accounted for.
 ---
 

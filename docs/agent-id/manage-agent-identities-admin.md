@@ -6,9 +6,7 @@ ms.topic: how-to
 ms.date: 11/06/2026
 ms.custom: msecd-doc-authoring-108
 ai-usage: ai-assisted
-
 #customer intent: As an IT administrator, I want a unified guide for managing agent identities in my organization so that I can efficiently view, govern, monitor, and secure agents across the full management lifecycle.
-
 ---
 
 # Manage agent identities in your organization

@@ -6,7 +6,6 @@ ms.topic: concept-article
 ms.date: 07/29/2026
 ms.custom: msecd-doc-authoring-1018
 ai-usage: ai-assisted
-
 #customer intent: As an IT admin, I want to understand the licensing requirements for Microsoft Entra ID Governance features so that I can ensure my organization has the correct licenses.
 ---
 

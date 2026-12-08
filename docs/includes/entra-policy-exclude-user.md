@@ -3,10 +3,6 @@ ms.service: entra-id
 ms.subservice: conditional-access
 ms.topic: include
 ms.date: 09/02/2025
-
-ms.author: joflore
-author: MicrosoftGuyJFlo
-manager: dougeby
 ---
 Conditional Access policies are powerful tools. We recommend excluding the following accounts from your policies:
 

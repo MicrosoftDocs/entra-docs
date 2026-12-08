@@ -4,7 +4,6 @@ description: Learn about the service limits and restrictions in an external tena
 ms.topic: reference
 ms.date: 07/07/2025
 ms.custom: it-pro
-
 #Customer intent: As an IT admin, I want to know about the service limits and restrictions in my external tenant.
 ---
 # Service limits and restrictions

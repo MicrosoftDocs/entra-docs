@@ -5,7 +5,6 @@ ai-usage: ai-assisted
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1030
 ms.date: 11/17/2026
-
 #customer intent: As an IT administrator, architect, or application developer, I want to compare authentication approaches so that I can choose an appropriate experience and ownership model for each customer-facing app.
 ---
 

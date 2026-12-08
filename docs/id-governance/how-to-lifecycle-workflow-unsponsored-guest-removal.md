@@ -6,7 +6,6 @@ ms.topic: how-to
 ms.date: 07/31/2026
 ms.custom: template-how-to
 ai-usage: ai-assisted
-
 #Customer Intent: As an IT admin, I want to manage unsponsored guests and automate their removal using Lifecycle Workflows to maintain security and compliance.
 ---
 

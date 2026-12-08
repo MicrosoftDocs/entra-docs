@@ -4,7 +4,6 @@ description: This article explains how to manage registry-only agents that don't
 ms.date: 11/05/2026
 ms.topic: how-to
 ai-usage: ai-assisted
-
 #customer intent: As an IT administrator, I want to manage registry-only agents that don't have associated agent identities so that I can maintain visibility and oversight of all agents in my organization's registry.
 ms.reviewer: jadedsouza
 ---

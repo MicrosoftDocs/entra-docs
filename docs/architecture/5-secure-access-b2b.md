@@ -4,7 +4,6 @@ description: Move to governed collaboration with Microsoft Entra B2B collaborati
 ms.topic: how-to
 ms.date: 02/22/2023
 ms.reviewer: gasinh
-
 ms.subservice: architecture
 ---
 

@@ -6,7 +6,6 @@ ms.tgt_pltfrm: na
 ms.topic: how-to
 ms.date: 05/15/2026
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1012
-ms.collection: 
 #customer intent: As an identity administrator, I want to use the Risky IP report workbook in Microsoft Entra Connect Health so that I can detect and respond to password spray or brute-force attacks against my AD FS endpoints.
 ---
 

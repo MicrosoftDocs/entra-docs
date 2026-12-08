@@ -7,9 +7,7 @@ ms.topic: how-to
 ms.custom: msecd-doc-authoring-1013
 ms.date: 06/15/2026
 ai-usage: ai-assisted
-
 #customer intent: As a hybrid identity administrator, I want to sign in to Microsoft Entra Connect Sync by using passwordless authentication so that I can install and configure synchronization without using a password.
-
 ---
 
 <!-- TODO: Confirm whether passwordless authentication for Microsoft Entra Connect Sync is in public preview. If it is, add the standard preview note or [!INCLUDE] near the top of the article. -->

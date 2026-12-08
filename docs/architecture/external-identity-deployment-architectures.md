@@ -4,7 +4,6 @@ description: Learn to securely deploy and operate Microsoft Entra External ID ar
 ms.reviewer: gasinh
 ms.topic: concept-article
 ms.date: 10/24/2024
-
 #CustomerIntent: As a Microsoft Entra ID administrator, I want securely deploy and operate Microsoft Entra ID and external identity deployment architectures with Microsoft Entra to enable use cases for workforces, partners, and consumers.
 ms.subservice: architecture
 ---

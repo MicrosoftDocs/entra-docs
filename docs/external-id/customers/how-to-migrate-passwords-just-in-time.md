@@ -4,7 +4,6 @@ description: Learn how to migrate passwords from another identity provider to Mi
 ai-usage: ai-assisted
 ms.topic: how-to
 ms.date: 04/03/2026
-
 ## Customer intent: As a developer or administrator responsible for managing user identities, I want to implement Just-In-Time (JIT) password migration to migrate user credentials from a legacy identity provider to Microsoft Entra External ID, so that users can continue using their existing passwords without requiring an immediate password reset or bulk migration of password hashes.
 ---
 # Just-in-time password migration to Microsoft Entra External ID

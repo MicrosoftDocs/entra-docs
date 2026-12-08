@@ -1,11 +1,8 @@
 ---
 title: Security guidance - Protect identities and secrets
 description: Improve your security posture with the Microsoft Entra Zero Trust assessment to protect identities and secrets.
-
 ms.topic: concept-article
 ms.date: 09/11/2025
-
-manager: pmwongera
 ms.reviewer: ramical
 #Customer Intent: As an IT admin, I want to understand how to protect identities and secrets so that I can prevent unauthorized access to critical resources.
 ---

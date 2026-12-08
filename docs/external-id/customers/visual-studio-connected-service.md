@@ -3,7 +3,6 @@ title: Get Started with the Microsoft identity platform Visual Studio's Connecte
 description: Learn how to use Visual Studio Connected Services to integrate Microsoft Entra ID into your applications right from your development environment.
 ms.topic: quickstart
 ms.date: 12/23/2024
-
 # Customer intent: As a dev, devops, or it admin, I want to use Visual Studio Connected Services to integrate Microsoft Entra ID authentication into my application
 ---
 

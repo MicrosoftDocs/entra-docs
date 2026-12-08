@@ -4,7 +4,6 @@ description: Learn how to configure Cloudflare Web Application Firewall (WAF) to
 ms.topic: how-to
 ms.date: 11/04/2025
 ms.custom: it-pro
-
 #CustomerIntent: As an IT administrator, I want to learn how to enable the Cloudflare Web Application Firewall (WAF) service for a Microsoft Entra External ID tenant with a Cloudflare WAF so that I can protect web applications from common exploits and vulnerabilities.
 ---
 # Configure Cloudflare with Microsoft Entra External ID

@@ -4,7 +4,7 @@ description: Learn how to use a quickstart to create custom credentials with mul
 ms.topic: how-to
 ms.date: 01/17/2025
 ms.custom: sfi-image-nochange
-#Customer intent: As a verifiable credentials administrator, I want to create a verifiable credential with multiple attestations. 
+#Customer intent: As a verifiable credentials administrator, I want to create a verifiable credential with multiple attestations.
 ---
 
 # Create verifiable credentials with multiple attestations

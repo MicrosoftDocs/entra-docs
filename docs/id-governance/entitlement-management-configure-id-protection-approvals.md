@@ -6,7 +6,6 @@ ms.topic: how-to #Required; leave this attribute/value as-is
 ms.date: 12/01/2026
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-assisted
-
 #Customer Intent: As an IT admin, I want to configure ID Protection-based approvals for access package requests so that I can ensure risky users are reviewed before gaining access to sensitive resources.
 ---
 

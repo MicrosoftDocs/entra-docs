@@ -4,8 +4,6 @@ description: This document provides reference information for the ADConnectivity
 ms.date: 04/09/2025
 ms.subservice: hybrid-connect
 ms.topic: reference
-
-ms.custom:
 ---
 # Microsoft Entra Connect:  ADConnectivityTools PowerShell Reference
 

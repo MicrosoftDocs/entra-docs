@@ -6,7 +6,6 @@ ms.topic: how-to
 ms.date: 11/05/2026
 ms.reviewer: dastrock
 ai-usage: ai-assisted
-
 #customer-intent: As a developer building an agent hosting platform with the Auth SDK sidecar, I want to create an agent identity for each agent I deploy so that every agent in my fleet has its own identity.
 ---
 

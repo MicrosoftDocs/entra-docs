@@ -2,7 +2,6 @@
 metadata:
   title: Migrate from Microsoft Entra Connect Sync to Cloud Sync FAQ
   description: Frequently asked questions about migrating from Microsoft Entra Connect Sync to Microsoft Entra Cloud Sync, including eligibility, timelines, feature parity, and post-migration behavior.
-  manager: mwongerapk
   ms.service: entra-id
   ms.topic: faq
   ms.date: 10/21/2026
