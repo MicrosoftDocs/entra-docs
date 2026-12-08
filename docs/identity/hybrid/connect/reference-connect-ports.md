@@ -1,7 +1,6 @@
 ---
 title: 'Hybrid Identity required ports and protocols - Azure'
 description: This page is a technical reference page for ports that are required to be open for Microsoft Entra Connect
-
 ms.assetid: de97b225-ae06-4afc-b2ef-a72a3643255b
 ms.tgt_pltfrm: na
 ms.topic: reference
