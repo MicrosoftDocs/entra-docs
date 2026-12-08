@@ -3,10 +3,10 @@ title: What are risk detections?
 description: Explore the full list of risk detections and their corresponding risk event types, along with a description of each risk event type.
 ms.service: entra-id-protection
 ms.topic: reference
-ms.date: 10/21/2026
+ms.date: 12/08/2026
 ms.reviewer: lvandenende
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1030
+ms.custom: msecd-doc-authoring-1033
 #customer intent: As an administrator, I want to understand Microsoft Entra ID Protection risk detections so that I can identify suspicious activity in my organization.
 ---
 
@@ -64,6 +64,7 @@ Select a risk detection from the list to view the description of the risk detect
 | [Microsoft Entra threat intelligence (user)](#microsoft-entra-threat-intelligence-user) | Real-time or Offline | Nonpremium | investigationsThreatIntelligence |
 | [Possible attempt to access Primary Refresh Token (PRT)](#possible-attempt-to-access-primary-refresh-token-prt) | Offline | Premium | attemptedPrtAccess |
 | [Suspicious API Traffic](#suspicious-api-traffic) | Offline | Premium | suspiciousAPITraffic |
+| [Suspicious authentication identifier reuse](#suspicious-authentication-identifier-reuse) | Offline | Nonpremium | suspiciousAuthenticationIdentifierReuse |
 | [Suspicious credential addition](#suspicious-credential-addition) | Real-time | Premium | suspiciousCredentialAddition |
 | [Suspicious sending patterns](#suspicious-sending-patterns) | Offline | Premium | suspiciousSendingPatterns |
 | [User reported suspicious activity](#user-reported-suspicious-activity) | Offline | Premium | userReportedSuspiciousActivity |
@@ -301,6 +302,13 @@ This risk detection is reported when abnormal GraphAPI traffic or directory enum
 
 - Calculated offline
 - License requirement: Microsoft Entra ID P2
+
+### Suspicious authentication identifier reuse
+
+This risk detection identifies sign-ins associated with authentication identifiers, such as a correlation ID, browser ID, or nonce, that show unusual reuse across multiple users or tenants. These identifiers aren't normally shared, so reuse might indicate that an attacker is using the same identifier across multiple accounts and that the user's account is compromised.
+
+- Calculated offline.
+- License requirement: Microsoft Entra ID Free or Microsoft Entra ID P1.
 
 ### Suspicious credential addition
 
