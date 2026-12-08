@@ -5,6 +5,7 @@ ms.topic: how-to
 ms.date: 06/18/2026
 ms.reviewer: elkuzmen
 ms.custom: ge-structured-content-pilot, sfi-ga-nochange
+ai-usage: ai-assisted
 #Customer Intent: As an IT admin, I want to add a custom domain to my Microsoft Entra tenant so that I can use my organization's domain name for user accounts.
 ---
 
@@ -38,7 +39,7 @@ After you get your domain name, you can create your first directory. Sign in to 
 After you create your directory, you can add your custom domain name.
 
 > [!IMPORTANT]
-> When updating domain information, you might be unable to complete the process and encounter an HTTP 500 Internal Server Error message. Under some conditions, this error might be expected. This message might appear if you try to use a protected DNS suffix. Protected DNS suffixes might only be used by Microsoft. If you believe that this operation should have been completed successfully, contact your Microsoft representative for assistance.
+> When updating domain information, you might encounter an HTTP 500 Internal Server Error and be unable to complete the process. This error might be expected under some conditions. One possible cause is an attempt to use a protected DNS suffix, which only Microsoft can use. If you believe that this operation should have been completed successfully, contact your Microsoft representative for assistance.
 
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Domain Name Administrator](~/identity/role-based-access-control/permissions-reference.md#domain-name-administrator).
 
@@ -46,12 +47,12 @@ After you create your directory, you can add your custom domain name.
 
     :::image type="content" source="media/add-custom-domain/add-custom-domain.png" alt-text="Screenshot of Custom domain names page, with Add custom domain shown.":::
 
+> [!IMPORTANT]
+> You must include *.com*, *.net*, or any other top-level extension for this to work. When adding a custom domain, the password policy values will be inherited from the initial domain.
+
 1. In **Custom domain name**, enter your organization's domain, in this example, *contoso.com*. Select **Add domain**.
 
     :::image type="content" source="media/add-custom-domain/add-custom-domain-blade.png" alt-text="Screenshot of Custom domain names page, with Add custom domain page.":::
-
-> [!IMPORTANT]
-> You must include *.com*, *.net*, or any other top-level extension for this to work. When adding a custom domain, the password policy values will be inherited from the initial domain.
 
 1. The unverified domain appears. The **contoso.com** page appears showing the DNS information needed to validate your domain ownership. Save this information.
 
@@ -59,11 +60,9 @@ After you create your directory, you can add your custom domain name.
 
 ## Add your DNS information to the domain registrar
 
-Follow these steps:
+After you add your custom domain name, use the DNS information from the domain's page in the Microsoft Entra admin center to verify ownership of your domain name.
 
-1. After you add your custom domain name, you must return to your domain registrar and add the DNS information you copied from the previous step. Creating this TXT or MX record for your domain verifies ownership of your domain name.
-
-1. Go back to your domain registrar and create a new TXT or MX record for your domain based on your copied DNS information. Set the time to live (TTL) to 3600 seconds (60 minutes), and then save the record.
+- Return to your domain registrar and create a new TXT or MX record for your domain using that DNS information. Set the time to live (TTL) to 3600 seconds (60 minutes), and then save the record.
 
 > [!IMPORTANT]
 > You can add as many custom domain names as you need. However, each domain gets its own TXT or MX record. Be careful when you enter the information at the domain registrar. If you enter the wrong or duplicate information by mistake, you'll have to wait until the TTL times out (60 minutes) before you can try again.
