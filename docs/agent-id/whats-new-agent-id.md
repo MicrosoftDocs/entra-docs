@@ -4,9 +4,7 @@ description: Learn about new features and updates in Microsoft Entra Agent ID at
 ms.topic: whats-new
 ms.date: 10/23/2026
 ai-usage: ai-assisted
-
 #customer-intent: As an IT admin or developer, I want to understand what's new in Microsoft Entra Agent ID at general availability so that I can take advantage of new features for securing AI agents in my organization.
-
 ---
 
 # What's new in Microsoft Entra Agent ID

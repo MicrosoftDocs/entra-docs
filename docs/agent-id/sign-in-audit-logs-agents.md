@@ -5,7 +5,6 @@ ms.topic: concept-article
 ms.date: 11/06/2026
 ms.reviewer: egreenberg14
 ai-usage: ai-assisted
-
 # Customer intent: As an IT admin, I need to know what information is available in the sign-in logs so that I can use the logs to monitor the health of my tenant and troubleshoot issues.
 ---
 # Microsoft Entra Agent ID logs

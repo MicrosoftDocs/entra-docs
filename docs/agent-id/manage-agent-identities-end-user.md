@@ -5,7 +5,6 @@ ms.custom: entra-id-governance
 ms.topic: how-to
 ms.date: 11/06/2026
 ai-usage: ai-assisted
-
 #CustomerIntent: As an agent identity owner, I want to manage the agents I own so that I can control their access and functionality.
 ---
 

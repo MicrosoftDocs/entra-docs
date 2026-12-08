@@ -6,7 +6,6 @@ ms.topic: how-to
 ms.date: 11/05/2026
 ms.reviewer: dastrock
 ai-usage: ai-assisted
-
 #customer-intent: As a developer building an agent hosting platform with ASP.NET Core, I want to authenticate users and make sure they can only reach the agents they're allowed to use.
 ---
 

@@ -5,7 +5,6 @@ titleSuffix: Microsoft Entra Agent ID
 ms.date: 11/06/2026
 ms.topic: concept-article
 ai-usage: ai-assisted
-
 #customer-intent: As a developer or IT administrator building AI agents, I want to understand agent identity blueprints so that I can properly create, authenticate, and manage agent identities within my organization's Microsoft Entra environment.
 ---
 

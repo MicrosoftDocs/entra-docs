@@ -6,7 +6,6 @@ ms.topic: how-to
 ms.date: 11/05/2026
 ai-usage: ai-assisted
 ms.reviewer: dastrock
-
 #customer-intent: As a developer or administrator, I want to grant Microsoft Graph application permissions to an agent identity so that it can call APIs as itself without a signed-in user.
 ---
 

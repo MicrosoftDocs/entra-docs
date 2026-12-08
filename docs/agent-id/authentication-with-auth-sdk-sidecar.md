@@ -6,7 +6,6 @@ ms.topic: concept-article
 ms.date: 11/05/2026
 ai-usage: ai-assisted
 ms.reviewer: dastrock
-
 #customer-intent: As an agent developer, I want to understand the Auth SDK sidecar so that my agent can use Microsoft Entra authentication without handling credentials or tokens directly.
 ---
 

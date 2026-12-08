@@ -5,7 +5,6 @@ titleSuffix: Microsoft Entra Agent ID
 ms.topic: how-to
 ms.date: 10/29/2026
 ms.reviewer: dastrock
-
 #customer-intent: As a developer or IT administrator, I want to create an agent's user account so that my agent can act as a digital worker in Microsoft Entra.
 ---
 
