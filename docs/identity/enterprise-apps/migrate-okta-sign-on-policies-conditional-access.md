@@ -1,7 +1,6 @@
 ---
 title: Tutorial to migrate Okta sign-on policies to Microsoft Entra Conditional Access
 description: Learn how to migrate Okta sign-on policies to Microsoft Entra Conditional Access.
-manager: martinco
 ms.topic: tutorial
 ms.date: 01/13/2023
 ms.reviewer: gasinh

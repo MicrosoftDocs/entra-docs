@@ -1,7 +1,7 @@
 ---
 title: What is entitlement management?
 description: Get an overview of entitlement management and how you can use it to manage access to groups, applications, and SharePoint Online sites for internal and external identities.
-editor: markwahl-msft
+author: markwahl-msft
 ms.subservice: entitlement-management
 ms.topic: reference
 ms.date: 11/25/2024

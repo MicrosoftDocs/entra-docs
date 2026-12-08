@@ -1,7 +1,7 @@
 ---
 title: Microsoft Entra ID Governance
 description: Microsoft Entra ID Governance enables you to balance your organization's need for security and end user productivity with the right processes and visibility.
-editor: markwahl-msft
+author: markwahl-msft
 ms.topic: overview
 ms.date: 11/17/2026
 ms.custom: msecd-doc-authoring-1031

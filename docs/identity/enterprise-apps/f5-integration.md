@@ -1,7 +1,6 @@
 ---
 title: Integrate F5 BIG-IP with Microsoft Entra ID
 description: Integrate F5 BIG-IP with Microsoft Entra ID for secure hybrid access (SHA) to improve access and security.
-manager: martinco
 ms.topic: how-to
 ms.date: 06/28/2024
 ms.reviewer: gasinh

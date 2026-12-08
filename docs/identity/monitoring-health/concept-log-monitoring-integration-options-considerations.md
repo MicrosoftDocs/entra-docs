@@ -5,7 +5,6 @@ ms.topic: concept-article
 ms.date: 05/27/2025
 ms.reviewer: egreenberg14
 # Customer intent: As an IT admin, I need to know what options are available for integrating Microsoft Entra activity logs with storage and analysis tools so I can choose the best option for my organization.
-
 ---
 # What are the Microsoft Entra activity log integration options?
 

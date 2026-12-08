@@ -1,7 +1,7 @@
 ---
 title: Delegate access governance to access package managers in entitlement management
 description: Learn how to delegate access governance from IT administrators to access package managers and project managers so that they can manage access themselves.
-editor: markwahl-msft
+author: markwahl-msft
 ms.subservice: entitlement-management
 ms.topic: how-to
 ms.date: 07/15/2024

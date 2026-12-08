@@ -4,7 +4,6 @@ description: Learn how to automatically provision and deprovision user accounts 
 ms.topic: how-to
 ms.date: 10/22/2026
 ai-usage: ai-assisted
-
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to Puzzel so that I can streamline the user management process and ensure that users have the appropriate access to Puzzel.
 --- 
 

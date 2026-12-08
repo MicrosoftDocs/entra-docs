@@ -1,7 +1,6 @@
 ---
 title: Configure F5 BIG-IP Easy Button for SSO to SAP ERP
 description: Learn to secure SAP Enterprise Resource Planning (ERP) using Microsoft Entra ID with F5 BIG-IP Easy Button Guided Configuration.
-manager: martinco
 ms.topic: how-to
 ms.date: 06/28/2024
 ms.reviewer: gasinh

@@ -1,7 +1,6 @@
 ---
 title: Isolation Scope For User Assigned Managed Identities
 description: Learn about isolation scope for user-assigned managed identities and how it improves security and resilience.
-ms.reviewer: arluca
 ms.topic: concept-article
 ms.date: 07/16/2025
 ---

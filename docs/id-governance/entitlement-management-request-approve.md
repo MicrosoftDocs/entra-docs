@@ -1,7 +1,7 @@
 ---
 title: Approve or deny access requests - entitlement management
 description: Learn how to use the My Access portal to approve or deny requests to an access package in Microsoft Entra entitlement management.
-editor: mamtakumar
+author: mamtakumar
 ms.subservice: entitlement-management
 ms.topic: how-to
 ms.date: 06/18/2025

@@ -1,10 +1,9 @@
 ---
 title: Create verifiable credentials for an ID token hint
 description: In this article, you learn how to use a quickstart to create a custom verifiable credential for an ID token hint.
-documentationCenter: ''
 ms.topic: how-to
 ms.date: 01/31/2025
-#Customer intent: As a verifiable credentials administrator, I want to create a verifiable credential for the ID token hint scenario. 
+#Customer intent: As a verifiable credentials administrator, I want to create a verifiable credential for the ID token hint scenario.
 ---
 
 # Create verifiable credentials for an ID token hint

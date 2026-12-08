@@ -1,7 +1,6 @@
 ---
 title: Data operational considerations
 description: Learn how
-manager: martinco
 ms.topic: concept-article
 ms.date: 01/31/2023
 ms.reviewer: jricketts

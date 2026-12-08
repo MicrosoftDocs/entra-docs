@@ -1,7 +1,6 @@
 ---
 title: Workload Identity Federation
 description: Learn how workload identify federation enables secure access to Microsoft Entra protected resources from external software workloads without managing secrets.
-
 ms.topic: concept-article
 ms.date: 04/09/2025
 ms.reviewer: hosamsh

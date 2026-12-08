@@ -1,7 +1,6 @@
 ---
 title: CSS reference guide for customizing company branding
 description: Reference guide for the CSS template selectors for customizing Microsoft Entra sign-in page company branding.
-manager: pmwongera
 ms.topic: reference
 ms.date: 08/18/2026
 ms.reviewer: almars

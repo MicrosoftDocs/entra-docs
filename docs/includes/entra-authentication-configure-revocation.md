@@ -1,10 +1,8 @@
 ---
-author: justinha
 ms.service: entra-id
 ms.custom: no-azure-ad-ps-ref
 ms.topic: include
 ms.date: 02/17/2025
-ms.author: justinha
 ---
 
 To revoke a client certificate, Microsoft Entra ID fetches the certificate revocation list (CRL) from the URLs uploaded as part of certificate authority information and caches it. The last publish timestamp (**Effective Date** property) in the CRL is used to ensure the CRL is still valid. The CRL is periodically referenced to revoke access to certificates that are a part of the list.

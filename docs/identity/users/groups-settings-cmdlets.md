@@ -5,7 +5,6 @@ ms.topic: how-to
 ms.date: 06/05/2025
 ms.reviewer: yukarppa
 ms.custom: it-pro, has-azure-ad-ps-ref, azure-ad-ref-level-one-done
-
 ---
 # Microsoft Entra cmdlets for configuring group settings
 

@@ -1,7 +1,6 @@
 ---
 title: Configure workload identity for SAP SuccessFactors provisioning
 description: Learn how to replace basic authentication with short-lived, federated OpenID Connect tokens for Microsoft Entra provisioning to SAP SuccessFactors.
-manager: pmwongera
 ms.service: entra-id
 ms.subservice: app-provisioning
 ms.topic: how-to

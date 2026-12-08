@@ -1,7 +1,6 @@
 ---
 title: Configure CMMC Level 2 Identification and Authentication (IA) controls
 description: Learn how to configure Microsoft Entra ID to meet CMMC Level 2 Identification and authorization requirements.
-manager: martinco
 ms.service: entra
 ms.subservice: standards
 ms.topic: concept-article

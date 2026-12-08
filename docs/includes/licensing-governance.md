@@ -1,11 +1,9 @@
 ---
 title: include file
 description: include file
-author: owinfreyATL
 ms.service: entra-id
 ms.topic: include
 ms.date: 03/27/2026
-ms.author: owinfrey
 ms.custom: include file
 ---
 
