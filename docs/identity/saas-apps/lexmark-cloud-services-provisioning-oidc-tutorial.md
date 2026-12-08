@@ -32,7 +32,7 @@ The scenario outlined in this article assumes that you already have the followin
 ## Step 1: Plan your provisioning deployment
 1. Learn about [how the provisioning service works](~/identity/app-provisioning/user-provisioning.md).
 2. Determine who is in [scope for provisioning](~/identity/app-provisioning/define-conditional-rules-for-provisioning-user-accounts.md).
-3. Determine what data to [map between Microsoft Entra ID and Adobe Identity Management (OIDC)](~/identity/app-provisioning/customize-application-attributes.md).
+3. Determine what data to [map between Microsoft Entra ID and Lexmark Cloud Services (OIDC)](~/identity/app-provisioning/customize-application-attributes.md).
 
 <a name='step-2-configure-lexmark-cloud-services-oidc-to-support-provisioning-with-azure-ad'></a>
 
