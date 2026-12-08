@@ -4,7 +4,6 @@ description: Learn about known issues in external tenants.
 ms.topic: concept-article
 ms.date: 07/07/2025
 ms.custom: it-pro
-
 ---
 
 # Known issues with Microsoft Entra External ID for external-facing apps

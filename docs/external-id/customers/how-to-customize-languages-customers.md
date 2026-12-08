@@ -5,7 +5,6 @@ ms.topic: how-to
 ms.date: 11/11/2026
 ms.custom: it-pro, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-
 # Customer intent: As a developer, DevOps engineer, or IT admin, I want to add customized browser languages to my app's authentication experience.
 ---
 # Customize browser language for authentication experience

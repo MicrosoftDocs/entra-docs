@@ -1,6 +1,4 @@
 ---
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
 ms.topic: include

@@ -1,7 +1,6 @@
 ---
 title: "Migrate to CrossTenantAccessPolicy Microsoft Graph API v2"
 description: Learn how to Migrate to version 2 of the CrossTenantAccessPolicy Microsoft Graph API.
-
 ROBOTS: NOINDEX, NOFOLLOW
 ms.topic: how-to
 ms.date: 04/24/2025

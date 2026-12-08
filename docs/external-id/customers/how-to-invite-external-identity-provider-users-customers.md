@@ -7,7 +7,6 @@ ms.topic: how-to
 ms.date: 10/12/2026
 ms.custom: it-pro, msecd-doc-authoring-1026
 ai-usage: ai-assisted
-
 #customer intent: As an IT admin or developer, I want to route invited users to a specific external identity provider so that they can access my application by using their existing credentials.
 ---
 

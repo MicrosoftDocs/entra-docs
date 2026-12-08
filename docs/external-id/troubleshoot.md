@@ -6,7 +6,6 @@ ms.date: 02/19/2025
 tags: active-directory
 ms.custom: it-pro, no-azure-ad-ps-ref
 ms.collection: M365-identity-device-management
-
 # Customer intent: As an IT admin troubleshooting Microsoft Entra B2B collaboration, I want to find remedies for common problems, so that I can resolve issues and ensure smooth collaboration between organizations.
 ---
 
