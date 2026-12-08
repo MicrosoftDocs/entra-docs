@@ -6,6 +6,7 @@ ms.subservice: standards
 ms.topic: how-to
 author: janicericketts
 ms.author: jricketts
+manager: gasinh
 ms.reviewer: martinco
 ms.date: 05/23/2023
 ms.custom: it-pro

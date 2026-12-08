@@ -1,7 +1,7 @@
 ---
 title: Create an access review of PIM for Groups (preview)
 description: Learn how to create an access review of PIM for Groups in Microsoft Entra ID.
-editor: markwahl-msft
+author: markwahl-msft
 ms.subservice: access-reviews
 ms.topic: how-to
 ms.date: 03/12/2026

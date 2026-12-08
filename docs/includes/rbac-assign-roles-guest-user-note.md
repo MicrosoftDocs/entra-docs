@@ -1,11 +1,9 @@
 ---
 title: include file
 description: include file
-author: rolyon
 ms.service: entra-id
 ms.topic: include
 ms.date: 03/04/2024
-ms.author: rolyon
 ---
 
 > [!NOTE]

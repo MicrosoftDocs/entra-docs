@@ -1,4 +1,6 @@
 ---
+title: Cross tenant customer-managed key (CMK) overview - Azure
+description: include file for cross-tenant customer-managed key (CMK) overview
 author: karavar
 ms.author: vakarand
 ms.date: 09/01/2022
@@ -6,9 +8,6 @@ ms.service: entra-id
 ms.subservice: managed-identities
 ms.custom: has-azure-ad-ps-ref
 ms.topic: include
-title: Cross tenant customer-managed key (CMK) overview - Azure
-description: include file for cross-tenant customer-managed key (CMK) overview
-
 ---
 
 ## About cross-tenant customer-managed keys

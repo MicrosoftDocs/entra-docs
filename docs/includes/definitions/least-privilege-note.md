@@ -1,6 +1,4 @@
 ---
-ms.author: joflore
-author: MicrosoftGuyJFlo
 ms.service: entra-id
 ms.topic: include
 ms.date: 01/24/2025

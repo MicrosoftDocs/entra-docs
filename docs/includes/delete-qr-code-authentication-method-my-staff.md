@@ -1,10 +1,8 @@
 ---
- author: justinha
- ms.service: entra-id
- ms.topic: include
- ms.date: 02/12/2025
- ms.author: justinha
- ms.custom: include file
+ms.service: entra-id
+ms.topic: include
+ms.date: 02/12/2025
+ms.custom: include file
 ---
 
 1. To delete the QR code auth method itself, click **Delete QR code method**.

@@ -1,12 +1,9 @@
 ---
 title: include file
 description: include file
-
-author: daveba
 ms.service: entra-id
 ms.topic: include
 ms.date: 08/30/2018
-ms.author: daveba
 ms.custom: include file
 ---
 

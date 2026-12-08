@@ -1,11 +1,9 @@
 ---
 title: Microsoft Entra Agent ID licensing
 description: Microsoft Entra Agent ID licensing details
-author: shlipsey3
 ms.service: entra
 ms.topic: include
 ms.date: 05/14/2026
-ms.author: sarahlipsey
 ms.custom: include file
 ---
 

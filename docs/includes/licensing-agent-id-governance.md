@@ -1,11 +1,9 @@
 ---
 title: Microsoft Entra ID Governance for agent identities licensing
 description: Microsoft Entra ID Governance for agent identities licensing details
-author: shlipsey3
 ms.service: entra
 ms.topic: include
 ms.date: 06/23/2026
-ms.author: sarahlipsey
 ms.custom: include file
 ---
 

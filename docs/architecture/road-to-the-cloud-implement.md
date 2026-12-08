@@ -1,7 +1,6 @@
 ---
 title: Road to the cloud - Implement a cloud-first approach when moving identity and access management from Active Directory Domain Services (AD DS) to Microsoft Entra ID
 description: Implement a cloud-first approach as part of planning your migration of IAM from Active Directory Domain Services (AD DS) to Microsoft Entra ID.
-documentationCenter: ''
 ms.topic: how-to
 ms.date: 07/30/2025
 ms.custom: references_regions

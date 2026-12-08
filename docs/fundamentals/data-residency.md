@@ -1,7 +1,6 @@
 ---
 title: Microsoft Entra ID and data residency
 description: Use residency data to manage access, achieve mobility scenarios, and secure your organization.
-manager: martinco
 ms.topic: concept-article
 ms.date: 11/06/2025
 ms.reviewer: jricketts

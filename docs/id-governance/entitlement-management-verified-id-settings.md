@@ -1,7 +1,7 @@
 ---
 title: Configure Verified ID settings for an access package in entitlement management
 description: Learn how to configure verified ID settings for an access package in entitlement management.
-editor: HANKI
+author: HANKI
 ms.subservice: entitlement-management
 ms.topic: how-to
 ms.date: 10/17/2024
