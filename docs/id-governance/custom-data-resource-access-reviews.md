@@ -89,7 +89,7 @@ With a catalog created, you can add custom data provided resources to it by doin
 
 1. On the **resources** tab, select the catalog where you added the resources and select **Next**.
 
-1. On the **Reviewers and schedule** tab, select reviewers. You can configure two-stage reviews with the managers of the users whose access is being reviewed in the first stage and resource owners in the second stage. Resource owners depend on the resource type:
+1. On the **Reviewers and schedule** tab, select reviewers. You can configure two-stage reviews. For each stage, select **Managers of users**, **Resource owner(s)**, or **Users review their own access**. Resource owners depend on the resource type:
 
     - For applications, the application owners review access.
     - For groups, the group owners review access.
