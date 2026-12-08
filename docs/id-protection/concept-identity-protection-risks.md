@@ -7,7 +7,6 @@ ms.date: 10/21/2026
 ms.reviewer: lvandenende
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
-
 #customer intent: As an administrator, I want to understand Microsoft Entra ID Protection risk detections so that I can identify suspicious activity in my organization.
 ---
 
