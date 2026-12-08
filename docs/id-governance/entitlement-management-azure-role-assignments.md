@@ -5,7 +5,6 @@ ms.service: entra-id-governance
 ms.subservice: entitlement-management
 ms.topic: how-to #Required; leave this attribute/value as-is
 ms.date: 04/07/2026
-
 #CustomerIntent: As an IT administrator, I want to assign Azure RBAC roles to access packages so that I can manage resource access efficiently.
 ---
 

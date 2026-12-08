@@ -6,7 +6,6 @@ ms.topic: how-to
 ms.date: 11/24/2026
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-
 #Customer Intent: As an IT admin, I want to create custom extensions so that I can determine approvers of an access package externally.
 ---
 
