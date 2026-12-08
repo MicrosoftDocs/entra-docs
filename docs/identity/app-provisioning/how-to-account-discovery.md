@@ -7,9 +7,7 @@ ms.reviewer: arvinh
 ms.service: entra-id
 ms.subservice: app-provisioning
 ai-usage: ai-assisted
-
 #Customer intent: As an IT administrator, I want to discover existing users and groups in target applications and match them to Microsoft Entra ID identities so I can identify unmanaged accounts and bring them under governance.
-
 ---
 
 # Discover identities in target applications with account discovery 
