@@ -6,7 +6,7 @@ ms.author: tilarso
 ms.service: entra-id
 ms.subservice: conditional-access
 ms.topic: how-to
-ms.date: 11/11/2026
+ms.date: 12/08/2026
 ms.custom: msecd-doc-authoring-108
 ai-usage: ai-generated
 #customer intent: As an administrator, I want to configure identity verification policies so that users complete the appropriate verification journey without weakening resource protection.
@@ -17,6 +17,8 @@ ai-usage: ai-generated
 Use Conditional Access to require identity verification for protected resource access or to add security to onboarding and account recovery. Choose the policy's scenario, configure an eligible verification profile, and test the user journey and policy outcome before rollout.
 
 ## Prerequisites
+
+During preview, these identity verification journeys don't support invited or external guest users, including B2B collaboration guests, or users who authenticate through federation. Scope identity verification policies to [eligible users](../../verified-id/high-assurance.md#user-eligibility). Keep existing resource-access protections for unsupported users; don't exclude them from unrelated policies to work around this limitation.
 
 Prepare the following before configuring a pilot:
 
