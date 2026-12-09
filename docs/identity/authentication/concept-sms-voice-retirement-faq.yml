@@ -3,7 +3,7 @@ metadata:
   title: FAQ for Microsoft-provided SMS and voice retirement
   description: Frequently asked questions about the retirement of Microsoft-provided SMS and voice authentication in Microsoft Entra ID and the move to passkeys.
   ms.topic: faq
-  ms.date: 12/03/2026
+  ms.date: 12/09/2026
   author: marinasanchezz1
   ms.author: marisanchez
   ai-usage: ai-assisted
@@ -62,6 +62,10 @@ sections:
           To stop registration campaign nudges, go to **Entra ID** > **Authentication methods** > **Registration campaign** in the Microsoft Entra admin center, select **Edit**, set **State** to **Disabled**, and select **Save**. For more information, see [Configure the registration campaign policy](how-to-mfa-registration-campaign.md#enable-the-registration-campaign-policy-by-using-the-microsoft-entra-admin-center).
 
           Disabling the registration campaign doesn't opt users out of the blocking passkey registration requirement on their applicable SMS and voice retirement date.
+      - question: |
+          Will users who only use SMS first-factor sign-in receive a passkey registration campaign prompt?
+        answer: |
+          No. Users who only use SMS sign-in as their primary authentication method aren't nudged by the passkey registration campaign by default because that registration experience is triggered only after a user completes multifactor authentication. Organizations should proactively identify these users and plan their migration to stronger, supported sign-in methods before SMS sign-in is retired.
       - question: |
           What about SSPR (self-service password reset)?
         answer: |
