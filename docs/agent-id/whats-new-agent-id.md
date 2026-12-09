@@ -2,7 +2,7 @@
 title: What's new in Microsoft Entra Agent ID
 description: Learn about new features and updates in Microsoft Entra Agent ID at general availability, including non-Microsoft integrations, migration guides, and enterprise governance.
 ms.topic: whats-new
-ms.date: 10/23/2026
+ms.date: 12/06/2026
 ai-usage: ai-assisted
 #customer-intent: As an IT admin or developer, I want to understand what's new in Microsoft Entra Agent ID at general availability so that I can take advantage of new features for securing AI agents in my organization.
 ---
@@ -12,6 +12,10 @@ ai-usage: ai-assisted
 Microsoft Entra Agent ID is now generally available. This release brings first-class identity and access management to AI agents, enabling organizations to authenticate, authorize, govern, and protect agent identities at enterprise scale. Microsoft Entra Agent ID extends Zero Trust principles to AI workloads with purpose-built identity constructs, specialized OAuth flows, and comprehensive security controls.
 
 This article summarizes the key capabilities and documentation currently available.
+
+## Dynamic agent risk (preview)
+
+Dynamic agent risk combines correlated signals from Microsoft Entra ID Protection, Microsoft Defender, and Microsoft Purview with an agent's exposure and blast radius to assess overall risk. The updated [Risky agents](../id-protection/concept-risky-agents.md) article explains assessment coverage by agent type, licensing and roles, investigation and remediation, risk-based Conditional Access, and Microsoft Graph and export options.
 
 ## Local agent authentication (preview)
 
