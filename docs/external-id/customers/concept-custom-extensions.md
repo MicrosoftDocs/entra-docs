@@ -91,5 +91,6 @@ To learn more about custom authentication extensions, see the following articles
 - [Create a REST API with a token issuance start event](~/identity-platform/custom-extension-tokenissuancestart-setup.md).
 - [Configure a custom claims provider for a token issuance event](~/identity-platform/custom-extension-tokenissuancestart-configuration.md).
 - [Configure custom authentication extensions for attribute collection start and submit events](~/identity-platform/custom-extension-attribute-collection.md) with a sample OpenID Connect application.
+- [Synchronize password resets to a legacy identity provider with OnPasswordUpdate (Preview)](how-to-synchronize-password-resets-to-legacy-identity-provider.md).
 
 See the [Microsoft Entra External ID Developer Center](https://aka.ms/ciam/dev) for the latest developer content and resources.

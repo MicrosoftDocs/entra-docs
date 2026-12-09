@@ -17,6 +17,8 @@ If you're an Azure AD B2C customer and haven't yet reviewed the available option
 > [!NOTE]
 > If you have access to user passwords, either at rest or runtime, in your legacy system, you can also proactively populate them. For more information, see [Migrate users and credentials to External ID](how-to-migrate-users.md).
 
+If you also need to synchronize password resets from External ID back to your legacy provider during coexistence, see [Synchronize password resets to a legacy identity provider (Preview)](how-to-synchronize-password-resets-to-legacy-identity-provider.md).
+
 [!INCLUDE [active-directory-b2c-end-of-sale-notice.md](../includes/active-directory-b2c-end-of-sale-notice.md)]
 
 ## Prerequisites
