@@ -5,7 +5,6 @@ ms.reviewer: gasinh
 ms.service: entra-id-protection
 ms.topic: concept-article
 ms.date: 10/31/2025
-
 #CustomerIntent: As an identity administrator, I want to use real-time risk detection features in Microsoft Entra ID Protection so that I can grant user access to protected resources.
 ---
 # Microsoft Entra ID Protection scenario: Real-time risk detection for protected resources

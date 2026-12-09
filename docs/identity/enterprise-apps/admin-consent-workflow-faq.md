@@ -6,7 +6,6 @@ ms.date: 05/27/2022
 ms.reviewer: ergreenl
 ms.collection: M365-identity-device-management
 ms.custom: enterprise-apps
-
 #customer intent: As a user of the Microsoft Entra admin consent workflow, I want to understand the functionality and troubleshooting steps, so that I can effectively enable and manage access requests for applications in my organization.
 ---
 
@@ -22,7 +21,7 @@ Reviewers can only see admin requests that are created after they're designated 
 
 ## As a reviewer, why do I see multiple requests for the same application?
   
-If an application is configured to use static and dynamic consent to request access to their user’s data, you'll see two admin consent requests. One request represents the static permissions, and the other represents the dynamic permissions.
+If an application is configured to use static and dynamic consent to request access to their user’s data, you'll see two admin consent requests. One request represents the static consent permissions, and the other represents the dynamic consent permissions.
 
 ## As a requestor, can I check the status of my request?
 

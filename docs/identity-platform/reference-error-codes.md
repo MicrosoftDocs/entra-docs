@@ -1,12 +1,8 @@
 ---
 title: Microsoft Entra authentication & authorization error codes
 description: Learn about the AADSTS error codes that are returned from the Microsoft Entra security token service (STS).
-manager: pmwongera
-ms.custom: 
 ms.date: 02/03/2025
-ms.reviewer: ludwignick
 ms.service: identity-platform
-
 ms.topic: error-reference
 #Customer intent: As a developer troubleshooting authentication errors, I want to understand the meaning and possible resolutions for the AADSTS error codes returned by the Microsoft Entra security token service, so that I can effectively debug and fix authentication issues in my application.
 ---
@@ -199,6 +195,7 @@ The `error` field has several possible values - review the protocol documentatio
 | AADSTS50156 | Device tokens are not supported for V2 resource. |
 | AADSTS50157 | User redirection required for routing. |
 | AADSTS50158 | External security challenge not satisfied. User will be redirected to another page or authentication provider to satisfy additional authentication challenges. The user is required to satisfy additional requirements before finishing authentication, and was redirected to another page (such as terms of use or a third party MFA provider). This code alone doesn't indicate a failure on your users' part to sign in. The sign in logs may indicate that this challenge was successfully passed or failed. |
+| AADSTS501581 | The selected external provider authentication method configuration does not exist or is not enabled. |
 | AADSTS50159 | Claims sent by external provider are not enough. |
 | AADSTS50160 | Different target tenant is preferred. |
 | AADSTS50161 | Failed to validate authorization url of external claims provider. |

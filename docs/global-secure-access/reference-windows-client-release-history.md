@@ -1,15 +1,17 @@
 ---
-title: Global Secure Access Client for Windows Release Notes
-description: This article tracks the changes in each released version of the Global Secure Access client for Windows.
+title: Global Secure Access Client Release Notes
+description: Review Global Secure Access client for Windows release notes, including new features, fixes, minimum versions, and Windows Update upgrade behavior.
 ms.topic: reference
-ms.date: 06/02/2026
+ms.date: 11/16/2026
 ms.reviewer: lirazbarak
-ms.custom: msecd-doc-authoring-1012
+ms.custom: msecd-doc-authoring-1023
 ai-usage: ai-assisted
-
+#customer intent: As an IT administrator, I want to review Global Secure Access client releases and upgrade behavior so that I can keep Windows devices current.
 ---
 # Global Secure Access client for Windows release notes
-This article lists the released versions of the Global Secure Access client for Windows and the changes in each version.   
+IT administrators can use these release notes to track new features, fixes, minimum versions, and upgrade behavior for the Global Secure Access client for Windows.
+
+Starting in January 2027, the client also receives upgrades through Windows Update. For details, see [Automatic upgrades from Windows Update](#automatic-upgrades-from-windows-update).
 
 ## Download the latest version
 You can download the current version of the Global Secure Access client from the Microsoft Entra admin center.
@@ -18,6 +20,68 @@ You can download the current version of the Global Secure Access client from the
 1. Browse to **Global Secure Access** > **Connect** > **Client download**.
 1. Select **Download Client**.
 :::image type="content" source="media/reference-windows-client-release-history/client-download-screen.png" alt-text="Screenshot of the client download screen with the Download Client button highlighted." lightbox="media/reference-windows-client-release-history/client-download-screen.png":::
+
+## Automatic upgrades from Windows Update
+
+> [!IMPORTANT]
+> Starting in January 2027, the Global Secure Access client automatically receives upgrades through Windows Update.
+
+Devices receive these upgrades when they run the following client versions or later:
+
+| Platform | Minimum client version |
+| --- | --- |
+| Windows x64 | 2.31.125 |
+| Windows on Arm | 2.32.294 |
+
+### Opt out of automatic upgrades
+
+To opt out of automatic upgrades, use the following parameter when you install or upgrade the client. Run the installer from a command line, or deploy it through your mobile device management (MDM) solution.
+
+```cmd
+<Global Secure Access installer file> /quiet /norestart EnableWindowsUpdates=0
+```
+
+> [!IMPORTANT]
+> If you opt out of automatic upgrades, you're responsible for keeping the Global Secure Access client up to date on those devices. Devices that run older client versions don't receive the latest features, fixes, and security updates.
+
+## Version 2.35.136
+Released for download on November 16, 2026.
+### Functional changes
+- Adds support for Device Access for pre-logon scenarios (preview).
+- The user interface indicates when the client is configured through the forwarding profile to acquire only agentic traffic.
+### Other changes
+- Memory improvements.
+- Telemetry changes.
+- Miscellaneous bug fixes and improvements.
+
+## Version 2.34.222
+Released for download on October 19, 2026.
+### Functional changes
+- Adds support for [Web sign-in for Windows](/windows/security/identity-protection/web-sign-in).
+- When Private Access is enabled and the device isn't directly connected to the corporate network, Windows Firewall doesn't activate the domain profile.
+- The **Forwarding profile** tab in the **Advanced diagnostics** tool displays the name of each traffic forwarding profile as it appears in the Microsoft Entra admin center.
+- Adds support for Conditional Access sign-in frequency for Private Access applications.
+> [!NOTE]
+> Support for Conditional Access sign-in frequency for Private Access applications gradually rolls out to customers.
+- The **Prefer local network** option bypasses only connections to IP addresses in common private network ranges.
+### Other changes
+- Improvements to User Datagram Protocol (UDP) tunneling.
+- Memory improvements.
+- New telemetries are available.
+- Accessibility improvements.
+- Miscellaneous bug fixes and improvements.
+
+## Version 2.32.294
+Released for download on August 26, 2026.
+### Functional changes
+- Adds a **Prefer local network** option for cases where the local subnet overlaps with private applications, such as when printing or casting. The option appears in the client settings when an administrator enables it.
+- Accelerates the creation of new tunnels for an improved tunneling experience.
+### Other changes
+- The client installer includes .NET Runtime version 10.0.9.
+- Removes LastMile for Office 365 telemetry from the Global Secure Access client.
+- New telemetries are available.
+- Accessibility improvements.
+- Miscellaneous bug fixes and improvements.
 
 ## Version 2.31.125
 Released for download on June 2, 2026.

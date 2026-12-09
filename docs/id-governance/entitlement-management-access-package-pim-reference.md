@@ -3,7 +3,6 @@ title: Using groups managed by Privileged Identity Management with access packag
 description: This article serves as a reference for Microsoft Entra ID behavior when assignment periods of an access package and PIM policy don't align.
 ms.topic: concept-article
 ms.date: 06/26/2025
-
 #Customer Intent: As a customer, I want to become informed on what happens in the different scenarios when PIM expiration dates differ from the access package expiration date.
 ---
 

@@ -3,7 +3,6 @@ title: Configure SAP Litmos for automatic user provisioning with Microsoft Entra
 description: Learn how to automatically provision and de-provision user accounts from Microsoft Entra ID to SAP Litmos.
 ms.topic: how-to
 ms.date: 03/12/2026
-
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to Litmos so that I can streamline the user management process and ensure that users have the appropriate access to Litmos.
 --- 
 

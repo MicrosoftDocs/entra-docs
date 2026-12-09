@@ -1,7 +1,6 @@
 ---
 title: 'Microsoft Entra Connect Sync: Technical concepts'
 description: Explains the technical concepts of Microsoft Entra Connect Sync.
-
 ms.assetid: 731cfeb3-beaf-4d02-aef4-b02a8f99fd11
 ms.tgt_pltfrm: na
 ms.topic: how-to

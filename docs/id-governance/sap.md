@@ -1,7 +1,7 @@
 ---
 title: Manage access to your SAP applications
 description: Learn how to bring identities from SAP SuccessFactors into Microsoft Entra ID and provision access to SAP ERP Central Component (ECC), SAP S/4HANA, and other SAP applications.
-editor: markwahl-msft
+author: markwahl-msft
 ms.service: entra-id-governance
 ms.topic: concept-article
 ms.date: 01/29/2024
@@ -75,6 +75,8 @@ Also see the following blog posts and SAP resources:
 - [Managing access to SAP BTP](https://community.sap.com/t5/technology-blogs-by-members/identity-and-access-management-with-microsoft-entra-part-i-managing-access/ba-p/13873276)
 - [Azure Application Gateway setup of SAML Single Sign On for Public and Internal SAP URLs](https://blogs.sap.com/2020/12/10/sap-on-azure-single-sign-on-configuration-using-saml-and-azure-active-directory-for-public-and-internal-urls/)
 - [Single sign on using Microsoft Entra Domain Services and Kerberos](https://blogs.sap.com/2018/08/03/your-sap-on-azure-part-8-single-sign-on-using-azure-ad-domain-services/)
+
+Joule, SAP's AI assistant, works across multiple connected SAP applications. For more information on enabling Joule in SAP Cloud Identity Services, see [Identity and Access Management for Joule](https://help.sap.com/docs/cloud-identity-services/cloud-identity-services/identity-and-access-management-for-joule).
 
 ### Provision identities into modern SAP applications
 

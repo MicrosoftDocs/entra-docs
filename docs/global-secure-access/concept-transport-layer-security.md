@@ -2,11 +2,9 @@
 title: What is Transport Layer Security Inspection?
 description: "This article provides an overview of the Transport Layer Security (TLS) inspection process and how it increases security between two communicating parties."
 ms.topic: concept-article
-ms.date: 06/04/2026
+ms.date: 08/28/2026
 ms.reviewer: teresayao
-
 #customer intent: As a Global Secure Access administrator, I want to learn about the Transport Layer Security (TLS) protocol to support the creation of TLS inspection policies.   
-
 ---
 # What is Transport Layer Security inspection?
 The Transport Layer Security (TLS) protocol uses certificates at the transport layer to ensure the privacy, integrity, and authenticity of data exchanged between two communicating parties. While TLS secures legitimate traffic, malicious traffic like malware and data leakage attacks can still hide behind encryption. The Microsoft Entra Internet Access TLS inspection capability provides visibility into encrypted traffic by making content available for enhanced protection, such as malware detection, data loss prevention, prompt inspection, and other advanced security controls. This article gives an overview of the TLS inspection process.
@@ -69,5 +67,6 @@ TLS inspection has the following known limitations:
 
 ## Related content
 - [Configure Transport Layer Security Policies](how-to-transport-layer-security.md)
-- [Configure Transport Layer Security Settings](how-to-transport-layer-security-settings.md)
+- [Configure TLS inspection with a Microsoft-managed certificate](how-to-transport-layer-security-settings-managed-certificate.md)
+- [Configure TLS inspection with your own certificate](how-to-transport-layer-security-settings.md)
 - [Frequently asked questions for Transport Layer Security inspection](faq-transport-layer-security.yml)

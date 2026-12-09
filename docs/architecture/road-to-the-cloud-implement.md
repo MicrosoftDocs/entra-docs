@@ -1,7 +1,6 @@
 ---
 title: Road to the cloud - Implement a cloud-first approach when moving identity and access management from Active Directory Domain Services (AD DS) to Microsoft Entra ID
 description: Implement a cloud-first approach as part of planning your migration of IAM from Active Directory Domain Services (AD DS) to Microsoft Entra ID.
-documentationCenter: ''
 ms.topic: how-to
 ms.date: 07/30/2025
 ms.custom: references_regions
@@ -45,7 +44,7 @@ These links provide more information on this topic but aren't specific to changi
 - [Attribute-based application provisioning with scoping filters](/entra/identity/app-provisioning/define-conditional-rules-for-provisioning-user-accounts) or [What is Microsoft Entra entitlement management](/entra/id-governance/entitlement-management-overview) (for application access)
 
 ## Groups
-A cloud-first approach for groups involves creating new groups in the cloud. If you need them on-premises, [provision groups to Active Directory Domain Services (AD DS) by using Microsoft Entra Cloud Sync](/entra/identity/hybrid/cloud-sync/tutorial-group-provisioning). Convert the Group Source of Authority (SOA) of existing on-premises groups to manage them from Microsoft Entra. 
+A cloud-first approach for groups involves creating new groups in the cloud. If you need them on-premises, [provision groups to Active Directory Domain Services (AD DS) by using Microsoft Entra Cloud Sync](/entra/identity/hybrid/cloud-sync/how-to-configure-entra-to-active-directory). Convert the Group Source of Authority (SOA) of existing on-premises groups to manage them from Microsoft Entra.
 
 These links provide more information about groups:
 

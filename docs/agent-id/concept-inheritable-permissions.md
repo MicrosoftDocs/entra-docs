@@ -6,9 +6,7 @@ ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1012
 ms.date: 04/30/2026
 ai-usage: ai-assisted
-
 #customer intent: As a developer or IT administrator, I want to understand the difference between required resource access and inheritable permissions so that I can configure agent identity blueprints to balance security with ease of deployment.
-
 ---
 
 # Inheritable permissions and required resource access in Microsoft Entra Agent ID
@@ -18,6 +16,8 @@ When you build an agent identity blueprint, there are two key permission-related
 Understanding the relationship between these configurations and how they affect authorization is essential for both developers designing agent blueprints and administrators onboarding agents into their organizations.
 
 ## Required resource access
+
+Permission inheritance applies to fleets that use a multi-instance blueprint and blueprint principal. A cloud or local single-instance agent has no blueprint principal and receives [permission grants directly](authenticate-single-instance-agent.md). It can still declare required resource access, but those declarations alone don't grant access.
 
 Required resource access is the agent identity blueprint's initial declaration of the APIs and permissions that the blueprint's child agent identities need to operate. It's expressed as a set of target resource applications and the specific delegated scopes and application roles the agent requests.
 
@@ -123,8 +123,6 @@ When you configure required resource access and inheritable permissions for agen
 - **Keep governance simple and predictable.** Explicitly defining which permissions are required and which might be requested later helps organizations maintain clear access control and avoid unexpected permission escalations.
 
 - **Review security implications.** Ensure that inheritable permissions don't grant excessive access or expose sensitive resources beyond what's necessary. Regularly audit permission lists to maintain compliance and minimize risk.
-
-<!-- TODO: Confirm with engineering whether the enumerated scopes pattern (mentioned in manage-agent-identities-admin.md) is still a supported inheritance pattern or has been removed in favor of allAllowed/none only. -->
 
 ## Example scenarios
 

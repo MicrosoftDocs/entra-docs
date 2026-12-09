@@ -1,19 +1,13 @@
 ---
-title: SAML versus OpenID Connect - Choose the right SSO protocol
+title: "SAML versus OpenID Connect: Choose the right SSO protocol"
 description: Compare SAML 2.0 and OpenID Connect (OIDC) protocols to choose the right approach for your application's SSO integration with Microsoft Entra ID.
-
-author: omondiatieno
-manager: mwongerapk
 ms.service: entra-id
 ms.subservice: enterprise-apps
-
 ms.topic: concept-article
 ms.date: 06/22/2026
-ms.author: jomondi
 ms.reviewer: hkinyunyu
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1013
 ai-usage: ai-assisted
-
 # Customer intent: As an ISV application developer or IT administrator, I want to understand the differences between SAML and OpenID Connect protocols so I can choose the right approach for my application's SSO integration with Microsoft Entra ID.
 ---
 
@@ -47,7 +41,7 @@ OIDC is simpler and more developer-friendly. It fits modern app designs, includi
 The following table compares SAML 2.0 and OpenID Connect across the factors that matter most for SSO integration.
 
 | Aspect | SAML 2.0 | OpenID Connect |
-|--------|----------|----------------|
+| -------- | ---------- | ---------------- |
 | **Message format** | XML-based | JSON-based |
 | **Token type** | XML assertions | JWT tokens |
 | **Enterprise adoption** | Widely established | Growing rapidly |

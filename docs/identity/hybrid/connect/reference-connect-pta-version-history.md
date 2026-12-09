@@ -1,7 +1,6 @@
 ---
 title: 'Microsoft Entra pass-through authentication: Version release history'
 description: This article lists all releases of the Microsoft Entra pass-through authentication agent
-
 ms.assetid: ef2797d7-d440-4a9a-a648-db32ad137494
 ms.topic: reference
 ms.date: 04/09/2025

@@ -1,12 +1,8 @@
 ---
 title: Troubleshoot primary refresh token issues on Windows devices
 description: Troubleshoot primary refresh token issues during authentication through Microsoft Entra credentials on Microsoft Entra joined Windows devices.
-
-
 ms.topic: troubleshooting
 ms.date: 02/23/2026
-
-editor: v-jsitser
 ms.reviewer: gudlapreethi, bemey, filuz, robgarcia, v-leedennis
 ---
 # Troubleshoot primary refresh token issues on Windows devices
@@ -410,7 +406,7 @@ Common general network-related issues.
 1. To begin the error tracing session, enter the following command:
 
    ```powershell
-   .\Start-auth.ps1 -v -acceptEULA
+   .\Start-auth.ps1 -vAuth -acceptEULA
    ```
 
 1. Switch the Windows user account to go to your problem user's session.

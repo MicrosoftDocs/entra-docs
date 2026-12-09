@@ -5,9 +5,7 @@ ms.topic: how-to
 ms.date: 03/31/2026
 ms.service: global-secure-access
 ai-usage: ai-assisted
-
 #Customer intent: As an IT admin, I want to view and analyze MCP traffic logs so I can discover which remote MCP servers are in use, understand tool invocations, and enforce security controls on AI agent communications.
-
 ---
 
 # How to view MCP traffic logs in Global Secure Access (Preview)

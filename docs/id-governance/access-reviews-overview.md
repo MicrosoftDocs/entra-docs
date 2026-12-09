@@ -1,7 +1,7 @@
 ---
 title: What are access reviews? - Microsoft Entra
 description: Using access reviews, you can control group membership and application access to meet governance, risk management, and compliance initiatives in your organization.
-editor: markwahl-msft
+author: markwahl-msft
 ms.subservice: access-reviews
 ms.topic: reference
 ms.date: 03/12/2026

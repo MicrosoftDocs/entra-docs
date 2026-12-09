@@ -4,7 +4,6 @@ description: Learn how to enforce secret and certificate standards using applica
 ms.topic: tutorial
 ms.date: 03/12/2024
 zone_pivot_groups: enterprise-app-graph-ps-ms-graph
-
 # Customer intent: As an IT administrator, I want to enable secret restrictions using application management policies in Microsoft Entra ID to reduce the risk of unauthorized access to sensitive data.
 ---
 

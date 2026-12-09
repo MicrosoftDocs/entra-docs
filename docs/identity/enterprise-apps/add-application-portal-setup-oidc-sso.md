@@ -5,7 +5,6 @@ ms.topic: how-to
 ms.date: 07/22/2025
 ms.reviewer: ergreenl
 ms.custom: enterprise-apps
-
 #customer intent: As an administrator, I want to configure OpenID Connect-based single sign-on (SSO) for both gallery and custom applications  so that I can provide a seamless and secure authentication experience for my users across all applications.
 ---
 

@@ -1,13 +1,11 @@
 ---
 title: Manage app consent policies
 description: Learn how to manage built-in and custom app consent policies to control when consent can be granted.
-
 ms.topic: how-to
 ms.date: 01/22/2026
 ms.reviewer: ergreenl, phsignor
 ms.custom: enterprise-apps
 zone_pivot_groups: enterprise-apps-minus-portal-aad
-
 #customer intent: As an IT admin managing app consent policies, I want to view and manage existing app consent policies using Microsoft Graph PowerShell and Microsoft Graph API calls, so that I can control the permissions that apps have to access data in my organization and ensure they meet certain criteria.
 ---
 
@@ -24,9 +22,9 @@ In this article, you learn how to manage built-in and custom app consent policie
 ## App consent policy segments
 An app consent policy consists of one or more "include" condition sets and zero or more "exclude" condition sets. For an event to be considered in an app consent policy, it must match *at least* one "include" condition set, and must not match *any* "exclude" condition set. The exclusion and inclusions are used to determine whether the actor affected by the given policy can grant consent or not.
 
-There are three main parts of app consent policies: 
+There are three main parts of app consent policies:
 - **Metadata:** Properties of an app consent policy hold information such as the ID, the description, and the display name of the consent policy.
-- **Included condition sets:** A collection of condition sets that a given app consent request must match *at least one of* for the policy to pass. This collection must have at least *one* condition set. Each condition set contains rules that describe characteristics of an app consent request, such as verified publisher status, permissions requested, and more. 
+- **Included condition sets:** A collection of condition sets that a given app consent request must match *at least one of* for the policy to pass. This collection must have at least *one* condition set. Each condition set contains rules that describe characteristics of an app consent request, such as verified publisher status, permissions requested, and more.
 - **Excluded condition sets:** A collection of condition sets that a given app consent request shouldn't match *any* of to pass. This collection can be empty (it can contain zero excluded condition sets). Each condition set contains rules that describe characteristics of an app consent request, such as verified publisher status, permissions requested, and more.
 
 
@@ -63,6 +61,7 @@ The setting labeled "Let Microsoft manage your consent settings," the Microsoft 
 - For Office 365 Exchange Online: `EAS.AccessAsUser.All`, `EWS.AccessAsUser.All`, `IMAP.AccessAsUser.All`, `POP.AccessAsUser.All`.
 
 ### Mail client policy
+
 An additional policy enabled by default is the **microsoft-user-allow-default-consent-apps** policy. This policy allows end-users in your organization to consent for popular mail applications for mail permissions. When this policy is enabled, end users are able to consent for specific delegated mail permissions (All Microsoft Graph and Office 365 Exchange Online permissions listed above) for the following applications:
 - Apple Mail (application ID: f8d98a96-0999-43f5-8af3-69971c7bb423)
 - Spark Email (application ID:b50c1dbd-1855-4e54-b07c-d3c3029e93d3)
@@ -83,7 +82,7 @@ Similarly, a user or service principal can be given the ability to grant consent
   - Privileged Role Administrator directory role
   - A custom directory role with the necessary [permissions to manage app consent policies](~/identity/role-based-access-control/custom-consent-permissions.md#managing-app-consent-policies)
   - The Microsoft Graph app role (application permission) `Policy.ReadWrite.PermissionGrant` when connecting as an app or a service
-- Familiarize yourself with (Permission grant condition sets)[/graph/api/resources/permissiongrantconditionset?view=graph-rest-1.0]
+- Familiarize yourself with [Permission grant condition sets](/graph/api/resources/permissiongrantconditionset?view=graph-rest-1.0)
 :::zone pivot="ms-powershell"
 
 To manage app consent policies for applications with Microsoft Graph PowerShell, connect to [Microsoft Graph PowerShell](/powershell/microsoftgraph/get-started?view=graph-powershell-1.0&preserve-view=true).
@@ -121,10 +120,13 @@ Follow these steps to create a custom app consent policy:
 1. Create a new empty app consent policy.
 
    ```powershell
-   New-MgPolicyPermissionGrantPolicy `
-       -Id "my-custom-policy" `
-       -DisplayName "My first custom consent policy" `
-       -Description "This is a sample custom app consent policy."
+   $params = @{
+    Id          = "my-custom-policy"
+    DisplayName = "My first custom consent policy"
+    Description = "This is a sample custom app consent policy."
+   }
+
+   New-MgPolicyPermissionGrantPolicy @params
    ```
 
 1. Add "include" condition sets.
@@ -136,6 +138,14 @@ Follow these steps to create a custom app consent policy:
        -PermissionType "delegated" `
        -PermissionClassification "low" `
        -ClientApplicationsFromVerifiedPublisherOnly
+   $params = @{
+     PermissionGrantPolicyId                     = "my-custom-policy"
+     PermissionType                               = "delegated"
+     PermissionClassification                     = "low"
+     ClientApplicationsFromVerifiedPublisherOnly  = $true
+   }
+
+   New-MgPolicyPermissionGrantPolicyInclude @params
    ```
 
    Repeat this step to add more "include" condition sets.
@@ -151,6 +161,13 @@ Follow these steps to create a custom app consent policy:
        -PermissionGrantPolicyId "my-custom-policy" `
        -PermissionType "delegated" `
        -ResourceApplication $azureApi.AppId
+   $params = @{
+    PermissionGrantPolicyId = "my-custom-policy"
+    PermissionType           = "delegated"
+    ResourceApplication      = $azureApi.AppId
+   }
+
+   New-MgPolicyPermissionGrantPolicyExclude @params
    ```
 
    Repeat this step to add more "exclude" condition sets.
@@ -219,7 +236,7 @@ Follow these steps to create a custom app consent policy:
    ```http
    POST https://graph.microsoft.com/v1.0/policies/permissionGrantPolicies/{ my-custom-policy }/includes
    Content-Type: application/json
-   
+
    {
      "permissionType": "delegated",
      "PermissionClassification": "low",
@@ -235,7 +252,7 @@ Follow these steps to create a custom app consent policy:
    ```http
    POST https://graph.microsoft.com/v1.0/policies/permissionGrantPolicies/my-custom-policy /excludes
    Content-Type: application/json
-   
+
    {
      "permissionType": "delegated",
      "resourceApplication": "00001111-aaaa-2222-bbbb-3333cccc4444 "

@@ -1,7 +1,6 @@
 ---
 title: 'What is federation with Microsoft Entra ID?'
 description: Describes federation with Microsoft Entra ID.
-
 ms.tgt_pltfrm: na
 ms.topic: overview
 ms.date: 04/09/2025

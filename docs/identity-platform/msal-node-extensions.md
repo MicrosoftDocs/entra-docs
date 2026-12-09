@@ -1,11 +1,8 @@
 ---
 title: "Learn about Microsoft Authentication Extensions for Node"
 description: The Microsoft Authentication Extensions for Node enables application developers to perform cross-platform token cache serialization and persistence. It gives extra support to the Microsoft Authentication Library for Node (MSAL Node).
-manager: pmwongera
 ms.date: 02/04/2022
-ms.reviewer: emilylauber
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As an application developer, I want to learn how to use the Microsoft Authentication Extensions for Node to perform cross-platform token cache serialization and persistence.
 ---

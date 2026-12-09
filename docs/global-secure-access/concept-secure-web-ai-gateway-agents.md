@@ -1,11 +1,10 @@
 ---
 title: "Learn about Secure Web and AI Gateway for Microsoft Copilot Studio agents"
 description: "Learn about the features and benefits of our Secure Web and AI Gateway for agents in Global Secure Access."
-ms.reviwer: fgomulka
-ms.topic: concept-article   
+ms.reviewer: fgomulka
+ms.topic: concept-article
 ms.date: 11/03/2025
 ai-usage: ai-assisted
-
 #Customer intent: As an IT administrator, I want to understand how the Secure Web and AI Gateway for agents works in Global Secure Access so that I can effectively implement and manage it within my organization.
 ---
 

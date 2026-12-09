@@ -4,7 +4,6 @@ description: The Microsoft Entra Suite deployment scenarios article series provi
 ms.reviewer: gasinh
 ms.topic: concept-article
 ms.date: 06/13/2024
-
 #CustomerIntent: As a Microsoft Entra customer, I want learn how to configure the Microsoft Entra Suite products so that we can achieve best practices for them working together.
 ms.subservice: architecture
 ---

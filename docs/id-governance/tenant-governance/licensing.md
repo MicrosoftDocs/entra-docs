@@ -3,13 +3,12 @@ title: Licensing for Microsoft Entra Tenant Governance
 titleSuffix: Microsoft Entra ID Governance
 description: Learn which Microsoft Entra Tenant Governance features are available with each license tier, including P1, P2, and ID Governance
 author: tafra00
-ms.author: tafra00
+ms.author: tazkiaafra
 ms.service: entra-id-governance
 ms.topic: concept-article
-ms.date: 07/29/2026
+ms.date: 11/11/2026
 ms.custom: msecd-doc-authoring-1018
 ai-usage: ai-assisted
-
 #customer intent: As an IT decision maker, administrator, or partner, I want to understand Microsoft Entra Tenant Governance licensing so that I can plan licenses for the features and scenarios my organization uses.
 ---
 
@@ -91,8 +90,20 @@ Secure add-on tenant creation is available with Microsoft Entra Free for paid Mi
 
 For more information about the general tenant creation requirements, see [Create a new tenant in Microsoft Entra ID](~/fundamentals/create-new-tenant.md).
 
+### Resource policy (preview)
+
+Most resource policy operations during preview require a Microsoft Entra ID Governance service plan, available with Microsoft Entra ID Governance or an offering such as Microsoft Entra Suite. Microsoft Entra P1 or P2 alone doesn't meet this requirement.
+
+The [features-by-license tables](#features-by-license) list required operations and exceptions for built-in and custom policies. Role and API permission requirements still apply to operations that don't require this service plan.
+
+An enabled assignment in `doNotEnforce` mode still evaluates requests. Creating or editing that assignment requires the service plan; switching to `doNotEnforce` isn't the same as deactivating it.
+
+For feature behavior and availability, see [What is Microsoft Entra resource policy?](resource-policy-overview.md). To assign a built-in policy, see the [built-in policy quickstart](resource-policy-quickstart-portal.md).
+
 ## Related content
 
 - [What is Microsoft Entra Tenant Governance?](overview.md)
 - [Governance relationships](governance-relationships.md)
 - [Microsoft Entra licensing](~/fundamentals/licensing.md)
+- [Microsoft Agent 365 Licensing FAQs](https://www.microsoft.com/licensing/faqs/122)
+- [Configure delegated access with governance relationships for multitenant organizations](/unified-secops/governance-relationships)

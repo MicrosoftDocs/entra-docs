@@ -4,7 +4,6 @@ description: Learn how to migrate passwords from another identity provider to Mi
 ai-usage: ai-assisted
 ms.topic: how-to
 ms.date: 04/03/2026
-
 ## Customer intent: As a developer or administrator responsible for managing user identities, I want to implement Just-In-Time (JIT) password migration to migrate user credentials from a legacy identity provider to Microsoft Entra External ID, so that users can continue using their existing passwords without requiring an immediate password reset or bulk migration of password hashes.
 ---
 # Just-in-time password migration to Microsoft Entra External ID
@@ -17,6 +16,8 @@ If you're an Azure AD B2C customer and haven't yet reviewed the available option
 
 > [!NOTE]
 > If you have access to user passwords, either at rest or runtime, in your legacy system, you can also proactively populate them. For more information, see [Migrate users and credentials to External ID](how-to-migrate-users.md).
+
+If you also need to synchronize password resets from External ID back to your legacy provider during coexistence, see [Synchronize password resets to a legacy identity provider (Preview)](how-to-synchronize-password-resets-to-legacy-identity-provider.md).
 
 [!INCLUDE [active-directory-b2c-end-of-sale-notice.md](../includes/active-directory-b2c-end-of-sale-notice.md)]
 
@@ -842,7 +843,7 @@ The identifier URI uniquely identifies your custom authentication extension API.
 - **Function_URL_Hostname**: The hostname of your Azure Function (e.g., `contoso.azurewebsites.net`)
 - **App_ID**: Your application (client) ID from the app registration **Overview** page
 
-For example: `"api://contoso.azurewebsites.net/12345678-1234-1234-1234-123456789012"`
+For example: `"api://contoso.azurewebsites.net/aaaabbbb-0000-cccc-1111-dddd2222eeee"`
 
 #### 3.1.2 API permissions
 

@@ -1,12 +1,10 @@
 ---
 title: Refresh tokens in the Microsoft identity platform
 description: Learn about refresh tokens that are used in the Microsoft identity platform.
-manager: pmwongera
-ms.date: 11/05/2025
-ms.reviewer: ludwignick
+ms.date: 12/08/2026
 ms.service: identity-platform
-
 ms.topic: concept-article
+ai-usage: ai-assisted
 #Customer intent: As a developer integrating with the Microsoft identity platform, I want to understand how refresh tokens work, so that I can securely manage access to protected resources and obtain new access tokens when needed.
 ---
 
@@ -43,11 +41,13 @@ The server can revoke refresh tokens because of a change in credentials, user ac
 | Password changed by user | Revoked | Revoked | Stays alive | Stays alive | Stays alive |
 | User does SSPR | Revoked | Revoked | Stays alive | Stays alive | Stays alive |
 | Admin resets password (Azure portal) | Revoked | Revoked | Stays alive | Stays alive | Stays alive |
-| Admin resets password (Microsoft Entra admin center) | Revoked | Revoked | Stays alive | Revoked | Revoked |
+| Admin resets password (Microsoft Entra admin center) | Revoked | Revoked | Stays alive | Revoked | Stays alive |
 | Admin resets password (M365 admin center) | Revoked | Revoked | Stays alive | Revoked | Revoked |
 | User revokes their refresh tokens | Revoked | Revoked | Revoked | Revoked | Revoked |
 | Admin revokes all refresh tokens for a user | Revoked | Revoked | Revoked | Revoked | Revoked |
 | Single sign-out | Revoked | Stays alive | Revoked | Stays alive | Stays alive |
+
+To revoke a user's refresh tokens after an admin password reset, an administrator can select **Revoke sessions** on the user's **Overview** page in the Microsoft Entra admin center. This action revokes all refresh tokens, including tokens issued through non-password authentication. For more information, see [Revoke user access](~/identity/users/users-revoke-access.md).
 
 > [!NOTE]
 >

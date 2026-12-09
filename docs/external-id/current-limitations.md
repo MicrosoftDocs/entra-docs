@@ -5,7 +5,6 @@ ms.topic: concept-article
 ms.date: 04/24/2026
 ms.collection: content-health, M365-identity-device-management
 ai-usage: ai-assisted
-
 # Customer intent: As a user of Microsoft Entra B2B collaboration, I want to understand the current platform limitations so that I can effectively manage and troubleshoot authentication or replication issues.
 ---
 

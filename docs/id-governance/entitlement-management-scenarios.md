@@ -1,7 +1,7 @@
 ---
 title: Common scenarios in entitlement management
 description: Learn the high-level steps you should follow for common scenarios in Microsoft Entra entitlement management.
-editor: markwahl-msft
+author: markwahl-msft
 ms.subservice: entitlement-management
 ms.topic: how-to
 ms.date: 07/15/2024
@@ -105,7 +105,7 @@ There are several ways that you can configure entitlement management for your or
 1. [Sign in to the My Access portal](entitlement-management-request-access.md#sign-in-to-the-my-access-portal)
 1. View active access packages
 
-## Govern access for agents (preview)
+## Govern access for agents
 
 [!INCLUDE [licensing-agent-id-governance](../includes/licensing-agent-id-governance.md)]
 

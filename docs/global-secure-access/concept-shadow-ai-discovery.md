@@ -5,7 +5,6 @@ ms.topic: concept-article
 ms.date: 06/04/2026
 ms.reviewer: kerenSemel
 ai-usage: ai-assisted
-
 #customer intent: As an IT admin, I want to discover and manage unsanctioned generative AI applications and tools in my organization so I can reduce security and compliance risks.
 ---
 

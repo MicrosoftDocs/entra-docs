@@ -1,7 +1,6 @@
 ---
 title: Users, groups, licensing, and roles in Microsoft Entra ID
 description: The relationship between users and licenses assigned, administrator roles, dynamic membership groups in Microsoft Entra ID
-keywords: 
 ms.reviewer: yukarppa
 ms.date: 01/31/2025
 ms.topic: overview

@@ -3,7 +3,6 @@ title: Configure SAS Viya SSO for automatic user provisioning with Microsoft Ent
 description: Learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to SAS Viya SSO.
 ms.topic: how-to
 ms.date: 04/16/2026
-
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to SAS Viya SSO so that I can streamline the user management process and ensure that users have the appropriate access to SAS Viya SSO.
 --- 
 

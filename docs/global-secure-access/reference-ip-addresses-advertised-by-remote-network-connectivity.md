@@ -4,7 +4,6 @@ description: Understand critical IP address ranges to consider when configuring 
 ms.topic: reference
 ms.date: 11/18/2025
 ai-usage: ai-assisted
-
 # Customer Intent: As a Global Secure Access Administrator, I need to know critical IP address ranges to consider when configuring and troubleshooting internet over remote network connectivity.
 ---
 

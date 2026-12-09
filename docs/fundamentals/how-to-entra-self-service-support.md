@@ -6,7 +6,6 @@ ms.date: 03/09/2026
 ms.topic: how-to
 ms.service: entra
 # customer intent: As an IT admin, I want to troubleshoot identity and access issues using the Support Assistant so that I can resolve problems quickly.
-
 ---
 # Use Microsoft Entra Self-Service Support (Preview)
 
@@ -46,7 +45,7 @@ For a full list of roles, see [Least privileged role by task](../identity/role-b
 
 1. After your initial question, you can ask follow-up questions to refine the troubleshooting process. On the third response (after two follow-up questions), the option to create a support request appears at the top of the window.
 
-    :::image type="content" source="media/how-to-entra-support-assistant/support-assistant-support-request.png" alt-text="Screenshot of the Microsoft Entra Support Assistant with the create support requestion option highlighted." lightbox="media/how-to-entra-support-assistant/support-assistant-support-request.png":::
+    :::image type="content" source="media/how-to-entra-support-assistant/support-assistant-support-request.png" alt-text="Screenshot of the Microsoft Entra Support Assistant with the create support request option highlighted." lightbox="media/how-to-entra-support-assistant/support-assistant-support-request.png":::
 
 ### Special considerations
 

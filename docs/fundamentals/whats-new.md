@@ -5,7 +5,7 @@ featureFlags:
  - clicktale
 ms.assetid: 06a149f7-4aa1-4fb9-a8ec-ac2633b031fb
 ms.topic: reference
-ms.date: 06/26/2026
+ms.date: 12/02/2026
 ms.reviewer: dhanyahk
 ms.custom: it-pro, has-azure-ad-ps-ref, sfi-ga-nochange
 ms.collection: M365-identity-device-management
@@ -18,6 +18,636 @@ ai-usage: ai-assisted
 This article provides information about the latest releases and change announcements across the Microsoft Entra family of products over the last six months (updated monthly). If you're looking for information that's older than six months, see: [Archive for What's new in Microsoft Entra](whats-new-archive.md).
 
 > Get notified about when to revisit this page for updates by copying and pasting this URL: `https://learn.microsoft.com/api/search/rss?search=%22Release+notes+-+Azure+Active+Directory%22&locale=en-us` into your ![RSS feed reader icon](./media/whats-new/feed-icon-16x16.png) feed reader.
+
+## November 2026
+
+### Public Preview - Hard deletion protection
+
+**Type:** New feature  
+**Service category:** Entra Backup and Recovery  
+**Product capability:** Entra Backup and Recovery
+
+Hard deletion protection keeps critical Microsoft Entra objects, such as Agent IDs, from being permanently deleted. That gives your team time to investigate an accidental or unwanted deletion and restore the object. For more information, see: [Configure Hard Deletion Protection in Microsoft Entra (preview)](../backup/configure-hard-deletion-protection.md).
+
+---
+
+### Public Preview - Role-enabled group synchronization
+
+**Type:** New feature  
+**Service category:** Provisioning  
+**Product capability:** Collaboration
+
+Role-enabled group sync for cross-tenant synchronization lets admins synchronize role-assignable security groups from one Microsoft Entra tenant to another in the Microsoft Entra admin center. Admins can keep role-assignable group membership aligned across tenants without recreating privileged groups in each tenant, while role assignments remain controlled per tenant. Available for Microsoft Entra ID Governance customers.
+
+---
+
+### Public Preview - Microsoft Entra Backup and Recovery Premium
+
+**Type:** New feature  
+**Service category:** Entra Backup and Recovery  
+**Product capability:** Entra Backup and Recovery
+
+The Premium plan keeps daily backups of critical identity objects for up to 30 days, compared with 7 days in the Standard plan. A longer window gives you more choice of recovery point. Premium is turned on through Microsoft 365 Backup in the Microsoft 365 admin center. For more information, see: [Microsoft Entra Backup and Recovery plans](../backup/backup-recovery-plans.md).
+
+---
+
+### General Availability - Guest lifecycle policies in Lifecycle Workflows
+
+**Type:** New feature  
+**Service category:** Lifecycle Workflows  
+**Product capability:** Identity Governance
+
+Follows the October preview. Tenant-wide policies check attestation, inactivity, access and sponsor status, then automatically disable or remove guest accounts that no longer meet your requirements and notify their sponsors. For more information, see: [Guest lifecycle policies in Lifecycle Workflows](../id-governance/guest-lifecycle-policies.md).
+
+---
+
+### General Availability - Guest sponsorship in My Account
+
+**Type:** New feature  
+**Service category:** Lifecycle Workflows  
+**Product capability:** Identity Governance
+
+Sponsors can view and manage the guests they sponsor in My Account. It complements guest lifecycle policies by bringing sponsors into ongoing guest governance. For more information, see: [Manage sponsored guests in My Account](../id-governance/manage-sponsored-guests-my-access.md).
+
+---
+
+### Public Preview - User-centric access reviews for access packages
+
+**Type:** New feature  
+**Service category:** Access Reviews  
+**Product capability:** Identity Governance
+
+User-centric access reviews now include access packages. Reviewers can review a user's access package assignments alongside their group and application access in a single review, and denied decisions remove the corresponding assignment. For more information, see: [Include access packages in catalog access reviews (preview)](../id-governance/catalog-access-reviews-access-packages.md).
+
+---
+
+### General Availability - Prevent unauthorized changes to Active Directory users and groups
+
+**Type:** New feature  
+**Service category:** Provisioning  
+**Product capability:** Entra Cloud Sync
+
+AD group enforcement ensures that membership changes to designated Active Directory groups can only be made through Microsoft Entra provisioning, preventing unauthorized changes and keeping users and groups aligned with Entra. For more information, see: [AD group enforcement documentation](https://aka.ms/ADEnforcementDocumentation).
+
+---
+
+### General Availability - Detect drift in access package entitlements
+
+**Type:** New feature  
+**Service category:** Entitlement Management  
+**Product capability:** Identity Governance
+
+Access package drift reports help you spot where real-world access diverges from policy intent. Flag over-granted permissions or missing assignments and restore alignment with a click. Reports refresh daily and require Microsoft Entra ID Governance or Microsoft Entra Suite. For more information, see: [View reports and logs in entitlement management](../id-governance/entitlement-management-reports.md).
+
+---
+
+### Public Preview - PIM-only mode for Azure RBAC
+
+**Type:** New feature  
+**Service category:** Privileged Identity Management  
+**Product capability:** Privileged Identity Management
+
+Makes sure all Azure role assignments are managed only through PIM. For more information, see: [Configure PIM-only mode for Azure (preview)](../id-governance/privileged-identity-management/pim-how-to-enable-pim-only-mode.md).
+
+---
+
+### Public Preview - Activate eligible roles and connect to Azure resources from My Access
+
+**Type:** New feature  
+**Service category:** Privileged Identity Management  
+**Product capability:** Privileged Identity Management
+
+Users can see their active and eligible role assignments across Azure RBAC resources, such as virtual machines, Azure Cosmos DB and Azure Kubernetes Service, in one place in My Access. From there they can connect to those resources directly through Azure Cloud Shell. For more information, see: [What is Privileged Identity Management?](../id-governance/privileged-identity-management/pim-configure.md).
+
+---
+
+### Public Preview - New PIM admin experience
+
+**Type:** New feature  
+**Service category:** Privileged Identity Management  
+**Product capability:** Privileged Identity Management
+
+A new role assignment management blade, session management and recording for Azure Bastion, and consolidated audit logs. For more information, see: [What is Privileged Identity Management?](../id-governance/privileged-identity-management/pim-configure.md).
+
+---
+
+### Public Preview - Least-privilege role activation and role recommendations in PIM
+
+**Type:** New feature  
+**Service category:** Privileged Identity Management  
+**Product capability:** Privileged Identity Management
+
+When the eligible role's policy allows it, users can activate an available lower-privileged Azure resource role, and can optionally request a Microsoft Security Copilot role recommendation based on their justification. Admins can also convert selected active role assignments to eligible assignments to reduce standing access. For more information, see: [What is Microsoft Entra Privileged Identity Management?](../id-governance/privileged-identity-management/pim-configure.md).
+
+---
+
+### Public Preview - Just-in-time Azure resource access for agents and agent identities in PIM
+
+**Type:** New feature  
+**Service category:** Privileged Identity Management  
+**Product capability:** Privileged Identity Management
+
+Admins can assign eligible Azure resource roles to agents and agent identities, so they activate access only when needed instead of holding standing access. For more information, see: [What is Microsoft Entra Privileged Identity Management?](../id-governance/privileged-identity-management/pim-configure.md).
+
+---
+
+### Public Preview - PIM for app roles
+
+**Type:** New feature  
+**Service category:** Privileged Identity Management  
+**Product capability:** Privileged Identity Management
+
+Brings PIM to app roles defined in app registrations. For more information, see: [Privileged Identity Management (PIM) for app roles (preview)](../id-governance/privileged-identity-management/concept-pim-for-app-roles.md).
+
+---
+
+### General Availability - PIM custom extensions
+
+**Type:** New feature  
+**Service category:** Privileged Identity Management  
+**Product capability:** Privileged Identity Management
+
+Follows the August preview. Organizations can call their own REST API during PIM role activation to check tickets, HR rules or compliance requirements before access is granted. Pre-approval extensions run before an approver sees the request and can approve, auto-approve or deny it. Post-approval extensions run after approval and before the role is assigned. Works with PIM for Microsoft Entra roles, groups and Azure resources, and requires a Microsoft Entra ID Governance or Microsoft Entra Suite license. For more information, see: [Configure custom extensions for PIM role activation](../id-governance/privileged-identity-management/privileged-identity-management-custom-extensions.md).
+
+---
+
+### Public Preview - Conditional Access policy plans
+
+**Type:** New feature  
+**Service category:** Conditional Access  
+**Product capability:** Identity Security & Protection
+
+Conditional Access policy plans let you set shared assignments, resources and conditions once at the plan level, then add individual access requirements as rules. That helps you cover every identity without gaps or conflicting policies. Templates, including ones for AI agents, give you a head start. For more information, see: [What are Microsoft Entra Conditional Access policy plans? (preview)](../identity/conditional-access/concept-conditional-access-policy-plans.md).
+
+---
+
+### Public Preview - Tenant governance relationship enhancements
+
+**Type:** New feature  
+**Service category:** Tenant Governance  
+**Product capability:** Tenant Governance
+
+Administrators can configure relationship expiration and renewal, establish multi-tier governance relationships, and discover and switch between governed tenants through delegated access. For more information, see: [Governance relationships in Tenant Governance](../id-governance/tenant-governance/governance-relationships.md).
+
+---
+
+### Public Preview - Cross-tenant drift reporting
+
+**Type:** New feature  
+**Service category:** Tenant Governance  
+**Product capability:** Tenant Governance
+
+Admins can see a consolidated view of configuration drift across all of the tenants they govern. For more information, see: [View monitor results and manage monitors](../id-governance/tenant-governance/how-to-see-monitor-results.md).
+
+---
+
+### Public Preview - Configuration deployments in Tenant Governance
+
+**Type:** New feature  
+**Service category:** Tenant Governance  
+**Product capability:** Tenant Governance
+
+Admins can apply the settings defined in a configuration baseline to their home tenant or to tenants they govern, to roll out approved settings consistently. For more information, see: [Configuration deployments (Preview)](../id-governance/tenant-governance/configuration-deployments.md).
+
+---
+
+### Public Preview - Multitenant agent management with Microsoft Entra Tenant Governance
+
+**Type:** New feature  
+**Service category:** Tenant Governance  
+**Product capability:** Tenant Governance
+
+From the Microsoft 365 admin center, administrators can view agent inventory, add agents, install or block agents, and review agent risk and activity across the tenants they govern through Microsoft Entra Tenant Governance. For more information, see: [Manage agents across multiple tenants in the Microsoft 365 admin center (preview)](/microsoft-agent-365/admin/agent-multi-tenant).
+
+---
+
+### Public Preview - Conditional Access support for account recovery and onboarding
+
+**Type:** New feature  
+**Service category:** Verified ID  
+**Product capability:** Identity and access management
+
+Organizations can now use Conditional Access to protect key identity lifecycle scenarios, including account recovery and identity-verified onboarding through Lifecycle Workflows. New Conditional Access controls also provide greater flexibility for account recovery by allowing organizations to exclude the recovery flow from policies targeting All resources. For more information, see: [Require identity verification with Conditional Access](../identity/conditional-access/policy-require-identity-verification.md).
+
+---
+
+### Public Preview - Require identity verification with Conditional Access
+
+**Type:** New feature  
+**Service category:** Verified ID  
+**Product capability:** Identity and access management
+
+Organizations can now require identity verification as part of a Conditional Access policy. The new grant control requires users to verify their identity using an accepted Verified ID credential, such as a government-issued ID, employee credential, or organization-issued credential, along with Face Check, before access is granted to protected resources. For more information, see: [Require identity verification with Conditional Access](../identity/conditional-access/policy-require-identity-verification.md).
+
+---
+
+### Public Preview - Government ID-based onboarding in Lifecycle Workflows
+
+**Type:** New feature  
+**Service category:** Verified ID  
+**Product capability:** Identity and access management
+
+Organizations can now configure joiner workflows in Lifecycle Workflows to use supported identity verification partners to validate a new user's government-issued ID before completing onboarding and passkey registration. This helps organizations establish greater confidence that credentials are issued to the intended person from the start of the account lifecycle. For more information, see: [Onboard users with identity verification (Preview)](../id-governance/how-to-onboard-users-with-identity-verification.md).
+
+---
+
+### Public Preview - Identity verification for risk remediation
+
+**Type:** New feature  
+**Service category:** Verified ID  
+**Product capability:** Identity and access management
+
+Organizations can now use identity verification to help users securely remediate identity risk. When configured in a risk-based Conditional Access policy, users who meet the specified user-risk or sign-in-risk condition can be required to complete identity verification. Successful verification remediates the applicable risk, helping organizations respond to potential account compromise while enabling legitimate users to regain access. For more information, see: [User self-remediation with Microsoft Entra ID Protection](../id-protection/concept-identity-protection-user-experience.md).
+
+---
+
+### Public Preview - Credential provenance and identity verification status
+
+**Type:** New feature  
+**Service category:** Verified ID  
+**Product capability:** Identity and access management
+
+Organizations can now gain greater visibility into the identity assurance of their users and credentials. Identity verification status helps administrators understand whether a user's identity has been verified, while credential provenance provides additional context about how supported authentication credentials were registered, including whether identity verification was part of the registration process. Together, these signals help organizations assess account assurance, investigate suspicious activity, and make more informed decisions about trusted access. For more information, see: [Microsoft Entra high assurance overview](../verified-id/high-assurance.md).
+
+---
+
+### Public Preview - Register a passkey during account recovery
+
+**Type:** New feature  
+**Service category:** Authentications (Logins)  
+**Product capability:** User Authentication
+
+After their identity is verified, users can register a passkey in the same account recovery session, without needing a Temporary Access Pass on supported devices, so they leave recovery with a phishing-resistant credential. For more information, see: [Configure account recovery settings in Microsoft Entra ID](../identity/authentication/how-to-account-recovery-enable.md).
+
+---
+
+### Public Preview - Pre-logon device connectivity
+
+**Type:** New feature  
+**Service category:** Network Access  
+**Product capability:** Network Access
+
+Windows devices can reach approved private resources, such as domain controllers, before a user signs in. That supports sign-in, Group Policy processing and changing an expired password when the device needs to reach a domain controller. For more information, see: [Create a Device Access profile for Microsoft Entra Private Access (preview)](../global-secure-access/how-to-create-device-access-profile.md).
+
+---
+
+### Public Preview - Secure enterprise browser for BYOD with Microsoft Edge for Business
+
+**Type:** New feature  
+**Service category:** Private Access  
+**Product capability:** Network Access
+
+Users sign in to their Microsoft Edge for Business work profile, even on a personal device, to reach your private web apps through Microsoft Entra Private Access without installing the Global Secure Access client. The preview supports Microsoft Edge on Windows and macOS. For more information, see: [Secure enterprise browser overview (preview)](../global-secure-access/concept-secure-enterprise-browser.md).
+
+---
+
+### Public Preview - Require sign-in every time for Private Access apps
+
+**Type:** New feature  
+**Service category:** Private Access  
+**Product capability:** Network Access
+
+Microsoft Entra Private Access can require a fresh Conditional Access evaluation and user verification for every new connection to a sensitive private app, instead of relying on an earlier sign-in. For more information, see: [Microsoft Entra Private Access sign-in every time overview (preview)](../global-secure-access/concept-private-access-sign-in-every-time.md).
+
+---
+
+### Public Preview - Native Authentication API version 2 and SDKs
+
+**Type:** New feature  
+**Service category:** External ID  
+**Product capability:** B2B/B2C
+
+Version 2 of the Microsoft Entra External ID Native Authentication API makes it simpler to build sign-up and sign-in directly into mobile and single-page apps, and is built to deliver new External ID features as soon as they're available. SDKs for mobile and single-page apps are also in preview. Native Authentication API version 1 remains generally available. For more information, see: [Native authentication overview](../identity-platform/concept-native-authentication.md).
+
+---
+
+### Public Preview - Bring your own UX authentication
+
+**Type:** New feature  
+**Service category:** External ID  
+**Product capability:** B2B/B2C
+
+Host fully customized authentication pages yourself, while External ID enforces authentication and access controls and manages single sign-on. For more information, see: [Bring Your Own UX authentication overview](../external-id/customers/concept-bring-your-own-ux.md).
+
+---
+
+### Public Preview - Time-based one-time passcodes for external users
+
+**Type:** New feature  
+**Service category:** External ID  
+**Product capability:** B2B/B2C
+
+External tenants can offer time-based one-time passcodes as a standards-based second factor for MFA, with codes from Microsoft Authenticator or a supported third-party authenticator app. For more information, see: [Multifactor authentication in Microsoft Entra External ID](../external-id/customers/concept-multifactor-authentication-customers.md).
+
+---
+
+### Public Preview - External ID AI agent toolkit
+
+**Type:** New feature  
+**Service category:** External ID  
+**Product capability:** B2B/B2C
+
+A collection of skills for AI coding agents that help you onboard an existing app to External ID, or migrate an app from version 1 to version 2 of the Native Authentication API. For more information, see: [Microsoft Entra External ID agent toolkit overview](../external-id/customers/ai-agent-toolkit-overview.md).
+
+---
+
+### Public Preview - Self-service credential management APIs
+
+**Type:** New feature  
+**Service category:** External ID  
+**Product capability:** B2B/B2C
+
+Let signed-in customers register passkeys and update their password from inside your app, using low-privilege delegated permissions. Email and phone management APIs are coming soon. For more information, see: [Microsoft Entra External ID credential management API reference](../identity-platform/reference-credential-management-api.md).
+
+---
+
+### Public Preview - MemberOf Next and Transitive Reports To in dynamic membership groups
+
+**Type:** New feature  
+**Service category:** Group Management  
+**Product capability:** Identity Governance
+
+Two new dynamic membership capabilities in Microsoft Entra ID Governance reduce manual group maintenance. MemberOf Next fills a dynamic group or administrative unit with the members of other groups you choose, and Transitive Reports To includes a manager's entire reporting hierarchy, not just direct reports. For more information, see: [Use MemberOf Next and Transitive Reports To in dynamic membership groups (preview)](../identity/users/groups-dynamic-rule-advanced.md).
+
+---
+
+### General Availability - Relative time-based triggers in Lifecycle Workflows
+
+**Type:** New feature  
+**Service category:** Lifecycle Workflows  
+**Product capability:** Identity Governance
+
+Lifecycle Workflows now supports relative time-based triggers, so workflows can run before or after key user lifecycle milestones. Admins configure time windows around user date attributes using offset ranges, in both the Microsoft Entra admin center and Microsoft Graph. For more information, see: [Lifecycle workflows execution conditions and scheduling](../id-governance/lifecycle-workflow-execution-conditions.md).
+
+---
+
+### General Availability - Private network connector enhancements
+
+**Type:** Changed feature  
+**Service category:** Private Access  
+**Product capability:** Network Access
+
+Smarter connector load balancing plus health reporting and diagnostics. For more information, see: [Microsoft Entra private network connectors](../global-secure-access/concept-connectors.md).
+
+---
+
+### General Availability - Microsoft MCP Server for IT Admins
+
+**Type:** New feature  
+**Service category:** Other  
+**Product capability:** Platform
+
+Microsoft MCP Server for IT Admins lets AI agents read and manage data in your Microsoft Entra tenant, and read Microsoft Intune data, by using natural language, so admins can answer questions and automate repetitive tasks. For more information, see: [Overview of Microsoft MCP Server for IT Admins](/graph/mcp-server/overview).
+
+---
+
+### Public Preview - Dynamic permissions for permission remediation
+
+**Type:** New feature  
+**Service category:** Entitlement Management  
+**Product capability:** Identity Governance
+
+Dynamic permissions in Microsoft Entra ID Governance detect agent identities that hold more permissions than they need in connected business applications. You can review each detection with a recommended remediation, so agent access stays least-privileged. For more information, see: [What is Dynamic permissions? (Preview)](../id-governance/dynamic-permissions-overview.md).
+
+---
+
+### General Availability - Automated lifecycle management of agent identities
+
+**Type:** New feature  
+**Service category:** Lifecycle Workflows  
+**Product capability:** Identity Governance
+
+Agent ID lifecycle policies check whether each agent has a human sponsor, is still needed and has been active recently. If not, Microsoft Entra notifies sponsors and can later disable or delete the agent. An out-of-the-box policy disables agent identities that have been inactive for 60 days. For more information, see: [Entra Agent ID lifecycle policies](../id-governance/agent-lifecycle-policies.md).
+
+---
+
+### Public Preview - Access packages for digital teammates
+
+**Type:** New feature  
+**Service category:** Entitlement Management  
+**Product capability:** Identity Governance
+
+Access packages already work for Microsoft and third-party cloud agents. You can now also assign them to digital teammates, with approval and time-limit policies.
+
+---
+
+## October 2026
+
+### Public Preview - Guest lifecycle policies in Lifecycle Workflows
+
+**Type:** New feature  
+**Service category:** Lifecycle Workflows  
+**Product capability:** Identity Governance
+
+Tenant-wide policies that check attestation, inactivity, access and sponsor status for guests, then disable or remove them automatically and notify sponsors. For more information, see: [Guest lifecycle policies in Lifecycle Workflows](../id-governance/guest-lifecycle-policies.md) and [Manage sponsored guests in My Account](../id-governance/manage-sponsored-guests-my-access.md).
+
+---
+
+### Public Preview - Discover and govern application groups
+
+**Type:** New feature  
+**Service category:** Provisioning  
+**Product capability:** 3rd Party Integration
+
+Account discovery now extends to groups. Find groups created directly within connected apps and bring them under governance. Classify them as local, unassigned, or assigned to streamline administration. For more information, see: [Account discovery](../identity/app-provisioning/how-to-account-discovery.md).
+
+---
+
+### Public Preview - MCP firewall
+
+**Type:** New feature  
+**Service category:** Network Access  
+**Product capability:** Network Access
+
+MCP firewall in Global Secure Access gives you granular control over how agents communicate with Model Context Protocol (MCP) servers. You can enforce policies across MCP servers, tools, resources, methods, protocol versions and connection security requirements. For more information, see: [Configure Global Secure Access MCP firewall to secure MCP traffic (preview)](../global-secure-access/how-to-configure-mcp-firewall.md).
+
+---
+
+### Public Preview - Agent and agent risk discovery
+
+**Type:** New feature  
+**Service category:** Network Access  
+**Product capability:** Network Access
+
+A central agent and MCP dashboard that surfaces shadow and third-party agents and their risk. For more information, see: [AI agent discovery in Global Secure Access (preview)](../global-secure-access/concept-ai-agent-discovery.md).
+
+---
+
+### Public Preview - Cloud firewall for the Global Secure Access client
+
+**Type:** New feature  
+**Service category:** Internet Access  
+**Product capability:** Network Access
+
+Extends cloud firewall 5-tuple filtering to traffic from the Global Secure Access client, with allow or block decisions based on user, device, risk and location. For more information, see: [Configure cloud firewall for Global Secure Access clients (preview)](../global-secure-access/how-to-configure-cloud-firewall-clients.md).
+
+---
+
+### General Availability - Custom headers for Internet Access
+
+**Type:** New feature  
+**Service category:** Internet Access  
+**Product capability:** Network Access
+
+Adds custom HTTP headers for chosen destinations so admins can enforce tenant restrictions for SaaS and AI apps. For more information, see: [How to configure custom HTTP headers in Global Secure Access](../global-secure-access/how-to-configure-custom-headers.md).
+
+---
+
+### General Availability - Govern SAP IAG business roles with entitlement management
+
+**Type:** New feature  
+**Service category:** Entitlement Management  
+**Product capability:** Entitlement Management
+
+Entitlement management can govern access to SAP Identity Access Governance business roles through a direct integration. For more information, see: [Microsoft Entra SAP IAG integration](../id-governance/entitlement-management-sap-integration.md).
+
+---
+
+### General Availability - Passkeys for internal guest users
+
+**Type:** New feature  
+**Service category:** B2B  
+**Product capability:** User Authentication
+
+Internal guest users, whose UserType is Guest and whose credentials are managed in your Microsoft Entra tenant, can now register and use passkeys (FIDO2) to sign in. Internal guest users must be enabled for Passkey (FIDO2) in the Authentication methods policy. For more information, see: [B2B guest user properties](../external-id/user-properties.md).
+
+---
+
+## September 2026
+
+### General Availability - Device synchronization with Microsoft Entra Cloud Sync
+
+**Type:** New feature  
+**Service category:** Provisioning  
+**Product capability:** Device Lifecycle Management
+
+Customers can sync devices with Cloud Sync instead of the on-premises Connect Sync, a key step in the Connect Sync to Cloud Sync transition.
+
+---
+
+### Public Preview - Provision cloud users from Microsoft Entra ID to Active Directory
+
+**Type:** New feature  
+**Service category:** Provisioning  
+**Product capability:** Entra Cloud Sync
+
+Cloud users who need an on-premises account can be provisioned to Active Directory, and the AD object stays in sync with changes in Entra ID.
+
+---
+
+### General Availability - Network data loss prevention with Microsoft Purview
+
+**Type:** New feature  
+**Service category:** Internet Access  
+**Product capability:** Network Access
+
+Network data loss prevention (DLP) enables network data security by combining Microsoft Purview's data loss prevention with identity-centric Global Secure Access policies. It inspects files and text for sensitive information and helps prevent data loss by blocking sharing based on your Purview DLP policies. For more information, see: [Create content policies for network content filtering](../global-secure-access/how-to-network-content-filtering.md).
+
+---
+
+### Public Preview - Home network support
+
+**Type:** New feature  
+**Service category:** Network Access  
+**Product capability:** Network Access
+
+Local home network traffic can bypass the Global Secure Access tunnel based on admin configuration and user preference. For more information, see: [Configure home network support for Microsoft Entra Private Access (preview)](../global-secure-access/how-to-configure-home-network-support.md).
+
+---
+
+### Public Preview - Self-service onboarding to the Microsoft Entra App Gallery
+
+**Type:** New feature  
+**Service category:** Enterprise Apps  
+**Product capability:** 3rd Party Integration
+
+App publishers can now onboard new applications to the Microsoft Entra App Gallery through a self-service experience. Publishers can validate single sign-on and provisioning, resolve issues earlier and manage their submission from start to finish. For more information, see: [Publish your app to Microsoft Entra App Gallery](../identity/enterprise-apps/publish-app-gallery.md).
+
+---
+
+## August 2026
+
+### Public Preview - PIM custom extensions
+
+**Type:** New feature  
+**Service category:** Privileged Identity Management  
+**Product capability:** Privileged Identity Management
+
+Organizations can call their own business logic during PIM role activation, for example to check a ticketing system or enforce a custom policy before access is granted. Previously in private preview as an API-only capability. For more information, see: [Configure custom extensions for PIM role activation](../id-governance/privileged-identity-management/privileged-identity-management-custom-extensions.md).
+
+---
+
+### General Availability - Tenant governance relationships
+
+**Type:** New feature  
+**Service category:** Tenant Governance  
+**Product capability:** Tenant Governance
+
+Administrators can establish approved governance relationships to manage other tenants through least-privileged, cross-tenant delegated administration. For more information, see: [Governance relationships in Tenant Governance](../id-governance/tenant-governance/governance-relationships.md).
+
+---
+
+### General Availability - Related tenants
+
+**Type:** New feature  
+**Service category:** Tenant Governance  
+**Product capability:** Tenant Governance
+
+Admins can find tenants linked to their environment, sanctioned or not, using discovery signals. For more information, see: [Related tenants in Tenant Governance](../id-governance/tenant-governance/related-tenants.md).
+
+---
+
+### General Availability - Secure add-on tenant creation
+
+**Type:** New feature  
+**Service category:** Tenant Governance  
+**Product capability:** Tenant Governance
+
+When admins create a new workforce tenant with the Governed Workforce option, a governance relationship between the home tenant and the new tenant is established automatically if the home tenant has a default governance policy template. For more information, see: [Create a governed workforce tenant](../id-governance/tenant-governance/how-to-create-tenant.md).
+
+---
+
+### Public Preview - SAP GRC Access Control integration with entitlement management
+
+**Type:** New feature  
+**Service category:** Entitlement Management  
+**Product capability:** Entitlement Management
+
+Connect SAP Access Control systems to entitlement management and set up self-service requests for SAP business roles. For more information, see: [Microsoft Entra SAP Access Control integration (Preview)](../id-governance/entitlement-management-sap-ac-integration.md).
+
+---
+
+## July 2026
+
+### General Availability - Unified risk signals across the hybrid attack chain
+
+**Type:** New feature  
+**Service category:** Identity Protection  
+**Product capability:** Identity Security & Protection
+
+Threat detections now cover hybrid compromise, and user risk is calculated from compounding signals across Microsoft Entra ID Protection and Microsoft Defender. For more information, see: [Unified user risk signals in Microsoft Entra ID Protection](../id-protection/concept-identity-protection-unified-risk.md).
+
+---
+
+### General Availability - Prevent Conditional Access bypass during Windows Hello enrollment
+
+**Type:** Changed feature  
+**Service category:** Conditional Access  
+**Product capability:** User Authentication
+
+Closes a path where Windows Hello for Business enrollment could proceed without meeting Conditional Access requirements.
+
+---
+
+### General Availability - Migration Policy Analyzer path recommendations
+
+**Type:** New feature  
+**Service category:** B2C - Consumer Identity Management  
+**Product capability:** B2B/B2C
+
+The Migration Policy Analyzer now gives a recommended migration path and next steps for each Azure AD B2C policy and feature it detects.
+
+---
 
 ## June 2026
 
@@ -37,7 +667,7 @@ This feature allows Entitlement Management admins to directly assign external us
 **Service category:** Authentications (Logins)  
 **Product capability:** User Authentication
 
-General availability of Microsoft Entra Kerberos key rotation improved reliability particularly for environments using incoming trust referral flows. Previously, authentication failures could occur during Kerberos key rotation if referral tickets were encrypted with a secondary key. The update enhances validation logic to attempt decryption with both primary and secondary Kerberos keys, improving resiliency during key rollover operations and reducing authentication disruption during rotation events. For more information, see: [Rotate the Kerberos server key for Microsoft Entra Kerberos](../identity/authentication/kerberos-server-key-rotation.md).
+General availability of Microsoft Entra Kerberos key rotation improved reliability particularly for environments using incoming trust referral flows. Previously, authentication failures could occur during Kerberos key rotation if referral tickets were encrypted with a secondary key. The update enhances validation logic to attempt decryption with both primary and secondary Kerberos keys, improving resiliency during key rollover operations and reducing authentication disruption during rotation events. For more information, see: [Rotate the Kerberos server key for Microsoft Entra Kerberos](../identity/authentication/configure-microsoft-entra-kerberos-trust.md).
 
 ---
 

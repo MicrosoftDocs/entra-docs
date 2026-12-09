@@ -1,7 +1,4 @@
 ---
-ms.author: jayrusso
-author: HULKsmashGithub
-manager: dougeby
 ms.service: global-secure-access
 ms.topic: include
 ms.date: 03/09/2026

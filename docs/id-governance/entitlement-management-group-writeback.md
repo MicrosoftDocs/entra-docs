@@ -1,7 +1,7 @@
 ---
 title: Set up group writeback within entitlement management - Microsoft Entra ID
 description: Learn how to set up group writeback in entitlement management.
-editor: HANKI
+author: HANKI
 ms.subservice: entitlement-management
 ms.topic: how-to
 ms.date: 07/15/2024

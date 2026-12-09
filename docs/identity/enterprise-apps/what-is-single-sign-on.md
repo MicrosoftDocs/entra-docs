@@ -1,19 +1,13 @@
 ---
-title: What is single sign-on (SSO) in Microsoft Entra ID?
+title: What is single sign-on in Microsoft Entra ID?
 description: Learn about single sign-on for enterprise applications in Microsoft Entra ID, including SAML and OpenID Connect protocols.
-
-author: omondiatieno
-manager: mwongerapk
 ms.service: entra-id
 ms.subservice: enterprise-apps
-
 ms.topic: overview
 ms.date: 06/04/2026
-ms.author: jomondi
 ms.reviewer: alamaral
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1013
 ai-usage: ai-assisted
-
 # Customer intent: As an ISV application developer or IT administrator, I want to understand what single sign-on is, its benefits, and available options in Microsoft Entra ID, so I can implement or manage SSO effectively for my application or organization.
 ---
 

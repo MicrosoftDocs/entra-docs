@@ -4,9 +4,7 @@ description: Use this PowerShell script to generate and sign Transport Layer Sec
 ms.topic: sample
 ms.date: 09/09/2025
 ms.reviewer: teresayao
-
 #customer intent: As an admin, I want to automate the creation of TLS certificates using PowerShell so that I can streamline my testing process.
-
 ---
 
 # Use PowerShell to create and sign TLS certificates using OpenSSL

@@ -5,9 +5,7 @@ ms.topic: concept-article
 ms.date: 04/05/2026
 ms.reviewer: paparth
 ai-usage: ai-assisted
-
 #customer-intent: As an IT administrator, I want to understand how the agent registry experiences are converging under Microsoft Agent 365 so that I can manage agents in one place while continuing to use Microsoft Entra for identity and access control.
-
 ---
 
 # Agent Registry convergence with Microsoft Agent 365
@@ -93,5 +91,5 @@ To view the complete inventory of agents in your organization:
 ## Related content
 
 - [What is Microsoft Entra Agent ID?](what-is-microsoft-entra-agent-id.md)
-- [What is the Microsoft Entra Agent Registry?](what-is-agent-registry.md)
+- [Agent registry in Microsoft Agent 365](/microsoft-365/admin/manage/agent-registry)
 - [Microsoft Agent 365 overview](/microsoft-agent-365/overview)

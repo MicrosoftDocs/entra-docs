@@ -1,11 +1,9 @@
 ---
 title: "Tutorial: Add Shared Device Mode support to an Android device"
 description: In this tutorial, learn how to add Shared Device Mode support to an Android device using the Microsoft Authenticator App or Intune
-manager: dougeby
 ms.date: 08/30/2024
 ms.service: identity-platform
 ms.subservice: workforce
-ms.reviewer: akgoel
 ms.topic: tutorial
 #Customer intent: As an application developer, I want to learn how to setup an Android device in Shared Device Mode using Microsoft Authenticator App.
 ---

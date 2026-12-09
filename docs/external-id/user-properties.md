@@ -2,9 +2,10 @@
 title: B2B guest user properties
 description: Learn about the properties of a B2B guest user in Microsoft Entra External ID. Understand user types, authentication methods, and how to manage guest user access and permissions.
 ms.topic: how-to
-ms.date: 03/20/2026
+ms.date: 12/01/2026
 ms.collection: M365-identity-device-management
-ms.custom: it-pro, has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-image-nochange
+ms.custom: it-pro, has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-image-nochange, msecd-doc-authoring-1030
+ai-usage: ai-assisted
 # Customer intent: As an IT admin managing external collaboration in Microsoft Entra, I want to understand the properties and management options for B2B collaboration users, so that I can effectively invite and manage external users accessing apps and resources in my organization.
 ---
 
@@ -129,6 +130,14 @@ Yes. By default, guest objects aren't visible in your organization's global addr
 ## Can I update a guest user's email address?
 
 If a guest user accepts your invitation and they later change their email address, the new email doesn't automatically sync to the guest user object in your directory. The mail property is created via [Microsoft Graph API](/graph/api/resources/user). You can update the mail property via the Microsoft Graph API, the Exchange admin center, or [Exchange Online PowerShell](/powershell/module/exchange/set-mailuser). The change is reflected in the Microsoft Entra guest user object.
+
+## Passkeys for internal guest users
+
+Passkey (FIDO2) registration and authentication are generally available for internal guest users. These users have **UserType** set to **Guest**, and their credentials are managed in your Microsoft Entra tenant.
+
+To use passkeys, internal guest users must be enabled for **Passkey (FIDO2)** in the Authentication methods policy and meet the applicable registration requirements. For setup instructions and requirements, see [Enable passkeys (FIDO2) for your organization](~/identity/authentication/how-to-authentication-passkeys-fido2.md).
+
+External users, whether guests or members, currently can't register passkeys in the resource tenant—the tenant hosting the apps and resources they access.
 
 ## Related content
 

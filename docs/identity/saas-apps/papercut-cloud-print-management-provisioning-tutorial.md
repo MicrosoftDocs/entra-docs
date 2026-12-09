@@ -3,7 +3,6 @@ title: Configure PaperCut Cloud Print Management for automatic user provisioning
 description: Learn how to automatically provision and de-provision user accounts from Microsoft Entra ID to PaperCut Cloud Print Management.
 ms.topic: how-to
 ms.date: 03/20/2026
-
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to PaperCut Cloud Print Management so that I can streamline the user management process and ensure that users have the appropriate access to PaperCut Cloud Print Management.
 --- 
 

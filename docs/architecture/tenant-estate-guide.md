@@ -8,7 +8,6 @@ ms.subservice: architecture
 ms.topic: concept-article
 ms.date: 06/22/2026
 ai-usage: ai-assisted
-
 #CustomerIntent: As an IT admin, I want to learn how to compose my Microsoft Entra tenant estate so that I can identify my needs and meet them with as few tenants as possible.
 ---
 # Microsoft Entra tenant estate guidance introduction

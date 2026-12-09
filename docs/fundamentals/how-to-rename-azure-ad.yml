@@ -3,7 +3,6 @@
 metadata:
   title: How to rename Azure Active Directory (Azure AD)
   description: Learn about best practices and tips on how customers and organizations can update their documentation or content to use the Microsoft Entra ID product name and icon.
-  manager: CelesteDG
   ms.reviewer: nicholepet
   ms.date: 05/07/2025
   ms.service: entra
@@ -11,9 +10,7 @@ metadata:
   ms.topic: how-to
   ms.custom:
     - ge-structured-content-pilot
-
   # Customer intent: As a content creator, employee of an organization with internal documentation for IT or identity security admins, LOB developer, ISV, or Microsoft partner, I want to learn how to correctly update our documentation or content to use the new name for Azure AD.
-
 title: |
   How to: Rename Azure AD
 introduction: |

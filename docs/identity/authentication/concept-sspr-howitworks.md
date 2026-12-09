@@ -2,9 +2,10 @@
 title: Self-service password reset deep dive
 description: How does self-service password reset work
 ms.topic: concept-article
-ms.date: 03/04/2025
-ms.reviewer: tilarso
-ms.custom: sfi-ga-nochange, sfi-image-nochange
+ms.date: 12/08/2026
+ms.reviewer: tilarso, marisanchez
+ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1026
+ai-usage: ai-assisted
 ---
 # How it works: Microsoft Entra self-service password reset
 
@@ -15,7 +16,7 @@ Microsoft Entra self-service password reset (SSPR) gives users the ability to ch
 >
 > If your IT team hasn't enabled the ability to reset your own password, reach out to your helpdesk for additional assistance.
 
-## How does the password reset process work?
+## [**Self-service password reset**](#tab/sspr)
 
 A user can reset or change their password using the [SSPR portal](https://aka.ms/sspr). Also to highlight SSPR for Administrators isn't enabled on the tenant by default as SSPR is only for the end users.  They must first register their desired authentication methods. When a user accesses the SSPR portal, the Microsoft Entra platform considers the following factors:
 
@@ -39,7 +40,7 @@ After the SSPR portal is displayed in the required language, the user is prompte
     * If the authentication methods aren't configured, the user is advised to contact their administrator to reset their password.
   * If the policy requires two methods, check that the user has the appropriate data defined for at least two of the authentication methods enabled by the administrator policy.
     * If the authentication methods aren't configured, the user is advised to contact their administrator to reset their password.
-  * If an Azure administrator role is assigned to the user, then the strong two-gate password policy is enforced. For more information, see [Administrator reset policy differences](concept-sspr-policy.md#administrator-reset-policy-differences).
+  * If a Microsoft Entra administrator role is assigned to the user, then the strong two-gate password policy is enforced. For more information, see [Administrator reset policy differences](concept-sspr-policy.md#administrator-reset-policy-differences).
 * Checks to see if the user's password is managed on-premises, such as if the Microsoft Entra tenant is using federated, pass-through authentication, or password hash synchronization:
   * If SSPR writeback is configured and the user's password is managed on-premises, the user is allowed to proceed to authenticate and reset their password.
   * If SSPR writeback isn't deployed and the user's password is managed on-premises, the user is asked to contact their administrator to reset their password.
@@ -56,6 +57,83 @@ To get started with SSPR, complete the following tutorial:
 > [!div class="nextstepaction"]
 > [Tutorial: Enable self-service password reset (SSPR)](tutorial-enable-sspr.md)
 
+## [**Allow password change after secure sign-in.**](#tab/secure-sign-in)
+
+**Allow password change after secure sign-in** helps your organization move users to passwordless authentication while supporting legacy applications that still require a password. Users can rely on passwordless authentication for everyday sign-ins without needing to remember their current password to change it.
+
+Instead of completing a traditional SSPR flow, passwordless users can change their cloud password directly from **Security info**. This provides a more seamless password change experience: users sign in with one of the following passwordless methods, then create a new password without entering their current one:
+
+* Microsoft Entra certificate-based authentication (CBA).
+* A passkey (FIDO2).
+* A Microsoft Authenticator passwordless phone sign-in notification.
+* A [Temporary Access Pass (TAP)](howto-authentication-temporary-access-pass.md).
+
+This password change experience is separate from SSPR. Users don't need to be registered for SSPR, and the number of authentication methods required by the SSPR policy doesn't apply.
+
+To use this feature, users need a Microsoft Entra ID P1 or P2 license.
+
+### Enable the setting
+
+By default, passwordless users can't change their password without entering their current password. To enable the experience, you need at least the [Authentication Policy Administrator](~/identity/role-based-access-control/permissions-reference.md#authentication-policy-administrator) role.
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com).
+1. Browse to **Entra ID** > **Authentication methods** > **Policies**.
+1. Select **Password**, and then select **Configure**.
+1. Enable **Allow password change after secure sign-in.**
+1. Select **Save**.
+
+The setting applies to all users in the tenant. You can't target or exclude individual users or groups.
+
+### Change a password
+
+To change their password, an eligible user completes these steps:
+
+1. Go to [Security info](https://aka.ms/mysecurityinfo).
+1. Sign in with Microsoft Entra CBA, a passkey (FIDO2), a Microsoft Authenticator passwordless phone sign-in notification, or a TAP.
+1. Select **Change** next to **Password**.
+1. Enter and confirm a new password, and then select **Submit**.
+
+The user isn't asked for their current password. If the setting isn't enabled or a supported passwordless method isn't available to the user, they must use another available password change or reset option.
+
+Where the new password is stored depends on the identity environment:
+
+* **Cloud-only tenant:** The password is updated in Microsoft Entra ID.
+* **Hybrid tenant with password writeback enabled:** The password is updated in Microsoft Entra ID and written back to Active Directory.
+* **On-premises-only environment:** My Sign-Ins can't manage identities that don't exist in Microsoft Entra ID.
+
+### Example: Password change with a passkey
+
+In this example, a user who signs in with a phishing-resistant credential can change their password without entering the current one. The user still has a working phishing-resistant method. This isn't a self-service password reset (SSPR) flow or an account recovery flow.
+
+#### Scenario
+
+Contoso enables **Allow password change after secure sign-in.** and requires the built-in **Phishing-resistant MFA** authentication strength through Conditional Access. A user has a passkey and a password.
+
+#### Case 1: The user forgets their password but still has the passkey
+
+1. The user signs in with the passkey, which satisfies the Conditional Access policy.
+1. The user goes to [Security info](https://aka.ms/mysecurityinfo) in **My Sign-Ins** and selects **Change** next to **Password**.
+1. Because the user authenticated with a phishing-resistant credential, they aren't prompted for the current password. They set a new password and continue working.
+
+No administrator action, SSPR, or account recovery is required. The user continues to satisfy the phishing-resistant authentication requirement.
+
+#### Case 2: The user loses the passkey
+
+This is no longer a password change scenario. The user has lost the only credential that can satisfy Contoso's Conditional Access policy and must go through **account recovery** to re-establish their identity and register a new passkey. The password alone can't satisfy this policy.
+
+* If your organization has configured account recovery, the user starts recovery from the sign-in page, completes identity verification, receives a TAP, and registers a new passkey.
+* If account recovery isn't configured, an administrator can reset the user's password and issue a TAP so the user can register a new passkey.
+
+In both paths, the TAP is a temporary bootstrap credential. It doesn't satisfy the phishing-resistant authentication strength, so plan your Conditional Access and recovery design to allow the user to complete passkey registration. See [Account recovery overview](concept-account-recovery-overview.md) for the recommended recovery architecture.
+
+#### Summary
+
+| Situation | What the user still has | Path |
+| --- | --- | --- |
+| **Forgot password** | Passkey | Password change (this feature) |
+| **Lost passkey** | Password only | Account recovery |
+
+---
 
 ## Require users to register when they sign in
 
@@ -115,7 +193,9 @@ If a user doesn't register the minimum number of required methods, they see an e
 
 #### Mobile app and SSPR
 
-When using a mobile app as a method for password reset, like Microsoft Authenticator, the following considerations apply if an organization hasn't [migrated to the centralized Authentication methods policy](how-to-authentication-methods-manage.md):
+For SSPR, Microsoft Authenticator, software OATH tokens, and hardware OATH tokens count as a single authentication method. This behavior applies whether or not an organization has [migrated to the centralized Authentication methods policy](how-to-authentication-methods-manage.md). A user can't use a combination of these methods to satisfy a requirement for two authentication methods.
+
+If an organization hasn't migrated to the centralized Authentication methods policy, the following considerations also apply when users reset their passwords with a mobile app such as Microsoft Authenticator:
 
 * When administrators require one method be used to reset a password, verification code is the only option available.
 * When administrators require two methods be used to reset a password, users are able to use notification **OR** verification code in addition to any other enabled methods.

@@ -1,10 +1,7 @@
 ---
 title: Acquire a token to call a web API (mobile apps)
 description: Learn how to build a mobile app that calls web APIs. (Get a token for the app.)
-manager: pmwongera
-ms.custom: 
 ms.date: 05/07/2019
-ms.reviewer: jmprieur
 ms.service: identity-platform
 ms.subservice: workforce
 ms.topic: how-to

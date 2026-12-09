@@ -1,17 +1,19 @@
 ---
 title: 'On-demand provisioning in Microsoft Entra Cloud Sync'
 description: This article describes how to use the cloud sync feature of Microsoft Entra Connect to test configuration changes.
-
 ms.topic: how-to
-ms.date: 04/09/2025
+ms.date: 11/17/2026
 ms.subservice: hybrid-cloud-sync
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1032
+#customer intent: As an administrator, I want to test cloud sync configuration changes for a user so that I can verify synchronization to Microsoft Entra ID.
 ---
 
 # On-demand provisioning - Active Directory to Microsoft Entra ID
 
 You can use the cloud sync feature of Microsoft Entra Connect to test configuration changes by applying these changes to a single user. This on-demand provisioning helps you validate and verify that the changes made to the configuration were applied properly and are being correctly synchronized to Microsoft Entra ID.  
 
-The following document guides you through on-demand provisioning with Microsoft Entra Cloud Sync for provisioning from Microsoft Entra ID to Active Directory.  If you are looking for information on provisioning from Microsoft Entra ID to AD, see [ On-demand provisioning - Microsoft Entra ID to Active Directory](how-to-on-demand-provision-entra-to-active-directory.md).
+This article covers on-demand provisioning for configurations that provision from Active Directory to Microsoft Entra ID. If you're looking for information about provisioning from Microsoft Entra ID to Active Directory, see [On-demand provisioning - Microsoft Entra ID to Active Directory](how-to-on-demand-provision-entra-to-active-directory.md).
 
 > [!IMPORTANT] 
 > When you use on-demand provisioning, the scoping filters are not applied to the user that you selected. You can use on-demand provisioning on users who are outside the organization units that you specified.
@@ -21,6 +23,10 @@ For additional information and an example see the following video.
 > [!VIDEO https://learn-video.azurefd.net/vod/player?id=abcf1d11-c101-49a6-ab56-cdc45cc34817]
 
 ## Validate a user
+
+> [!NOTE]
+> On-demand provisioning from Active Directory to Microsoft Entra ID supports only user objects. Group objects aren't supported.
+
 To use on-demand provisioning, follow these steps:
 
  [!INCLUDE [sign in](~/includes/cloud-sync-sign-in.md)]

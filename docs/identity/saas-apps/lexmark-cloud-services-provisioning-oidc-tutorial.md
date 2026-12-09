@@ -1,11 +1,9 @@
 ---
 title: Configure Lexmark Cloud Services (OIDC) for automatic user provisioning with Microsoft Entra ID
 description: Learn how to automatically provision and de-provision user accounts from Microsoft Entra ID to Lexmark Cloud Services (OIDC).
-
 ms.topic: how-to
 ms.date: 03/25/2025
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to Lexmark Cloud Services (OIDC) so that I can streamline the user management process and ensure that users have the appropriate access to Lexmark Cloud Services (OIDC).
-
 --- 
 
 # Configure Lexmark Cloud Services (OIDC) for automatic user provisioning with Microsoft Entra ID
@@ -34,7 +32,7 @@ The scenario outlined in this article assumes that you already have the followin
 ## Step 1: Plan your provisioning deployment
 1. Learn about [how the provisioning service works](~/identity/app-provisioning/user-provisioning.md).
 2. Determine who is in [scope for provisioning](~/identity/app-provisioning/define-conditional-rules-for-provisioning-user-accounts.md).
-3. Determine what data to [map between Microsoft Entra ID and Adobe Identity Management (OIDC)](~/identity/app-provisioning/customize-application-attributes.md).
+3. Determine what data to [map between Microsoft Entra ID and Lexmark Cloud Services (OIDC)](~/identity/app-provisioning/customize-application-attributes.md).
 
 <a name='step-2-configure-lexmark-cloud-services-oidc-to-support-provisioning-with-azure-ad'></a>
 

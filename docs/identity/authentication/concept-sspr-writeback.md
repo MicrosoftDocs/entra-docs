@@ -2,7 +2,7 @@
 title: On-premises password writeback with self-service password reset
 description: Learn how password change or reset events in Microsoft Entra ID can be written back to an on-premises directory environment
 ms.topic: concept-article
-ms.date: 10/25/2025
+ms.date: 11/11/2026
 ms.reviewer: tilarso
 ---
 # How does self-service password reset writeback work in Microsoft Entra ID?
@@ -21,7 +21,7 @@ Password writeback is supported in environments that use the following hybrid id
 * [Active Directory Federation Services](~/identity/hybrid/connect/how-to-connect-fed-management.md)
 
 > [!NOTE]
-> SSPR with writeback to an on-premises domain isn't supported when staged rollout is enabled for a security group. Although it works in some cases, SSPR can't be guaranteed to work consistently when staged rollout is enabled.
+> SSPR with password writeback is supported for users in [password hash synchronization (PHS) staged rollout](~/identity/hybrid/connect/how-to-connect-staged-rollout.md#supported-scenarios) when you use [Microsoft Entra Cloud Sync](tutorial-enable-cloud-sync-sspr-writeback.md). Password writeback through Microsoft Entra Connect Sync isn't supported for users in staged rollout.
 
 Password writeback provides the following features:
 
@@ -45,6 +45,9 @@ To get started with SSPR writeback, complete either one or both of the following
 ## Microsoft Entra Connect and cloud sync side-by-side deployment
 
 You can deploy Microsoft Entra Connect and cloud sync side-by-side in different domains to target different sets of users. This helps existing users continue to writeback password changes while adding the option in cases where users are in disconnected domains because of a company merger or split. Microsoft Entra Connect and cloud sync can be configured in different domains so users from one domain can use Microsoft Entra Connect while users in another domain use cloud sync. Cloud sync can also provide higher availability because it doesn't rely on a single instance of Microsoft Entra Connect. For a feature comparison between the two deployment options, see [Comparison between Microsoft Entra Connect and cloud sync](~/identity/hybrid/cloud-sync/connect-to-cloud-sync-decision-guide.md#comparison-between-microsoft-entra-connect-and-cloud-sync). 
+
+> [!NOTE]
+> When Microsoft Entra Connect Cloud Sync and Microsoft Entra Connect Sync coexist and are configured for the same domain, all password writeback operations for users synchronized from that domain are processed by the Cloud Sync agent.
 
 ## How password writeback works
 

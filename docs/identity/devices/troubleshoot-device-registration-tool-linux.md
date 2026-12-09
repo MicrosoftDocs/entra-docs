@@ -132,7 +132,7 @@ Device State
 -----------------------------------------------------------------
 Device Registration Status   : Registered
 Device ID                    : a1b2c3d4-e5f6-g7h8-i9j0-k1l2m3n4o5p6
-Tenant ID                    : 12345678-90ab-cdef-1234-567890abcdef
+Tenant ID                    : aaaabbbb-0000-cccc-1111-dddd2222eeee
 Tenant Name                  : contoso.com
 
 Primary Refresh Token
@@ -238,6 +238,7 @@ systemctl start microsoft-identity-device-broker
 | 6 | Device unregistration failed |
 | 7 | Cleanup operation failed |
 | 8 | User canceled cleanup operation |
+
 ## Security Architecture
 
 ### Privilege Separation

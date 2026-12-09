@@ -29,6 +29,8 @@
     href: concept-conditional-access-policies.md
   - name: Conditional Access for agents
     href: agent-id.md
+  - name: Policy plans (preview)
+    href: concept-conditional-access-policy-plans.md
   - name: Assignments
     items: 
      - name: Users, groups, and roles
@@ -61,6 +63,8 @@
       href: deployment-guide-token-protection-windows.md
     - name: Deploy token protection for Apple platforms
       href: deployment-guide-token-protection-apple.md
+    - name: Deploy token protection for web apps (Preview)
+      href: deployment-guide-token-protection-web-apps.md
   - name: Authentication flows
     href: concept-authentication-flows.md    
   - name: Resilience defaults
@@ -92,6 +96,18 @@
     href: plan-conditional-access.md
   - name: Build policies for agents
     href: howto-target-agent-identities.md
+  - name: Secure agents
+    items:
+    - name: Secure autonomous agents
+      href: policy-autonomous-agents.md
+    - name: Secure agents that act as users
+      href: policy-agent-user.md
+  - name: Policy plans (preview)
+    items:
+    - name: Create a policy plan
+      href: how-to-create-conditional-access-policy-plan.md
+    - name: Migrate policies to a policy plan
+      href: how-to-migrate-conditional-access-policy-plan.md
   - name: Recommended policies
     items: 
     - name: Block legacy authentication
@@ -108,6 +124,8 @@
       href: policy-risk-based-sign-in.md
     - name: Require remediation for risky users
       href: policy-risk-based-user.md
+    - name: Require identity verification (preview)
+      href: policy-require-identity-verification.md
     - name: Require authentication strength for device registration
       href: policy-all-users-device-registration.md
     - name: Require device compliance
@@ -148,8 +166,6 @@
         href: policy-old-require-mfa-admin-portals.md
       - name: Require MFA for Azure management
         href: policy-old-require-mfa-azure-mgmt.md
-    - name: Recommended policies for autonomous agent access
-      href: policy-autonomous-agents.md
     - name: Block users with elevated insider risk
       href: policy-risk-based-insider-block.md
     - name: Require terms of use to be accepted
@@ -170,6 +186,8 @@
     href: deployment-guide-token-protection-windows.md
   - name: Deploy Token Protection for Apple platforms
     href: deployment-guide-token-protection-apple.md
+  - name: Deploy Token Protection for web apps (Preview)
+    href: deployment-guide-token-protection-web-apps.md
   - name: Troubleshooting
     items:
     - name: Troubleshoot policy changes

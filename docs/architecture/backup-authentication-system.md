@@ -3,7 +3,6 @@ title: Backup Authentication System for Microsoft Entra ID
 description: Explore the resilience features of Microsoft Entra ID's backup authentication system, designed to maintain authentication availability for users and services.
 ms.topic: concept-article
 ms.date: 07/22/2025
-manager: dougeby
 ms.reviewer: ludwignick
 ms.custom:
   - ai-gen-docs-bap
@@ -79,7 +78,7 @@ To enhance its resilience posture, the backup authentication system can't perfor
 
 ## Workload identity resilience in the backup authentication system
 
-In addition to user authentication, the backup authentication system provides resilience for [managed identities](~/identity/managed-identities-azure-resources/overview.md) and other key Azure infrastructure by offering a regionally isolated authentication service that is redundantly layered with the primary authentication service. This system enables the infrastructure authentication within an Azure region to be resilient to issues that might occur in another region or within the larger Microsoft Entra service. This system complements Azure's cross-region architecture. Building your own applications using MI and following Azure's [best practices for resilience and availability]() ensures your applications are highly resilient. In addition to MI, this regionally resilient backup system protects key Azure infrastructure and services that keep the cloud functional.
+In addition to user authentication, the backup authentication system provides resilience for [managed identities](~/identity/managed-identities-azure-resources/overview.md) and other key Azure infrastructure by offering a regionally isolated authentication service that is redundantly layered with the primary authentication service. This system enables the infrastructure authentication within an Azure region to be resilient to issues that might occur in another region or within the larger Microsoft Entra service. This system complements Azure's cross-region architecture. Building your own applications using MI and following Azure's [best practices for resilience and availability](/azure/well-architected/reliability/principles) ensures your applications are highly resilient. In addition to MI, this regionally resilient backup system protects key Azure infrastructure and services that keep the cloud functional.
 
 ### Summary of infrastructure authentication support
 
@@ -155,7 +154,6 @@ The backup authentication system is supported in all cloud environments except M
 | VMware Boxer | Yes | Protected |
 | walkMe | No | SAML SP-initiated |
 | Workday | No | SAML SP-initiated |
-| Workplace from Facebook | No | SAML SP-initiated |
 | Zoom | No | SAML SP-initiated |
 | Zscaler | Yes \* | Protected |
 | Zscaler Private Access (ZPA) | No | SAML SP-initiated |

@@ -1,7 +1,6 @@
 ---
 title: RC4 deprecation advance dependency test in Microsoft Entra Domain Services | Microsoft Docs
 description: Learn what the RC4 deprecation advance dependency test is, when it runs, and how to prepare for and recover from it in Microsoft Entra Domain Services.
-
 ms.assetid: 9d1f2e7a-1c3b-4f6e-9b2a-7c8d5e4f1a23
 ms.topic: how-to
 ms.date: 07/01/2026

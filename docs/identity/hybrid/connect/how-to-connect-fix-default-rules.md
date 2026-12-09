@@ -1,7 +1,6 @@
 ---
 title: 'How to fix modified default rules - Microsoft Entra Connect'
 description: Learn how to fix modified default rules that come with Microsoft Entra Connect.
-
 ms.reviewer: darora10
 ms.topic: how-to
 ms.custom: has-azure-ad-ps-ref, azure-ad-ref-level-one-done

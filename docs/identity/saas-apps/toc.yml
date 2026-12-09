@@ -2491,6 +2491,8 @@
         href: sectigo-certificate-manager-tutorial.md
       - name: Seculio
         href: seculio-tutorial.md
+      - name: Secure Cloud User Integration
+        href: secure-cloud-user-integration-tutorial.md
       - name: SECURE DELIVER
         href: securedeliver-tutorial.md
       - name: SquaREcruit
@@ -3155,8 +3157,6 @@
         href: workhub-tutorial.md
       - name: Workpath
         href: workpath-tutorial.md
-      - name: Workplace by Meta
-        href: workplacebyfacebook-tutorial.md
       - name: Workrite
         href: workrite-tutorial.md
       - name: Workshop
@@ -3422,8 +3422,6 @@
         href: connecter-provisioning-tutorial.md
       - name: Contentful
         href: contentful-provisioning-tutorial.md
-      - name: Contentstack
-        href: contentstack-provisioning-tutorial.md
       - name: Comeet Recruiting Software
         href: comeet-recruiting-software-provisioning-tutorial.md
       - name: Cornerstone OnDemand
@@ -3532,6 +3530,8 @@
         href: headspace-provisioning-tutorial.md
       - name: HelloID
         href: helloid-provisioning-tutorial.md
+      - name: HiBob to Active Directory 
+        href: hibob-to-active-directory-user-provisioning-tutorial.md
       - name: ContractS CLM
         href: holmes-cloud-provisioning-tutorial.md
       - name: Hootsuite
@@ -3772,8 +3772,6 @@
         href: rollbar-provisioning-tutorial.md
       - name: Rootly
         href: rootly-provisioning-tutorial.md
-      - name: Rouse Sales
-        href: rouse-sales-provisioning-tutorial.md
       - name: SafeGuard Cyber
         href: safeguard-cyber-provisioning-tutorial.md        
       - name: Salesforce
@@ -3820,6 +3818,8 @@
         href: ~/identity/app-provisioning/on-premises-scim-provisioning.md?toc=/entra/identity/saas-apps/toc.json?bc=/entra/identity/saas-apps/breadcrumb/toc.json
       - name: ScreenSteps
         href: screensteps-provisioning-tutorial.md
+      - name: Secure Cloud User Integration
+        href: secure-cloud-user-integration-provisioning-tutorial.md
       - name: SecureLogin
         href: secure-login-provisioning-tutorial.md
       - name: Sentry
@@ -3968,8 +3968,6 @@
         href: workday-writeback-tutorial.md
       - name: Workteam
         href: workteam-provisioning-tutorial.md
-      - name: Workplace from Meta 
-        href: workplace-from-meta-provisioning-tutorial.md
       - name: Workgrid
         href: workgrid-provisioning-tutorial.md
       - name: Wrike
@@ -4000,7 +3998,7 @@
         href: zoom-provisioning-tutorial.md
       - name: Zoho One
         href: zoho-one-provisioning-tutorial.md
-      - name: Zscaler
+      - name: Zscaler ZSNet
         href: zscaler-provisioning-tutorial.md
       - name: Zscaler Beta
         href: zscaler-beta-provisioning-tutorial.md
@@ -4012,7 +4010,7 @@
         href: zscaler-two-provisioning-tutorial.md
       - name: Zscaler Three
         href: zscaler-three-provisioning-tutorial.md
-      - name: Zscaler Zidentity
+      - name: Zscaler
         href: zscaler-zidentity-provisioning-tutorial.md
       - name: Zscaler ZSCloud
         href: zscaler-zscloud-provisioning-tutorial.md

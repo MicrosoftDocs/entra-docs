@@ -3,6 +3,7 @@ title: Create an access package in entitlement management
 description: Learn how to create an access package of resources that you want to share in Microsoft Entra entitlement management.
 ms.subservice: entitlement-management
 ms.topic: how-to
+ms.custom: msecd-doc-authoring-1032
 ms.date: 08/25/2024
 #Customer Intent: As an IT admin, I want to create an access package so that I can share resources with users who need access.
 ---
@@ -90,6 +91,8 @@ If you're not sure which resource roles to include, you can skip adding them whi
 1. In the **Role** list, select the role that you want identities to be assigned for the resource. For more information on selecting the appropriate roles for a resource, see [how to determine which resource roles to include in an access package](entitlement-management-access-package-resources.md#determine-which-resource-roles-to-include-in-an-access-package).
 
     ![Screenshot that shows resource role selection for a new access package.](./media/entitlement-management-access-package-create/resource-roles-role.png)
+
+    For SharePoint Online sites with a large number of roles, use the search box to find the role you want to add to the access package. Search returns matching SharePoint roles even when all available roles aren't initially displayed in the list.
 1. For [groups managed by Privileged Identity Management](./privileged-identity-management/groups-discover-groups.md), both active and eligible roles are available as options.
     :::image type="content" source="media/entitlement-management-access-package-create/pim-for-groups-roles.png" alt-text="Screenshot of available roles to be assigned to PIM for groups resource in an access package.":::
 1. For [assigning Microsoft Entra roles](entitlement-management-roles.md), both active and eligible member assignments are available as options.
@@ -105,7 +108,7 @@ On the **Requests** tab, you create the first policy to specify who can request 
 
 ![Screenshot that shows the Requests tab for a new access package.](./media/entitlement-management-access-package-create/requests.png)
 
-Depending on which identities you want to be able to request this access package, perform the steps in one of the following sections [Allow users, service principals, and agent identities in your directory to request the access package](#allow-users-service-principals-and-agent-identities-in-your-directory-to-request-the-access-package), [Allow identities not in your directory to request the access package](#allow-identities-not-in-your-directory-to-request-the-access-package) or [Allow administrator direct assignments only](#allow-administrator-direct-assignments-only). If you're not sure which request or approval settings you'll need, you plan to create assignments for identities who already have access to the underlying resources, or you plan to use access package automatic assignment polices to automate access, then select the [direct assignment policy](#allow-administrator-direct-assignments-only) as the initial policy.
+Depending on which identities you want to be able to request this access package, perform the steps in one of the following sections [Allow users, agent users, service principals, and agent identities in your directory to request the access package](#allow-users-service-principals-and-agent-identities-in-your-directory-to-request-the-access-package), [Allow identities not in your directory to request the access package](#allow-identities-not-in-your-directory-to-request-the-access-package) or [Allow administrator direct assignments only](#allow-administrator-direct-assignments-only). If you're not sure which request or approval settings you'll need, you plan to create assignments for identities who already have access to the underlying resources, or you plan to use access package automatic assignment polices to automate access, then select the [direct assignment policy](#allow-administrator-direct-assignments-only) as the initial policy.
 
 [!INCLUDE [Entitlement management request policy](../includes/entra-entitlement-management-request-policy.md)]
 

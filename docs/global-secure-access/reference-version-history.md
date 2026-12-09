@@ -2,7 +2,7 @@
 title: Microsoft Entra private network connector version release notes
 description: This article lists all releases of Microsoft Entra private network connector and describes new features and fixed issues.
 ms.topic: reference
-ms.date: 06/08/2026
+ms.date: 11/09/2026
 ai-usage: ai-assisted
 ---
 
@@ -23,6 +23,19 @@ Here's a list of related resources:
 | How to enable application proxy                  | Prerequisites for enabling application proxy and installing and registering a connector are described in this [tutorial](../identity/app-proxy/application-proxy-add-on-premises-application.md). |
 | Understand Microsoft Entra private network connectors | Find out more about [connector management](~/global-secure-access/concept-connectors.md) and how connectors [autoupgrade](~/global-secure-access/concept-connectors.md#connector-updates). |
 | Microsoft Entra private network connector Download    | [Download the latest connector](https://download.msappproxy.net/subscription/d3c8b69d-6bf7-42be-a529-3fe9c2e70c90/connector/download). |
+
+## Version 1.5.5130.0
+ 
+### Release status
+ 
+Nov 9, 2026: Released for download. This version is only available for install via the download page in the Microsoft Entra admin center.
+ 
+### New features and improvements
+
+- Performance and diagnostics: Added 24-hour CPU and memory history and improved health reporting accuracy.
+- DNS resolution: Added interface-specific DNS suffix and server support, and improved SRV query fallback.
+- Logging and observability: Added trace-file rotation, increased default Session event-log capacity to 3 GB, and improved connectivity and backend error messages.
+- Reliability and security: Added TCP keepalive to reduce idle connection resets, improved memory management during request processing, and enhanced local log and file security.
 
 ## Version 1.5.4892.0
  
@@ -241,7 +254,11 @@ This version is only available for install via the download page.
 - Added debug traces for WebSocket communications. 
 - Resolved preserving the SameSite attribute when set on backend application cookies.
 
-## Version 1.5.612.0
+## Unsupported versions
+
+If you're using a private network connector version 1.5.612.0 or earlier, immediately update to a newer version to ensure you have the latest fully supported features.
+
+## Version 1.5.612.0 (Deprecated)
 
 ### Release status
 
@@ -259,7 +276,7 @@ September 20, 2018: Released for download.
 - A bug that caused memory leaks in the connector was fixed.
 - Azure Service Bus version updated, which includes a bug fix for connector timeout issues.
 
-## Version 1.5.402.0
+## Version 1.5.402.0 (Deprecated)
 
 ### Release status
 
@@ -269,7 +286,7 @@ January 19, 2018: Released for download.
 
 - Added support for custom domains that need domain translation in the cookie.
 
-## Version 1.5.132.0
+## Version 1.5.132.0 (Deprecated)
 
 ### Release status 
 
@@ -279,7 +296,7 @@ May 25, 2017: Released for download.
 
 Improved control over connectors' outbound connection limits. 
 
-## Version 1.5.36.0
+## Version 1.5.36.0 (Deprecated)
 
 ### Release status
 
@@ -291,9 +308,6 @@ April 15, 2017: Released for download.
 - If supported by your external proxy or firewall, you can now open your network by DNS instead of IP range. Application proxy services require connections to `*.msappproxy.net` and `*.servicebus.windows.net` only.
 
 
-## Earlier versions
-
-If you're using a private network connector version earlier than 1.5.36.0, update to the latest version to ensure you have the latest fully supported features.
 
 ## Next steps
 - [What is application proxy?](../identity/app-proxy/overview-what-is-app-proxy.md)

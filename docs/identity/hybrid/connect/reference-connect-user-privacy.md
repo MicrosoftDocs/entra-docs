@@ -1,7 +1,6 @@
 ---
 title: 'Microsoft Entra Connect and user privacy'
 description: This document describes how to obtain GDPR compliancy with Microsoft Entra Connect.
-
 ms.tgt_pltfrm: na
 ms.topic: reference
 ms.date: 04/09/2025

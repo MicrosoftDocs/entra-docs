@@ -2,8 +2,8 @@
 title: Configure Puzzel for automatic user provisioning with Microsoft Entra ID
 description: Learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to Puzzel.
 ms.topic: how-to
-ms.date: 03/20/2026
-
+ms.date: 10/22/2026
+ai-usage: ai-assisted
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to Puzzel so that I can streamline the user management process and ensure that users have the appropriate access to Puzzel.
 --- 
 
@@ -12,12 +12,22 @@ ms.date: 03/20/2026
 This article describes the steps you need to perform in both Puzzel and Microsoft Entra ID to configure automatic user provisioning. When configured, Microsoft Entra ID automatically provisions and deprovisions users to [Puzzel](https://www.puzzel.com/) using the Microsoft Entra provisioning service. For important details on what this service does, how it works, and frequently asked questions, see [Automate user provisioning and deprovisioning to SaaS applications with Microsoft Entra ID](~/identity/app-provisioning/user-provisioning.md). 
 
 
+> [!IMPORTANT]
+> To improve the security posture of application provisioning, Microsoft is retiring the **OAuth 2.0 Authorization Code Grant** for this application.
+>
+> **Migrate** affected provisioning jobs to **OAuth 2.0 Client Credentials Grant by March 31, 2027**, to avoid disruption to provisioning. After this date, provisioning jobs that continue to use Authorization Code Grant might stop working and could eventually be removed from the service.
+>
+> **This change doesn't affect SSO.** Existing provisioned users can continue signing in, but new users won't be provisioned and changes to existing users and groups won't be synchronized while provisioning isn't functioning.
+>
+> Follow [Configure Puzzel for automatic user provisioning with Microsoft Entra ID](puzzel-provisioning-tutorial.md#configure-automatic-user-provisioning-for-puzzel-in-microsoft-entra-id) in this article to migrate to OAuth 2.0 Client Credentials Grant.
+
 ## Supported capabilities
 > [!div class="checklist"]
 > * Create users in Puzzel.
 > * Remove users in Puzzel when they don't require access anymore.
 > * Keep user attributes synchronized between Microsoft Entra ID and Puzzel.
 > * [Single sign-on](~/identity/enterprise-apps/add-application-portal-setup-oidc-sso.md) to Puzzel (recommended).
+> * OAuth2 Client Credentials Grant authentication is supported.
 
 ## Prerequisites
 
@@ -46,7 +56,7 @@ This section guides you through the steps to configure the Microsoft Entra provi
 
 <a name='to-configure-automatic-user-provisioning-for-Puzzel-in-azure-ad'></a>
 
-### To configure automatic user provisioning for Puzzel in Microsoft Entra ID:
+### Configure automatic user provisioning for Puzzel in Microsoft Entra ID
 
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Cloud Application Administrator](~/identity/role-based-access-control/permissions-reference.md#cloud-application-administrator).
 1. Browse to **Entra ID** > **Enterprise apps**
@@ -65,9 +75,34 @@ This section guides you through the steps to configure the Microsoft Entra provi
 
 	![Screenshot of Provisioning tab automatic.](common/application-provisioning.png)
 
-1. In the **Tenant URL** field, input your Puzzel Tenant URL and Secret Token. Select **Test Connection** to ensure Microsoft Entra ID can connect to Puzzel. If the connection fails, ensure your Puzzel account has the required admin permissions and try again.
+1. Before you configure provisioning in Microsoft Entra ID, create an OIDC client in the Puzzel portal and generate a client credentials. Microsoft Entra ID uses these credentials when you set up the connection in the Provisioning tab.
+To acquire the client credentials:
+   1. Sign in to the `https://app.puzzel.com/settings`. Locate **OIDC Clients** and select **Configure**.
 
-   ![Screenshot of Provisioning test connection.](common/provisioning-test-connection.png)
+      ![Screenshot of showing OIDC Clients.](./media/puzzel-provisioning-tutorial/configure.png)
+
+   2. On the **OIDC Client Configuration** page, select **+ Add** in the upper-right corner.
+   3. Configure the new client as follows:
+      1. In **Client Name**, enter a descriptive name (for example, `Microsoft Entra provisioning`).
+      1. For the grant type, select **Client Credentials**, then select **Save**.
+      1. Open the **Lifetimes** tab and set both the **Access Token Lifetime** and the **Refresh Token Lifetime** to `3600`. Select **Save**.
+
+         ![Screenshot of showing Lifetimes tab.](./media/puzzel-provisioning-tutorial/lifetime.png)
+
+   4. Generate a shared secret for the client:
+      1. On the **OIDC Client Configuration** page, select the configured client name, then select the first icon **(Secrets)** in its row.
+
+         ![Screenshot of showing OIDC Client Configuration page.](./media/puzzel-provisioning-tutorial/secret.png)
+
+      1. Select **Add > Shared Secret**.
+
+         ![Screenshot of showing the shared secret.](./media/puzzel-provisioning-tutorial/shared-secret.png)
+
+      1. Select **Generate Secret**, copy the generated secret value, and store it in a secure location. Select **Save**.
+
+1. In Authorization Method, select **OAuth2 Client Credentials Grant** as the **Authentication Method**. In the **Tenant URL** field, input your Puzzel **Tenant URL** and enter the **Client ID**, **Client Secret** and **Token Endpoint** retrieved from Puzzel portal.
+
+      ![Screenshot of OAuth2 Client Credentials Grant.](./media/puzzel-provisioning-tutorial/test-connection-new.png)
 
 1. Select **Create** to create your configuration.
 

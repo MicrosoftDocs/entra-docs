@@ -1,13 +1,10 @@
 ---
 title: View Generative AI Insights logs in Global Secure Access (preview)
 description: Learn how to view, filter, and export Generative AI Insights logs in Microsoft Entra Global Secure Access to monitor GenAI prompts and Model Context Protocol traffic.
-author: jenniferf-skc
-ms.author: jfields
 ms.topic: how-to
 ms.date: 06/04/2026
 ms.reviewer: kerenSemel
 ai-usage: ai-assisted
-
 #customer intent: As a security admin, I want to view and filter Generative AI Insights logs in the Microsoft Entra admin center so I can investigate prompt activity, MCP traffic, and discover shadow MCP servers.
 ---
 

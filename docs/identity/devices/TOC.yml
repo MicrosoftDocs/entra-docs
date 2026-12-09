@@ -42,6 +42,8 @@
       items:
         - name: macOS Platform Single Sign-on overview
           href: macos-psso.md
+        - name: macOS Platform SSO architecture and authentication flow
+          href: macos-platform-sso-architecture.md
         - name: Integrate macOS Platform single sign-on (PSSO) into your MDM solution
           href: macos-psso-integration-guide.md
     - name: Linux Devices
@@ -72,6 +74,8 @@
           items:
             - name: Troubleshoot Microsoft Entra hybrid joined Windows devices
               href: troubleshoot-hybrid-join-windows-current.md
+            - name: Troubleshoot intermittent STATUS_ACCOUNT_DISABLED errors
+              href: troubleshoot-intermittent-status-account-disabled.md
             - name: Troubleshoot pending device state
               href: /troubleshoot/azure/active-directory/pending-devices?context=/entra/identity/devices/context/devices-context.json
             - name: Troubleshoot using dsregcmd

@@ -31,7 +31,7 @@ To complete this tutorial series, you need the following:
 - Either Global Admin role or all three of the following roles: Global Secure Access Admin, Security Admin, Application Admin.
 - A Windows 11 device (must be Entra joined, hybrid joined, or Entra registered) with internet access.
 - A Windows Server 2016 or later to host the Private Network Connector.
-- An on-premises resource such as a server for RDP, an internal website, a file share, or similar. The tutorial steps assume it's an SMB file share.
+- An on-premises resource such as a server for RDP, an internal website, a file share, or similar. The tutorial steps walk through configuring an SMB file share as the resource.
 
 ## Learning progression
 
@@ -40,7 +40,7 @@ Each lab builds upon the previous one, following a logical progression:
 | Exercise | What you learn |
 |----------|----------------|
 | [Connector setup](tutorial-private-access-connector-setup.md) | How to set up the Private Network Connector used to broker access to private resources. |
-| [Enable Private Access](tutorial-private-access-enable-traffic-forwarding.md) | How to enable the Private Access traffic forwarding profile and assign users or groups. |
+| [Enable traffic forwarding](tutorial-private-access-enable-traffic-forwarding.md) | How to enable the Private Access traffic forwarding profile, configure the Windows Global Secure Access client, and assign users or groups. |
 | [VPN replacement with Quick Access](tutorial-private-access-vpn-replacement.md) | How to publish broad private network access using Quick Access, including subnets, private DNS, and assignments. |
 | [Per-app access segmentation](tutorial-private-access-app-segmentation.md) | How to transition from broad access to least-privilege per-app enterprise applications using discovery insights, and enforce Conditional Access policies on on-premises apps. |
 | [Intelligent Local Access](tutorial-private-access-intelligent-local-access.md) | How to configure Intelligent Local Access (ILA) to optimize in-office/private network routing and validate traffic behavior. |

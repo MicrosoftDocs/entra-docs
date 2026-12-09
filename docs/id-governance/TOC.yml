@@ -12,18 +12,24 @@
 - name: Scenarios
   expanded: true
   items:
-  - name: What are identity governance use cases? 
+  - name: What are identity governance use cases?
     href: scenarios/identity-governance-use-cases.md 
   - name: Understanding least privileged
     href: scenarios/least-privileged.md
   - name: Microsoft Entra ID Governance Deployment Introduction
     href: ~/architecture/governance-deployment-intro.md
-  - name: Microsoft Entra SAP IAG integration (Preview)
+  - name: Microsoft Entra SAP IAG integration
     href: entitlement-management-sap-integration.md
+  - name: Integrate SAP Access Control (Preview)
+    href: entitlement-management-sap-ac-integration.md
+  - name: Configure Snowflake access governance (Preview)
+    href: entitlement-management-snowflake-configure.md
   - name: Govern the employee and guest lifecycle
     items:
     - name: Govern the employee lifecycle
       href: scenarios/govern-the-employee-lifecycle.md
+    - name: Onboard users with identity verification (Preview)
+      href: how-to-onboard-users-with-identity-verification.md
     - name: Plan new governance scenarios for business partners and external users
       href: scenarios/govern-guest-lifecycle-new-project.md
     - name: Microsoft Entra ID Governance deployment guide for employee lifecycle automation
@@ -139,6 +145,10 @@
 - name: Tutorials
   expanded: true
   items:
+    - name: Dynamic permissions
+      items:
+      - name: Mitigate permission risk of AI agents (Preview)
+        href: tutorial-dynamic-permissions-prevent-excessive-permissions.md
     - name: Entitlement Management
       items:
       - name: Manage access to resources
@@ -151,11 +161,14 @@
         href: entitlement-management-group-licenses.md
       - name: Create an access package for an application - PowerShell
         href: entitlement-management-access-package-create-app.md
+      - name: Integrating Entitlement Management with ServiceNow
+        href: entitlement-management-servicenow-integration.md
       - name: Automated ServiceNow Ticket Creation Integration
         href: entitlement-management-ticketed-provisioning.md
       - name: Automated Teams Messaging Integration
         href: entitlement-management-custom-teams-extension.md      
- 
+      - name: Govern agent access in PostgreSQL
+        href: ~/agent-id/govern-agent-access-azure-postgresql.md
     - name: Access Reviews
       items:
       - name: Review access to Microsoft 365 groups - Microsoft Graph
@@ -188,10 +201,16 @@
 - name: Concepts
   expanded: true
   items:
+  - name: Dynamic permissions
+    items:
+    - name: What is Dynamic permissions?
+      href: dynamic-permissions-overview.md
   - name: Entitlement management
     items:
     - name: What is entitlement management?
       href: entitlement-management-overview.md
+    - name: Reconciliation overview
+      href: reconciliation-overview.md
     - name: Delegation and roles
       href: entitlement-management-delegate.md
     - name: Request process and emails
@@ -245,6 +264,14 @@
 - name: How-to guides
   expanded: true
   items:
+  - name: Dynamic permissions
+    items:
+    - name: Manage separation of duties (preview)
+      href: dynamic-permissions-manage-separation-duties.md
+    - name: Manage dynamic permissions settings for a catalog (preview)
+      href: dynamic-permissions-manage-catalog-settings.md
+    - name: View detections and remediations (Preview)
+      href: dynamic-permissions-review-detections-remediations.md
   - name: Entitlement management
     items:
     - name: Common scenarios
@@ -329,7 +356,7 @@
         href: entitlement-management-request-approve.md
       - name: Review access of an access package
         href: entitlement-management-access-reviews-review-access.md  
-      - name: Delegate approvers (Preview)
+      - name: Delegate approvals and access reviews
         href: delegate-approvals-my-access.md
       - name: Self-review of an access package
         href: entitlement-management-access-reviews-self-review.md   
@@ -361,9 +388,11 @@
         href: access-reviews-application-preparation.md
       - name: Create an access review
         href: create-access-review.md
-      - name: Catalog access reviews (Preview)
+      - name: Catalog access reviews
         href: catalog-access-reviews.md
-      - name: Custom data provided resources (Preview)
+      - name: Include access packages in catalog reviews (preview)
+        href: catalog-access-reviews-access-packages.md
+      - name: Custom data provided resources
         href: custom-data-resource-access-reviews.md      
       - name: Review access
         href: perform-access-review.md
@@ -371,6 +400,8 @@
         href: review-your-access.md
       - name: Complete an access review
         href: complete-access-review.md
+      - name: Delegate approvals and access reviews
+        href: delegate-approvals-my-access.md
     - name: Microsoft Entra roles and Azure resource roles
       items:
       - name: Create an access review
@@ -441,6 +472,10 @@
           href: workflow-sensitivity-labels.md 
         - name: Agent Identity Sponsor Tasks
           href: agent-sponsor-tasks.md       
+      - name: Guest Lifecycle Policies
+        href: guest-lifecycle-policies.md
+      - name: Manage sponsored guests in My Access
+        href: manage-sponsored-guests-my-access.md
       - name: Delete
         items: 
         - name: Delete a Lifecycle workflow
@@ -448,6 +483,12 @@
 - name: Reference
   expanded: true
   items:
+  - name: Dynamic permissions
+    items:
+    - name: Privilege levels
+      href: dynamic-permissions-privilege-levels.md
+    - name: Data collection
+      href: dynamic-permissions-data-collection.md
   - name: Identity Governance Dashboard
     href: governance-dashboard.md
   - name: Identity Governance service limits
@@ -486,4 +527,3 @@
       href: tutorial-prepare-user-accounts.md 
     - name: Configure a Logic App for Lifecycle Workflow use
       href: configure-logic-app-lifecycle-workflows.md
-      

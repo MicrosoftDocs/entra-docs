@@ -1,9 +1,7 @@
 ---
- 
 ms.service: entra
 ms.topic: include
 ms.date: 04/20/2026
- 
 ms.custom: include file, agent-id
 ---
 

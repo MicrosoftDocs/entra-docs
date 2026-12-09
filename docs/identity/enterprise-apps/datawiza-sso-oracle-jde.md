@@ -1,7 +1,6 @@
 ---
 title: Configure Microsoft Entra multifactor authentication and SSO for Oracle JD Edwards applications using Datawiza Access Proxy
 description: Enable Microsoft Entra multifactor authentication and SSO for Oracle JD Edwards application using Datawiza Access Proxy
-manager: martinco
 ms.topic: how-to
 ms.date: 01/30/2024
 ms.reviewer: gasinh
