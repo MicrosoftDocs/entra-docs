@@ -64,6 +64,7 @@ Entitlement management introduces the concept of an *access package*. An access 
 - Membership of SharePoint Online sites
 - API permissions, for agents with agent IDs or service principals, as part of Microsoft Entra Agent ID
 - SAP IAG business roles and other access rights, in preview
+- [Snowflake account, database, and application roles](entitlement-management-snowflake-configure.md), in preview
 
 You can also control access to other resources that rely upon Microsoft Entra security groups or Microsoft 365 Groups. For example:
 
