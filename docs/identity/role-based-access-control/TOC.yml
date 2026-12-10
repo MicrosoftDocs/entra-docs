@@ -100,6 +100,8 @@
     href: ../../fundamentals/users-default-permissions.md?toc=/entra/identity/role-based-access-control/TOC.yml&bc=/entra/identity/role-based-access-control/breadcrumb/toc.yml
   - name: Custom role permissions
     items:
+    - name: Administrative unit permissions
+      href: custom-administrative-unit-permissions.md
     - name: App registration permissions
       href: custom-available-permissions.md
     - name: Enterprise app permissions
