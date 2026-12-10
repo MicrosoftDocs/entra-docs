@@ -144,7 +144,7 @@ After registration and configuration, collect the following information needed f
    - **Application (client) ID**: Your app's unique identifier
    - **Directory (tenant) ID**: Your tenant's unique identifier
 1. Select **Endpoints** to view the OIDC metadata and endpoints:
-   - **OIDC metadata document**: `https://login.microsoftonline.com/{tenant}/v2.0/.well-known/openid_configuration`
+   - **OIDC metadata document**: `https://login.microsoftonline.com/{tenant}/v2.0/.well-known/openid-configuration`
    - **Authorization endpoint**: For initiating sign-in flows
    - **Token endpoint**: For exchanging authorization codes for tokens
    - **JWKS URI**: For token signature validation

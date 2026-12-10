@@ -91,8 +91,8 @@ Existing policies now evaluate compounded Dynamic agent risk, so more agents mig
 
 Use the [Microsoft Graph ID Protection APIs](/graph/api/resources/identityprotection-overview):
 
-- `/riskyAgents`: Query Dynamic agent risk.
-- `/agentRiskDetections`: Query Microsoft Entra ID Protection runtime detections.
+- [`/identityProtection/riskyAgents`](/graph/api/riskyagent-list?view=graph-rest-beta&preserve-view=true): Query Dynamic agent risk.
+- [`/identityProtection/agentRiskDetections`](/graph/api/identityprotectionroot-list-agentriskdetections?view=graph-rest-beta&preserve-view=true): Query Microsoft Entra ID Protection runtime detections.
 
 Configure [diagnostic settings](howto-export-risk-data.md) to export `RiskyAgents` and `AgentRiskEvents` data to Log Analytics, a storage account, an event hub, or a partner SIEM.
 
