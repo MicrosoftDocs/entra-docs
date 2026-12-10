@@ -253,7 +253,7 @@ The AADLoginForWindows extension must be installed successfully for the device t
    | `curl.exe -H Metadata:true "http://localhost:40342/metadata/identity/info?api-version=2018-02-01"`                                                                | Valid tenant ID associated with the Azure subscription                                                                             |
    | `curl.exe -H Metadata:true "http://localhost:40342/metadata/identity/oauth2/token?resource=urn:ms-drs:enterpriseregistration.windows.net&api-version=2018-02-01"` | Valid access token issued by Microsoft Entra ID for the managed identity that is assigned to this Azure Arc-enabled Windows Server |
 
-   You can decode the access token by using a tool like [https://jwt.ms/](https://jwt.ms/). Verify that the `oid` value in the access token matches the managed identity of the device.
+   You can decode the access token. Verify that the `oid` value in the access token matches the managed identity of the device.
 
 1. Ensure that the required endpoints are accessible from the device via PowerShell:
    - `curl.exe https://login.microsoftonline.com/ -D -`

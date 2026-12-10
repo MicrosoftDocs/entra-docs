@@ -103,7 +103,7 @@ This section outlines the common issues with the consent experience and possible
 
   - Is the case a [delegated scenario](permissions-consent-overview.md)? What permissions does a user have? 
   - Are necessary permissions added to use the endpoint? 
-  - Check the [token](https://jwt.ms/) to see if it has necessary claims to call the endpoint.
+  - Check the token to see if it has necessary claims to call the endpoint.
   - What permissions are consented to? Who consented? 
 
 - User is unable to consent
