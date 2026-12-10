@@ -81,6 +81,15 @@ Agents can access Microsoft Entra-protected resources using one of the following
 
 An agent can use more than one access pattern. Create separate policies for each token subject that the agent uses. A policy that targets an agent identity doesn't apply to the agent's user account, and a policy that targets the agent's user account doesn't apply to the agent identity.
 
+### Example: Check which policy applies after browser sign-in
+
+A user signs in to an agent in a browser and asks it to read a SharePoint file. To determine which policy applies, check how the agent requests access to SharePoint, not just how the user signed in:
+
+- If the agent reads the file on behalf of the user, check the policies that target the **signed-in user** and the SharePoint resource.
+- If the agent reads the file using its own application identity, check the policies that target the **agent identity or its blueprint** and the SharePoint resource.
+
+If you're checking an existing connection, distinguish the initial browser sign-in from the request for a new or refreshed access token. See [When Conditional Access is evaluated](#when-conditional-access-is-evaluated).
+
 <a name='agents-acting-on-behalf-of-a-user'></a>
 
 ### Agents that act on behalf of a user
