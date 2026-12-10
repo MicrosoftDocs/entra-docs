@@ -81,15 +81,6 @@ Agents can access Microsoft Entra-protected resources using one of the following
 
 An agent can use more than one access pattern. Create separate policies for each token subject that the agent uses. A policy that targets an agent identity doesn't apply to the agent's user account, and a policy that targets the agent's user account doesn't apply to the agent identity.
 
-### Example: Check which policy applies after browser sign-in
-
-A user signs in to an agent in a browser and asks it to read a SharePoint file. To determine which policy applies, check how the agent requests access to SharePoint, not just how the user signed in:
-
-- If the agent reads the file on behalf of the user, check the policies that target the **signed-in user** and the SharePoint resource.
-- If the agent reads the file using its own application identity, check the policies that target the **agent identity or its blueprint** and the SharePoint resource.
-
-If you're checking an existing connection, distinguish the initial browser sign-in from the request for a new or refreshed access token. See [When Conditional Access is evaluated](#when-conditional-access-is-evaluated).
-
 <a name='agents-acting-on-behalf-of-a-user'></a>
 
 ### Agents that act on behalf of a user
@@ -131,6 +122,15 @@ In this model, an admin creates a user account in the directory and links it to 
 Agents using this flow are also considered autonomous agents as they don't involve a user interface for human interaction. In this model, the access token is issued to the agent's user account (the token subject), and policy is evaluated against the agent's user account, not the agent identity. For step-by-step policy configuration, see [Conditional Access for autonomous agents](policy-autonomous-agents.md). For more information about the agent user OAuth flow, see [Agent user OAuth flow](../../agent-id/agent-user-oauth-flow.md).
 
 Agents running on managed endpoints like [Windows 365 Cloud PCs for Agents](/windows-365/agents/introduction-windows-365-for-agents) can also be subject to device compliance and compliant network controls. Use the **Agent execution environments (Preview)** condition to scope these policies to endpoint-based sessions only. For more information, see [Require a compliant device for agents' user accounts](policy-autonomous-agents.md#require-a-compliant-device-for-agents-user-accounts).
+
+### Example: Check which policy applies after browser sign-in
+
+A user signs in to an agent in a browser and asks it to read a SharePoint file. To determine which policy applies, check how the agent requests access to SharePoint, not just how the user signed in:
+
+- If the agent reads the file on behalf of the user, check the policies that target the **signed-in user** and the SharePoint resource.
+- If the agent reads the file using its own application identity, check the policies that target the **agent identity or its blueprint** and the SharePoint resource.
+
+If you're checking an existing connection, distinguish the initial browser sign-in from the request for a new or refreshed access token. See [When Conditional Access is evaluated](#when-conditional-access-is-evaluated).
 
 <a name='conditional-access-policies-and-agent-identity-blueprints'></a>
 
