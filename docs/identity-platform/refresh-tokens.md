@@ -1,7 +1,7 @@
 ---
 title: Refresh tokens in the Microsoft identity platform
 description: Learn about refresh tokens that are used in the Microsoft identity platform.
-ms.date: 12/08/2026
+ms.date: 12/10/2026
 ms.service: identity-platform
 ms.topic: concept-article
 ai-usage: ai-assisted
@@ -16,16 +16,26 @@ Refresh tokens are also used to acquire extra access tokens for other resources.
 
 ## Token lifetime
 
-Refresh tokens have a longer lifetime than access tokens. The default lifetime for the refresh tokens are as follows:
- 
-- **24 hours** for single-page applications.
-- **24 hours** for apps that use email one-time passcode authentication flow.
-- **90 days for** all other scenarios.
+Refresh token lifetime isn't configurable. Microsoft Entra ID determines the lifetime based on the client application type, authentication flow, and whether Microsoft Entra ID can verify upstream credential revocation. The following table lists the lifetimes for each scenario.
 
 Refresh tokens replace themselves with a fresh token upon every use. The Microsoft identity platform doesn't revoke old refresh tokens when used to fetch new access tokens. Securely delete the old refresh token after acquiring a new one. Refresh tokens need to be stored safely like access tokens or application credentials.
 
 > [!NOTE]
 > Refresh tokens sent to a redirect URI registered as `spa` expire after 24 hours. Additional refresh tokens acquired using the initial refresh token carry over that expiration time, so apps must be prepared to rerun the authorization code flow using an interactive authentication to get a new refresh token every 24 hours. Users don't have to enter their credentials and usually don't even see any related user experience, just a reload of your application. The browser must visit the sign-in page in a top-level frame to show the login session. This is due to [privacy features in browsers that block third party cookies](reference-third-party-cookies-spas.md).
+
+### Public vs. confidential clients and federated users
+
+The distinction between [public and confidential clients](msal-client-applications.md#public-client-and-confidential-client-authorization) is their ability to protect application credentials and authenticate securely with the authorization server. Confidential clients run on servers and can protect credentials used to prove their identity. Public clients run on user devices or in browsers and can't safely keep application secrets. A redirect URI's scheme or platform doesn't define whether a client is public or confidential.
+
+| User and federation type | Confidential client | Public client (non-SPA) | Single-page application (SPA) |
+| --- | --- | --- | --- |
+| **Member users** (excluding email OTP) | 90 days | 90 days | 24 hours |
+| **Microsoft Entra-to-Microsoft Entra B2B guests** | 90 days | 90 days (Microsoft Entra ID can verify home-tenant revocation) | 24 hours |
+| **Direct SAML federation** | 90 days | **12 hours** (SAML doesn't provide an upstream refresh token for credential revalidation) | 24 hours |
+| **Direct OIDC or social federation** (for example, Google or Apple) | 90 days | **90 days** if the upstream IdP returns a refresh token; **12 hours** if no upstream refresh token is returned (for example, when an IdP issues a refresh token only on initial consent) | 24 hours |
+| **Email one-time passcode authentication** | 24 hours | 24 hours | 24 hours |
+
+The **12-hour** limit protects public-client sessions when an upstream federated account is compromised or revoked and Microsoft Entra ID has no upstream refresh token to revalidate the user's status. If your application requires longer session continuity, use a confidential backend web application rather than persisting long-lived refresh tokens on client devices.
 
 ## Token expiration
 
