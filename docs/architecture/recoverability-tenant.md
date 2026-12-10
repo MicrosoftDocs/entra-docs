@@ -7,8 +7,10 @@ ms.reviewer: ramical
 ms.service: entra
 ms.subservice: architecture
 ms.topic: concept-article
-ms.date: 06/25/2026
-#CustomerIntent: As an IT admin, I want prepare for and execute tenant-scoped recovery so that I can maximize coverage across failure modes.
+ms.date: 12/10/2026
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1026
+#customer intent: As an IT administrator, I want to prepare for and execute tenant-scoped recovery so that I can maximize coverage across failure modes.
 ---
 
 # Plan for tenant recoverability
@@ -26,7 +28,7 @@ To reduce the likelihood of disruption and to recover quickly, include these rec
 
 - **Design with the shared responsibility model in mind**. Microsoft provides service-level redundancy, isolation, and automated mitigation. Be ready to restore a known-good tenant state when a compromise changes tenant objects or configuration.
 - **Maintain an external, versioned, known-good state**. Regularly capture configuration using Tenant Configuration Management (TCM) APIs and Microsoft Graph exports. You can then manually or programmatically reapply settings as needed.
-- **Prioritize built-in recovery options when Microsoft supports them**. Microsoft Entra Backup and Recovery provides the lowest effort restore path for supported objects and configuration changes within its retention window.
+- **Prioritize built-in recovery options when Microsoft supports them**. [Microsoft Entra Backup and Recovery](~/backup/overview.md) provides the lowest effort restore path for supported objects and configuration changes within its retention window.
 - **Extend coverage beyond built-in capabilities when your recovery scenarios require it**. Evaluate non-Microsoft backup and recovery solutions. Explore options for unsupported object types, granular attribute rollback, longer retention, and scenarios where you need to recreate hard-deleted objects.
 - **Operationalize recovery**. Retain audit and sign-in logs beyond default windows. Define Recovery Time Objective (RTO) and Recovery Point Objective (RPO). Run regular recovery drills so recovery is executable under pressure.
 - **Reduce blast radius to avoid (and simplify) recovery events**. Implement least-privilege administration, Microsoft Entra Privileged Identity Management (PIM), just-in-time (JIT), protected actions, emergency access accounts, and—where warranted—[tenant isolation for critical workloads](secure-single-tenant.md).
@@ -121,13 +123,13 @@ To ensure business continuity following an unintended or malicious change, proac
 
 ## Execute tenant-scoped recovery
 
-When you need recovery, useMicrosoft Entra capabilities and APIs to identify and execute object recovery actions. This section describes how to identify tenant changes and determine object lifecycle states to select recovery options.
+When you need recovery, use Microsoft Entra capabilities and APIs to identify and execute object recovery actions. This section describes how to identify tenant changes, determine object lifecycle states, and prioritize recovery actions.
 
 ### Identify tenant changes
 
 Identify changes in the tenant that might require recovery actions. The following methods help you improve your recoverability by making it easier to identify changes when problems occur.
 
-- **Entra Backup and Recovery difference reports**. Create reports to identify directory changes, such as additions, attribute edits, link edits, and soft deletes, to critical directory objects since the last backup. Determine which objects or properties you can restore by using built-in Microsoft Entra recovery jobs. 
+- **[Microsoft Entra Backup and Recovery difference reports](~/backup/create-review-difference-reports.md)**. Create reports to identify directory changes, such as additions, attribute edits, link edits, and soft deletes, to critical directory objects since the last backup. Determine which objects or properties you can restore by using built-in Microsoft Entra recovery jobs.
 - **Point in time comparison using documented known-good state**. To precisely identify what changed, compare configuration snapshots from TCM APIs (or Microsoft Graph exports) against the current tenant state. TCM supports a broader range of object types (resources) compared to Microsoft Entra Backup and Recovery, albeit with support for a different subset of supported object attributes.
 - **Microsoft Entra audit logs**. Collect [all traceable activities](../identity/monitoring-health/reference-audit-activities.md) within your Microsoft Entra tenant, including hard deletion activities, even when built-in recovery tooling can't recover them. [Deletion](recover-from-deletions.md) and [configuration change](recover-from-misconfigurations.md) audit log events are relevant to recovery scenarios.
 - **Other backup and recovery solutions**. Evaluate non-Microsoft backup and recovery solutions that can help identify what changed and when, particularly in long dwell or delayed detection scenarios. The following section describes non-Microsoft solution use cases.
@@ -142,19 +144,31 @@ Recovery models in Microsoft Entra depend on an object's lifecycle state: soft d
 > [!NOTE]
 > Microsoft Entra Backup and Recovery supports recovery for a [defined set of tenant object types and selected properties](../backup/scope-supported-objects-limitations.md) on those objects. Follow guidance for [recovering user authentication methods](../backup/recover-user-secrets.md) and [recovering application secrets](../backup/recover-applications.md), which fall outside Microsoft Entra Backup and Recovery scope.
 
+### Prioritize recovery actions
+
+After establishing administrative access and assessing the incident, use the following recovery priorities. Adjust the sequence for your tenant's dependencies and tested recovery runbook. These priorities guide your recovery scope and don't describe the service's internal execution order.
+
+1. Prioritize business-critical applications. Include both the applications and their related service principals in the recovery scope.
+1. Recover critical user accounts early. Prioritize privileged administrators, C-suite accounts, and any other accounts your organization identifies as essential.
+1. Recover Conditional Access policies and named locations next. These define access controls, and the relatively small number of policies can allow recovery to complete quickly. Validate the restored configuration before re-enabling policies that were disabled during incident response.
+1. Recover groups next. Groups also determine access to applications and resources.
+1. Recover the remaining user accounts last. This helps ensure the necessary access configurations are in place when users sign in. Validate that restored users have the intended access.
+
+For supported objects, [scope Microsoft Entra Backup and Recovery jobs](~/backup/recover-objects.md) to selected object types or specific object IDs as needed.
+
 ### Recover from soft deletion
 
 For several core object types, Microsoft Entra provides a soft-delete safety net of 30 days during which objects retain full properties, memberships, and configurations.
 
 - **Supported objects**. [Recover from deletions in Microsoft Entra ID](recover-from-deletions.md#properties-maintained-with-soft-delete) describes objects that support soft deletion.
 - **Restoration fidelity**. When you restore objects from the recycle bin, Microsoft preserves group memberships, role assignments, and service principal links, which reduces manual relinking.
-- **Operational path**. You can restore soft-deleted objects by using Microsoft Entra Backup and Recovery, [deleted object pages](recover-from-deletions.md) in the Microsoft Entra admin center, [Microsoft Graph API](/graph/api/resources/directory), or the [Microsoft Graph PowerShell SDK](/powershell/module/microsoft.graph.identity.directorymanagement/restore-mgdirectorydeleteditem).
+- **Operational path**. You can restore soft-deleted objects by using [Microsoft Entra Backup and Recovery](~/backup/soft-deletion.md), [deleted object pages](recover-from-deletions.md) in the Microsoft Entra admin center, [Microsoft Graph API](/graph/api/resources/directory), or the [Microsoft Graph PowerShell SDK](/powershell/module/microsoft.graph.identity.directorymanagement/restore-mgdirectorydeleteditem).
 
 ### Recover from misconfigurations
 
 Unlike deletions, misconfigurations (such as incorrectly scoped Conditional Access policy or modified federation setting) don't move objects to the recycle bin. Rather, you identify what changed, compare the current state to a known‑good configuration, and deliberately roll back or reconstruct affected settings.
 
-- **Configuration change recovery**. You can recover from configuration changes (attribute edits, link edits) to critical directory objects since the last backup. Use Microsoft Entra Backup and Recovery jobs to restore supported objects to a previous point. This option reduces the need for manual reconfiguration when unintended changes occur.
+- **Configuration change recovery**. You can recover from configuration changes (attribute edits, link edits) to critical directory objects since the last backup. Use [Microsoft Entra Backup and Recovery jobs](~/backup/recover-objects.md) to restore supported objects to a previous point. This option reduces the need for manual reconfiguration when unintended changes occur.
 - **Scripted remediation and redeployment**. When you store configurations as version‑controlled artifacts (such as JSON files in GitHub or Azure DevOps), recover by redeploying the last known‑good version with scripted or infrastructure‑as‑code workflows. Use this option to efficiently recover complex object configurations such as Conditional Access policies, authentication method configurations, and cross‑tenant access settings.
 - **Targeted manual rollback or reconstruction**. For small-scale recovery, you can manually revert individual settings or reapply the prior configuration using the Microsoft Entra admin center, Microsoft Graph, or automation scripts.
 
@@ -182,13 +196,7 @@ Non-Microsoft solutions can use built-in Microsoft Entra capabilities to identif
 
 ## Key failure scenarios and recovery options
 
-Use the following high-level steps to recover from key failure scenarios. Reference this article's [Prepare for tenant-scoped recovery](#prepare-for-tenant-scoped-recovery) section. For tenant-scoped recovery scenarios:
-
-1.	Follow a suitable [incident response process](/security/operations/incident-response-overview).
-1.	Restore accounts.
-1.	Recover applications and other directory objects.
-1.	Re-enable CA policies.
-1.	Rebuild security settings using known-good states as part of your BCDR plan.
+Follow a suitable [incident response process](/security/operations/incident-response-overview) and use your tested recovery plan. Review [Prepare for tenant-scoped recovery](#prepare-for-tenant-scoped-recovery) for planning guidance. After establishing administrative access, [prioritize recovery actions](#prioritize-recovery-actions) based on business impact and dependencies. Rebuild security settings using known-good states as part of your BCDR plan.
 
 ### Recover from customer Microsoft Entra ID tenant corruption or data loss
 
@@ -196,7 +204,7 @@ Directory data corruption or deletion due to accidental or malicious activity re
 
 You can recover from this scenario by using Microsoft Entra recovery features, configuration baselines, and operational runbooks.
 
-During incident response, determine the scope and impact of the incident that necessitates recovery. Microsoft Entra Backup and Recovery difference reports, configuration exports using Microsoft Graph APIs, Microsoft Entra audit logs, and some non-Microsoft solutions can help you to [select recovery options](#execute-tenant-scoped-recovery).
+During incident response, determine the scope and impact of the incident that necessitates recovery. [Microsoft Entra Backup and Recovery difference reports](~/backup/create-review-difference-reports.md), configuration exports using Microsoft Graph APIs, Microsoft Entra audit logs, and some non-Microsoft solutions can help you to [select recovery options](#execute-tenant-scoped-recovery).
 
 After you identify which objects and settings require recovery, select recovery actions based on the nature of the change and the state of the affected objects.
 
@@ -239,6 +247,34 @@ Preventing a recovery event is as critical as preparing for one. Take a layered 
 You can maintain dedicated tenants to host high-value or mission-critical applications and resources, isolating them from the broader enterprise environment. Use a risk assessment to determine whether this architectural choice is appropriate. Even after you apply all available security controls and best practices within a single tenant, a security incident or operational error in the main workforce tenant might disrupt certain critical workloads.
 
 To protect the most sensitive systems when an incident occurs in the broader environment, separate critical workloads into dedicated tenants. Dedicated tenants enforce stricter security controls and governance, so that an organization doesn't have to accept the residual risk of exposing critical assets to the primary tenant blast radius, even with an optimal security posture.
+
+## Frequently asked questions about tenant recovery
+
+Use these answers to choose a recovery approach and clarify responsibility for restoring your tenant's known-good state.
+
+### When should recovery be performed through Microsoft Entra Backup and Recovery?
+
+Use [Microsoft Entra Backup and Recovery](~/backup/overview.md) whenever the affected object, properties, and recovery scenario are supported by the service and a suitable backup is available within its retention window. It should be the primary recovery mechanism for restoring supported Microsoft Entra resources to a known-good state following accidental or malicious changes. Review [supported objects, recoverable properties, and limitations](~/backup/scope-supported-objects-limitations.md) before starting recovery.
+
+### When should recovery be performed through Tenant Governance redeployment?
+
+You can use [Microsoft Entra Tenant Governance configuration deployments](~/id-governance/tenant-governance/configuration-deployments.md) to redeploy configurations that it manages and that Microsoft Entra Backup and Recovery doesn't yet support, such as supported directory role definitions. However, Tenant Governance is a configuration-management capability, not a recovery solution. It shouldn't replace Microsoft Entra Backup and Recovery for supported recovery scenarios.
+
+### When should infrastructure as code be considered the authoritative source of state?
+
+You can treat infrastructure as code as authoritative when you have intentionally defined, versioned, validated, and consistently managed a configuration through that system. This is particularly relevant for resources that Microsoft Entra Backup and Recovery doesn't yet cover. Ensure that the declared state is complete, current, and sufficient to restore the required configuration.
+
+### When should direct Microsoft Graph remediation be used?
+
+Use direct Microsoft Graph remediation when the affected resource, properties, or recovery scenario aren't supported by Microsoft Entra Backup and Recovery and can't be restored through an established configuration-management or infrastructure-as-code process. Govern this remediation through a tested operational runbook with appropriate validation, permissions, and safeguards that your organization owns. This guidance concerns custom remediation; Microsoft Graph also provides [supported soft-delete restoration APIs](recover-from-deletions.md).
+
+### Which areas remain customer-owned and dependent on operational runbooks?
+
+You remain responsible for the health and recoverability of your specific tenants, including resources and configurations that Microsoft Entra Backup and Recovery doesn't yet support. Identify which tenant information is critical, determine how to capture its known-good state through capabilities such as Tenant Governance, infrastructure as code, or Microsoft Graph, and maintain tested procedures for restoring it. Microsoft remains responsible for service health and meeting the applicable [availability service-level agreement (SLA)](~/identity/monitoring-health/reference-sla-performance.md).
+
+### Where multiple capabilities overlap, which should be treated as authoritative?
+
+For [objects, properties, and recovery scenarios supported by Microsoft Entra Backup and Recovery](~/backup/scope-supported-objects-limitations.md), use it as the primary recovery mechanism when a suitable retained backup is available. This doesn't change which system is authoritative for your intended configuration. For unsupported recovery scenarios, designate a single, well-governed source of truth, such as a validated infrastructure-as-code repository or Tenant Governance configuration. Document that decision in the recovery runbook.
 
 ## Summary
 

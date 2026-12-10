@@ -54,6 +54,8 @@ Recoverability is a shared responsibility between Microsoft as your cloud servic
 
 You can use the tools and services that Microsoft provides to prepare for deletions and misconfigurations.
 
+For guidance on choosing a recovery approach and defining customer-owned runbooks, see [Frequently asked questions about tenant recovery](recoverability-tenant.md#frequently-asked-questions-about-tenant-recovery).
+
 ## Business continuity and disaster planning
 
 Restoring a hard-deleted or misconfigured item is a resource-intensive process. You can minimize the resources needed by planning ahead. Consider having a specific team of admins in charge of restorations.
