@@ -266,7 +266,7 @@ You can treat infrastructure as code as authoritative when you have intentionall
 
 ### When should direct Microsoft Graph remediation be used?
 
-Use direct Microsoft Graph remediation when the affected resource, properties, or recovery scenario aren't supported by Microsoft Entra Backup and Recovery and can't be restored through an established configuration-management or infrastructure-as-code process. Govern this remediation through a tested operational runbook with appropriate validation, permissions, and safeguards that your organization owns. This guidance concerns custom remediation; Microsoft Graph also provides [supported soft-delete restoration APIs](recover-from-deletions.md).
+Use your own scripts or automation, such as direct Microsoft Graph calls, when the affected resource, properties, or recovery scenario aren't supported by Microsoft Entra Backup and Recovery and can't be restored through an established configuration-management or infrastructure-as-code process. Govern this remediation through a tested operational runbook with appropriate validation, permissions, and safeguards that your organization owns. This guidance concerns custom remediation; Microsoft Graph also provides [supported soft-delete restoration APIs](recover-from-deletions.md).
 
 ### Which areas remain customer-owned and dependent on operational runbooks?
 
