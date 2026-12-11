@@ -1,7 +1,6 @@
 ---
 title: Microsoft Entra Cloud Sync supported topologies and scenarios
 description: Learn about various on-premises and Microsoft Entra topologies that use Microsoft Entra Cloud Sync.
-
 ms.topic: concept-article
 ms.date: 10/21/2026
 ms.subservice: hybrid-cloud-sync

@@ -4,9 +4,7 @@ description: Learn how to create a Log Analytics custom workbook for enhanced an
 ms.topic: tutorial
 ms.date: 03/27/2025
 ms.reviewer: sandeo
-
 # Customer intent: As an IT admin, I want to create custom workbooks so I can analyze the health of my environment.
-
 ---
 # Tutorial: Create a custom workbook for Microsoft Entra ID
 

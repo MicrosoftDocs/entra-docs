@@ -129,3 +129,4 @@ To go through the self-service password reset flow:
 ## Related content
 
 - Add [Google](how-to-google-federation-customers.md), [Facebook](how-to-facebook-federation-customers.md), [Apple](how-to-apple-federation-customers.md), or a custom [OIDC federation](how-to-custom-oidc-federation-customers.md) federation.
+- [Synchronize password resets to a legacy identity provider with OnPasswordUpdate (Preview)](how-to-synchronize-password-resets-to-legacy-identity-provider.md).

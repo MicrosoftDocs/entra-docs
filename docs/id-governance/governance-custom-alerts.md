@@ -3,7 +3,6 @@ title: 'Identity Governance custom alerts'
 description: This article shows how to create custom alerts with Microsoft Entra ID Governance
 ms.topic: how-to
 ms.date: 12/03/2025
-ms.custom:
 #Customer Intent: As an IT admin, I want to create custom alerts with Microsoft Entra ID Governance so that I can monitor and respond to identity governance events.
 ---
 

@@ -4,9 +4,7 @@ description: Workbooks provide rich, interactive reports for Global Secure Acces
 ms.topic: how-to
 ms.date: 06/04/2026
 ai-usage: ai-assisted
-
 #Customer intent: As an IT admin, I need to learn how to use workbooks with Global Secure Access so I can better manage the solution.
-
 ---
 
 # How to use workbooks with Global Secure Access

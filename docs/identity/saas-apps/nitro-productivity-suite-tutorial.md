@@ -1,9 +1,8 @@
 ---
 title: Configure Nitro Productivity Suite for Single sign-on with Microsoft Entra ID
 description: Learn how to configure single sign-on between Microsoft Entra ID and Nitro Productivity Suite.
-
 ms.topic: how-to
-ms.date: 03/03/2025
+ms.date: 12/09/2026
 # Customer intent: As an IT administrator, I want to learn how to configure single sign-on between Microsoft Entra ID and Nitro Productivity Suite so that I can control who has access to Nitro Productivity Suite, enable automatic sign-in with Microsoft Entra accounts, and manage my accounts in one central location.
 --- 
 
@@ -28,6 +27,9 @@ In this article,  you configure and test Microsoft Entra SSO in a test environme
 
 * Nitro Productivity Suite supports **SP** and **IDP** initiated SSO.
 * Nitro Productivity Suite supports **Just In Time** user provisioning.
+
+> [!NOTE]
+> Nitro Productivity Suite also supports automatic user provisioning with SCIM. For setup steps, see the [SCIM set-up guide for Microsoft Entra ID](https://www.gonitro.com/user-guide/scim-set-up-guide-for-ms-entra).
 
 ## Add Nitro Productivity Suite from the gallery
 

@@ -1,9 +1,11 @@
 ---
 title: Enable and support passkeys in Authenticator for Microsoft Entra ID
 description: Learn about Authenticator-specific requirements, configuration, and troubleshooting for passkeys in Microsoft Authenticator for Microsoft Entra ID.
+author: shivani-gupta7
+ms.author: guptashi
 ms.topic: how-to
 ms.date: 11/18/2026
-ms.reviewer: mjsantani, guptashi, tilarso
+ms.reviewer: mjsantani, guptashi
 ms.collection: M365-identity-device-management
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-108
 ai-usage: ai-assisted
@@ -196,10 +198,10 @@ Here are some workarounds:
 
   <sup>1</sup>For users to register new sign-in methods, your grant control for the mobile policy needs to match your Conditional Access policy to register [Security info](https://mysignins.microsoft.com/security-info).
 
-- You can exclude the **Microsoft Authenticator Credential Registration** resource from the Conditional Access policy. To use this resource for passkey registration, you must also opt in users by using the Microsoft Graph API.
+- [Available for testing starting Jan 30, 2027] You can exclude the **Microsoft Authenticator Credential Registration** resource from the Conditional Access policy. To use this resource for passkey registration, you must also opt in users by using the Microsoft Graph API.
 
   > [!NOTE]
-  > The Microsoft Authenticator Credential Registration resource will be available at the end of November 2026. Before you can exclude the resource from a Conditional Access policy, you must provision the Microsoft Authenticator Credential Registration enterprise application in your tenant.
+  > The Microsoft Authenticator Credential Registration resource will be available in Jan 2027. It won't be available for testing until Jan 30, 2027. Before you can exclude the resource from a Conditional Access policy, you must provision the Microsoft Authenticator Credential Registration enterprise application in your tenant.
 
   1. As a **Cloud Application Administrator** or **Application Administrator**, manually provision the **Microsoft Authenticator Credential Registration** app by using one of the [supported methods for creating an enterprise application from a multitenant app](~/identity/enterprise-apps/create-service-principal-cross-tenant.md?pivots=ms-graph). Use the following details:
 

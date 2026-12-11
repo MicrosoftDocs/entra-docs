@@ -1,11 +1,9 @@
 ---
 author: markwahl-msft
-manager: mwongerapk
 ms.service: entra-id-governance
 ms.topic: include
 ms.date: 12/11/2025
 ms.author: mwahl
-
 # Used by articles entra governance
 ---
 

@@ -6,7 +6,6 @@ ms.date: 09/02/2026
 ms.reviewer: hkinyunyu
 ms.custom: kr2b-contr-experiment, enterprise-apps-article
 ai-usage: ai-assisted
-
 # Customer intent: As a developer, I want to understand the prerequisites for submitting my application to Microsoft Entra App Gallery so that customers can add it to their tenants.
 ---
 

@@ -9,7 +9,6 @@ ms.custom: msecd-doc-authoring-1030
 ms.date: 10/16/2026
 ms.reviewer: cmmdesai
 ai-usage: ai-generated
-
 #customer intent: As an application administrator, I want to inspect or remove a provisioning object connection so that the provisioning service can evaluate and match the object again.
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: 'Microsoft Entra Connect: Understanding Declarative Provisioning'
 description: Explains the declarative provisioning configuration model in Microsoft Entra Connect.
-
 ms.assetid: cfbb870d-be7d-47b3-ba01-9e78121f0067
 ms.tgt_pltfrm: na
 ms.topic: concept-article

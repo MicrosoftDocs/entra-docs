@@ -1,8 +1,6 @@
 ---
 title: 'Microsoft Entra Connect: Device options'
 description: This document details device options available in Microsoft Entra Connect
-
-editor: billmath
 ms.assetid: c0ff679c-7ed5-4d6e-ac6c-b2b6392e7892
 ms.tgt_pltfrm: na
 ms.topic: how-to

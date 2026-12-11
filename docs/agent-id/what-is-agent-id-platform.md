@@ -6,7 +6,6 @@ ms.date: 11/05/2026
 ai-usage: ai-assisted
 ms.topic: concept-article
 ms.reviewer: dastrock
-
 #customer-intent: As a developer or architect, I want to understand the Microsoft agent identity platform and its core components including identity constructs, authentication mechanisms, and token systems, so that I can build and manage AI agents with enterprise-grade identity and authorization.
 ---
 

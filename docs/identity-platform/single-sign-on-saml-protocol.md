@@ -1,12 +1,9 @@
 ---
 title: Single sign-on SAML (Security Assertion Markup Language) protocol
 description: This article describes the single sign-on (SSO) SAML protocol in Microsoft Entra ID.
-manager: pmwongera
-ms.custom:
-ms.date: 04/08/2024
-ms.reviewer: 
+ms.date: 11/30/2026
 ms.service: identity-platform
-
+ai-usage: ai-assisted
 ms.topic: reference
 #Customer intent: As a cloud service provider, I want to understand the SAML 2.0 authentication requests and responses supported by Microsoft Entra ID for single sign-on, so that I can implement secure and seamless authentication for my users.
 ---
@@ -373,7 +370,11 @@ The following table lists the `authnmethodsreferences` values that Microsoft Ent
 Microsoft includes `x509` in the `amr` claim for both single-factor Certificate-Based Authentication (CBA) and device-based X.509 authentication. However, the presence of x509 alone does not qualify as phishing-resistant MFA (PRMFA). To meet PRMFA requirements, the user must also complete an additional MFA factor, which will be reflected by other authentication method indicators in the authentication context.
 
 > [!NOTE]
-> The `amr` claim is sent by default for Salesforce applications, so no configuration change is required for those apps. For all other SAML applications, the application administrator must add the optional `amr` claim with the `include_granular_amr` additional property to the app registration to request AMR claims. The `multipleauthn` and `mfa` values are emitted only when the user has completed MFA.
+> Microsoft Entra ID automatically includes detailed granular authentication information when it issues SAML assertions for the Salesforce and Salesforce Sandbox gallery apps. For other Salesforce integrations, Microsoft Entra ID can also recognize the app by its **Identifier (Entity ID)** if the identifier uses HTTPS and its hostname ends in `.my.salesforce.com`, such as `https://contoso.my.salesforce.com`. Microsoft Entra ID doesn't use the **Reply URL (Assertion Consumer Service URL)** or the **Sign-on URL** for this check.
+>
+> If your SAML integration doesn't receive this information automatically, open the application manifest for its app registration. Under `optionalClaims.saml2Token`, add or update the `amr` claim and include `include_granular_amr` in the claim's `additionalProperties` array. Preserve any existing optional claims. For a manifest example, see [Configure granular AMR values for a SAML application](optional-claims.md#configure-granular-amr-values-for-a-saml-application).
+>
+> The `multipleauthn` and `mfa` values are emitted only when the user has completed MFA.
 
 > [!NOTE]
 > Microsoft Entra ID is rolling out more granular AMR values that replace `otp` for both SAML and OIDC v2.0 tokens: Microsoft Authenticator TOTP sends `totp`, hardware OATH token sends `hotp`, SMS sends `sms`, phone call sends `tel`, email OTP sends `emailotp`, and Temporary Access Pass sends `tap`.

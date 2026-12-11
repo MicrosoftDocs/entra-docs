@@ -1,7 +1,6 @@
 ---
 title: 'AADCloudSyncTools PowerShell module for Microsoft Entra Cloud Sync'
 description: This article describes how to install the Microsoft Entra Connect cloud provisioning agent.
-
 ms.custom: no-azure-ad-ps-ref, msecd-doc-authoring-1024
 ms.topic: how-to
 ms.date: 08/21/2026

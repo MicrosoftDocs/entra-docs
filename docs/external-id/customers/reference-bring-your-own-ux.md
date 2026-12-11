@@ -7,7 +7,6 @@ ms.topic: reference
 ms.date: 11/13/2026
 ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-generated
-
 #customer intent: As an application developer, I want the BYO UX handoff and completion contract so that my self-hosted page can handle authentication and resume the relying application's authorization flow.
 ---
 

@@ -1,12 +1,8 @@
 ---
 title: Logging errors and exceptions in MSAL.js
 description: Learn how to log errors and exceptions in MSAL.js
-manager: dougeby
-ms.custom:
 ms.date: 12/19/2023
-ms.reviewer: jmprieur
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As a developer using MSAL.js, I want to configure logging in my application, so that I can troubleshoot and track down issues effectively.
 ---

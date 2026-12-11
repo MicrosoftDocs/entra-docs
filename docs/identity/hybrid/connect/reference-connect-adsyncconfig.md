@@ -4,7 +4,6 @@ description: This document provides reference information for the ADSyncConfig.p
 ms.date: 04/09/2025
 ms.subservice: hybrid-connect
 ms.topic: reference
-
 ---
 
 # Microsoft Entra Connect:  ADSyncConfig PowerShell Reference

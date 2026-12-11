@@ -2,8 +2,6 @@
 metadata:
   title: Microsoft Entra monitoring and health FAQ
   description: Frequently asked questions around Microsoft Entra monitoring and health, including logs and reports.
-  
-  manager: pmwongera
   ms.service: entra-id
   ms.topic: faq
   ms.subservice: monitoring-health

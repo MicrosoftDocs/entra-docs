@@ -1,13 +1,9 @@
 ---
 title: include file
 description: include file
-
-author: billmath
-
 ms.service: entra-id
 ms.topic: include
 ms.date: 01/23/2022
-ms.author: billmath
 ms.custom: include file
 ---
 

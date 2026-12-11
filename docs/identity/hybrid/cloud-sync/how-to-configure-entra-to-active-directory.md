@@ -6,12 +6,11 @@ uhfHeaderId: MSDocsHeader-Entra
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: dhanyahk
 ms.author: dhanyahk
 ms.reviewer: marshmacy
 ms.service: entra-id
-manager: pmwongera
 description: Configure scoping filters, target containers, and attribute mappings to provision users and groups from Microsoft Entra ID to Active Directory.
+author: dhanyahk
 ms.topic: how-to
 ms.date: 08/19/2026
 ms.subservice: hybrid-cloud-sync

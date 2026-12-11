@@ -6,7 +6,6 @@ ms.topic: how-to
 ms.date: 11/04/2026
 ms.reviewer: dastrock
 ai-usage: ai-assisted
-
 #customer-intent: As a developer building an agent hosting platform with the Auth SDK sidecar, I want agents in my fleet to call Microsoft 365 as their own agent's user accounts.
 ---
 

@@ -1,6 +1,21 @@
 {
   "redirections": [
     {
+      "source_path": "docs/identity/hybrid/connect/how-to-connect-sso-channel-binding.md",
+      "redirect_url": "/entra/identity/authentication/kerberos-channel-binding",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "docs/identity/authentication/concept-phone-providers.md",
+      "redirect_url": "/entra/identity/authentication/concept-telephony-providers",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "docs/identity/authentication/phone-providers-faq.yml",
+      "redirect_url": "/entra/identity/authentication/telephony-providers-faq",
+      "redirect_document_id": true
+    },
+    {
       "source_path": "docs/identity/authentication/choose-your-own-telephony-fraud-costs.md",
       "redirect_url": "/entra/identity/authentication/choose-your-own-telephony-fraud-protection",
       "redirect_document_id": true
@@ -1226,6 +1241,11 @@
     },
     {
       "source_path_from_root": "/docs/identity/saas-apps/secure-deliver-provisioning-tutorial.md",
+      "redirect_url": "/entra/identity/saas-apps/tutorial-list",
+      "redirect_document_id": false
+    },
+    {
+      "source_path_from_root": "/docs/identity/saas-apps/contentstack-provisioning-tutorial.md",
       "redirect_url": "/entra/identity/saas-apps/tutorial-list",
       "redirect_document_id": false
     },

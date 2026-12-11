@@ -9,7 +9,6 @@ ms.topic: concept-article
 ms.date: 11/11/2026
 ms.custom: msecd-doc-authoring-1018
 ai-usage: ai-assisted
-
 #customer intent: As an IT decision maker, administrator, or partner, I want to understand Microsoft Entra Tenant Governance licensing so that I can plan licenses for the features and scenarios my organization uses.
 ---
 

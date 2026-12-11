@@ -6,7 +6,6 @@ ms.topic: how-to
 ms.date: 11/05/2026
 ms.reviewer: dastrock
 ai-usage: ai-assisted
-
 #customer-intent: As a developer building an agent hosting platform with ASP.NET Core, I want agents in my fleet to call Microsoft 365 as their own agent's user accounts.
 ---
 

@@ -5,9 +5,7 @@ ms.topic: troubleshooting-known-issue
 ms.reviewer: teresayao
 ms.date: 08/28/2026
 ai-usage: ai-assisted
-
 #customer intent: As an IT admin, I want to troubleshoot Transport Layer Security (TLS) inspection errors.
-
 ---
 
 # Troubleshoot Global Secure Access Transport Layer Security inspection errors

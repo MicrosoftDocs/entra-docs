@@ -4,7 +4,6 @@ description: Learn how to add and manage customer accounts in Microsoft Entra Ex
 ms.topic: how-to
 ms.date: 03/10/2025
 ms.custom: it-pro
-
 ---
 # Manage user accounts for consumers and business customers
 

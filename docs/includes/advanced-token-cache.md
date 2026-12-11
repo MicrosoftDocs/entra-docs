@@ -1,10 +1,7 @@
 ---
 title: include file
 description: include file
-
 author: kalyankrishna1
-manager: CelesteDG
-
 ms.service: identity-platform
 ms.topic: include
 ms.date: 11/05/2020

@@ -6,7 +6,6 @@ ms.topic: how-to
 ms.date: 11/05/2026
 ms.reviewer: dastrock
 ai-usage: ai-assisted
-
 #customer-intent: As a developer, I want my local agent to sign in users securely without storing a client credential.
 ---
 

@@ -1,11 +1,9 @@
 ---
 title: include file
 description: include file
-author: kenwith
 ms.service: entra-id
 ms.topic: include
 ms.date: 06/10/2026
-ms.author: kenwith
 ms.custom: include file,licensing
 ---
 

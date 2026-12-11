@@ -5,7 +5,6 @@ ms.topic: how-to
 ms.date: 05/27/2024
 ms.reviewer: gasinh
 ms.custom: not-enterprise-apps
-
 #customer intent: As an IT admin responsible for migrating application access and authentication, I want resources and tools to help me plan and execute the migration to Microsoft Entra ID, so that I can ensure a smooth and secure transition for my organization's applications.
 ---
 

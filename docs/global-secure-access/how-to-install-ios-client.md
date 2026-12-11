@@ -6,7 +6,6 @@ ms.topic: how-to
 ms.date: 10/13/2025
 ms.reviewer: cagautham
 ms.custom: sfi-image-nochange
-
 ---
 
 # Install the Global Secure Access client for iOS

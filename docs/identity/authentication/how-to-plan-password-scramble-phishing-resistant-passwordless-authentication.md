@@ -4,10 +4,8 @@ description: Removing password usage from Entra through Password scrambling to d
 ms.topic: how-to
 ms.date: 01/28/2026
 ms.reviewer: sipower
-
 ms.collection: M365-identity-device-management
 # Customer intent: As an identity administrator, I want to understand how to plan phishing-resistant and passwordless authentication deployment in Microsoft Entra ID
-
 ---
 
 # Remove password usage from Microsoft Entra ID

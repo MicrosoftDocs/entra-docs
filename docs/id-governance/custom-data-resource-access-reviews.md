@@ -5,7 +5,6 @@ description: Learn how to include custom data provided resource in Microsoft Ent
 ms.subservice: access-reviews
 ms.topic: "how-to" # Required; leave this attribute/value as-is
 ms.date: 03/12/2026
-
 #Customer Intent: As an Identity Governance Administrator, I want to create a catalog in Microsoft Entra so that I can manage custom data provided resource for User Access Reviews.
 ---
 

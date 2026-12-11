@@ -5,7 +5,6 @@ ms.topic: how-to
 ms.date: 01/15/2025
 ms.reviewer: sumitp
 ms.custom: it-pro, has-azure-ad-ps-ref
-
 ---
 
 # Change subdomain authentication type in Microsoft Entra ID

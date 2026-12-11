@@ -1,12 +1,8 @@
 ---
 title: "Quickstart: Sign in users and call Microsoft Graph in a Windows desktop application"
 description: In this quickstart, learn how a Windows Presentation Foundation (WPF) app can get an access token and call an API protected by the Microsoft identity platform.
-manager: pmwongera
-ms.custom:
 ms.date: 01/14/2022
-ms.reviewer: jmprieur
 ms.service: identity-platform
-
 ms.topic: quickstart
 #Customer intent: As an application developer, I want to learn how my Windows Presentation Foundation (WPF) application can get an access token and call an API that's protected by the Microsoft identity platform.
 ---

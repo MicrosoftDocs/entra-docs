@@ -6,7 +6,6 @@ ms.date: 04/14/2026
 ms.topic: concept-article
 ms.reviewer: kylemar
 ai-usage: ai-assisted
-
 #customer-intent: As an IT administrator or security professional, I want to understand what Microsoft Entra Agent ID is and what capabilities it provides, so that I can evaluate how it helps secure and manage AI agents in my organization.
 ---
 

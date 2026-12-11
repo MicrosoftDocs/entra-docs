@@ -4,7 +4,6 @@ description: Plan a Microsoft Entra External ID deployment, from creating an ext
 ai-usage: ai-assisted
 ms.topic: concept-article
 ms.date: 11/17/2026
-
 ms.custom: it-pro, seo-july-2024, msecd-doc-authoring-1030
 #customer intent: As an application developer or IT administrator, I want to plan a customer identity deployment so that I can configure and secure sign-in for my applications.
 ---

@@ -5,7 +5,6 @@ ms.reviewer: gasinh
 ms.service: entra-id-protection
 ms.topic: concept-article
 ms.date: 10/31/2025
-
 #CustomerIntent: As an IT admin, I want to learn, deploy, and test Microsoft Entra ID Protection so that I can detect, investigate, and remediate identity-based risks.
 ---
 # Introduction to Microsoft Entra ID Protection proof-of-concept guidance

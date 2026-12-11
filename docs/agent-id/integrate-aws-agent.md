@@ -6,7 +6,6 @@ ms.topic: how-to
 ms.date: 11/05/2026
 ms.reviewer: dastrock
 ai-usage: ai-assisted
-
 #customer-intent: As a developer hosting an agent on AWS, I want to use its AWS identity to get an Agent ID token without storing a Microsoft Entra secret.
 ---
 

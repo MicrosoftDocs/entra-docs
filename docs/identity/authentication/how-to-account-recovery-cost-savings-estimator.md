@@ -6,9 +6,7 @@ ms.topic: how-to
 ms.date: 04/02/2026
 ms.reviewer: tilarso
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1012
-
 #customer intent: As an identity administrator, I want to estimate cost savings for account recovery so that I can build a business case for enabling self-service account recovery in my organization.
-
 ---
 
 # Estimate cost savings for account recovery in Microsoft Entra ID

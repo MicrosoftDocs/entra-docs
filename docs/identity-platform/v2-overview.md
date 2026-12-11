@@ -1,9 +1,7 @@
 ---
 title: Microsoft identity platform overview
 description: Learn about the components of the Microsoft identity platform and how they can help you build identity and access management (IAM) support into your applications.
-manager: pmwongera
 ms.date: 03/20/2024
-ms.reviewer: 
 ms.service: identity-platform
 ms.topic: overview
 ms.custom: sfi-image-nochange

@@ -115,6 +115,8 @@
           href: security-best-practices-for-app-registration.md
         - name: Identifier URI restrictions
           href: identifier-uri-restrictions.md
+        - name: Service principal credential restrictions
+          href: service-principal-credential-restrictions.md
         - name: Least privileged access
           href: secure-least-privileged-access.md
         - name: Secure access control using groups

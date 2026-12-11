@@ -1,12 +1,8 @@
 ---
 title: ID tokens in the Microsoft identity platform
 description: Learn about ID tokens used in the Microsoft identity platform.
-manager: pmwongera
-ms.custom:
 ms.date: 05/14/2025
-ms.reviewer: ludwignick
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As a developer integrating with the Microsoft identity platform, I want to understand how to use ID tokens correctly, so that I can verify user identity and use the claims provided by the tokens for various purposes within my application.
 ---

@@ -4,7 +4,6 @@ description: Learn how to use Azure Monitor workbooks for Microsoft Entra ID, fo
 ms.topic: how-to
 ms.date: 10/02/2024
 ms.reviewer: sarbar
-
 # Customer intent: As an IT admin, I want to visualize different types of identity data so I can view trends in activity, identity security gaps, and improve the health of my tenant.
 ---
 

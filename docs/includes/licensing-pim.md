@@ -1,8 +1,5 @@
 ---
-author: kenwith
-ms.author: kenwith
 ms.date: 05/05/2026
-manager: pmwongera
 ms.service: entra-id
 ms.topic: include
 ---

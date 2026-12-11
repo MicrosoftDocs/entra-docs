@@ -1,10 +1,9 @@
 ---
 title: Troubleshoot Microsoft Entra Connect Sync application-based authentication
 description: Learn how to troubleshoot known issues with application-based authentication (ABA) in Microsoft Entra Connect Sync, including missing connectivity parameters and multiple servers using the same connector account.
-ms.subservice: hybrid
+ms.subservice: hybrid-connect
 ms.topic: troubleshooting
 ms.date: 01/15/2025
-
 # Customer intent: As an IT administrator managing Microsoft Entra Connect Sync, I want to resolve authentication issues with application-based authentication so that my hybrid identity synchronization works reliably and securely.
 ---
 

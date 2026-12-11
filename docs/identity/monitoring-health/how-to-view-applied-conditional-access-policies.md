@@ -4,9 +4,7 @@ description: Learn how to view Conditional Access details in Microsoft Entra act
 ms.topic: how-to
 ms.date: 11/19/2024
 ms.reviewer: egreenberg
-
 # Customer intent: As an IT admin, I want to view applied Conditional Access details in the Microsoft Entra sign-in logs so that I can assess the effect of any policies in place.
-
 ---
 
 # View applied Conditional Access details in the Microsoft Entra activity logs

@@ -3,7 +3,6 @@ layout: Conceptual
 title: Preserve a group's organizational unit (Preview)
 author: dhanyahk
 ms.author: dhanyahk
-manager: mwongerapk
 ms.reviewer: marshmacy
 ms.service: entra-id
 ms.subservice: hybrid-cloud-sync

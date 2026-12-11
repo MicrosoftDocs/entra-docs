@@ -6,7 +6,6 @@ ms.topic: concept-article
 ms.date: 11/06/2026
 ai-usage: ai-assisted
 ms.reviewer: jmprieur
-
 #customer-intent: As a developer working with agent applications, I want to understand how tokens work in the Microsoft agent identity platform, so that I can properly implement authentication, authorization, and security patterns in my agent solutions.
 ---
 

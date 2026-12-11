@@ -3,7 +3,6 @@ title: How Microsoft Entra device registration works
 description: Microsoft Entra device registration flows for managed and federated domains.
 ms.topic: concept-article
 ms.date: 06/27/2025
-ms.reviewer: 
 ms.custom: sfi-image-nochange
 ---
 # How it works: Device registration

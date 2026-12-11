@@ -1,7 +1,6 @@
 ---
 title: 'Microsoft Entra Connect: Hybrid identity considerations for Azure Government cloud'
 description: Special considerations for deploying Microsoft Entra Connect with the Azure Government cloud.
-
 ms.topic: reference
 ms.date: 04/09/2025
 ms.subservice: hybrid-connect

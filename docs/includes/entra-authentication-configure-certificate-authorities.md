@@ -1,10 +1,8 @@
 ---
-author: justinha
 ms.service: entra-id
 ms.custom: has-azure-ad-ps-ref, azure-ad-ref-level-one-done
 ms.topic: include
 ms.date: 10/13/2023
-ms.author: justinha
 ---
 
 To configure your certificate authorities in Microsoft Entra ID, for each certificate authority, upload the following:

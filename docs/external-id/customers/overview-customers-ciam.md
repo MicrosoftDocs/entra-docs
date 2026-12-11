@@ -5,7 +5,6 @@ ms.topic: overview
 ms.date: 11/11/2026
 ms.custom: it-pro, seo-july-2024, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-
 #Customer intent: As a dev, devops, or it admin, I want to learn about identity solutions for apps for consumers and business customers.
 ---
 

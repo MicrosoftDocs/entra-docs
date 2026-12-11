@@ -1,12 +1,9 @@
 ---
 title: 'Tutorial: Sign-in users to a Python Flask web app by using Microsoft identity platform'
 description: Learn how to sign-in users to a Python Flask web app by using Microsoft identity platform
-manager: pmwongera
-
 ms.service: identity-platform
 ms.topic: tutorial
 ms.date: 02/24/2025
-
 #Customer intent: As a dev, devops, I want to learn about how to sign-in users to a Python Flask web app by using Microsoft identity platform
 ---
 

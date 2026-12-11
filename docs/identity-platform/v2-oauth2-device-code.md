@@ -1,12 +1,8 @@
 ---
 title: OAuth 2.0 device authorization grant 
 description: Sign in users without a browser. Build embedded and browser-less authentication flows using the device authorization grant.
-manager: pmwongera
-ms.custom:
 ms.date: 01/04/2025
 ms.service: identity-platform
-ms.reviewer: jmprieur, ludwignick
-
 ms.topic: reference
 #Customer intent: As a developer integrating OAuth 2.0 into my application, I want to understand how to implement the device authorization grant flow, so that users can sign in to input-constrained devices and obtain access tokens and refresh tokens for accessing secured web APIs.
 ---

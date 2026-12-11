@@ -9,7 +9,6 @@ ms.topic: how-to
 ms.custom: msecd-doc-authoring-1028
 ms.date: 10/21/2026
 ai-usage: ai-generated
-
 #customer intent: As a hybrid identity administrator, I want to migrate from Microsoft Entra Connect Sync to Microsoft Entra Cloud Sync so that I can validate synchronization after Cloud Sync becomes active.
 ---
 

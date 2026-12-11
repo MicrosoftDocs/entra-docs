@@ -4,7 +4,6 @@ description: Learn how to troubleshoot system errors with roles in Microsoft Ent
 ms.topic: troubleshooting
 ms.date: 04/23/2026
 ms.reviewer: shaunliu
-
 #Customer Intent: As an administrator, I want to troubleshoot and resolve access issues in PIM to ensure proper management of Azure resource roles.
 ---
 # Troubleshoot access to Azure resources denied in Privileged Identity Management

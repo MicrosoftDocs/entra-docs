@@ -1,7 +1,6 @@
 ---  
 title: Microsoft Entra Private DNS - Configure Secure Internal Name Resolution  
 description: Learn how to configure Microsoft Entra Private DNS for secure and efficient internal DNS query resolution, replacing legacy VPNs with granular access.  
-contributors:  
 ms.topic: how-to
 ms.date: 03/25/2026  
 ---  

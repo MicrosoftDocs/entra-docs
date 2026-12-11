@@ -6,7 +6,6 @@ ms.topic: how-to
 ms.date: 11/06/2026
 ms.reviewer: dastrock
 ai-usage: ai-assisted
-
 #customer-intent: As a developer, I want to create agent identities that represent my AI agents in Microsoft Entra, so that my agents can securely authenticate.
 ---
 

@@ -1,10 +1,8 @@
 ---
-author: joflore
 ms.service: entra-id
 ms.subservice: conditional-access
 ms.topic: include
 ms.date: 10/30/2025
-ms.author: joflore
 ---
 
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Conditional Access Administrator](~/identity/role-based-access-control/permissions-reference.md#conditional-access-administrator).

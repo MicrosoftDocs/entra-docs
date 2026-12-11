@@ -4,7 +4,6 @@ description: Learn how to add an application to a user flow to associate the app
 ms.topic: how-to
 ms.date: 04/14/2025
 ms.custom: it-pro
-
 ---
 
 # Add your application to the user flow

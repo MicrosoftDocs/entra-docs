@@ -1,9 +1,7 @@
 ---
 title: Apps & service principals in Microsoft Entra ID
 description: Learn about the relationship between application and service principal objects in Microsoft Entra ID.
-manager: pmwongera
 ms.date: 10/01/2024
-ms.reviewer: sureshja
 ms.service: identity-platform
 ms.topic: concept-article
 ms.custom: has-azure-ad-ps-ref, sfi-image-nochange

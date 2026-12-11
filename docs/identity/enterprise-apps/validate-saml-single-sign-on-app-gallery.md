@@ -2,7 +2,6 @@
 title: Validate a SAML single sign-on app for Microsoft Entra App Gallery onboarding
 description: Use the Microsoft Entra App Validator browser extension to validate a SAML 2.0 single sign-on integration before submitting an application for Microsoft Entra App Gallery onboarding.
 author: HildaK-pm
-manager: msteele
 ms.service: entra-id
 ms.subservice: enterprise-apps
 ms.topic: tutorial
@@ -11,7 +10,6 @@ ms.author: hkinyunyu
 ms.reviewer: hkinyunyu
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1013
 ai-usage: ai-assisted
-
 # Customer intent: As an application developer, I want to validate my application's SAML single sign-on integration by using the Microsoft Entra App Validator so that I can submit my application for Microsoft Entra App Gallery onboarding.
 ---
 

@@ -142,6 +142,8 @@ items:
 - name: Concepts
   expanded: false
   items:
+  - name: Resilient access
+    href: concept-resilient-access.md
   - name: Global Secure Access clients
     href: concept-clients.md
   - name: Secure enterprise browser (preview)
@@ -438,6 +440,8 @@ items:
         items:
           - name: "Troubleshoot the Windows client: Advanced diagnostics"
             href: troubleshoot-global-secure-access-client-advanced-diagnostics.md
+          - name: Diagnose Private Access connectivity with GSATraceRT
+            href: how-to-use-gsatracert.md
           - name: "Troubleshoot the Windows client: Health check tab"
             href: troubleshoot-global-secure-access-client-diagnostics-health-check.md
           - name: "Troubleshoot the Windows client: Disabled by your organization"

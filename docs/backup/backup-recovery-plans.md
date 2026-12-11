@@ -8,7 +8,6 @@ ms.service: entra-id
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-generated
-
 #customer intent: As an identity administrator, I want to compare Microsoft Entra Backup and Recovery plans so that I can choose the retention and billing model that meets my organization's needs.
 ---
 

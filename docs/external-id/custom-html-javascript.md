@@ -1,6 +1,5 @@
 ---
 title: Microsoft Entra External ID Custom HTML
-titleSuffix: ""
 description: Create branded page layouts and step-aware guidance with custom HTML and custom JavaScript around Microsoft-rendered sign-in controls.
 ms.topic: concept-article
 ms.date: 11/16/2026

@@ -6,7 +6,6 @@ ms.date: 04/17/2026
 ms.reviewer: aloom3
 ms.custom: it-pro, references_regions
 ai-usage: ai-assisted
-
 # Customer intent: As a dev, DevOps, or IT admin, I want to prevent telephony fraud by choosing which countries and regions to accept telephony traffic from.
 ---
 

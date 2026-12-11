@@ -1,9 +1,10 @@
 ---
 title: Configure Snowflake for automatic user provisioning with Microsoft Entra ID
 description: Learn how to configure Microsoft Entra ID to automatically provision and deprovision user accounts to Snowflake.
-
 ms.topic: how-to
-ms.date: 07/02/2026
+ms.date: 11/25/2026
+ms.custom: msecd-doc-authoring-1032
+ai-usage: ai-assisted
 
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to Snowflake so that I can streamline the user management process and ensure that users have the appropriate access to Snowflake.
 --- 
@@ -11,6 +12,8 @@ ms.date: 07/02/2026
 # Configure Snowflake for automatic user provisioning with Microsoft Entra ID
 
 This article demonstrates the steps that you perform in Snowflake and Microsoft Entra ID to configure Microsoft Entra ID to automatically provision and deprovision users and groups to [Snowflake](https://www.Snowflake.com/pricing/). For important details on what this service does, how it works, and frequently asked questions, see [What is automated SaaS app user provisioning in Microsoft Entra ID?](~/identity/app-provisioning/user-provisioning.md). 
+
+For information about governing access to Snowflake roles, see [Configure Snowflake access governance (Preview)](~/id-governance/entitlement-management-snowflake-configure.md).
 
 ## Capabilities supported
 
@@ -79,6 +82,8 @@ Before you configure Snowflake for automatic user provisioning with Microsoft En
 
     ![Screenshot showing the token generation.](media/Snowflake-provisioning-tutorial/step-5.png)
 
+1. **Optional:** To use [account discovery](~/identity/app-provisioning/how-to-account-discovery.md), follow [Prepare Snowflake for discovery](~/id-governance/entitlement-management-snowflake-configure.md#prepare-snowflake-for-discovery) to generate a separate discovery token and identify the warehouse. These credentials are separate from the SCIM credentials used for user provisioning.
+
 <a name='step-3-add-snowflake-from-the-azure-ad-application-gallery'></a>
 
 ## Step 3: Add Snowflake from the Microsoft Entra application gallery
@@ -121,6 +126,8 @@ To configure automatic user provisioning for Snowflake in Microsoft Entra ID:
    ![Screenshot of Provisioning test connection.](common/provisioning-test-connection.png)
 
 1. Select **Create** to create your configuration.
+
+1. **Optional:** If you prepared discovery credentials, open **Connectivity** in the provisioning configuration. Enter the Snowflake account URL, discovery token, and warehouse as described in [Configure and start discovery](~/id-governance/entitlement-management-snowflake-configure.md#configure-and-start-discovery). Use the discovery token for **API token**, not the SCIM token entered in **Secret Token**.
 
 1. Select **Properties** on the **Overview** page.
 
@@ -236,4 +243,5 @@ The Microsoft Entra provisioning service currently operates under particular [IP
 
 ## Related content
 
+* For information about governing access to Snowflake roles, see [Configure Snowflake access governance (Preview)](~/id-governance/entitlement-management-snowflake-configure.md).
 * [Learn how to review logs and get reports on provisioning activity](~/identity/app-provisioning/check-status-user-account-provisioning.md)

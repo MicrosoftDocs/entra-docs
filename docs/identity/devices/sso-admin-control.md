@@ -2,7 +2,6 @@
 # Required metadata
 # For more information, see https://learn.microsoft.com/en-us/help/platform/learn-editor-add-metadata
 # For valid values of ms.service, ms.prod, and ms.topic, see https://learn.microsoft.com/en-us/help/platform/metadata-taxonomies
-
 title: 'Admin Control for SSO prompts '
 description: IT administrators can now automatically accept SSO permissions on managed Windows devices using a supported registry setting.
 author:      ploegert # GitHub alias
@@ -10,7 +9,6 @@ ms.author:   jploegert # Microsoft alias
 ms.service: entra-id
 ms.topic: article
 ms.date:     07/14/2026
-manager: asteen
 ---
 # Admin control for SSO prompts in Windows
 

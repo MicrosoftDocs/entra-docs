@@ -4,9 +4,7 @@ description: Learn about the architecture, connectors, authentication methods, a
 ms.topic: article
 ms.date: 03/10/2026
 ms.reviewer: KaTabish
-ms.custom:
 ai-usage: ai-assisted
-
 #customer intent: As an IT admin, I want to securely publish on-premises web applications externally so that remote users can access them without a VPN.  
 ---
 

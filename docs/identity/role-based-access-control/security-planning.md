@@ -1,7 +1,6 @@
 ---
 title: Secure access practices for administrators in Microsoft Entra ID
 description: Ensure that your organization's administrative access and administrator accounts are secure. For system architects and IT pros who configure Microsoft Entra ID, Azure, and Microsoft Online Services.
-keywords: 
 ms.date: 11/21/2024
 ms.topic: how-to
 ms.custom: it-pro, has-azure-ad-ps-ref, sfi-ga-nochange

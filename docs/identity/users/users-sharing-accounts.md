@@ -6,7 +6,6 @@ ms.date: 03/18/2026
 ms.reviewer: yukarppa
 ms.custom: it-pro
 ai-usage: ai-assisted
-
 ---
 # Share accounts with Microsoft Entra ID
 

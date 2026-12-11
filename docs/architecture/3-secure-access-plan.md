@@ -4,7 +4,6 @@ description: Plan the security for external access to your organization's resour
 ms.topic: how-to
 ms.date: 02/23/2023
 ms.reviewer: gasinh
-
 ms.subservice: architecture
 ---
 

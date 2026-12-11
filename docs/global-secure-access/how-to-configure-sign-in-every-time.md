@@ -2,8 +2,8 @@
 title: Configure Microsoft Entra Private Access sign-in every time
 description: Configure, test, and deploy sign-in every time for selected Microsoft Entra Private Access apps with one Conditional Access policy and an enforced pilot.
 ms.topic: how-to
-ms.date: 11/02/2026
-ms.custom: msecd-doc-authoring-1026
+ms.date: 11/30/2026
+ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-generated
 ms.author: alexpav
 # Customer intent: As an administrator, I want to configure and test sign-in every time for selected private applications so that I can deploy reauthentication with an appropriate scope.
@@ -82,7 +82,7 @@ Create the policy in the **Off** state so you can review its scope before enabli
 1. Review the saved policy's applications, pilot users, platform condition, and exclusions before enabling it.
 
 > [!IMPORTANT]
-> Select **Every time strict (preview)**. The **Every time** option does not apply to Global Secure Access private applications.
+> Select **Every time strict (preview)** for Global Secure Access private applications. The **Every time strict (preview)** control supports the 5-minute enforcement in Global Secure Access. The **Every time** option only works when access tokens expire, which would mean that the user will be re-authenticated only once every 60-90 minutes, upon expiration of the access token.
 
 ## Test with an enforced pilot
 

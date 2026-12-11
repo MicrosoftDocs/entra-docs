@@ -8,7 +8,6 @@ ms.author: tilarso
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-108
 ms.reviewer: ebasseri
-
 # Customer intent: As an IT admin, I want to learn how to remediate risks and unblock users in Microsoft Entra ID Protection.
 ---
 # Remediate risks and unblock users
