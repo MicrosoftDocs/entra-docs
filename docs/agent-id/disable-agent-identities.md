@@ -3,7 +3,7 @@ title: Disable agent identities in your tenant
 titleSuffix: Microsoft Entra Agent ID
 description: Learn how to disable agent identities in your Microsoft Entra ID tenant using Conditional Access policies and creation restrictions.
 ms.topic: how-to
-ms.date: 04/29/2026
+ms.date: 11/05/2026
 ms.reviewer: dastrock
 ai-usage: ai-assisted
 #Customer intent: As a security administrator managing agent identities in my tenant, I want to disable agent identities to prevent their use in my organization so that I can maintain strict control over identity types and reduce potential security risks from AI agents.
@@ -25,10 +25,11 @@ Your Microsoft Entra tenant might contain AI agents with or without a Microsoft 
 
 ## Disabling agent identity considerations
 
-Disabling an agent identity in your tenant might have broader consequences than simply stopping new AI agents from being created or used. Before you proceed, evaluate the following considerations:
+Disabling an agent identity or agent identity blueprint in your tenant might have broader consequences than simply stopping new AI agents from being created or used. Before you proceed, evaluate the following considerations:
 
 - Existing agents running in your organization might begin to fail.
 - Microsoft product experiences that assume agent identity availability (for example, Copilot Studio agents, Security Copilot scenario agents, Microsoft Entra Conditional Access Optimization Agent) might fail or fall back to standard service principals that lack agent-specific tracking and controls.
+- If you disable a multi-tenant agent identity blueprint in all tenants, and the blueprint had principals and child identities created in other tenants, then related agents in those tenants may fail or lose functionality.
 
 ## Monitor for agent identity creation and activity
 
@@ -76,6 +77,12 @@ To disable an agent identity blueprint:
 1. Browse to **Entra ID** > **Agents** > **Agent blueprints**.
 1. Select the agent identity blueprint you want to disable then select **Disable**.
 
+To disable an agent identity blueprint in all tenants: 
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least an [Agent ID Administrator](../identity/role-based-access-control/permissions-reference.md#agent-id-administrator).
+1. Browse to **Entra ID** > **Agents** > **Agent blueprints**.
+1. Select the agent identity blueprint you want to globally disable, select the **Disable** menu and then choose **Disable in all tenants**.
+
 ## Create Conditional Access policies to disable agent activities
 
 There are three policy templates you can use to block token issuance or prevent users from signing into agents. These policies can be created in the Microsoft Entra admin center or through the Microsoft Graph API. We recommend applying these policies in report-only mode first to understand their impact before enforcing them.
@@ -102,7 +109,7 @@ The following steps help create a Conditional Access policy to block issuance of
    1. Select **Block**.
    1. Select **Select**.
 1. Confirm your settings and set **Enable policy** to **Report-only**.
-1. Select **Create** to create to enable your policy.
+1. Select **Create** to create the policy.
 
 ### [Microsoft Graph API](#tab/microsoft-graph-api)
 
@@ -159,7 +166,7 @@ The following steps help create a Conditional Access policy to block issuance of
    1. Select **Block access**.
    1. Select **Select**.
 1. Confirm your settings and set **Enable policy** to **Report-only**.
-1. Select **Create** to create to enable your policy.
+1. Select **Create** to create the policy.
 
 ### [Microsoft Graph API](#tab/microsoft-graph-api)
 
@@ -213,7 +220,7 @@ The following steps help create a Conditional Access policy to block issuance of
    1. Select **Block**.
    1. Select **Select**.
 1. Confirm your settings and set **Enable policy** to **Report-only**.
-1. Select **Create** to create to enable your policy.
+1. Select **Create** to create the policy.
 
 ### [Microsoft Graph API](#tab/microsoft-graph-api)
 

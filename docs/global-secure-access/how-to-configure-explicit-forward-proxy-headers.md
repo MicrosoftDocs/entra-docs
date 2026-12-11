@@ -2,11 +2,13 @@
 title: Configure Explicit Forward Proxy HTTP Header Session Management
 description: Learn how to configure HTTP header session management for Explicit Forward Proxy.
 ms.topic: concept-article
-ms.date: 04/06/2026
+ms.date: 11/13/2026
+ms.custom: msecd-doc-authoring-1026
+ai-usage: ai-assisted
 ms.author: alexpav
 ---
 
-# Configure HTTP header session management (preview)
+# Configure HTTP header session management for Explicit Forward Proxy (preview)
 
 You can configure Explicit Forward Proxy (preview) to rely on the private IP addresses of devices on your network to associate authenticated users with their devices. To use HTTP header session management with Explicit Forward Proxy, you need to securely communicate the private IP address of the device to the Explicit Forward Proxy feature.
 
@@ -21,7 +23,7 @@ You can configure Explicit Forward Proxy (preview) to rely on the private IP add
 
 ## Configuration steps
 
-1. Go to the Microsoft Entra admin center. Under **Global Secure Access** > **Session management** > **Explicit Forward Proxy**, select the **HTTP Header Session Management** checkbox.
+1. Go to the Microsoft Entra Admin Center. Under **Global Secure Access** > **Connect** > **Explicit Forward Proxy**, select the **HTTP Header Session Management** checkbox.
 
 1. Configure your outbound proxy service to intercept traffic to `*.internet.efp.globalsecureaccess.microsoft.com`.
 

@@ -173,20 +173,26 @@ items:
         href: index-employeeid-attribute-entra-id-to-active-directory.md
       - name: Insufficient access rights error
         href: insufficient-access-rights-error-troubleshooting.md
+      - name: Intermittent timeouts and slow performance
+        href: hr-intermittent-timeouts-slow-performance.md
     - name: Troubleshoot API-driven inbound provisioning
       items: 
       - name: Inbound provisioning API issues
         href: inbound-provisioning-api-issues.md
     - name: Manage provisioning configuration
       items:
-      - name: Clear attribute values (Preview)
+      - name: Clear attribute values
         href: clear-attribute-values.md
       - name: Enable accidental deletions prevention
         href: accidental-deletions.md
       - name: Automate configuration using MS Graph
         href: application-provisioning-configuration-api.md
+      - name: Manage object connections using Microsoft Graph (Preview)
+        href: manage-object-connections.md
   - name: Reference
     items: 
+    - name: Object connection identifiers (Preview)
+      href: object-connection-identifiers.md
     - name: Provision a user with Expression Builder
       href: provision-user-with-expression-builder.md
     - name: Function reference for writing expressions for attribute mappings

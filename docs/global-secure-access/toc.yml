@@ -141,47 +141,74 @@ items:
       href: ./scripts/powershell-invoke-entra-recovery.md
 - name: Concepts
   expanded: false
-  items: 
+  items:
   - name: Global Secure Access clients
     href: concept-clients.md
+  - name: Secure enterprise browser (preview)
+    href: concept-secure-enterprise-browser.md
   - name: Bring your own device (BYOD)
     href: concept-bring-your-own-device.md
-  - name: Private network connector
-    href: concept-connectors.md
-  - name: Private network connector groups
-    href: concept-connector-groups.md
-  - name: Understand Private DNS
-    href: concept-private-name-resolution.md
   - name: Understand remote network connectivity
     href: concept-remote-network-connectivity.md
   - name: Universal Continuous Access Evaluation
     href: concept-universal-continuous-access-evaluation.md
-  - name: Application Usage Analytics
-    href: overview-application-usage-analytics.md
-  - name: Shadow AI discovery
-    href: concept-shadow-ai-discovery.md
-  - name: AI agent discovery (preview)
-    href: concept-ai-agent-discovery.md
-  - name: Generative AI Insights (preview)
-    href: concept-generative-ai-insights.md
-  - name: External user access
-    href: concept-external-user-access.md
-  - name: Secure Web and AI Gateway for Microsoft Copilot Studio agents
-    href: concept-secure-web-ai-gateway-agents.md
-  - name: Web filtering (V2)
-    href: concept-web-filtering.md
-  - name: Explicit Forward Proxy
+  - name: Private Access
     expanded: false
     items:
+    - name: Private network connector
+      href: concept-connectors.md
+    - name: Private network connector groups
+      href: concept-connector-groups.md
+    - name: Understand Private DNS
+      href: concept-private-name-resolution.md
+    - name: External user access
+      href: concept-external-user-access.md
+    - name: Sign-in every time (preview)
+      href: concept-private-access-sign-in-every-time.md
+  - name: Internet Access
+    expanded: false
+    items:
+    - name: Web filtering (V2)
+      href: concept-web-filtering.md
+    - name: Secure Web and AI Gateway for Microsoft Copilot Studio agents
+      href: concept-secure-web-ai-gateway-agents.md
     - name: Understand Explicit Forward Proxy
       href: concept-explicit-forward-proxy.md
     - name: Explicit Forward Proxy session management
       href: concept-explicit-forward-proxy-session-management.md
     - name: Proxy automatic configuration (PAC) files
       href: concept-proxy-automatic-configuration-files.md
+  - name: Discovery and insights
+    expanded: false
+    items:
+    - name: Application Usage Analytics
+      href: overview-application-usage-analytics.md
+    - name: Shadow AI discovery
+      href: concept-shadow-ai-discovery.md
+    - name: AI agent discovery (preview)
+      href: concept-ai-agent-discovery.md
+    - name: Generative AI Insights (preview)
+      href: concept-generative-ai-insights.md
 - name: How-to guides
   expanded: true
   items:
+  - name: Browser-based access
+    expanded: false
+    items:
+    - name: Configure Global Secure Access secure enterprise browser settings (preview)
+      href: how-to-configure-global-secure-access-browser-settings.md
+    - name: Configure Global Secure Access policy in Microsoft Edge secure enterprise browser settings (preview)
+      href: how-to-configure-global-secure-access-edge-policy.md
+    - name: Configure Explicit Forward Proxy
+      href: how-to-configure-explicit-forward-proxy.md
+    - name: Configure a Conditional Access policy for Explicit Forward Proxy
+      href: how-to-configure-conditional-access-policy-for-explicit-forward-proxy.md
+    - name: Configure HTTP header session management for Explicit Forward Proxy
+      href: how-to-configure-explicit-forward-proxy-headers.md
+    - name: Configure Explicit Forward Proxy for Microsoft Edge with Intune mobile application management
+      href: how-to-configure-explicit-forward-proxy-intune-policy.md
+    - name: Configure custom PAC file hosting for Explicit Forward Proxy
+      href: how-to-custom-proxy-file-hosting.md
   - name: Install the Global Secure Access client
     expanded: false
     items:
@@ -249,6 +276,8 @@ items:
         href: concept-microsoft-traffic-profile.md
       - name: Create a Private Access profile
         href: how-to-create-traffic-forwarding-profile.md
+      - name: Create a Device Access profile (preview)
+        href: how-to-create-device-access-profile.md
       - name: Manage the Microsoft profile
         href: how-to-manage-microsoft-profile.md
       - name: Manage Private Access profiles
@@ -264,6 +293,8 @@ items:
     items:
       - name: Understand Private Access
         href: concept-private-access.md
+      - name: Configure sign-in every time (preview)
+        href: how-to-configure-sign-in-every-time.md
       - name: Connectors
         expanded: false
         items:
@@ -328,20 +359,25 @@ items:
             href: how-to-transport-layer-security.md
           - name: Transport Layer Security inspection FAQs
             href: faq-transport-layer-security.yml
-      - name: Configure web content filtering
-        href: how-to-configure-web-content-filtering.md
-      - name: Migrate web content filtering policies to V2
-        href: how-to-migrate-web-content-filtering-policies.md
-      - name: Check URL category
-        href: how-to-check-web-content-filtering-categories.md
-      - name: Customize the block page
-        href: how-to-customize-block-page.md
+      - name: Web content filtering
+        expanded: false
+        items:
+          - name: Configure web content filtering
+            href: how-to-configure-web-content-filtering.md
+          - name: Migrate web content filtering policies to V2
+            href: how-to-migrate-web-content-filtering-policies.md
+          - name: Check URL category
+            href: how-to-check-web-content-filtering-categories.md
+          - name: Customize the block page
+            href: how-to-customize-block-page.md
       - name: Add custom headers for tenant restrictions in SaaS applications
         href: how-to-configure-custom-headers.md
       - name: Configure threat intelligence
         href: how-to-configure-threat-intelligence.md
-      - name: Configure cloud firewall
-        href: how-to-configure-cloud-firewall.md  
+      - name: Configure cloud firewall for remote networks
+        href: how-to-configure-cloud-firewall.md
+      - name: Configure cloud firewall for Global Secure Access clients (preview)
+        href: how-to-configure-cloud-firewall-clients.md
       - name: Configure network content filtering
         href: how-to-network-content-filtering.md
       - name: Configure the AI Gateway prompt injection protection
@@ -350,19 +386,6 @@ items:
         href: how-to-configure-mcp-firewall.md
       - name: Secure Web and AI Gateway for Microsoft Copilot Studio agents
         href: how-to-secure-web-ai-gateway-agents.md
-  - name: Explicit Forward Proxy
-    expanded: false
-    items:
-      - name: Configure Explicit Forward Proxy
-        href: how-to-configure-explicit-forward-proxy.md
-      - name: Configure a Conditional Access policy for Explicit Forward Proxy
-        href: how-to-configure-conditional-access-policy-for-explicit-forward-proxy.md
-      - name: Configure HTTP header session management
-        href: how-to-configure-explicit-forward-proxy-headers.md
-      - name: Configure Explicit Forward Proxy for Microsoft Edge with Intune mobile application management
-        href: how-to-configure-explicit-forward-proxy-intune-policy.md
-      - name: Configure custom proxy automatic configuration file hosting
-        href: how-to-custom-proxy-file-hosting.md    
   - name: Logs and monitoring
     expanded: false
     items:
@@ -408,6 +431,8 @@ items:
   - name: Troubleshoot
     expanded: false
     items:
+      - name: Troubleshoot secure enterprise browser
+        href: troubleshoot-secure-enterprise-browser.md
       - name: Troubleshoot the Global Secure Access client
         expanded: false
         items:
@@ -460,6 +485,8 @@ items:
             href: how-to-zscaler-coexistence.md
           - name: Coexistence with Netskope
             href: how-to-netskope-coexistence.md
+          - name: Coexistence with Infoblox
+            href: how-to-infoblox-coexistence.md
       - name: Find a Microsoft services partner
         href: how-to-find-microsoft-services-partners.md
 - name: Reference

@@ -3,7 +3,8 @@ title: Token claims reference for agent IDs
 description: Learn about specialized token claims used by agent applications in Microsoft Entra to identify entity types, relationships, and roles during authentication and authorization flows.
 titleSuffix: Microsoft Entra Agent ID
 ms.topic: reference
-ms.date: 11/04/2025
+ms.date: 11/06/2026
+ai-usage: ai-assisted
 ms.reviewer: jmprieur
 
 #customer-intent: As a developer or security engineer, I want to understand the token claims structure for Agent Identity tokens, so that I can properly validate and authorize agent applications in my resource servers and implement secure authentication flows.
@@ -15,9 +16,11 @@ Agents use specialized token claims to identify different entity types and their
 
 Clients using agent identities are expected to treat the access tokens issued to them to use at resource servers as opaque, and not try to parse them. However, resource servers that receive access tokens issued to agents need to parse the tokens to validate them and extract claims for authorization purposes.
 
+Resource servers must validate the signature, issuer, audience, and lifetime before using any claims. Agent identity claims describe the caller and its relationships; they don't replace the delegated scope or application role required by an operation. For implementation guidance, see [Validate Agent ID tokens in a downstream API](how-to-validate-agent-tokens-downstream-api.md).
+
 ## Core token claim types
 
-Tokens issued for identities used for resource access include claims that you'd normally expect to see in access tokens that Microsoft Entra issues. For more information, see [access token claim reference](/entra/identity-platform/access-token-claims-reference). The following example shows a sample access token issued to an agent acting autonomously. 
+Tokens issued for identities used for resource access include claims that you'd normally expect to see in access tokens that Microsoft Entra issues. For more information, see [access token claim reference](/entra/identity-platform/access-token-claims-reference). The following example shows a sample access token issued to an agent acting autonomously.
 
 ```json
 {
@@ -48,7 +51,7 @@ Tokens issued for identities used for resource access include claims that you'd 
 
 In v2 tokens, you see `azp` instead of `appid`. They both refer to the application ID of the agent identity.
 
-You'd notice that the token includes a few claims that aren't previously seen in access tokens issued to applications. The following optional claims are also supported to identify that the tokens are for agent identities. They also provide more context in which the agent identity is acting. 
+You'd notice that the token includes a few claims that aren't previously seen in access tokens issued to applications. The following optional claims are also supported to identify that the tokens are for agent identities. They also provide more context in which the agent identity is acting.
 
 - `xms_tnt_fct`
 - `xms_sub_fct`
@@ -120,11 +123,11 @@ Here are the relevant values for these claims. These claims are multivalued, mea
 | `11`        | AgentIdentity                           |
 | `13`        | AgentIDUser                             |
 
-You should ignore any values that aren't relevant to your scenario or validation logic. Ignore the values that aren't relevant to your application. Don't assume any order of the values in these claims.
+Ignore values that aren't relevant to your scenario or validation logic. Don't assume any order of the values in these claims.
 
 ## xms_par_app_azp
 
-The `xms_par_app_azp` claim is used to identify the parent application of the authorized party (`azp` or `appid`). It's a GUID, when included. You can use the claim to determine the parent
+The `xms_par_app_azp` claim identifies the parent application of the authorized party (`azp` or `appid`). When included, its GUID identifies the agent identity blueprint associated with the acting agent identity.
 
 Log the parent application ID for auditing purposes. Microsoft Entra ID sign-in logs always includes the parent ID if available, so resource server should do the same. It isn't recommended to use the parent application ID for authorization decisions, as it would result in widespread access by many agents.
 
@@ -138,8 +141,8 @@ In this scenario, the agent identity is acting on behalf of a human user. The ac
 
 | Claim Name  | Description                                             |
 | ----------- | ------------------------------------------------------- |
-| `tid `       | Tenant ID of the customer tenant                       |
-| `idtyp `     | `user` (indicating the subject is a user)              |
+| `tid`        | Tenant ID of the customer tenant                       |
+| `idtyp`      | `user` (indicating the subject is a user)              |
 | `xms_idrel`  | `1` (indicating a member user; others possible too)    |
 | `azp` / `appid` | Application ID of the agent identity                |
 | `scp`         | Delegated permissions granted to the agent identity   |
