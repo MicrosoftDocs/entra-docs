@@ -87,6 +87,12 @@ sections:
 
         > [!IMPORTANT]
         > Microsoft recommends phishing-resistant methods such as [passkeys](concept-authentication-passkeys-fido2.md). Use SMS or voice only for users with a business, regulatory, or technical need for it.
+    - question: |
+        How does voice verification work with CYOT?
+      answer: |
+        <a id="how-does-voice-verification-work-with-cyot"></a>
+
+        CYOT supports one-way voice verification only. When your CYOT provider delivers the call, listen to the one-time code and enter it in the Microsoft Entra sign-in prompt. During migration, calls still delivered by Microsoft may prompt the two-way flow where you to press # on your phone keypad instead.
 
 - name: Costs and billing
   questions:
