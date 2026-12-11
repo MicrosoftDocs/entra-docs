@@ -118,19 +118,14 @@ sections:
 
         For channel-based cost planning:
 
-        1. **WhatsApp and RCS:** Consider these channels first where they are available and appropriate for your users and regions. Contact your CYOT provider to configure WhatsApp or RCS and confirm availability, coverage, commercial terms, and supported authentication scenarios.
-        1. **SMS:** Use SMS for remaining populations that need telephony-based authentication and don't use WhatsApp or RCS.
-        1. **Voice:** Use voice only where it is required and other channels aren't suitable.
-
-        Work with your telecom provider to enable appropriate fraud controls, destination, country, channel, usage and spending controls.
-
-        Configure provider alerts for unusual usage or spending.
-
-        Enable only the channels, scenarios, and destinations your organization requires.
-
-        Continuously monitor authentication results and provider usage. If usage, costs, or delivery behavior is unexpected, investigate promptly and apply the appropriate provider controls or restrictions.
-
-        CYOT costs include telecom-provider charges for SMS, voice, WhatsApp, RCS, or other delivery supported by your provider, plus Azure charges for the resources used to run the integration. Provider pricing and controls vary, so review the commercial terms and support information in the provider's [Microsoft Security Store](https://securitystore.microsoft.com/) listing.
+        - **WhatsApp and RCS:** Consider these channels first where they are available and appropriate for your users and regions. Contact your CYOT provider to configure WhatsApp or RCS and confirm availability, coverage, commercial terms, and supported authentication scenarios.
+        - **SMS:** Use SMS for remaining populations that need telephony-based authentication and don't use WhatsApp or RCS.
+        - **Voice:** Use voice only where it is required and other channels aren't suitable.
+        - Work with your telecom provider to enable appropriate fraud controls, destination, country, channel, usage and spending controls.
+        - Configure provider alerts for unusual usage or spending.
+        - Enable only the channels, scenarios, and destinations your organization requires.
+        - Continuously monitor authentication results and provider usage. If usage, costs, or delivery behavior is unexpected, investigate promptly and apply the appropriate provider controls or restrictions.
+        - **Costs:** CYOT costs include telecom-provider charges for SMS, voice, WhatsApp, RCS, or other delivery supported by your provider, plus Azure charges for the resources used to run the integration. Provider pricing and controls vary, so review the commercial terms and support information in the provider's [Microsoft Security Store](https://securitystore.microsoft.com/) listing.
 
 - name: Evaluation and migration
   questions:
