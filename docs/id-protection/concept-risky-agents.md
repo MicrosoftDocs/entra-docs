@@ -2,7 +2,7 @@
 title: Risky agents (preview)
 description: Learn how Dynamic agent risk combines security signals to help you prioritize, investigate, and respond to risky agents in Microsoft Entra ID Protection.
 ms.topic: concept-article
-ms.date: 12/09/2026
+ms.date: 12/10/2026
 author: ebasseri
 ms.author: etbasser
 ms.reviewer: celestedg
@@ -26,6 +26,10 @@ Microsoft Security provides a comprehensive agent risk assessment with Dynamic a
 - [Related content](#related-content).
 
 ## Prerequisites
+
+### Local agents
+
+For supported agents that run locally on Windows devices, enable [AI agent runtime protection with Microsoft Defender for Endpoint (preview)](/defender-endpoint/ai-agent-runtime-protection-overview). It detects malicious prompts and risky actions and raises alerts for investigation.
 
 ### Licensing
 
