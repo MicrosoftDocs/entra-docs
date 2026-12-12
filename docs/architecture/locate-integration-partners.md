@@ -5,7 +5,6 @@ ms.reviewer: gasinh
 ms.topic: partner-tools
 ms.date: 06/18/2025
 ms.custom: references_regions
-
 #CustomerIntent: I want to get help from partner with expertise in planning and deploying Microsoft Entra scenarios. 
 ---
 

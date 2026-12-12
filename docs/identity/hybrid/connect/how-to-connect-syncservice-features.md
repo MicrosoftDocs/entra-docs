@@ -1,7 +1,6 @@
 ---
 title: Microsoft Entra Connect Sync service features and configuration
 description: Describes service side features for Microsoft Entra Connect Sync service.
-
 ms.assetid: 213aab20-0a61-434a-9545-c4637628da81
 ms.tgt_pltfrm: na
 ms.custom: has-azure-ad-ps-ref, azure-ad-ref-level-one-done, msecd-doc-authoring-1032

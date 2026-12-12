@@ -1,7 +1,6 @@
 ---
 title: User Privacy and Microsoft Entra pass-through authentication
 description: This article deals with Microsoft Entra pass-through authentication and GDPR compliance.
-
 keywords: Azure AD Connect Pass-through Authentication, GDPR, required components for Azure AD, SSO, Single Sign-on
 ms.assetid: 9f994aca-6088-40f5-b2cc-c753a4f41da7
 ms.tgt_pltfrm: na

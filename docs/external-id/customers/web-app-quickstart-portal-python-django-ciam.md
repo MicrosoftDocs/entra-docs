@@ -1,8 +1,6 @@
 ---
 title: "Quickstart: Add sign in to a Python Django web app"
 description: Learn how to run a sample Python Django web app to sign in users
- 
- 
 ms.custom: devx-track-python
 ROBOTS: NOINDEX
 ms.topic: concept-article

@@ -1,7 +1,6 @@
 ---
 title: Microsoft Entra Cloud Sync expressions and function reference
 description: reference
-
 ms.topic: reference
 ms.date: 04/09/2025
 ms.subservice: hybrid-cloud-sync

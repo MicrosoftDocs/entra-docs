@@ -7,9 +7,7 @@ ms.author: mwahl
 author: markwahl-msft
 ms.service: entra-id
 ai-usage: ai-assisted
-
 #Customer intent: As an IT administrator, I want to understand how to deploy an AI agent that is able to authenticate to a Azure Database for PostgreSQL database using a Microsoft Entra Agent ID and has permissions to interact in that database.
-
 ---
 
 # Govern agent access to data in Azure Database for PostgreSQL flexible server

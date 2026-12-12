@@ -6,7 +6,6 @@ ms.topic: how-to
 ms.date: 11/06/2026
 ai-usage: ai-assisted
 ms.reviewer: dastrock
-
 #customer-intent: As an agent developer, I want to run the Auth SDK sidecar locally so that I can test app-only and user-delegated Agent ID flows.
 ---
 

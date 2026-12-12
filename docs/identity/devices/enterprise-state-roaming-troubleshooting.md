@@ -1,7 +1,6 @@
 ---
 title: Troubleshoot Enterprise State Roaming in Microsoft Entra ID
 description: Provides answers to some questions IT administrators might have about settings and app data sync.
-
 ms.topic: troubleshooting
 ms.date: 06/27/2025
 ms.reviewer: sempofu, micrider

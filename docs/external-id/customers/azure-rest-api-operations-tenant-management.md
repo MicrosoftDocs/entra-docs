@@ -1,12 +1,10 @@
 ---
 title: Tenant management with Azure REST API
 description: Learn how to manage your external tenant by calling the Azure REST API.
- 
 ms.topic: how-to
 ms.date: 04/24/2026
 ms.custom: developer
 ai-usage: ai-assisted
-
 # Customer intent: As a developer or DevOps engineer, I want to use the Azure REST API to manage my external tenant.
 ---
 # Manage an external tenant with Azure REST API (Preview)

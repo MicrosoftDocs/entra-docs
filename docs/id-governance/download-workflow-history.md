@@ -4,7 +4,6 @@ description: This article guides a user on downloading the history of a Lifecycl
 ms.subservice: lifecycle-workflows
 ms.topic: how-to
 ms.date: 03/12/2026
-
 #Customer Intent: As an admin, I want to download history reports as a CSV.
 ---
 

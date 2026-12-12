@@ -1,7 +1,6 @@
 ---
 title: Troubleshoot secure LDAP in Microsoft Entra Domain Services | Microsoft Docs
 description: Learn how to troubleshoot secure LDAP (LDAPS) for a Microsoft Entra Domain Services managed domain
-
 ms.assetid: 445c60da-e115-447b-841d-96739975bdf6
 ms.topic: troubleshooting
 ms.date: 02/19/2025

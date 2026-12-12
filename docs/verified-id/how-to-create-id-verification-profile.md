@@ -5,8 +5,8 @@ author: rogulati
 ms.author: rogulati
 ms.service: entra-verified-id
 ms.topic: how-to
-ms.date: 11/13/2026
-ms.custom: msecd-doc-authoring-1026
+ms.date: 12/08/2026
+ms.custom: msecd-doc-authoring-108
 ai-usage: ai-generated
 #customer intent: As an identity administrator, I want to create and deploy an ID verification profile so that users can complete identity verification for recovery, onboarding, or verification at sign-in.
 ---
@@ -23,6 +23,7 @@ Before you begin, check your Verified ID and Face Check setup and the permission
 
 - Microsoft Entra ID P1 or an eligible higher license. See [Identity verification licensing](../fundamentals/licensing.md#identity-verification).
 - A tenant in the Microsoft public cloud. This preview isn't available in national or sovereign clouds.
+- Users who meet the [high assurance user eligibility requirements](high-assurance.md#user-eligibility). Invited or external guest users and users who authenticate through federation aren't supported during preview.
 - [Verified ID](verifiable-credentials-configure-tenant-quick.md) enabled and [Face Check](using-facecheck.md) configured in your tenant.
 - The [Authentication Policy Administrator](../identity/role-based-access-control/permissions-reference.md#authentication-policy-administrator) or [Global Administrator](../identity/role-based-access-control/permissions-reference.md#global-administrator) role in the tenant. Use Authentication Policy Administrator for least privilege. Use Global Administrator only if no other role combination meets your needs.
 - The Contributor or Billing Administrator role for your Azure subscription (required for identity verification provider subscription).

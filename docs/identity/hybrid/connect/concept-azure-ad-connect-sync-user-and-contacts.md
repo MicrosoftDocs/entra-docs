@@ -1,7 +1,6 @@
 ---
 title: 'Microsoft Entra Connect Sync: Understanding Users, Groups, and Contacts'
 description: Explains users, groups, and contacts in Microsoft Entra Connect Sync.
-
 ms.assetid: 8d204647-213a-4519-bd62-49563c421602
 ms.tgt_pltfrm: na
 ms.topic: concept-article

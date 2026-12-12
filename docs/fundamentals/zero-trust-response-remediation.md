@@ -1,11 +1,8 @@
 ---
 title: Security guidance | accelerate response and remediation
 description: Improve your security posture with the Microsoft Entra Zero Trust assessment to accelerate response and remediation.
-
 ms.topic: concept-article
 ms.date: 09/12/2025
-
-manager: pmwongera
 ms.reviewer: ramical
 #Customer Intent: As an IT admin, I want to understand how to accelerate response and remediation so that I can quickly recover from security incidents.
 ---

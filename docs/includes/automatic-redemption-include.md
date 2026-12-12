@@ -1,11 +1,9 @@
 ---
 title: Include file
 description: Include file
-author: rolyon
 ms.service: entra-id
 ms.topic: include
 ms.date: 01/23/2023
-ms.author: rolyon
 ms.custom: include file
 ---
 

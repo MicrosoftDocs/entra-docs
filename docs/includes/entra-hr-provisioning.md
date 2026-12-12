@@ -1,9 +1,7 @@
 ---
-author: billmath
 ms.service: entra-id-governance
 ms.topic: include
 ms.date: 10/16/2019
-ms.author: billmath
 # Used by articles that need hr provisioning intro
 ---
 

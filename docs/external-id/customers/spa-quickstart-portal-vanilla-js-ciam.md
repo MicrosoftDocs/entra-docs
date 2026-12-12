@@ -1,8 +1,6 @@
 ---
 title: "Quickstart: Add sign in to a JavaScript SPA"
 description: Learn how to run a sample JavaScript SPA to sign in users
- 
- 
 ms.custom: devx-track-js
 ROBOTS: NOINDEX
 ms.topic: concept-article

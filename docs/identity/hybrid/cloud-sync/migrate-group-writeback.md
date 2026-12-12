@@ -1,7 +1,6 @@
 ---
 title: 'Migrate Microsoft Entra Connect Sync Group Writeback v2 to Microsoft Entra Cloud Sync'
 description: This article describes how to migrate groups that were initially set up for Group Writeback by using Microsoft Entra Connect Sync to Microsoft Entra Cloud Sync.
-
 ms.topic: how-to
 ms.date: 09/29/2025
 ms.subservice: hybrid-cloud-sync

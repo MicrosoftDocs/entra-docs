@@ -3,7 +3,6 @@ layout: Conceptual
 title: Microsoft Entra prerequisites for AD (Preview)
 author: dhanyahk
 ms.author: dhanyahk
-manager: mwongerapk
 ms.reviewer: marshmacy
 ms.service: entra-id
 ms.subservice: hybrid-cloud-sync

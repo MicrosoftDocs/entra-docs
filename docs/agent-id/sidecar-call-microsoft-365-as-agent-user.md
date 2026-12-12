@@ -5,7 +5,6 @@ titleSuffix: Microsoft Entra Agent ID
 ms.topic: how-to
 ms.date: 11/05/2026
 ms.reviewer: dastrock
-
 #customer-intent: As an agent developer, I want to use the Auth SDK sidecar to call Microsoft 365 as an agent's user account.
 ---
 

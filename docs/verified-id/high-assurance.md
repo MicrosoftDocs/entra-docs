@@ -5,8 +5,8 @@ author: tilarso
 ms.author: tilarso
 contributors: rogulati
 ms.topic: concept-article
-ms.date: 12/02/2026
-ms.custom: msecd-doc-authoring-1026
+ms.date: 12/08/2026
+ms.custom: msecd-doc-authoring-108
 ai-usage: ai-generated
 #customer intent: As an identity architect, I want to understand high assurance scenarios so that I can choose the supported Microsoft Entra capabilities for onboarding, access, and recovery.
 ---
@@ -16,6 +16,17 @@ ai-usage: ai-generated
 Microsoft Entra high assurance is a scenario across Microsoft Entra products that connects identity verification with supported onboarding, credential registration, protected access, risk remediation, and account recovery. It helps you ensure the right person is accessing the intended account across the lifecycle of the user, including capabilities to record and review verification history along with details on how a credential was registered.
 
 This overview describes the preview scope and connects you to the product-owned configuration guides. Identity verification supports these journeys; it isn't itself an authentication method or a replacement for sign-in, MFA, or self-service password reset.
+
+## User eligibility
+
+During preview, the high assurance journeys described in this article don't support:
+
+- Invited or external guest users, including B2B collaboration guests.
+- Users who authenticate through federation.
+
+These restrictions apply to identity-verified onboarding, verification for resource access, risk remediation through identity verification, and account recovery. Inviting a user or adding them to a group targeted by an identity verification profile doesn't make them eligible.
+
+These limits apply to the integrated high assurance journeys, not to all Microsoft Entra Verified ID uses or Lifecycle Workflows tasks. Existing [TAP guest access](../identity/authentication/howto-authentication-temporary-access-pass.md#guest-access) is separate and doesn't establish support for these journeys.
 
 ## Supported journeys
 
@@ -33,6 +44,8 @@ Onboarding and recovery establish or restore credentials. They aren't substitute
 ### Protect sensitive Teams meetings
 
 Microsoft Teams extends the verification-for-resource-access journey to individual meetings. Administrators can associate a Conditional Access policy that requires identity verification with an authentication context, then make that context available to meeting organizers. Organizers can select the requirement for sensitive meetings.
+
+The same [user eligibility restrictions](#user-eligibility) apply to meeting participants.
 
 Granular Conditional Access for Teams meetings is currently in preview. For setup and supported meeting settings, see [Use Conditional Access to protect Microsoft Teams meetings](/microsoftteams/granular-conditional-access-meetings).
 

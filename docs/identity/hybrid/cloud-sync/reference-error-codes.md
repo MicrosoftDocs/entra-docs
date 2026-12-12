@@ -1,7 +1,6 @@
 ---
 title: Microsoft Entra Cloud Sync error codes and descriptions
 description: Reference article for cloud sync error codes
-
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1024
 ms.topic: reference

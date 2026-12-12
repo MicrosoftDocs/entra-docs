@@ -1,7 +1,6 @@
 ---
 title: 'Microsoft Entra Connect: Upgrade from a previous version'
 description: Explains the different methods to upgrade to the latest release of Microsoft Entra Connect, including an in-place upgrade and a swing migration.
-
 ms.assetid: 31f084d8-2b89-478c-9079-76cf92e6618f
 ms.topic: how-to
 ms.tgt_pltfrm: na

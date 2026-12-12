@@ -1,12 +1,10 @@
 ---
 title: Device identity and desktop virtualization
 description: Learn how to manage Microsoft Entra device identities in virtual desktop infrastructure (VDI) environments to prevent stale devices and tenant quota consumption.
-
 ms.topic: concept-article
 ms.date: 06/04/2026
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
-
 ms.reviewer: sandeo
 ---
 # Device identity and desktop virtualization

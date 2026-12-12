@@ -1,8 +1,6 @@
 ---
 title: "Quickstart: Add sign in to an Angular SPA"
 description: Learn how to run a sample Angular SPA to sign in users
- 
- 
 ROBOTS: NOINDEX
 ms.topic: concept-article
 ms.date: 06/06/2023

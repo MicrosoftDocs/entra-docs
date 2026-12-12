@@ -4,7 +4,7 @@ description: Learn how to use a quickstart to create custom credentials for self
 ms.topic: how-to
 ms.date: 01/17/2025
 ms.custom: sfi-image-nochange
-#Customer intent: As a verifiable credentials administrator, I want to create a verifiable credential for self-asserted claims scenario. 
+#Customer intent: As a verifiable credentials administrator, I want to create a verifiable credential for self-asserted claims scenario.
 ---
 
 # Create verifiable credentials for self-asserted claims

@@ -8,7 +8,6 @@ ms.service: entra-id
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-generated
-
 #customer intent: As an identity administrator, I want to protect critical directory objects from immediate permanent deletion so that I have time to restore them after an accidental or unwanted deletion.
 ---
 

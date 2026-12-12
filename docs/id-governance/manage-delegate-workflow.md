@@ -4,7 +4,6 @@ description: This article informs a user about delegating management of workflow
 ms.subservice: lifecycle-workflows
 ms.topic: how-to 
 ms.date: 03/12/2026
-
 #Customer Intent: As a Lifecycle Workflow administrator, I want to delegate management of specific lifecycle workflows so that workflow management is more granular.
 ---
 

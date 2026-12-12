@@ -1,7 +1,6 @@
 ---
 title: Uninstall Microsoft Entra Connect
 description: This document describes how to uninstall Microsoft Entra Connect.
-
 ms.topic: how-to
 ms.date: 04/09/2025
 ms.subservice: hybrid-connect

@@ -1,7 +1,6 @@
 ---
 title: 'Microsoft Entra Connect: Select your installation type'
 description: This topic walks you through how to select the installation type to use for Microsoft Entra Connect
-
 ms.tgt_pltfrm: na
 ms.topic: how-to
 ms.date: 04/09/2025

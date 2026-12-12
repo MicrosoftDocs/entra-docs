@@ -5,7 +5,6 @@ titleSuffix: Microsoft Entra Agent ID
 ms.topic: how-to
 ms.date: 10/28/2026
 ms.reviewer: dastrock
-
 #customer-intent: As a Foundry developer, I want my agent to use its built-in Agent ID when it accesses protected resources.
 ---
 

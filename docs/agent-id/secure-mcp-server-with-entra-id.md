@@ -6,7 +6,6 @@ ms.topic: how-to
 ms.date: 11/05/2026
 ms.reviewer: dastrock
 ai-usage: ai-assisted
-
 #customer-intent: As an MCP server developer, I want to protect my server with Microsoft Entra ID so that only authorized clients, users, and agents can call it.
 ---
 

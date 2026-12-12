@@ -8,7 +8,6 @@ ms.service: entra-id
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-generated
-
 #customer intent: As an identity administrator, I want to estimate Microsoft Entra Backup and Recovery Premium costs so that I can plan my organization's backup budget.
 ---
 

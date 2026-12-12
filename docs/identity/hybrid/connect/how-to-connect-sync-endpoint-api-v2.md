@@ -1,7 +1,6 @@
 ---
 title: 'Microsoft Entra Connect Sync V2 endpoint'
 description: This document covers updates to the Microsoft Entra Connect Sync v2 endpoints API.
-
 ms.topic: how-to
 ms.date: 04/09/2025
 ms.subservice: hybrid-connect

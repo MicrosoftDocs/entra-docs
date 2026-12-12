@@ -1,7 +1,6 @@
 ---
 title: Risk policies - Microsoft Entra ID Protection
 description: Enable and configure risk policies in Microsoft Entra ID Protection.
-
 ms.topic: how-to
 ms.date: 10/08/2026
 author: tilarso

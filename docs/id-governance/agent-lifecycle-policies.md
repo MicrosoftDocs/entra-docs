@@ -9,7 +9,6 @@ ms.topic: how-to
 ms.custom: msecd-doc-authoring-1030
 ms.date: 10/06/2026
 ai-usage: ai-generated
-
 #customer intent: As an identity or security administrator, I want to configure agent identity lifecycle policies so that I can manage inactive or orphaned agent identities.
 ---
 

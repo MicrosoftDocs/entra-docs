@@ -1,7 +1,6 @@
 ---
 title: 'Microsoft Entra Connect Sync: Functions Reference'
 description: Reference of declarative provisioning expressions in Microsoft Entra Connect Sync.
-
 ms.assetid: 4f525ca0-be0e-4a2e-8da1-09b6b567ed5f
 ms.tgt_pltfrm: na
 ms.topic: reference

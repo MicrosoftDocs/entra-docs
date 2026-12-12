@@ -1,7 +1,6 @@
 ---
 title: 'Using a deprecated version of Microsoft Entra Connect'
 description: Learn what to do when Microsoft Entra Connect is deprecated, how to check your version, and whether Microsoft Entra Cloud Sync meets your synchronization needs.
-
 ms.topic: how-to
 ms.date: 10/06/2026
 ms.custom: msecd-doc-authoring-1023

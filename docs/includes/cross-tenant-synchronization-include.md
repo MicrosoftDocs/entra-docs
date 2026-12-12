@@ -1,11 +1,9 @@
 ---
 title: Include file
 description: Include file
-author: rolyon
 ms.service: entra-id
 ms.topic: include
 ms.date: 11/02/2026
-ms.author: rolyon
 ms.custom: include file
 ai-usage: ai-assisted
 ---

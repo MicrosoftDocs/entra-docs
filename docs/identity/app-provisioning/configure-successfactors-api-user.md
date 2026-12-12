@@ -1,7 +1,6 @@
 ---
 title: Configure SAP SuccessFactors API user
 description: Learn how to configure an API user in SAP SuccessFactors that can be used for provisioning integrations.
-manager: pmwongera
 ms.service: entra-id
 ms.subservice: app-provisioning
 ms.topic: how-to

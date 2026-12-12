@@ -1,7 +1,5 @@
 ---
- 
 ms.service: entra
- 
 ms.topic: include
 ms.date: 11/05/2026
 ai-usage: ai-assisted

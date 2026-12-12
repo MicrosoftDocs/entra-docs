@@ -1,6 +1,5 @@
 ---
 title: Microsoft Entra External ID Styling
-titleSuffix: ""
 description: Align customer sign-in with your brand using Basic color ramps or Advanced design tokens, then configure and validate each appearance.
 ms.topic: concept-article
 ms.date: 11/15/2026

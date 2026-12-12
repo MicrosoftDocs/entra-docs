@@ -1,11 +1,8 @@
 ---
 title: Security guidance - Protect networks
 description: Improve your security posture with the Microsoft Entra Zero Trust assessment to protect networks.
-
 ms.topic: concept-article
 ms.date: 04/30/2026
-
-manager: pmwongera
 ms.reviewer: ramical
 #Customer Intent: As an IT admin, I want to understand how to protect networks so that I can implement Zero Trust network security principles.
 ---

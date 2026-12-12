@@ -5,7 +5,6 @@ titleSuffix: Microsoft Entra Agent ID
 ms.topic: how-to
 ms.date: 11/06/2026
 ai-usage: ai-assisted
-
 #Customer intent: As an IT admin or developer, I want to delete an agent identity blueprint and restore soft-deleted agent identity objects so I can manage the lifecycle of my agents.
 ---
 

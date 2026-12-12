@@ -6,7 +6,6 @@ ms.topic: reference
 ms.date: 11/05/2026
 ai-usage: ai-assisted
 ms.reviewer: jmprieur
-
 #customer-intent: As a developer, I want to understand how public and confidential clients use the authorization code grant in an Agent ID solution.
 ---
 

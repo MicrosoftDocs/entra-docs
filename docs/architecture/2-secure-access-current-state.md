@@ -4,7 +4,6 @@ description: Discover the current state of an organization's collaboration with 
 ms.reviewer: gasinh
 ms.topic: how-to
 ms.date: 02/23/2023
-
 ms.subservice: architecture
 ---
 

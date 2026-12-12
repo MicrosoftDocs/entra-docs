@@ -4,7 +4,6 @@ description: Learn how to integrate SAP Identity Access Governance (IAG) with Mi
 ms.subservice: entitlement-management
 ms.topic: how-to #Required; leave this attribute/value as-is
 ms.date: 03/25/2026
-
 #Customer Intent: As an IT administrator I want to integrate SAP IAG with Microsoft Entra to expand the capabilities of both solutions.
 ---
 
