@@ -4,8 +4,9 @@ ms.reviewer: jgangadhar
 description: Learn how to include custom data provided resource in Microsoft Entra catalogs to create user Access Reviews for disconnected applications.
 ms.subservice: access-reviews
 ms.topic: "how-to" # Required; leave this attribute/value as-is
-ms.date: 12/07/2026
+ms.date: 12/11/2026
 ms.custom: msecd-doc-authoring-1026
+ai-usage: ai-assisted
 
 #Customer Intent: As an Identity Governance Administrator, I want to create a catalog in Microsoft Entra so that I can manage custom data provided resource for User Access Reviews.
 ---
@@ -95,6 +96,8 @@ With a catalog created, you can add custom data provided resources to it by doin
     - For groups, the group owners review access.
     - For access packages, the access package assignment managers review access.
     - For custom disconnected resources, the resource owners specified in the CSV template's `EntitlementOwners_Users` and `EntitlementOwners_Groups` columns review access.
+
+    If the primary reviewer can't be resolved, you can select any user or group as a fallback reviewer.
 
 1. Select **Create**. 
 
