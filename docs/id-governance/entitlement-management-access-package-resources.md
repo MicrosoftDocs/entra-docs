@@ -101,6 +101,11 @@ You can select any [Microsoft Entra security group or Microsoft 365 Group](/entr
 - Dynamic membership groups can't be updated by adding or removing a member, so they aren't suitable for use with entitlement management.
 - Microsoft 365 groups have additional constraints, described in the [overview of Microsoft 365 Groups for administrators](/microsoft-365/admin/create-groups/office-365-groups), including a limit of 100 owners per group, limits on how many members can access Group conversations concurrently, and 7,000 groups per member.
 
+> [!IMPORTANT]
+> Microsoft 365 group hidden membership settings don't hide related access package records in entitlement management. Applications granted the administrator-consented `EntitlementManagement.Read.All` application permission can read access package resource roles and assignments, including assignee details. Correlating these records might reveal hidden group membership for access delivered through an access package, without permission to read hidden membership directly.
+>
+> Access package assignments aren't an authoritative or complete group membership list and don't necessarily indicate access to every resource, particularly when resources are optional or selectable. Grant entitlement management read permissions only to trusted applications authorized to access this potentially sensitive information.
+
 For more information, see [Compare groups](/office365/admin/create-groups/compare-groups) and [Microsoft 365 Groups and Microsoft Teams](/microsoftteams/office-365-groups).
 
 1. On the **Add resource roles to access package** page, select **Groups and Teams** to open the Select groups pane.
