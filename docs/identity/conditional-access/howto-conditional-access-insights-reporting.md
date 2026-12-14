@@ -18,8 +18,10 @@ The Conditional Access insights and reporting workbook enables you to understand
 
 To enable the insights and reporting workbook, your tenant must have:
 
-- A Log Analytics workspace to retain sign-in logs data and access to that workspace. 
 - Microsoft Entra ID P1 licenses to use Conditional Access.
+- An active Azure subscription and a Log Analytics workspace. See Create a [Log Analytics workspace](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/quick-create-workspace?tabs=azure-portal).
+- Microsoft Entra diagnostic settings configured to send sign-in logs to the Log Analytics workspace. See [Integrate Microsoft Entra logs with Azure Monitor logs](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-integrate-activity-logs-with-azure-monitor-logs).
+- Appropriate Microsoft Entra and Azure Log Analytics permissions, as described in the [Manage access to Log Analytics workspaces](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/manage-access?tabs=portal).
 
 Users must have at least the Security Reader role assigned and Log Analytics workspace Contributor roles assigned.
 
