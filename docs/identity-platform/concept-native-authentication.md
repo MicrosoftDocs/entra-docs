@@ -1,7 +1,6 @@
 ---
 title: Embedded native authentication overview
 description: Understand how Embedded native authentication gives your application control of the interface while Microsoft Entra External ID controls authentication.
-manager: dougeby
 ms.service: identity-platform
 ms.subservice: external
 ms.topic: overview

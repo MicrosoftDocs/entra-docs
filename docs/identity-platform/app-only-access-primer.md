@@ -1,14 +1,10 @@
 ---
 title: Microsoft identity platform app-only access scenario
 description: Learn about when and how to use app-only access in the Microsoft identity platform endpoint.
-manager: pmwongera
 ms.date: 05/21/2025
-ms.reviewer: jawoods, ludwignick, phsignor
 ms.service: identity-platform
 ms.subservice: workforce
-
 ms.topic: concept-article
-
 #Customer intent: As a developer, I want to understand how application-only access works and when to use it, so that I can configure the appropriate app roles and permissions for my application and ensure secure access to resources without user interaction.
 ---
 

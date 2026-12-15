@@ -4,7 +4,6 @@ description: Learn about Face Check with Microsoft Entra Verified ID billing mod
 ms.topic: concept-article
 ms.date: 03/24/2026
 # Customer intent: As a Microsoft Entra tenant administrator, I want to enable the Face Check add-on in my tenant, so that I can enable the developers in my organization to use Face Check with Entra Verified ID.
-
 ---
 
 # Billing model for Face Check with Microsoft Entra Verified ID

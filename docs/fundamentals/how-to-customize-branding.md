@@ -1,7 +1,6 @@
 ---
 title: Add company branding to your organization's sign-in page
 description: Instructions about how to add your organization's custom branding to the Microsoft Entra sign-in experience.
-manager: pmwongera
 ms.topic: how-to
 ms.date: 08/18/2026
 ms.reviewer: mkokkalera

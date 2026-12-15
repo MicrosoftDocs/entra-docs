@@ -3,7 +3,6 @@ title: Configure Cato Networks for automatic user provisioning with Microsoft En
 description: Learn how to automatically provision and de-provision user accounts from Microsoft Entra ID to Cato Networks.
 ms.topic: how-to
 ms.date: 03/03/2026
-
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to Cato Networks Provisioning so that I can streamline the user management process and ensure that users have the appropriate access to Cato Networks Provisioning.
 --- 
 

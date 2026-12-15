@@ -5,7 +5,6 @@ ms.service: entra-external-id
 ms.topic: concept-article
 ms.date: 05/22/2025
 ms.reviewer: gasinh
-
 #customer intent: I need to understand authentication protocol endpoints, custom authentication extension design, also API and event handler details in Microsoft Entra External ID.
 ---
 

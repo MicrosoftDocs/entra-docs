@@ -4,9 +4,7 @@ description: Understand known issues and mitigations for User Principal Name (UP
 ms.subservice: hybrid-connect
 ms.topic: troubleshooting
 ms.date: 04/29/2024
-manager: martinco
 ms.reviewer: jsimmons, andresc
-
 ---
 
 # Plan and troubleshoot UserPrincipalName changes in Microsoft Entra ID

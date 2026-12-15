@@ -5,7 +5,6 @@ ms.topic: concept-article
 ms.date: 07/28/2025
 ms.reviewer: aloom3
 ms.custom: references_regions
-
 ---
 # Overview
 [!INCLUDE [applies-to-workforce-only](../../external-id/includes/applies-to-workforce-only.md)]

@@ -1,7 +1,6 @@
 ---
 title: 'Microsoft Entra Connect: Troubleshoot errors during synchronization'
 description: This article explains how to troubleshoot errors that occur during synchronization with Microsoft Entra Connect.
-
 ms.assetid: 2209d5ce-0a64-447b-be3a-6f06d47995f8
 ms.tgt_pltfrm: na
 ms.topic: troubleshooting

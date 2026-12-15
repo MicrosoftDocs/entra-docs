@@ -1,7 +1,6 @@
 ---
 title: Configure Datawiza for Microsoft Entra multifactor authentication and single sign-on to Oracle EBS
 description: Learn how to enable Microsoft Entra multifactor authentication and SSO for an Oracle E-Business Suite application via Datawiza.
-manager: martinco
 ms.topic: how-to
 ms.date: 01/31/2024
 ms.reviewer: gasinh

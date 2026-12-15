@@ -1,12 +1,10 @@
 ---
 title: Create a Conditional Access policy plan (preview)
 description: Learn how to create a Conditional Access policy plan from a template or from scratch in the Microsoft Entra admin center.
-
 ms.service: entra-id
 ms.subservice: conditional-access
 ms.topic: how-to
 ms.date: 10/21/2026
-
 ms.author: etbasser
 author: ebasseri
 ms.reviewer: celested

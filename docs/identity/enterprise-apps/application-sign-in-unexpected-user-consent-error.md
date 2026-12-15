@@ -6,7 +6,6 @@ ms.date: 02/27/2025
 ms.reviewer: phsignor
 ms.collection: M365-identity-device-management
 ms.custom: enterprise-apps
-
 #customer intent: As an IT admin who's troubleshooting problems with user access to Microsoft applications, I want to understand and troubleshoot errors that occur during the process of consenting to an application, so that I can successfully grant the necessary permissions and access the application.
 ---
 

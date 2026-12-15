@@ -1,7 +1,6 @@
 ---
 title: 'Microsoft Entra Connect and Microsoft Entra Connect Health installation roadmap.'
 description: This document provides an overview of the installation options and paths available for installing Microsoft Entra Connect and Connect Health.
-
 ms.tgt_pltfrm: na
 ms.topic: how-to
 ms.date: 09/10/2026

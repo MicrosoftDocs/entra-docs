@@ -1,7 +1,7 @@
 ---
 title: Manage users excluded from Conditional Access policies
 description: Learn how to use access reviews to manage users that have been excluded from Conditional Access policies
-editor: markwahl-msft
+author: markwahl-msft
 ms.subservice: access-reviews
 ms.topic: how-to
 ms.date: 06/18/2025

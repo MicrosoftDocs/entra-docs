@@ -5,7 +5,6 @@ ms.topic: troubleshooting
 ms.date: 09/07/2023
 ms.reviewer: alamaral
 ms.custom: enterprise-apps
-
 #customer intent: As an administrator troubleshooting SAML-based single sign-on, I want step-by-step guidance on how to configure an application, so that I can resolve any configuration issues and ensure successful single sign-on integration with Microsoft Entra ID.
 ---
 

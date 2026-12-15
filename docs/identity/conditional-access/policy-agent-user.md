@@ -9,7 +9,6 @@ ms.date: 07/31/2026
 ms.reviewer: kvenkit
 ms.custom: msecd-doc-authoring-1017
 ai-usage: ai-generated
-
 #customer intent: As an identity administrator, I want to protect agents that act as users so that their access follows agent-specific risk, device, and network policies.
 ---
 

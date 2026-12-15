@@ -5,7 +5,7 @@ author: tilarso
 ms.author: tilarso
 contributors: rogulati
 ms.topic: concept-article
-ms.date: 11/10/2026
+ms.date: 12/08/2026
 ms.custom: msecd-doc-authoring-108
 ai-usage: ai-generated
 #customer intent: As an identity architect, I want to understand high assurance scenarios so that I can choose the supported Microsoft Entra capabilities for onboarding, access, and recovery.
@@ -16,6 +16,17 @@ ai-usage: ai-generated
 Microsoft Entra high assurance is a scenario across Microsoft Entra products that connects identity verification with supported onboarding, credential registration, protected access, risk remediation, and account recovery. It helps you ensure the right person is accessing the intended account across the lifecycle of the user, including capabilities to record and review verification history along with details on how a credential was registered.
 
 This overview describes the preview scope and connects you to the product-owned configuration guides. Identity verification supports these journeys; it isn't itself an authentication method or a replacement for sign-in, MFA, or self-service password reset.
+
+## User eligibility
+
+During preview, the high assurance journeys described in this article don't support:
+
+- Invited or external guest users, including B2B collaboration guests.
+- Users who authenticate through federation.
+
+These restrictions apply to identity-verified onboarding, verification for resource access, risk remediation through identity verification, and account recovery. Inviting a user or adding them to a group targeted by an identity verification profile doesn't make them eligible.
+
+These limits apply to the integrated high assurance journeys, not to all Microsoft Entra Verified ID uses or Lifecycle Workflows tasks. Existing [TAP guest access](../identity/authentication/howto-authentication-temporary-access-pass.md#guest-access) is separate and doesn't establish support for these journeys.
 
 ## Supported journeys
 
@@ -30,6 +41,14 @@ Use the journey to choose its configuration and policy owner.
 
 Onboarding and recovery establish or restore credentials. They aren't substitutes for ordinary resource-access policies. Conditional Access can add security to those flows through the onboarding and recovery action.
 
+### Protect sensitive Teams meetings
+
+Microsoft Teams extends the verification-for-resource-access journey to individual meetings. Administrators can associate a Conditional Access policy that requires identity verification with an authentication context, then make that context available to meeting organizers. Organizers can select the requirement for sensitive meetings.
+
+The same [user eligibility restrictions](#user-eligibility) apply to meeting participants.
+
+Granular Conditional Access for Teams meetings is currently in preview. For setup and supported meeting settings, see [Use Conditional Access to protect Microsoft Teams meetings](/microsoftteams/granular-conditional-access-meetings).
+
 ## Shared verification profiles
 
 An identity verification profile connects the scenario to its provider, accepted credential, account-validation configuration, and user scope. Configure shared profiles before the workflow or policy that uses them.
@@ -37,6 +56,12 @@ An identity verification profile connects the scenario to its provider, accepted
 The [identity verification profile overview](../identity/authentication/concept-authentication-verified-id.md) is the authoritative home for profile setup and the [credential/scenario matrix](../identity/authentication/concept-authentication-verified-id.md#credential-support-by-scenario). Link to that matrix when planning a journey rather than maintaining separate eligibility tables.
 
 Creating a profile automatically enables tenant-wide collection of users' identity verification history. Review the profile article's [collection prerequisites](../identity/authentication/concept-authentication-verified-id.md#prerequisites) before reviewing status and history.
+
+## My Account Verified ID issuance
+
+My Account lets users get Microsoft Entra Verified ID credentials that their organization makes available to them. The tenant-issued `VerifiedEmployee` credential continues to use existing My Account issuance settings. Other tenant-issued credential types and identity verification provider Verified IDs use ID verification profiles. These profiles must enable self-service issuance and include the user in scope.
+
+Self-service issuance in My Account is separate from inline issuance during a protected sign-in journey. Getting a credential doesn't complete an identity verification request in another service or guarantee that another journey accepts it. For configuration and user guidance, see [Get your Microsoft Entra Verified ID from My Account](how-to-get-verified-id-my-account.md).
 
 ## Verification and credential registration
 

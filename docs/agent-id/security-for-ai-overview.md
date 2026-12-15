@@ -5,7 +5,6 @@ description: Learn how Microsoft Entra provides identity-based security controls
 ms.date: 11/05/2026
 ms.topic: concept-article
 ai-usage: ai-assisted
-
 #customer-intent: As an IT administrator or security professional, I want to understand how Microsoft Entra secures AI systems at a high level, so that I can navigate to the right documentation for detailed implementation guidance.
 ---
 

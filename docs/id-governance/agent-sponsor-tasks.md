@@ -4,7 +4,6 @@ description: This article describes workflow tasks that involve sponsors of agen
 ms.subservice: lifecycle-workflows
 ms.topic: how-to #Required; leave this attribute/value as-is
 ms.date: 11/24/2026
-
 #Customer Intent: As a lifecycle workflows administrator, I want to create workflows that target agent identity sponsors so that agent identity sponsor management can be streamlined.
 ---
 

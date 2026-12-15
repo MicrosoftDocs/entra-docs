@@ -5,7 +5,6 @@ description: Add, approve, find, monitor, and remove Client ID Metadata Document
 ms.topic: how-to
 ms.date: 10/30/2026
 ai-usage: ai-assisted
-
 #customer-intent: As an Entra administrator, I want to control and monitor CIMD clients in my tenant so that users can connect approved MCP clients without bypassing organizational consent and security policies.
 ---
 

@@ -1,11 +1,9 @@
 ---
-author: billmath
 ms.service: entra-id
 ms.subservice: hybrid-connect
 ms.custom: has-azure-ad-ps-ref
 ms.topic: include
 ms.date: 09/15/2026
-ms.author: billmath
 # Used by articles that require an SSO workaround.
 ---
 

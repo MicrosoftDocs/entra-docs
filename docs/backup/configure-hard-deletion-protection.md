@@ -3,12 +3,11 @@ title: Configure Hard Deletion Protection in Microsoft Entra (preview)
 description: Learn how to protect supported Microsoft Entra objects from permanent deletion during the first seven days after they're soft deleted.
 author: tazkiaafra
 ms.author: tazkiaafra
-ms.date: 10/12/2026
+ms.date: 12/01/2026
 ms.service: entra-id
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-generated
-
 #customer intent: As an identity administrator, I want to protect critical directory objects from immediate permanent deletion so that I have time to restore them after an accidental or unwanted deletion.
 ---
 
@@ -32,7 +31,7 @@ Identity administrators can use this article to enable Hard Deletion Protection 
 
 Hard Deletion Protection supports:
 
-- Users (on-premises synchronized users aren't supported).
+- Users.
 - Cloud-only groups.
 - Applications.
 - Service principals.

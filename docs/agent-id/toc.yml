@@ -28,6 +28,8 @@ items:
         href: agent-service-principals.md
       - name: Owners, sponsors, and managers
         href: agent-owners-sponsors-managers.md
+      - name: Discovered agents
+        href: discovered-agents.md
     - name: Authentication and authorization
       items:
       - name: Choose an authentication protocol

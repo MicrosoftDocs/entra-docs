@@ -8,7 +8,6 @@ ms.date: 09/25/2026
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: it-pro, has-azure-ad-ps-ref, sfi-image-nochange, msecd-doc-authoring-1026
-
 #customer intent: As a user administrator, I want to restore users in bulk so that I can recover multiple deleted users in Microsoft Entra ID at once.
 ---
 

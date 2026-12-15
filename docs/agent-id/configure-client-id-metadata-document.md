@@ -5,7 +5,6 @@ description: Publish a Client ID Metadata Document and use its URL as the client
 ms.topic: how-to
 ms.date: 11/05/2026
 ai-usage: ai-assisted
-
 #customer-intent: As an MCP client developer, I want to publish a Client ID Metadata Document and request Microsoft Entra tokens so that my client can connect to Entra-protected MCP servers without prior registration.
 ---
 

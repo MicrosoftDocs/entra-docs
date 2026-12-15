@@ -1,9 +1,7 @@
 ---
-author: csmulligan
 ms.service: entra
 ms.topic: include
 ms.date: 04/28/2025
-ms.author: cmulligan
 ---
 
 > [!IMPORTANT]

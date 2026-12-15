@@ -1,9 +1,7 @@
 ---
-author: justinha
 ms.service: entra-id-governance
 ms.topic: include
 ms.date: 08/01/2025
-ms.author: justinha
 # Used by articles entra governance
 ---
 

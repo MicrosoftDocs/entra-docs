@@ -9,7 +9,6 @@ ms.topic: concept-article
 ai-usage: ai-generated
 ms.custom: msecd-doc-authoring-1026
 ms.date: 08/31/2026
-
 #customer intent: As an Identity Governance administrator, I want to understand reconciliation and drift detection so that I can ensure organizational access matches governance policies.
 ---
 

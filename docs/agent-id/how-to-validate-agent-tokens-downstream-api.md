@@ -6,7 +6,6 @@ ms.topic: how-to
 ms.date: 11/05/2026
 ai-usage: ai-assisted
 ms.reviewer: dastrock
-
 #customer-intent: As an API developer, I want to validate Agent ID tokens so that only authorized agents and users can call my API.
 ---
 

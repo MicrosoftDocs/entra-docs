@@ -1,7 +1,6 @@
 ---
 title: Product names and service plan identifiers for licensing
 description: Identifier map to manage Microsoft Entra ID licensing in the Microsoft 365 admin center, PowerShell, or Microsoft Graph
-
 keywords: Azure Active Directory licensing service plans
 ms.topic: reference
 ms.date: 08/18/2026

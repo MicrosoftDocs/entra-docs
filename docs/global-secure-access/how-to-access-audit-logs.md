@@ -4,9 +4,7 @@ description: Learn how to access, archive, and analyze the audit logs for Micros
 ms.topic: how-to
 ms.date: 03/25/2026
 ai-usage: ai-assisted
-
 #Customer intent: As an IT admin, I need to view the logs specific to network access so I can better manage the solution.
-
 ---
 
 # How to access the Global Secure Access audit logs (preview)

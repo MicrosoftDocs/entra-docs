@@ -1,7 +1,6 @@
 ---
 title: Microsoft Entra External ID Native Authentication API V1 reference
 description: Use the Native Authentication API V1 to integrate existing customer-facing apps with sign-up and sign-in in Microsoft Entra External ID.
-manager: dougeby
 ms.service: identity-platform
 ms.subservice: external
 ms.topic: reference

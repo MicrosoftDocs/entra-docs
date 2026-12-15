@@ -1,7 +1,6 @@
 ---
 title: Join an Ubuntu VM to Microsoft Entra Domain Services | Microsoft Docs
 description: Learn how to configure and join an Ubuntu Linux virtual machine to a Microsoft Entra Domain Services managed domain.
-
 ms.assetid: 804438c4-51a1-497d-8ccc-5be775980203
 ms.topic: how-to
 ms.date: 02/05/2025

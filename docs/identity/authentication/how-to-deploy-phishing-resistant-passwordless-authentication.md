@@ -4,10 +4,8 @@ description: Detailed guidance to deploy passwordless and phishing-resistant aut
 ms.topic: how-to
 ms.date: 3/26/2026
 ms.reviewer: sipower
-
 ms.collection: M365-identity-device-management
 # Customer intent: As an identity administrator, I want to understand how to plan phishing-resistant and passwordless authentication deployment in Microsoft Entra ID
-
 ---
 # Plan a phishing-resistant passwordless authentication deployment in Microsoft Entra ID
 

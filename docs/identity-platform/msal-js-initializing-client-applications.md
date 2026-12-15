@@ -1,12 +1,8 @@
 ---
 title: Initialize MSAL.js client apps
 description: Learn about initializing client applications using the Microsoft Authentication Library for JavaScript (MSAL.js).
-manager: pmwongera
-ms.custom:
 ms.date: 05/12/2025
-ms.reviewer: 
 ms.service: identity-platform
-
 ms.topic: how-to
 #Customer intent: As an application developer, I want to learn about initializing a client application in MSAL.js to enable support for authentication and authorization in a JavaScript single-page application (SPA).
 ---

@@ -4,12 +4,11 @@ title: "Tutorial: Govern access to an on-premises app (Preview)"
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/tutorial-users-groups-provisioning-walkthrough
 uhfHeaderId: MSDocsHeader-Entra
 breadcrumb_path: /entra/breadcrumb/toc.json
-author: dhanyahk
 ms.author: dhanyahk
 ms.reviewer: marshmacy
 ms.service: entra-id
-manager: pmwongera
 description: Provision cloud-managed users and a security group to Active Directory with Microsoft Entra Cloud Sync, so cloud group members can sign in to a Kerberos app.
+author: dhanyahk
 ms.topic: tutorial
 ms.date: 08/20/2026
 ms.subservice: hybrid-cloud-sync

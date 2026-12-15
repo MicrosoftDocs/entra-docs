@@ -1,7 +1,6 @@
 ---
 title: Configure Clarity for Single sign-on with Microsoft Entra ID
 description: Learn how to configure single sign-on between Microsoft Entra ID and Clarity.
-
 ms.topic: how-to
 ms.date: 03/25/2025
 # Customer intent: As an IT administrator, I want to learn how to configure single sign-on between Microsoft Entra ID and Clarity so that I can control who has access to Clarity, enable automatic sign-in with Microsoft Entra accounts, and manage my accounts in one central location.

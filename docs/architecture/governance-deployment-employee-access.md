@@ -5,7 +5,6 @@ ms.service: entra-id-governance
 ms.topic: concept-article
 ms.date: 04/17/2025
 ms.reviewer: gasinh
-
 #customer intent: My goal is to understand deployment of Microsoft Entra ID Governance in my test and production environments.
 ---
 

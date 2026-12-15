@@ -4,9 +4,7 @@ description: Learn about the Microsoft Entra recommendation to migrate to Micros
 ms.topic: how-to
 ms.date: 04/28/2026
 ms.reviewer: jupetter
-
 # Customer intent: As an IT admin, I need to migrate from MFA Server to Microsoft Entra MFA to align with Microsoft Entra recommendations.
-
 ---
 # Microsoft Entra recommendation: Migrate from MFA server to Microsoft Entra multifactor authentication (MFA)
 

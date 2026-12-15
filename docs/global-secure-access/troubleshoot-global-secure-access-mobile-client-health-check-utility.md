@@ -4,9 +4,7 @@ description: Learn if a device can communicate with the Global Secure Access ser
 ms.topic: troubleshooting
 ms.reviewer: gauthamca, matursca, jricketts
 ms.date: 03/20/2026
-
 # Customer intent: I want a single view for device compliance, local network configuration, and policy-service readiness signals that report a healthy state and traffic forwarding. 
-
 ---
 
 # Troubleshoot the Global Secure Access mobile client with Health check utility 

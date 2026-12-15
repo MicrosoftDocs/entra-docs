@@ -5,9 +5,7 @@ ms.topic: how-to
 ms.date: 10/12/2026
 ms.custom: pim, msecd-doc-authoring-1012
 ai-usage: ai-assisted
-
 #customer intent: As an IT admin, I want to configure custom extensions in Privileged Identity Management so that I can integrate custom business logic into role activation workflows.
-
 ---
 
 # Configure custom extensions for Privileged Identity Management role activation

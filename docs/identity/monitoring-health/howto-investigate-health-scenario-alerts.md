@@ -5,7 +5,6 @@ ms.topic: how-to
 ms.date: 04/02/2026
 ai-usage: ai-assisted
 ms.reviewer: sarbar
-
 # Customer intent: As an IT admin, I want to learn how to use Microsoft Entra health monitoring to observe and improve the health of my tenant.
 ---
 

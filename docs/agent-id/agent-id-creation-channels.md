@@ -5,7 +5,6 @@ ms.topic: concept-article
 ms.date: 11/05/2026
 ai-usage: ai-assisted
 ms.reviewer: dastrock
-
 #customer intent: As an IAM or security administrator, I want to understand how agent identities are created so that I can monitor and control their introduction into my tenant.
 ---
 

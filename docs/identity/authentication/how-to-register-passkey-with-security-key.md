@@ -8,7 +8,6 @@ ms.collection: M365-identity-device-management
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
 # Customer intent: As an identity administrator, I want to understand how users register a passkey with a FIDO2 security key.
-
 ---
 # Register a passkey with a FIDO2 security key
 

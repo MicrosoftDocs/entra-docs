@@ -1,7 +1,6 @@
 ---
 title: Understand Microsoft Entra Connect Sync
 description: Learn how Microsoft Entra Connect Sync synchronizes identity data and how to customize synchronization rules for your on-premises Active Directory environment.
-
 ms.assetid: ee4bf802-045b-4da0-986e-90aba2de58d6
 ms.tgt_pltfrm: na
 ms.topic: how-to

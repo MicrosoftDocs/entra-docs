@@ -9,9 +9,7 @@ ms.author: tilarso
 ai-usage: ai-assisted
 ms.reviewer: tilarso
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1026
-
 #customer intent: As an end user, I want to recover my Microsoft Entra ID account when I've lost all authentication methods so that I can regain access without contacting the help desk.
-
 ---
 
 # Perform account recovery in Microsoft Entra ID

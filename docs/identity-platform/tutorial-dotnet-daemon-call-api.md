@@ -1,13 +1,9 @@
 ---
 title: "Tutorial: Call protected web API from your .NET daemon app"
 description: Learn about how to call a protected web API from your .NET client daemon app. In this tutorial, we call Microsoft Graph API. 
-manager: pmwongera
-
 ms.service: identity-platform
-ms.custom:
 ms.topic: tutorial
 ms.date: 02/24/2025
-
 #customer intent: As an application developer, I want to call a protected web API from my daemon app using the Microsoft identity platform.
 ---
 

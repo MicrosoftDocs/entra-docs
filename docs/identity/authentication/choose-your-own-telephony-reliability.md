@@ -4,7 +4,6 @@ description: Plan CYOT and BYOT resiliency with multi-region Azure Functions, Az
 ms.topic: concept-article
 ms.date: 11/23/2026
 ai-usage: ai-assisted
-
 # Customer intent: As an identity administrator, I want to plan and test regional and telephony provider resiliency for my CYOT integration.
 ---
 

@@ -8,7 +8,6 @@ ms.service: entra
 ms.subservice: architecture
 ms.topic: concept-article
 ms.date: 06/25/2026
-
 #CustomerIntent: As an IT admin, I want prepare for and execute tenant-scoped recovery so that I can maximize coverage across failure modes.
 ---
 

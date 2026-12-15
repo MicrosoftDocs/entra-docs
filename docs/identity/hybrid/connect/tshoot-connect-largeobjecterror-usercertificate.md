@@ -1,7 +1,6 @@
 ---
 title: Microsoft Entra Connect - LargeObject errors caused by userCertificate attribute
 description: This topic provides the remediation steps for LargeObject errors caused by userCertificate attribute.
-
 ms.assetid: 146ad5b3-74d9-4a83-b9e8-0973a19828d9
 ms.tgt_pltfrm: na
 ms.topic: troubleshooting

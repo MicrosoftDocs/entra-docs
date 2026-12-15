@@ -1,7 +1,6 @@
 ---
 title: Security Service Edge (SSE) Coexistence With Microsoft and Netskope
 description: Learn how to configure and deploy Microsoft Entra and Netskope Security Service Edge (SSE) solutions together for optimized security and connectivity across private applications, Microsoft 365, and internet access.
-contributors:
 ms.topic: concept-article
 ms.date: 10/18/2026
 ms.reviewer: shkhalid

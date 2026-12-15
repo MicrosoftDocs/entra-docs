@@ -1,11 +1,9 @@
 ---
 title: Include file for application integration partners
 description: Include file for application integration partners for identity and access management (IAM), and for identity governance and administration (IGA), using the System for Cross Domain Identity Management (SCIM) protocol to reach more systems. These systems include Enterprise Resource Planning (ERP), Electronic Health Record (EHR), and Human Capital Management (HCM) applications. Partners also have integrations with applications that use the Lightweight Directory Access Protocol (LDAP), or that require integration with software development kits (SDKs).
-author: billmath
 ms.service: entra-id
 ms.topic: include
 ms.date: 05/27/2024
-ms.author: billmath
 ms.custom: include file
 ---
 

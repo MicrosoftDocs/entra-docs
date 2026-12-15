@@ -6,7 +6,6 @@ ms.topic: reference
 ms.date: 11/06/2026
 ai-usage: ai-assisted
 ms.reviewer: jmprieur
-
 #customer-intent: As a developer or security engineer, I want to understand the token claims structure for Agent Identity tokens, so that I can properly validate and authorize agent applications in my resource servers and implement secure authentication flows.
 ---
 

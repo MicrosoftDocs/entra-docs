@@ -1,7 +1,6 @@
 ---
 title: Create an organizational unit (OU) in Microsoft Entra Domain Services | Microsoft Docs'
 description: Learn how to create and manage a custom Organizational Unit (OU) in a Microsoft Entra Domain Services managed domain.
-
 ms.assetid: 52602ad8-2b93-4082-8487-427bdcfa8126
 ms.topic: how-to
 ms.date: 01/21/2025

@@ -5,7 +5,6 @@ description: Learn how Client ID Metadata Documents let OAuth clients identify t
 ms.topic: concept-article
 ms.date: 10/30/2026
 ai-usage: ai-assisted
-
 #customer-intent: As an identity architect or developer, I want to understand how Microsoft Entra ID supports Client ID Metadata Documents so that I can decide whether CIMD is appropriate for my MCP client scenario.
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: View reports & logs in entitlement management
 description: Learn how to view the identity assignments report and audit logs in entitlement management.
-editor: jocastel-MSFT
+author: jocastel-MSFT
 ms.subservice: entitlement-management
 ms.topic: how-to
 ms.date: 10/20/2026
@@ -194,7 +194,7 @@ Access package drift reports include:
 - Enterprise applications that have application role assignments without corresponding access package assignments.
 - Active access package assignments where the expected group membership or application assignment is missing.
 
-To review access package drift with Microsoft Graph, use the [List accessDriftSummary API](https://learn.microsoft.com/graph/api/accessdriftsummary-list?view=graph-rest-beta).
+To review access package drift with Microsoft Graph, use the [List accessDriftSummary API](/graph/api/accessdriftsummary-list?view=graph-rest-beta&preserve-view=true).
 
 To review access package drift through the Microsoft Entra admin center:
 

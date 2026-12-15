@@ -3,7 +3,6 @@ title: Use Azure Resources Extension in VS Code for Managed Identities
 description: Learn how to use VS Code's Azure Resources extension to manage and configure Azure managed identities directly from your development environment.
 ms.date: 06/12/2024
 ms.topic: how-to
-ms.reviewer: arluca
 ---
 
 # Use Azure Resources Extension in Visual Studio (VS) Code for Managed Identities

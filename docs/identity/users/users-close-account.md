@@ -4,7 +4,6 @@ description: How to close your work or school account in an unmanaged Microsoft 
 ms.topic: how-to
 ms.date: 05/04/2021
 ms.custom: it-pro
-
 ---
 
 # Close your work or school account in an unmanaged Microsoft Entra organization

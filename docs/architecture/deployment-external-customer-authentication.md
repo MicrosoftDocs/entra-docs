@@ -5,7 +5,6 @@ ms.service: entra-external-id
 ms.topic: concept-article
 ms.date: 05/22/2025
 ms.reviewer: gasinh
-
 #customer intent: I need to understand self-service user flows, and other customer authentication experiences in Microsoft Entra External ID.
 ---
 

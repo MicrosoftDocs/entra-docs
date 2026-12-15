@@ -7,10 +7,7 @@ ms.topic: concept-article
 ms.subservice: hybrid-cloud-sync
 ms.custom: msecd-doc-authoring-1023
 ai-usage: ai-assisted
-
-
 #customer intent: As an IT architect, I want guidance for transferring user and group source of authority to Microsoft Entra ID so that I can plan a phased cloud-first transition while maintaining application access.
-
 ---
 
 # Microsoft Entra cloud-first identity guidance for IT architects

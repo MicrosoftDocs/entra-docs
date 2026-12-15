@@ -2,7 +2,6 @@
 title: How to configure daemon apps that call web APIs
 description: Learn how to configure daemon apps that call web APIs using secrets, certificates, or client assertions.
 ms.date: 06/15/2026
-ms.reviewer: jmprieur
 ms.service: identity-platform
 ms.subservice: workforce
 ms.topic: how-to

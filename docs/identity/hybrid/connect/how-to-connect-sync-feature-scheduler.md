@@ -1,7 +1,6 @@
 ---
 title: 'Microsoft Entra Connect Sync: Scheduler'
 description: This topic describes the built-in scheduler feature in Microsoft Entra Connect Sync.
-
 ms.assetid: 6b1a598f-89c0-4244-9b20-f4aaad5233cf
 ms.topic: how-to
 ms.tgt_pltfrm: na

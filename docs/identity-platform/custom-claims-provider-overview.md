@@ -1,12 +1,8 @@
 ---
 title: Custom claims provider overview
 description: Conceptual article describing the custom claims provider as part of the custom authentication extension framework.
-manager: pmwongera
-ms.custom: 
 ms.date: 09/16/2025
-ms.reviewer: jasuri
 ms.service: identity-platform
-
 ms.topic: concept-article
 titleSuffix: Microsoft identity platform
 #Customer intent: As a developer, I want to learn about custom claims provider so that I can augment tokens with claims from an external identity system or role management system.

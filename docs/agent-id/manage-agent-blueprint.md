@@ -4,10 +4,8 @@ titleSuffix: Microsoft Entra Agent ID
 description: Learn how to manage agent identity blueprints in the Microsoft Entra admin center, including viewing permissions, managing credentials, and configuring owners and sponsors.
 ms.date: 04/27/2026
 ms.topic: how-to
-
 #customer intent: As an IT administrator, I want to manage agent identity blueprints through the Microsoft Entra admin center so that I can monitor their status, configure permissions, and maintain proper governance oversight.
 ms.reviewer: alamaral
-
 ---
 
 # View and manage agent identity blueprints in your tenant

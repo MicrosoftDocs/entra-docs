@@ -1,6 +1,5 @@
 ---
 title: Microsoft Entra External ID Sign-In Experience
-titleSuffix: ""
 description: Give your users a recognizable, clearly guided sign-in experience with modern controls, light and dark modes, and new branding and content properties.
 ms.topic: concept-article
 ms.date: 11/16/2026

@@ -4,7 +4,6 @@ description: In this quickstart, learn how to create an external tenant for cust
 ms.topic: quickstart
 ms.date: 04/08/2025
 ms.custom: it-pro, seo-july-2024
-
 #Customer intent: As a dev, devops, or IT admin, I want to create a tenant with external configurations.
 ---
 # Quickstart: Use your Azure subscription to create an external tenant

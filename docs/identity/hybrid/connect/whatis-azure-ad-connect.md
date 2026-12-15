@@ -1,7 +1,6 @@
 ---
 title: 'What is Microsoft Entra Connect and Connect Health.'
 description: Learn about the tools used to synchronize and monitor your on-premises environment with Microsoft Entra ID.
-
 ms.topic: overview
 ms.date: 09/10/2026
 ms.subservice: hybrid-connect

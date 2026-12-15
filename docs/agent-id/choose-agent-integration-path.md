@@ -7,7 +7,6 @@ ms.date: 11/06/2026
 ms.reviewer: dastrock
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
-
 #customer-intent: As an agent developer, I want to choose an integration path that supports my platform, language, hosting model, and authentication requirements.
 ---
 

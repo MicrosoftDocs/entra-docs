@@ -7,7 +7,6 @@ ms.topic: overview
 ms.date: 11/13/2026
 ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-generated
-
 #customer intent: As an application developer, I want to understand Bring Your Own UX authentication so that I can design a self-hosted authentication page with clear application and service responsibilities.
 ---
 

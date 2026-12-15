@@ -1,7 +1,6 @@
 ---
 title: Migrate to Microsoft Entra Cloud Sync
 description: Learn how to plan a phased migration from Microsoft Entra Connect to Microsoft Entra Cloud Sync, including device synchronization and prerequisite checks.
-
 ms.custom: no-azure-ad-ps-ref, msecd-doc-authoring-1028
 ms.topic: how-to
 ms.date: 10/21/2026

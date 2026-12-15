@@ -1,9 +1,7 @@
 ---
 title: Authentication flow support in MSAL
 description: Learn about the authentication flows supported by MSAL, such as authorization code, client credentials, and device code, to secure your apps effectively.
-manager: pmwongera
 ms.date: 03/21/2025
-ms.reviewer: 
 ms.service: identity-platform
 ms.topic: concept-article
 ms.custom: sfi-image-nochange

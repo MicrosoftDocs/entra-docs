@@ -1,12 +1,8 @@
 ---
 title: Azure Single Sign Out SAML Protocol
 description: This article describes the Single Sign-Out SAML Protocol in Microsoft Entra ID
-manager: pmwongera
-ms.custom:
 ms.date: 04/10/2024
-ms.reviewer: 
 ms.service: identity-platform
-
 ms.topic: reference
 #Customer intent: As an application developer integrating with Microsoft Entra ID, I want to understand the workflow and requirements for implementing the single sign-out SAML protocol, so that I can correctly register the LogoutURL and handle the LogoutRequest and LogoutResponse messages.
 ---

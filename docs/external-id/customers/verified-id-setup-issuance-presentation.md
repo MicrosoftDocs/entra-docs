@@ -8,7 +8,6 @@ ms.topic: how-to
 ms.custom: msecd-doc-authoring-1026
 ms.date: 09/08/2026
 ai-usage: ai-generated
-
 #customer intent: As an External ID tenant administrator or developer, I want to configure Verified ID, issue credentials, and verify presented credentials so that my applications can use verified claims.
 ---
 

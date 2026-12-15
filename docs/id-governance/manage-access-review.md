@@ -1,7 +1,7 @@
 ---
 title: Manage access with access reviews
 description: Learn how to manage user and guest access as membership of a group or assignment to an application with Microsoft Entra access reviews.
-editor: markwahl-msft
+author: markwahl-msft
 ms.subservice: access-reviews
 ms.topic: how-to
 ms.date: 03/12/2026

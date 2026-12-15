@@ -1,7 +1,6 @@
 ---
 title: Developer guidance for Microsoft Entra Conditional Access authentication context
 description: Developer guidance and scenarios for Microsoft Entra Conditional Access authentication context
-manager: pmwongera
 ms.date: 09/11/2025
 ms.service: identity-platform
 ms.subservice: workforce

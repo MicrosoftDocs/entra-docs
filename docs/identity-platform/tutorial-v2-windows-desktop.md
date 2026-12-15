@@ -1,12 +1,8 @@
 ---
 title: "Tutorial: Create a Windows Presentation Foundation (WPF) app that uses the Microsoft identity platform for authentication"
 description: In this tutorial, you build a WPF application that uses the Microsoft identity platform to sign in users and get an access token to call the Microsoft Graph API on their behalf.
-manager: pmwongera
-ms.custom:
 ms.date: 06/27/2024
-ms.reviewer: jmprieur
 ms.service: identity-platform
-
 ms.topic: tutorial
 #Customer intent: As a developer creating a Windows Presentation Foundation (WPF) desktop app, I want to learn how to sign in users and call the Microsoft Graph API, so that I can integrate authentication and access protected resources in my application.
 ---

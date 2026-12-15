@@ -1,7 +1,6 @@
 ---
 title: "Tutorial: Test an ASP.NET Core web app that signs in users"
 description: Learn how to call the Microsoft Graph web API, sign-in, and display the profile information of the logged-in user
-manager: pmwongera
 ms.date: 01/18/2024
 ms.service: identity-platform
 ms.topic: tutorial

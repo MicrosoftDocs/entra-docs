@@ -7,9 +7,7 @@ ms.subservice: entra-internet-access
 ms.reviewer: KaTabish, jricketts
 ms.date: 11/06/2026
 ai-usage: ai-assisted
-
 #customer intent: As an IT admin, I want to validate tenant and device prerequisites and troubleshoot configuration issues with prompt injection protection policies in Global Secure Access so that I can reduce risk from malicious or manipulated prompts sent to generative AI sites and apps.
-
 ---
 # Troubleshoot prompt injection protection
 

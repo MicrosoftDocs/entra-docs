@@ -40,6 +40,8 @@ items:
       href: how-to-migrate-users.md
     - name: Migrate passwords (JIT)
       href: how-to-migrate-passwords-just-in-time.md
+    - name: Synchronize password resets to a legacy provider (Preview)
+      href: how-to-synchronize-password-resets-to-legacy-identity-provider.md
     - name: Migrate from Azure AD B2C
       items:
         - name: Analyze custom policies

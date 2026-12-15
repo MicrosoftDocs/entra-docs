@@ -7,7 +7,6 @@ ms.date: 04/24/2026
 ms.collection: M365-identity-device-management
 ai-usage: ai-assisted
 adobe-target: true
-
 # Customer intent: As a Microsoft Entra B2B collaboration or B2B direct connect user, I want to leave an organization, so that I can stop using apps from that organization and end any association with it.
 ---
 

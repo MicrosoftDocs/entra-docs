@@ -5,7 +5,6 @@ ms.service: entra-id-governance
 ms.topic: concept-article
 ms.date: 03/25/2025
 ms.reviewer: gasinh
-
 #customer intent: I want to understand how to deploy Microsoft Entra ID Governance in my test and production environments.
 ---
 

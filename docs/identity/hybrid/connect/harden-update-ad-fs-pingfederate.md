@@ -5,7 +5,6 @@ ms.reviewer: sharonrutto
 ms.date: 09/30/2026
 ms.topic: concept-article
 ms.subservice: hybrid-connect
-
 #customer intent: As an IT admin, I want to know the minimum version requirements for Microsoft Entra Connect Sync so that I can ensure compliance.
 ---
 # Hardening update to Microsoft Entra Connect Sync

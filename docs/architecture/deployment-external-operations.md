@@ -6,7 +6,6 @@ ms.topic: concept-article
 ms.date: 11/13/2026
 ms.custom: msecd-doc-authoring-1030
 ms.reviewer: gasinh
-
 #customer intent: I need to understand subscriptions and billing, consumer app security, and how to prevent fraud tactics in Microsoft Entra External ID.
 ---
 

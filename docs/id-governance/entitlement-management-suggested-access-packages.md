@@ -1,7 +1,7 @@
 ---
-title: Show suggested access packages for My Access in entitlement management 
+title: Show suggested access packages for My Access in entitlement management
 description: Learn how to show suggested access packages to users in My Access so they can quickly find the most relevant access packages.
-editor: markwahl-msft
+author: markwahl-msft
 ms.subservice: entitlement-management
 ms.topic: how-to
 ms.date: 1/09/2025

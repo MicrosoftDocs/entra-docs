@@ -6,8 +6,6 @@ ms.topic: overview
 ms.date: 11/17/2026
 ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-assisted
-
-
 #customer intent: As a user, I want to understand the My Access portal so that I can manage my access to resources within Microsoft Entra.
 ---
 

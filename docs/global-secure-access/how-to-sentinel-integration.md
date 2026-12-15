@@ -5,9 +5,7 @@ ms.topic: how-to
 ms.date: 06/04/2026
 ms.reviewer: kerenSemel
 ai-usage: ai-assisted
-
 #customer intent: As a Microsoft Sentinel user, I want to strengthen my organization's security posture by installing the Global Secure Access solution from the Content hub so that I can use preconfigured workbooks and analytics rules.
-
 ---
 
 # Enhance threat detection with Global Secure Access in Microsoft Sentinel

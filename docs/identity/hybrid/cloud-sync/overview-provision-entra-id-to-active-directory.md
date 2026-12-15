@@ -3,7 +3,6 @@ title: Provision Microsoft Entra ID objects to AD
 description: Learn how Microsoft Entra Cloud Sync provisions users, groups, and memberships from Microsoft Entra ID to Active Directory and review supported scenarios.
 author: dhanyahk
 ms.author: dhanyahk
-manager: teeearls
 ms.reviewer: marshmacy
 ms.service: entra-id
 ms.subservice: hybrid-cloud-sync

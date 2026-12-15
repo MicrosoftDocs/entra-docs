@@ -1,12 +1,10 @@
 ---
 title: Multifactor Authentication
 description: Explore multifactor authentication in Microsoft Entra External ID, including methods, policies, and availability for each authentication approach.
-
 ms.topic: concept-article
 ms.date: 11/13/2026
 ms.custom: it-pro, references_regions, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-
 #customer intent: As an application developer or IT administrator, I want to understand multifactor authentication methods and policies so that I can secure apps in my external tenant.
 ---
 

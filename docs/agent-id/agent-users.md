@@ -5,7 +5,6 @@ titleSuffix: Microsoft Entra Agent ID
 ms.date: 11/06/2026
 ai-usage: ai-assisted
 ms.topic: concept-article
-
 #customer intent: As a developer or IT administrator, I want to understand the agent's user account and its capabilities so that I can determine when to create it and how to manage agents that need to act as digital workers in my organization.
 ms.reviewer: yukarppa
 ---

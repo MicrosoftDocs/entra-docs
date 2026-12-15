@@ -1,12 +1,9 @@
 ---
 title: Include file
 description: Include file for bulk operations error handling
-author: kenwith
-manager: pmwongera
 ms.service: entra-id
 ms.topic: include
 ms.date: 12/05/2025
-ms.author: kenwith
 ms.custom: include file
 ---
 

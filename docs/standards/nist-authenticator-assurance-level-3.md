@@ -4,7 +4,6 @@ description: This article provides guidance on achieving NIST authenticator assu
 ms.service: entra
 ms.subservice: standards
 ms.topic: how-to
-manager: martinco
 author: janicericketts
 ms.author: jricketts
 ms.reviewer: martinco, gasinh

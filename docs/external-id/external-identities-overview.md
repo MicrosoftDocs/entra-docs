@@ -1,5 +1,4 @@
 ---
-
 title: Microsoft Entra External ID Overview
 description: Compare solutions for using Microsoft Entra External ID to work with people outside your organization, including B2B collaboration and Azure AD B2C.
 ms.topic: overview

@@ -1,7 +1,6 @@
 ---
 title: 'Prerequisites for Microsoft Entra Cloud Sync in Microsoft Entra ID'
 description: This article describes the prerequisites and hardware requirements you need for cloud sync.
-
 ms.topic: how-to
 ms.date: 10/22/2026
 ms.subservice: hybrid-cloud-sync

@@ -2,7 +2,6 @@
 # Required metadata
 # For more information, see https://learn.microsoft.com/en-us/help/platform/learn-editor-add-metadata
 # For valid values of ms.service, ms.prod, and ms.topic, see https://learn.microsoft.com/en-us/help/platform/metadata-taxonomies
-
 title: Manage preferences for Microsoft Single Sign-on for macOS
 description: This article helps users understand what preferences are within the Microsoft Single Sign-On for macOS app, and what each setting does
 author:      ploegert # GitHub alias
@@ -10,7 +9,6 @@ ms.author:   jploegert # Microsoft alias
 ms.service: entra-id
 ms.topic: ui-reference
 ms.date:     06/30/2026
-manager: asteen
 ---
 # Manage preferences Entra Id for macOS
 

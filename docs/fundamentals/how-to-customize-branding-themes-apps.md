@@ -2,12 +2,10 @@
 title: Customize the sign-in experience for your application with branding themes
 description: Learn how to create branding themes and apply them to the sign-in experience for your application in Microsoft Entra ID.
 ms.date: 11/13/2026
-ms.reviewer:
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-assisted
 #customer intent: As an administrator, I want to create and assign branding themes so that I can customize the sign-in experience for individual applications.
-
 ---
 
 # Customize the sign-in experience for your application with branding themes

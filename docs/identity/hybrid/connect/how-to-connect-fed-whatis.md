@@ -1,7 +1,6 @@
 ---
 title: Microsoft Entra Connect and federation
 description: This page is the central location for all documentation regarding AD FS operations that use Microsoft Entra Connect.
-
 ms.assetid: f9107cf5-0131-499a-9edf-616bf3afef4d
 ms.tgt_pltfrm: na
 ms.topic: how-to

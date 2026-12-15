@@ -2,12 +2,8 @@
 title: "Quickstart: ASP.NET Core web app that signs in users and calls Microsoft Graph"
 description: In this quickstart, you learn how an app uses Microsoft.Identity.Web to implement Microsoft sign-in in an ASP.NET Core web app using OpenID Connect and calls Microsoft Graph.
 ROBOTS: NOINDEX
-manager: pmwongera
-ms.custom: 
 ms.date: 04/16/2025
-ms.reviewer: jmprieur
 ms.service: identity-platform
-
 ms.topic: quickstart
 #Customer intent: As an application developer, I want to download and run a demo ASP.NET Core web app that can sign in users with personal Microsoft accounts (MSA) and work/school accounts from any Microsoft Entra instance, then access their data in Microsoft Graph on their behalf.
 ---

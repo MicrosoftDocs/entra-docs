@@ -6,7 +6,6 @@ ms.author: jawoods
 ms.topic: how-to
 ms.date: 10/13/2026
 ai-usage: ai-assisted
-
 #customer intent: As an identity or security administrator, I want to configure the default agent identity inactivity policy so that I can disable inactive agent identities.
 ---
 

@@ -5,7 +5,6 @@ ms.topic: concept-article
 ms.date: 12/05/2024
 ms.reviewer: ergreenl
 ms.custom: enterprise-apps
-
 #customer intent: As an IT admin responsible for integrating applications with Microsoft Entra ID, I want to understand the process and requirements for integrating applications, so that I can successfully manage user access and authentication for these applications.
 ---
 

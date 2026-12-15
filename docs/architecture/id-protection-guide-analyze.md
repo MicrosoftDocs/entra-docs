@@ -5,7 +5,6 @@ ms.reviewer: gasinh
 ms.service: entra-id-protection
 ms.topic: concept-article
 ms.date: 10/31/2025
-
 #CustomerIntent: As an administrator, I want to improve my risk analysis, risk assessment, and resulting actions for common risk event types, flagged users, and risk-level patterns.
 ---
 # Microsoft Entra ID Protection scenario: Mastering risk analysis for effective remediation

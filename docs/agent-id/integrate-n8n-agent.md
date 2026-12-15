@@ -7,9 +7,7 @@ ms.date: 11/05/2026
 ms.reviewer: astaykov
 ms.custom: msecd-doc-authoring-1013
 ai-usage: ai-assisted
-
 #customer intent: As a developer or IT admin, I want to secure n8n workflows with Microsoft Entra Agent ID so that my n8n agents can access Microsoft Graph and MCP Server for Enterprise using agent identities.
-
 ---
 
 # Secure an n8n agent with Microsoft Entra Agent ID

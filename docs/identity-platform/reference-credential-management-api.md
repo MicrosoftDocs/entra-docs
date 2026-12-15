@@ -1,9 +1,6 @@
 ---
 title: Microsoft Entra External ID credential management API reference
 description: Let signed-in users manage passkeys and update passwords with the Microsoft Entra External ID credential management API.
-author: mmacy-msft
-manager: dougeby
-ms.author: marshmacy
 ms.service: identity-platform
 ms.subservice: external
 ms.topic: reference

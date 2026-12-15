@@ -3,7 +3,7 @@ title: Set up a governance relationship
 titleSuffix: Microsoft Entra ID Governance
 description: Learn how to set up a governance relationship between a governing and governed tenant using the handshake process in Microsoft Entra
 ms.topic: how-to
-ms.date: 11/11/2026
+ms.date: 11/30/2026
 ai-usage: ai-assisted
 ---
 
@@ -34,6 +34,8 @@ Before you can set up a governance relationship, you must create a governance po
 1. Create a new policy template and configure these options as needed:
 
     - **Delegated administration**: Select one or more Microsoft Entra built-in roles and assign them to a role assignable security group in the governing tenant. Members of this group can use their governing tenant credentials to sign in to the governed tenant without needing an account in the governed tenant. Each group can have multiple role assignments, and each policy template can have multiple groups defined.
+
+    - **Tenant configuration**: Add application and delegated permissions for Tenant Configuration Management. Application permissions support snapshots and monitoring; delegated permissions support configuration deployments on behalf of the signed-in administrator. For workload-specific requirements, see [Configure configuration management service permissions](how-to-set-up-permissions-tenant-monitoring.md).
 
     - **Multitenant application management**: Select a custom, multitenant application. The governed tenant creates a service principal with the same permissions when you establish the relationship.
 

@@ -2,7 +2,7 @@
 title: Configuration deployments (Preview)
 description: Learn how configuration deployments apply baseline settings to home and governed tenants in Microsoft Entra Tenant Governance.
 ms.topic: concept-article
-ms.date: 11/17/2026
+ms.date: 12/11/2026
 ai-usage: ai-generated
 # Customer intent: As a tenant administrator, I want to understand deployments so that I can apply approved configuration and handle failures.
 ---
@@ -19,36 +19,7 @@ The deployment list shows the source template, target tenant, and status for eac
 
 ## Supported resources
 
-Configuration deployments currently support only the following 23 resource types: 15 Microsoft Entra resources and 8 Exchange resources. This list doesn't apply to resource support for snapshots or monitoring.
-
-### Microsoft Entra resources (15)
-
-- `microsoft.entra.conditionalaccesspolicy`
-- `microsoft.entra.namedlocationpolicy`
-- `microsoft.entra.authorizationpolicy`
-- `microsoft.entra.authenticationmethodpolicy`
-- `microsoft.entra.authenticationmethodpolicyemail`
-- `microsoft.entra.authenticationmethodpolicyfido2`
-- `microsoft.entra.authenticationmethodpolicysms`
-- `microsoft.entra.authenticationmethodpolicyvoice`
-- `microsoft.entra.authenticationmethodpolicyx509`
-- `microsoft.entra.crosstenantaccesspolicyconfigurationdefault`
-- `microsoft.entra.crosstenantaccesspolicyconfigurationpartner`
-- `microsoft.entra.externalidentitypolicy`
-- `microsoft.entra.roledefinition`
-- `microsoft.entra.securitydefaults`
-- `microsoft.entra.tenantdetails`
-
-### Exchange resources (8)
-
-- `microsoft.exchange.accepteddomain`
-- `microsoft.exchange.antiphishpolicy`
-- `microsoft.exchange.casmailboxplan`
-- `microsoft.exchange.hostedcontentfilterpolicy`
-- `microsoft.exchange.mailboxplan`
-- `microsoft.exchange.malwarefilterpolicy`
-- `microsoft.exchange.owamailboxpolicy`
-- `microsoft.exchange.safelinkspolicy`
+For the list of supported resources for configuration deployments, see [Supported resources for remediation and applyOnce (preview)](/graph/utcm-remediation-applyonce-resources).
 
 ## Baseline and target tenant
 
