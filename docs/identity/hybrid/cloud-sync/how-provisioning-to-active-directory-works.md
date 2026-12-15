@@ -7,10 +7,10 @@ ms.reviewer: marshmacy
 ms.service: entra-id
 ms.subservice: hybrid-cloud-sync
 ms.topic: concept-article
-ms.date: 08/19/2026
+ms.date: 12/07/2026
 description: Learn how Microsoft Entra Cloud Sync matches, creates, updates, disables, and deletes users, groups, and memberships in Active Directory.
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1023
+ms.custom: msecd-doc-authoring-1033
 #customer intent: As a hybrid identity administrator, I want to understand provisioning behavior so that I can predict object changes and troubleshoot results.
 ---
 
@@ -149,9 +149,16 @@ Delete behavior depends on the object type and lifecycle event. AD user accounts
 > [!WARNING]
 > Validate scope changes in a test configuration before you apply them in production. When an object leaves scope, review the provisioning logs to confirm the resulting action. AD groups can't be disabled, so don't apply user deprovisioning behavior to groups.
 
-## Password writeback
+<a name='password-writeback'></a>
 
-Password writeback, which synchronizes password changes in Microsoft Entra ID to the matched AD account, isn't available for cloud-managed users. These users can access Kerberos-based applications through passwordless authentication with the AD account that provisioning creates. For more information, see [How cloud-managed users sign in to the application](tutorial-users-groups-provisioning-walkthrough.md#how-cloud-managed-users-sign-in-to-the-application).
+## Password writeback (preview)
+
+Self-service password reset (SSPR) handles password writeback to the provisioned AD account, separately from the recurring Cloud Sync user and attribute provisioning cycle. Supported operations include password resets, voluntary password changes, and forced password changes after a reset, as specified in the password writeback guide. This supports applications that authenticate against AD with a password, such as applications that perform an LDAP bind. User and attribute provisioning alone doesn't validate that password writeback is working.
+
+> [!NOTE]
+> During a move to cloud authentication, users in [password hash synchronization (PHS) staged rollout](~/identity/hybrid/connect/how-to-connect-staged-rollout.md#supported-scenarios) can use SSPR writeback with Microsoft Entra Cloud Sync. Microsoft Entra Connect Sync doesn't support password writeback for users in staged rollout. For more information, see [How SSPR password writeback works](~/identity/authentication/concept-sspr-writeback.md).
+
+See how to [configure password writeback for users provisioned to AD](how-to-configure-password-writeback.md).
 
 ## Sync frequency
 
@@ -168,13 +175,9 @@ The following tasks are covered step by step in [Configure provisioning to Activ
 | [Preserve a group's original common name](how-to-configure-entra-to-active-directory.md#preserve-a-groups-original-common-name) | Keep a SOA-converted group's existing name. |
 | [Roll back a SOA-converted user or group](how-to-configure-entra-to-active-directory.md#roll-back-a-soa-converted-user-or-group) | Return an object to on-premises control. |
 
-## Next step
-
-> [!div class="nextstepaction"]
-> [Review the prerequisites](how-to-prerequisites-provision-entra-to-active-directory.md)
-
 ## Related content
 
+- [Review the prerequisites](how-to-prerequisites-provision-entra-to-active-directory.md)
 - [Overview of provisioning from Microsoft Entra ID to Active Directory](overview-provision-entra-id-to-active-directory.md)
 - [Deployment options for provisioning to Active Directory](concept-deployment-options-provision-to-active-directory.md)
 - [Configure provisioning to Active Directory](how-to-configure-entra-to-active-directory.md)
