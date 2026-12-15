@@ -12,9 +12,9 @@
     href: tutorial-risk-based-sspr-mfa.md
   - name: Enable self-service password reset
     href: tutorial-enable-sspr.md
-  - name: Enable cloud sync password writeback
+  - name: Enable password writeback with Cloud Sync
     href: tutorial-enable-cloud-sync-sspr-writeback.md
-  - name: Enable password writeback to on-premises
+  - name: Enable password writeback with Connect Sync
     href: tutorial-enable-sspr-writeback.md
   - name: Password policy overview and frequently asked questions
     href: tutorial-password-policy-overview-frequently-asked-questions.md

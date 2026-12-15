@@ -7,7 +7,7 @@ ms.reviewer: marshmacy
 ms.service: entra-id
 ms.subservice: hybrid-cloud-sync
 ms.topic: how-to
-ms.date: 08/10/2026
+ms.date: 11/25/2026
 description: Prerequisites and license requirements for provisioning users and groups from Microsoft Entra ID to on-premises Active Directory with Microsoft Entra Cloud Sync.
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1023
@@ -20,13 +20,9 @@ This article lists the prerequisites and license requirements for provisioning *
 
 [!INCLUDE [Prerequisites for provisioning from Microsoft Entra ID to Active Directory](../includes/provision-entra-to-active-directory-prerequisites.md)]
 
-## Next step
-
-> [!div class="nextstepaction"]
-> [Configure scoping filters and attribute mapping](how-to-configure-entra-to-active-directory.md)
-
 ## Related content
 
+- [Configure scoping filters and attribute mapping](how-to-configure-entra-to-active-directory.md)
 - [Deployment options for provisioning to Active Directory](concept-deployment-options-provision-to-active-directory.md)
 - [Test and enable provisioning to Active Directory](how-to-test-and-enable-provisioning-entra-to-active-directory.md)
 - [What is Microsoft Entra Cloud Sync?](what-is-cloud-sync.md)
