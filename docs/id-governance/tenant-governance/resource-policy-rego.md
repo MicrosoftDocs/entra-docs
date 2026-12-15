@@ -2,7 +2,7 @@
 title: Author Microsoft Entra resource policies with Rego (preview)
 description: Learn the Rego structure, normalized request input, applicability rules, parameters, and Microsoft Graph read functions used by resource policies.
 ms.topic: concept-article
-ms.date: 11/11/2026
+ms.date: 12/15/2026
 ai-usage: ai-generated
 # Customer intent: As a policy author, I want to understand the resource policy Rego contract so that I can create and test custom policies.
 ---
@@ -120,7 +120,8 @@ The `deny` rule can return a Boolean or an object with a Boolean `result` and a 
 
 The rule doesn't determine whether the request is blocked. The assignment's `enforcementMode` controls that behavior. See [How resource policy evaluation works](resource-policy-evaluation.md).
 
-Write reasons that explain how to correct the request. Don't include sensitive resource data or credentials in reason text.
+> [!NOTE]
+> Write reasons that explain how to correct the request. Don't include sensitive resource data or credentials in reason text: it's returned to users when a policy blocks a request and included in the policy details of evaluation log events, subject to logging limits.
 
 ## Normalized request input
 
@@ -203,7 +204,12 @@ deny := false if {
 
 Use this pattern only when normalized input contains the required resource key. The example reports noncompliance if the read fails, required data is missing, or the name check fails. The assignment's enforcement mode determines whether that result blocks the request.
 
-Additional reads increase latency and consume Microsoft Graph request capacity. Request only the properties you need, prefer a specific resource to a collection, and don't rely on paging. Keep calls within the [additional-read limits](resource-policy-service-limits.md#additional-read-limits).
+**Additional read considerations**
+
+- Live reads of entities or entity collections require `$select` with explicit properties when the entity type has selectable properties. Wildcards aren't supported. Direct property and `/$ref` requests don't require a root `$select`. Expanded entities also require explicit selections, except for count-only expansions. Simulated fetch responses don't enforce these requirements.
+- Additional reads increase latency and consume Microsoft Graph request capacity. Request only the properties you need, prefer a specific resource to a collection, and don't rely on paging. Keep calls within the [additional-read limits](resource-policy-service-limits.md#additional-read-limits).
+- The [privileged-read application](resource-policy-privileged-read-app.md) can access data that the request caller can't. A policy can expose that data in its results, such as denial reasons. Grant the application only the read permissions your policies need, and don't include sensitive data in reasons.
+- To use [evaluatePolicy](/graph/api/resourcepolicyroot-evaluatepolicy?view=graph-rest-beta&preserve-view=true) with live `fetchAsPolicy()` reads, the calling app needs `ResourcePolicyDefinition.ReadWrite.All` in addition to `ResourcePolicyEvaluation.Read.All`. For delegated access, the signed-in user also needs the [Resource Policy Administrator](~/identity/role-based-access-control/permissions-reference.md#resource-policy-administrator) or [Global Administrator](~/identity/role-based-access-control/permissions-reference.md#global-administrator) role. The additional permission and roles aren't required for simulated fetch responses.
 
 ## Test before assignment
 
