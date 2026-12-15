@@ -5,7 +5,6 @@ titleSuffix: Microsoft Entra Agent ID
 ms.topic: how-to
 ms.date: 10/28/2026
 ms.reviewer: dastrock
-
 #customer-intent: As a Copilot Studio maker or administrator, I want to find and govern the Agent ID created for my agent.
 ---
 

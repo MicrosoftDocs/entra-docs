@@ -4,8 +4,6 @@ description: Learn how to configure a Transport Layer Security inspection policy
 ms.topic: how-to 
 ms.reviewer: teresayao
 ms.date: 08/28/2026
-
-
 #customer intent: As a Global Secure Access administrator, I want to configure a context-aware Transport Layer Security inspection policy and assign the policy to users in my organization.   
 ---
 

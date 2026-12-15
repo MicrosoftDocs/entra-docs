@@ -4,8 +4,8 @@ description: Enable the Account recovery policy in Microsoft Entra ID and config
 ms.reviewer: tilarso
 ms.service: entra-id
 ms.topic: how-to
-ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-108, msecd-doc-authoring-1012, msecd-doc-authoring-1026
-ms.date: 11/13/2026
+ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-108
+ms.date: 12/08/2026
 author: rogulati
 ms.author: rogulati
 ai-usage: ai-assisted
@@ -28,6 +28,7 @@ Before configuring recovery settings, prepare:
 - [Verified ID](../../verified-id/verifiable-credentials-configure-tenant-quick.md) enabled and [Face Check](../../verified-id/using-facecheck.md) configured in your tenant.
 - The [Authentication Policy Administrator](../role-based-access-control/permissions-reference.md#authentication-policy-administrator) role to manage Account recovery settings.
 - An ID verification profile for recovery, configured in Microsoft Entra Verified ID, and a dedicated test group.
+- Eligible users in the test group. Account recovery doesn't support B2B users, invited or external guest users, or users who authenticate through federation. Review [high assurance user eligibility](../../verified-id/high-assurance.md#user-eligibility) before assigning the profile.
 - Microsoft Authenticator version 6.2610.7075 or later for Android, or version 6.8.58 or later for iOS, installed on users' devices.
 - Supported replacement authentication methods enabled for the users in scope. For the TAP-based path, confirm that users are enabled for the Temporary Access Pass method.
 

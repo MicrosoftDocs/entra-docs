@@ -1,12 +1,8 @@
 ---
 title: Sign in with Microsoft branding guidelines
 description: Learn about application branding guidelines for Microsoft identity platform.
-manager: pmwongera
-ms.custom:
 ms.date: 12/15/2023
-ms.reviewer: 
 ms.service: identity-platform
-
 ms.topic: how-to
 #Customer intent: As a developer integrating with Microsoft Entra ID, I want to understand the branding guidelines for applications, so that I can correctly use the appropriate Microsoft logo and images in my app.
 ---

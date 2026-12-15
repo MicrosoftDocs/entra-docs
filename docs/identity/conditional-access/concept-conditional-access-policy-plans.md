@@ -1,12 +1,10 @@
 ---
 title: What are Microsoft Entra Conditional Access policy plans? (preview)
 description: Learn how Microsoft Entra Conditional Access policy plans reduce duplicated targeting and exclusions by grouping related enforcement rules under shared conditions.
-
 ms.service: entra-id
 ms.subservice: conditional-access
 ms.topic: concept-article
 ms.date: 11/05/2026
-
 ms.author: etbasser
 author: ebasseri
 ms.reviewer: celested

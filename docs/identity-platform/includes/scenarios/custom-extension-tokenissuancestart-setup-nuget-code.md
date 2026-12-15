@@ -1,12 +1,9 @@
 ---
 title: Starter code for authentication events trigger for Azure Functions client library in C#
 description: Code snippet for a custom authentication extension using the Azure Functions client library in C#.
-manager: pmwongera
 ms.service: identity-platform
 ms.topic: include
 ms.date: 04/10/2024
-ms.reviewer: stsoneff
-ms.custom:
 ---
 
 ```csharp

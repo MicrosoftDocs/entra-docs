@@ -5,7 +5,6 @@ ms.topic: overview
 ms.date: 04/15/2026
 ms.custom: references_regions
 ai-usage: ai-assisted
-
 # Customer intent: As a customer, I want to learn how Microsoft's Security Service Edge (SSE) solution, Global Secure Access, provides network access control and visibility to users and devices inside and outside a traditional office.
 ---
 

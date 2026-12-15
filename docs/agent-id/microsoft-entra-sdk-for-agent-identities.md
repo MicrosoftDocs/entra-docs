@@ -6,7 +6,6 @@ ms.topic: how-to
 ms.date: 11/06/2026
 ai-usage: ai-assisted
 ms.reviewer: dastrock
-
 #customer-intent: As an agent developer, I want to configure the Auth SDK sidecar so that my agent can securely acquire tokens for downstream APIs.
 ---
 

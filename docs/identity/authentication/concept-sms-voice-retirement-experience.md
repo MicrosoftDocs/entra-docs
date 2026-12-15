@@ -3,7 +3,7 @@ title: What happens when Microsoft-provided SMS and voice retire
 description: Understand the SMS and voice retirement experience for users and administrators, including sign-in, password reset, NPS, and apps that don't support passkeys.
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1026
-ms.date: 11/16/2026
+ms.date: 12/03/2026
 ai-usage: ai-generated
 # Customer intent: As an IT administrator, I want to understand retirement behavior so that I can prepare users, authentication policies, and recovery paths before enforcement.
 ---
@@ -102,13 +102,13 @@ This verification step isn't a general exception for password reset, NPS/RADIUS,
 
 ### Scenario 3: The user has been migrated to a telephony provider
 
-If your organization needs to retain SMS or voice, configure a supported telephony provider through Microsoft Security Store and migrate the users who need those methods.
+If your organization needs to retain SMS or voice, configure a supported telephony provider through Choose Your Own Telephony Provider (CYOT) or Bring Your Own Telephony Provider (BYOT). Complete migration for the users who need those methods.
 
 Users migrated before their retirement date can continue using SMS or voice in supported scenarios under your policies. They don't receive the blocking retirement prompt solely because they use that provider.
 
 Configuring a provider without completing user migration isn't sufficient. Test delivery and sign-in for the intended users before rollout.
 
-For setup guidance, see [Choose a telephony provider for SMS and voice authentication](concept-phone-providers.md).
+For setup guidance, see [Choose a telephony provider for SMS and voice authentication](concept-telephony-providers.md).
 
 For users migrated to your telephony provider (CYOT), the usual SMS verification flow is unchanged. The following screens show the user entering their username and password, selecting **Text** on **Verify your identity**, and entering the text message code to complete sign-in. **Call** remains available as another verification option. This flow doesn't require the user to register a passkey because of retirement.
 
@@ -144,7 +144,7 @@ Before retirement, review every browser and device combination affected users ne
 
 The method must be supported in the affected session, enabled for the user, and allowed by applicable Conditional Access policies and authentication strengths. Installing Microsoft Authenticator alone isn't enough; the user needs to complete the relevant registration and setup.
 
-If SMS or voice is still required, configure a supported [customer-managed telephony provider](concept-phone-providers.md) and complete migration for the affected users. Before retirement, test the same browser and device combinations the users need. Customer-managed telephony provides a separate SMS or voice path; it doesn't add passkey support.
+If SMS or voice is still required, configure a supported [customer-managed telephony provider](concept-telephony-providers.md) and complete migration for the affected users. Before retirement, test the same browser and device combinations the users need. Customer-managed telephony provides a separate SMS or voice path; it doesn't add passkey support.
 
 If a user reaches this screen, direct them to [My Sign-Ins](https://aka.ms/mysignins) and have them use their existing SMS or voice registration to verify their identity and register another method. If they can't complete registration or still can't sign in, contact your support team. Don't tell them to skip registration or assume another SMS code allows them to continue to the application. Confirm the replacement method works with their actual session and access policies, not just their primary browser.
 
@@ -220,7 +220,9 @@ The SMS settings page displays a banner stating that Microsoft-provided SMS and 
 
 ### Passkey settings and the retirement profile
 
-At retirement enforcement, a one-time migration turns on passkeys and creates the **Telephony Retirement Profile** from the groups targeted by SMS and voice. This enables users who relied only on those methods to register a passkey at their next sign-in.
+At retirement enforcement, a one-time migration turns on passkeys and creates the **Telephony Retirement Profile** from the groups targeted by Microsoft-provided SMS and voice. This enables users who relied only on those methods to register a passkey at their next sign-in.
+
+Tenants that complete migration to CYOT or BYOT before retirement reaches them aren't subject to these retirement-driven changes. See [the CYOT and BYOT migration FAQ](#does-retirement-affect-my-organization-after-we-fully-migrate-to-cyot-or-byot).
 
 The profile:
 
@@ -375,7 +377,7 @@ Complete alternative-method registration outside the NPS connection flow. Don't 
 
 ### Customer-managed telephony for NPS
 
-If SMS or voice is still required, configure a supported [customer-managed telephony provider](concept-phone-providers.md) for the affected users when available for your tenant. Complete migration and test the NPS-protected connections before retirement reaches your tenant.
+If SMS or voice is still required, configure a supported [customer-managed telephony provider](concept-telephony-providers.md) for the affected users when available for your tenant. Complete migration and test the NPS-protected connections before retirement reaches your tenant.
 
 Customer-managed telephony doesn't change the methods supported by the client. Validate the provider, deployment, and connection together rather than assuming every telephony option works with every NPS flow.
 
@@ -427,6 +429,23 @@ The following answers explain common retirement scenarios and the policy changes
 | Why is a user still blocked after registering a passkey? | Check whether a required custom authentication strength excludes passkeys (FIDO2) and whether the original browser or device session supports passkeys. Registration doesn't override policy or add compatibility. |
 | Why doesn't a registered passkey fix a VPN connection? | NPS doesn't support passkeys or passkey registration. Register and test a supported alternative outside the NPS flow, or configure and test supported customer-managed telephony. |
 
+### Does retirement affect my organization after we fully migrate to CYOT or BYOT?
+
+**No. Fully migrated CYOT or BYOT users aren't affected by Microsoft-provided SMS and voice retirement.** Complete migration before retirement reaches your tenant. Migrated users can continue using SMS or voice through your provider in supported scenarios under your organization's policies.
+
+For a fully migrated tenant, Microsoft doesn't make the following changes because of SMS and voice retirement:
+
+- Automatically enable passkeys or create the **Telephony Retirement Profile**.
+- Require migrated users to register a passkey through the blocking retirement prompt.
+
+The blocking retirement prompt is separate from the registration campaign. Registration campaign settings don't control this prompt.
+
+**Migration must be complete.** Purchasing a provider offer, deploying the integration, or evaluating the provider isn't enough. Route production SMS and voice authentication through your provider for all affected users, and test delivery and sign-in. Users who still rely on Microsoft-provided SMS or voice remain in scope for retirement.
+
+Migration doesn't automatically undo passkey settings or profile assignments already applied. Your organization's own passkey requirements and Conditional Access policies still apply.
+
+For CYOT and BYOT options and setup guidance, see [Choose your own telephony provider](concept-telephony-providers.md).
+
 ### What if I want my users to register only a specific type of passkey?
 
 **Use passkey profiles to control which types users can register. The blocking retirement prompt always respects the user's assigned profiles.** The **Telephony Retirement Profile** initially allows all passkey types, but administrators can edit it or change the user's profile assignments after retirement.
@@ -437,7 +456,7 @@ Review all passkey profiles assigned to the affected users, including the **Tele
 
 More restrictions can make registration more complicated. Make sure users have a device or authenticator that supports an allowed passkey type and can complete setup in their browser. The retirement prompt doesn't bypass those requirements. If no allowed passkey can be registered on the current device, the user sees the retirement guidance shown in [Scenario 6](#scenario-6-the-passkey-profile-doesnt-allow-registration-on-the-current-device).
 
-If affected users can't complete registration and need immediate sign-in relief, configure a supported [telephony provider (CYOT)](concept-phone-providers.md) and complete their migration. This restores SMS or voice sign-in for those migrated users in supported scenarios.
+If affected users can't complete registration and need immediate sign-in relief, configure a supported [telephony provider (CYOT)](concept-telephony-providers.md) and complete their migration. This restores SMS or voice sign-in for those migrated users in supported scenarios.
 
 ### What if another registration campaign or Conditional Access prompt applies?
 
@@ -451,6 +470,6 @@ This precedence is about the prompt shown to the user, not a policy bypass. Pass
 - [SMS and voice retirement FAQ](concept-sms-voice-retirement-faq.yml).
 - [Passkey compatibility matrix](concept-fido2-compatibility.md).
 - [Enable passkeys for your organization](how-to-authentication-passkeys-fido2.md).
-- [Choose a telephony provider](concept-phone-providers.md).
+- [Choose a telephony provider](concept-telephony-providers.md).
 - [How self-service password reset works](concept-sspr-howitworks.md).
 - [NPS extension for Microsoft Entra multifactor authentication](howto-mfa-nps-extension.md).

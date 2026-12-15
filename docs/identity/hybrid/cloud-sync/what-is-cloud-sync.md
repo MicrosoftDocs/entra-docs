@@ -1,7 +1,6 @@
 ---
 title: What is Microsoft Entra Cloud Sync?
 description: Learn how Microsoft Entra Cloud Sync synchronizes users, groups, and contacts from Active Directory to Microsoft Entra ID, and how enabled device sync supports hybrid join.
-
 ms.topic: overview
 ms.date: 10/21/2026
 ms.subservice: hybrid-cloud-sync

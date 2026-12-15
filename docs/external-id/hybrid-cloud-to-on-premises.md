@@ -5,7 +5,6 @@ ms.topic: how-to
 ms.date: 04/24/2026
 ms.collection: M365-identity-device-management
 ai-usage: ai-assisted
-
 # Customer intent: As an organization using Microsoft Entra B2B collaboration, I want to grant B2B users access to our on-premises applications, so that they can authenticate and access these apps using SAML-based authentication or integrated Windows authentication with Kerberos constrained delegation.
 ---
 

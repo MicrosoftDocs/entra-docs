@@ -139,6 +139,8 @@
           href: cloud-sync/how-provisioning-to-active-directory-works.md
         - name: Prerequisites (preview)
           href: cloud-sync/how-to-prerequisites-provision-entra-to-active-directory.md
+        - name: Password writeback for cloud-managed users
+          href: cloud-sync/how-to-configure-password-writeback.md
         - name: Configure provisioning to AD (preview)
           items:
             - name: Configure scoping filters and attribute mapping (preview)
@@ -191,6 +193,8 @@
           href: cloud-sync/reference-expressions.md
     - name: How-to guides
       items:
+        - name: Password writeback for cloud-managed users provisioned to AD
+          href: cloud-sync/how-to-configure-password-writeback.md
         - name: Installation and upgrade
           items:
             - name: Installation Prerequisites

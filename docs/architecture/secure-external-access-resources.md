@@ -4,7 +4,6 @@ description: A guide for architects and IT administrators on securing and govern
 ms.topic: concept-article
 ms.date: 4/28/2023
 ms.reviewer: gasinh
-
 ms.subservice: architecture
 ---
 

@@ -7,7 +7,6 @@ ms.date: 11/06/2026
 ms.reviewer: razi.rais
 ms.custom: msecd-doc-authoring-1012
 ai-usage: ai-assisted
-
 #customer intent: As a developer building AI agents on Amazon Bedrock, I want to secure my agent with Microsoft Entra Agent ID so that it can call downstream APIs with its own identity.
 ---
 

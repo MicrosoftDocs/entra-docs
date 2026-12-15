@@ -9,8 +9,6 @@ metadata:
   description: Microsoft Entra ID is Microsoft's multitenant, cloud-based directory, and identity management service that combines core directory services, application access management, and identity protection into a single solution.
   ms.service: entra-id
   ms.topic: hub-page
-  author: justinha
-  ms.author: justinha
   ms.date: 10/23/2025
 
 productDirectory:

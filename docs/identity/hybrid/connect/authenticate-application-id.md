@@ -1,10 +1,9 @@
 ---
 title: Authenticate to Microsoft Entra ID by Using Application Identity
 description: This article describes how to allow the Microsoft Entra Connect application to authenticate with Microsoft Entra ID with modern, more secure credentials. 
-
 ms.topic: how-to
 ms.date: 07/24/2025
-ms.subservice: hybrid
+ms.subservice: hybrid-connect
 ---
 
 # Authenticate to Microsoft Entra ID by using application identity

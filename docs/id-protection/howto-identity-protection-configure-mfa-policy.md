@@ -1,7 +1,6 @@
 ---
 title: Configure the MFA registration policy
 description: Learn how to configure the Microsoft Entra ID Protection multifactor authentication registration policy.
-
 ms.topic: how-to
 ms.date: 08/06/2025
 ms.reviewer: etbasser

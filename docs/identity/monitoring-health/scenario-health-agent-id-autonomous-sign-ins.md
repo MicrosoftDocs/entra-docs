@@ -4,7 +4,6 @@ description: Learn how to investigate Microsoft Entra Health Monitoring signals 
 ms.topic: how-to
 ms.date: 10/08/2026
 ai-usage: ai-assisted
-
 # Customer intent: As an IT admin, I want to investigate autonomous agent sign-in failures and identify affected applications so that I can restore intended agent access without weakening security controls.
 ---
 

@@ -5,7 +5,6 @@ ms.service: entra-id-protection
 ms.topic: concept-article
 ms.date: 06/10/2026
 ms.reviewer: etbasser, owinfrey
-
 ---
 
 # Risk detection types and levels

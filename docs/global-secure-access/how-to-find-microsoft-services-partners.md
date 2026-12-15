@@ -4,7 +4,6 @@ description: Learn how you can adopt Microsoft's Security Service Edge (SSE) sol
 ms.reviewer: cammart
 ms.topic: how-to #Required; leave this attribute/value as-is
 ms.date: 07/01/2024
-
 #CustomerIntent: As a customer, I want to find qualified Microsoft services partners so that I can accelerate my organization's adoption of Microsoft Entra Internet Access and Microsoft Entra Private Access.
 ---
 

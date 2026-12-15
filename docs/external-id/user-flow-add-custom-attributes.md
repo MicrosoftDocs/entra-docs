@@ -6,7 +6,6 @@ ms.date: 04/17/2026
 ms.custom: it-pro
 ms.collection: M365-identity-device-management
 ai-usage: ai-assisted
-
 # Customer intent: As a B2B collaboration user flow administrator, I want to define custom attributes for user flows in Microsoft Entra, so that I can collect specific information during sign-up and extend the set of attributes stored on a guest account.
 ---
 

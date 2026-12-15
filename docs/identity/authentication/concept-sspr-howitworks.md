@@ -2,7 +2,7 @@
 title: Self-service password reset deep dive
 description: How does self-service password reset work
 ms.topic: concept-article
-ms.date: 11/09/2026
+ms.date: 12/08/2026
 ms.reviewer: tilarso, marisanchez
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1026
 ai-usage: ai-assisted
@@ -66,6 +66,7 @@ Instead of completing a traditional SSPR flow, passwordless users can change the
 * Microsoft Entra certificate-based authentication (CBA).
 * A passkey (FIDO2).
 * A Microsoft Authenticator passwordless phone sign-in notification.
+* A [Temporary Access Pass (TAP)](howto-authentication-temporary-access-pass.md).
 
 This password change experience is separate from SSPR. Users don't need to be registered for SSPR, and the number of authentication methods required by the SSPR policy doesn't apply.
 
@@ -88,7 +89,7 @@ The setting applies to all users in the tenant. You can't target or exclude indi
 To change their password, an eligible user completes these steps:
 
 1. Go to [Security info](https://aka.ms/mysecurityinfo).
-1. Sign in with Microsoft Entra CBA, a passkey (FIDO2), or a Microsoft Authenticator passwordless phone sign-in notification.
+1. Sign in with Microsoft Entra CBA, a passkey (FIDO2), a Microsoft Authenticator passwordless phone sign-in notification, or a TAP.
 1. Select **Change** next to **Password**.
 1. Enter and confirm a new password, and then select **Submit**.
 
@@ -120,7 +121,7 @@ No administrator action, SSPR, or account recovery is required. The user continu
 
 This is no longer a password change scenario. The user has lost the only credential that can satisfy Contoso's Conditional Access policy and must go through **account recovery** to re-establish their identity and register a new passkey. The password alone can't satisfy this policy.
 
-* If your organization has configured account recovery, the user starts recovery from the sign-in page, completes identity verification, receives a Temporary Access Pass (TAP), and registers a new passkey.
+* If your organization has configured account recovery, the user starts recovery from the sign-in page, completes identity verification, receives a TAP, and registers a new passkey.
 * If account recovery isn't configured, an administrator can reset the user's password and issue a TAP so the user can register a new passkey.
 
 In both paths, the TAP is a temporary bootstrap credential. It doesn't satisfy the phishing-resistant authentication strength, so plan your Conditional Access and recovery design to allow the user to complete passkey registration. See [Account recovery overview](concept-account-recovery-overview.md) for the recommended recovery architecture.

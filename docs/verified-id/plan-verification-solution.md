@@ -1,7 +1,6 @@
 ---
-title: Plan your Microsoft Entra Verified ID verification solution 
+title: Plan your Microsoft Entra Verified ID verification solution
 description: Learn foundational information to plan and design your verification solution.
-documentationCenter: ''
 ms.topic: how-to
 ms.date: 12/16/2024
 ms.custom: references_regions

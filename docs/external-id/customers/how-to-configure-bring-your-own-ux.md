@@ -7,7 +7,6 @@ ms.topic: how-to
 ms.date: 11/13/2026
 ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-generated
-
 #customer intent: As an application developer, I want to configure Bring Your Own UX so that my self-hosted authentication page can participate in the relying application's authorization flow.
 ---
 
@@ -131,5 +130,5 @@ Remove the custom authentication configuration when you no longer want the appli
 
 ## Related content
 
-- [Bring Your Own UX authentication overview](concept-bring-your-own-ux.md).
-- [BYO UX API and protocol reference](reference-bring-your-own-ux.md).
+- [Bring Your Own UX authentication overview](concept-bring-your-own-ux.md)
+- [BYO UX API and protocol reference](reference-bring-your-own-ux.md)

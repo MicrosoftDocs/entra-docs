@@ -1,7 +1,6 @@
 ---
 title: Find help and get support for Microsoft Entra
 description: Instructions about how to get help, find community support, and open a support request for Microsoft Entra.
-manager: pmwongera
 ms.topic: troubleshooting
 ms.subservice: fundamentals
 ms.date: 03/09/2026

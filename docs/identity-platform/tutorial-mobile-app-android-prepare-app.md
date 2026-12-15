@@ -1,12 +1,9 @@
 ---
 title: Sign in users in an Android app by using Microsoft identity platform
 description: Set up an Android app project that signs in users into customer facing app by in an external tenant or employees in a workforce tenant
-manager: pmwongera
 ms.service: identity-platform
 ms.topic: tutorial
 ms.date: 09/30/2025
-ms.custom:
-
 #Customer intent: As a developer, I want to authenticate users from a sample Android mobile app so that I can experience how Microsoft Entra External ID
 ---
 

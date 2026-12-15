@@ -5,8 +5,6 @@ ms.topic: reference
 ms.service: global-secure-access
 ms.date: 03/09/2026
 ms.reviewer: sumeetmittal
-
-
 ---
 
 # Ciphers for Microsoft Entra Private Access

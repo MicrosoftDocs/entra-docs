@@ -7,7 +7,6 @@ ms.topic: how-to
 author: janicericketts
 ms.author: jricketts
 ms.reviewer: gasinh
-manager: martinco
 ms.date: 11/23/2022
 ms.custom: it-pro
 ---

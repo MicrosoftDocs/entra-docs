@@ -1,10 +1,8 @@
 ---
 title: Configure myday for automatic user provisioning with Microsoft Entra ID
 description: Learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to myday.
-
 ms.topic: how-to
 ms.date: 03/25/2025
-
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to myday so that I can streamline the user management process and ensure that users have the appropriate access to myday.
 --- 
 

@@ -1,7 +1,6 @@
 ---
 title: Authentication for Microsoft Entra hybrid identity solutions
 description: This guide helps CEOs, CIOs, CISOs, Chief Identity Architects, Enterprise Architects, and Security and IT decision makers responsible for choosing an authentication method for their Microsoft Entra hybrid identity solution in medium to large organizations.
-keywords:
 ms.date: 04/09/2025
 ms.topic: how-to
 ms.subservice: hybrid-connect

@@ -4,9 +4,7 @@ description: Learn how to configure Akamai Web Application Firewall (WAF) to pro
 ms.topic: how-to
 ms.date: 01/29/2026
 ms.custom: it-pro
-
 #CustomerIntent: As an IT administrator, I want to learn how to enable the Akamai Web Application Firewall (WAF) service for an external tenant with a Akamai WAF so that I can protect web applications from common exploits and vulnerabilities.
-
 ---
 # Configure Akamai with Microsoft Entra External ID
 

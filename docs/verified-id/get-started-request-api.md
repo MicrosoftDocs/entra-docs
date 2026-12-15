@@ -1,10 +1,8 @@
 ---
 title: Call the Request Service REST API
 description: Learn how to issue and verify credentials by using the Request Service REST API.
-documentationCenter: ''
 ms.topic: how-to
 ms.date: 12/13/2024
-
 #Customer intent: As an administrator, I'm trying to learn how to use the Request Service API and integrate it into my business application.
 ---
 

@@ -5,8 +5,6 @@ ms.topic: how-to
 ms.reviewer: teresayao
 ms.date: 08/28/2026
 ai-usage: ai-assisted
-
-
 #customer intent: As a Global Secure Access administrator, I want to use my organization's public key infrastructure for Transport Layer Security inspection.
 ---
 

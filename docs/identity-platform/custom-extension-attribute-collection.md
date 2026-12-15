@@ -1,7 +1,6 @@
 ---
 title: Create a custom authentication extension for OnAttributeCollectionStart and OnAttributeCollectionSubmit events (preview)
 description: Learn how to develop and register a Microsoft Entra custom authentication extensions REST API. The custom authentication extension allows you to add logic to attribute collection.
-manager: pmwongera
 ms.date: 09/16/2025
 ms.service: identity-platform
 ms.topic: how-to

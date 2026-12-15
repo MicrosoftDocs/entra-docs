@@ -1,7 +1,6 @@
 ---
 title: Group Writeback for Microsoft 365 Groups
 description: This article describes how to enable group writeback in Microsoft Entra Connect by using PowerShell and a wizard.
-
 ms.topic: how-to
 ms.date: 04/09/2025
 ms.subservice: hybrid-connect

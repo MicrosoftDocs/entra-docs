@@ -1,11 +1,8 @@
 ---
-author: omondiatieno
-manager: mwongerapk
 ms.service: entra-id-governance
 ms.topic: include
 ms.date: 10/16/2019
 ms.subservice: hybrid-cloud-sync
-ms.author: jomondi
 ms.custom: sfi-ga-nochange
 # Used by articles entra governance
 ---

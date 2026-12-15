@@ -6,8 +6,6 @@ ms.service: global-secure-access
 ms.date: 03/09/2026
 ms.reviewer: cagautham
 ai-usage: ai-assisted
-
-
 # Customer intent: I want to troubleshoot the Global Secure Access mobile client using the Advanced diagnostics utility.
 ---
 # Troubleshoot the Global Secure Access mobile client: Advanced diagnostics

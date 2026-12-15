@@ -1,7 +1,6 @@
 ---
 title: Opt out of Microsoft Entra Verified ID
 description: Learn how to opt out of Microsoft Entra Verified ID.
-documentationCenter: ''
 ms.topic: how-to
 ms.date: 01/21/2025
 ms.custom: sfi-image-nochange

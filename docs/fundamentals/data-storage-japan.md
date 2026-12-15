@@ -1,7 +1,6 @@
 ---
 title: Customer data storage for Japan customers
 description: Learn about where Microsoft Entra ID stores customer-related data for its Japan customers.
-
 ms.topic: concept-article
 ms.date: 01/03/2024
 ms.custom: it-pro, references_regions

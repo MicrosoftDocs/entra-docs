@@ -4,13 +4,11 @@ description: Learn PCI-DSS defined approach requirements for applying secure con
 ms.service: entra
 ms.subservice: standards
 ms.topic: how-to
-manager: martinco
 author: janicericketts
 ms.author: jricketts
 ms.reviewer: martinco, jricketts
 ms.date: 04/18/2023
 ms.custom: it-pro
-ms.collection:
 ---
 
 # Microsoft Entra ID and PCI-DSS Requirement 2

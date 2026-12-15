@@ -1,7 +1,6 @@
 ---
 title: Road to the cloud - Introduction to moving identity and access management from AD to Microsoft Entra ID
 description: Learn how to plan a migration of IAM from Active Directory to Microsoft Entra ID.
-documentationCenter: ''
 ms.topic: how-to
 ms.date: 07/27/2023
 ms.custom: references_regions

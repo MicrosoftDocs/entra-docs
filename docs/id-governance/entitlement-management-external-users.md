@@ -1,7 +1,7 @@
---- 
+---
 title: Govern access for external users in entitlement management
 description: Learn about the settings you can specify to govern access for external users in entitlement management.
-editor: markwahl-msft
+author: markwahl-msft
 ms.subservice: entitlement-management
 ms.topic: how-to
 ms.date: 09/09/2025

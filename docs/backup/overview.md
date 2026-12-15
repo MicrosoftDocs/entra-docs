@@ -6,7 +6,6 @@ ms.service: entra-id
 ms.topic: overview
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-assisted
-
 #customer intent: As an identity administrator, I want to understand Microsoft Entra Backup and Recovery plans so that I can choose the backup retention and performance that my organization needs.
 ---
 

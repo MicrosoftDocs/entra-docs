@@ -1,12 +1,9 @@
 ---
 title: Include file
 description: Include file
-
-author: justinha
 ms.service: entra-id
 ms.topic: include
 ms.date: 07/30/2025
-ms.author: justinha
 ms.custom: include file
 ---
 

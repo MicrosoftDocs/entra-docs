@@ -1,7 +1,7 @@
 ---
 title: Using multi-stage access reviews to meet your attestation and certification needs - Microsoft Entra
 description: Learn how to use multi-stage access reviews to design more efficient reviews with Microsoft Entra.
-editor: florianf
+author: florianf
 ms.subservice: access-reviews
 ms.topic: how-to
 ms.date: 07/15/2024

@@ -1,7 +1,6 @@
 ---
 title: Use a template to join a Windows VM to Microsoft Entra Domain Services | Microsoft Docs
 description: Learn how to use Azure Resource Manager templates to join a new or existing Windows Server VM to a Microsoft Entra Domain Services managed domain.
-
 ms.assetid: 4eabfd8e-5509-4acd-86b5-1318147fddb5
 ms.custom: devx-track-arm-template
 ms.topic: how-to

@@ -1,7 +1,6 @@
 ---
 title: Migrate applications from Okta to Microsoft Entra ID
 description: Discover the process of migrating applications from Okta to Microsoft Entra ID, covering SAML, OpenID Connect, and OAuth 2.0 configurations.
-manager: martinco
 ms.topic: how-to
 ms.date: 12/06/2024
 ms.reviewer: gasinh

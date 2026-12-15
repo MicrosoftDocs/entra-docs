@@ -6,7 +6,6 @@ ms.date: 11/06/2026
 ms.topic: best-practice
 ai-usage: ai-assisted
 ms.reviewer: kylemar
-
 #customer-intent: As an IT administrator or developer, I want to understand best practices for integrating AI agents with Microsoft Entra Agent ID so that I can deploy agents securely, govern them at scale, and maintain compliance.
 ---
 

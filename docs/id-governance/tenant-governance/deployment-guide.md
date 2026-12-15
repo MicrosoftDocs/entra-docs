@@ -3,7 +3,7 @@ title: Deploy Microsoft Entra Tenant Governance end to end
 titleSuffix: Microsoft Entra ID Governance
 description: Learn how to deploy Microsoft Entra Tenant Governance from setup through tenant discovery, governance, and configuration monitoring
 ms.topic: how-to
-ms.date: 10/12/2026
+ms.date: 11/30/2026
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1018
 # Customer intent: As a tenant administrator, I want to choose and deploy Microsoft Entra Tenant Governance capabilities so that I can govern tenants and resource configuration across my organization.
@@ -76,8 +76,9 @@ Before you establish governance relationships, create one or more governance pol
 1. Select **Create template**.
 1. Configure the template:
 
-   - **Cross-tenant delegated administration**: Select the Microsoft Entra built-in roles to assign, and specify the security groups in the governing tenant that receive those roles.
-   - **Multitenant applications** (optional): Select custom applications to provision in governed tenants.
+    - **Cross-tenant delegated administration** (optional): Select the Microsoft Entra built-in roles to assign, and specify the security groups in the governing tenant that receive those roles.
+    - **Tenant configuration** (optional): Add application and delegated permissions for Tenant Configuration Management. For details, see [Tenant configuration permissions](governance-policy-templates.md#tenant-configuration-permissions).
+    - **Multitenant applications** (optional): Select custom applications to provision in governed tenants.
 
 1. Save the template.
 

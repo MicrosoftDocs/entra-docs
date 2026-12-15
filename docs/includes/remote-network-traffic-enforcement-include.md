@@ -1,12 +1,8 @@
 ---
-ms.author: jayrusso
-author: HULKsmashGithub
-manager: dougeby
 ms.service: global-secure-access
 ms.topic: include
 ms.date: 04/15/2026
 ms.custom: include file
-
 ---
 
 Global Secure Access enforces traffic forwarding profiles for all device links, such as IPsec tunnels, associated with a remote network. It forwards only traffic types that match an enabled and associated traffic forwarding profile. The Global Secure Access gateway drops all other traffic.

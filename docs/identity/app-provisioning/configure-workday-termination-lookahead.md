@@ -5,7 +5,6 @@ ms.topic: how-to
 ms.date: 04/23/2026
 ms.reviewer: chmutali
 ai-usage: ai-assisted
-
 #customer intent: As an IT admin, I want to understand how to enable the Workday Termination Lookahead query so I can leverage it for Workday-to-AD/Microsoft Entra ID provisioning.
 ---
 

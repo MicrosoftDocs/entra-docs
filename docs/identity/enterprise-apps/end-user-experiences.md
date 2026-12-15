@@ -6,9 +6,7 @@ ms.date: 09/04/2026
 ms.reviewer: lenalepa
 ms.custom: enterprise-apps
 ai-usage: ai-assisted
-
 #customer intent: As an IT admin with Microsoft Entra ID, I want to deploy applications to end users in my organization, so that they can access the applications through the app launchers such as My Apps and Microsoft 365.
-
 ---
 
 # End-user experiences for applications

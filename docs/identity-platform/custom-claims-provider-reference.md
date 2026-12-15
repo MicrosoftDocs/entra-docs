@@ -1,12 +1,8 @@
 ---
 title: OnTokenIssuanceStart event reference
 description: REST API schema and claims mapping policy reference for the OnTokenIssuanceStart event.
-manager: pmwongera
-ms.custom: 
 ms.date: 05/25/2025
-ms.reviewer: jasuri
 ms.service: identity-platform
-
 ms.topic: how-to
 titleSuffix: Microsoft identity platform
 #Customer intent: As a developer, I want to learn about custom authentication extensions so that I can augment tokens with claims from an external identity system or role management system.

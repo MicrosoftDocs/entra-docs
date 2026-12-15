@@ -5,7 +5,6 @@ ms.topic: how-to
 ms.date: 10/16/2026
 ms.custom: it-pro, msecd-doc-authoring-1026
 ai-usage: ai-assisted
-
 #customer intent: As a developer, DevOps, or IT administrator, I want to learn how to add a Microsoft Entra ID tenant as an OpenID Connect identity provider in my external tenant.
 ---
 # Add a Microsoft Entra ID tenant as an OpenID Connect identity provider

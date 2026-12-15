@@ -6,7 +6,6 @@ ms.topic: concept-article
 ms.date: 11/03/2026
 ms.reviewer: jmprieur
 ai-usage: ai-assisted
-
 #customer-intent: As a developer or identity architect, I want to choose the right authentication protocol for my agent's hosting model and access requirements.
 ---
 

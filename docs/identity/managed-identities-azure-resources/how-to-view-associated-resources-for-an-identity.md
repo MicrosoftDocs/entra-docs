@@ -4,7 +4,6 @@ description: Step-by-step instructions for viewing the Azure resources that are 
 ms.topic: how-to
 ms.tgt_pltfrm: na
 ms.date: 03/15/2025
-
 ---
 
 # View associated Azure resources for a user-assigned managed identity (Preview)

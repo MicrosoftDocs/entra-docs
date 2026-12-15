@@ -1,11 +1,9 @@
 ---
 title: include file
 description: include file
-author: kenwith
 ms.service: entra-id
 ms.topic: include
 ms.date: 01/31/2025
-ms.author: kenwith
 ms.custom: include file,licensing, sfi-ga-nochange
 ---
 

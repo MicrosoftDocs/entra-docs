@@ -5,7 +5,6 @@ ms.topic: how-to
 ms.date: 11/06/2026
 ms.reviewer: ergreenl
 ai-usage: ai-assisted
-
 #Customer intent: As an IT administrator managing agent identity blueprints, I want to configure delegated scope inheritance so that agent identities can receive approved permissions without repeated consent prompts.
 ---
 

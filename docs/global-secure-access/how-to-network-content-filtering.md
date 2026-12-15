@@ -6,9 +6,7 @@ ms.date: 06/30/2026
 ms.reviewer: absinh
 ms.custom: sfi-image-nochange
 ai-usage: ai-assisted
-
 #customer intent: As an IT admin, I want to configure Global Secure Access settings so that I can enforce network content filtering policies.
-
 ---
 
 # Create content policies for network content filtering

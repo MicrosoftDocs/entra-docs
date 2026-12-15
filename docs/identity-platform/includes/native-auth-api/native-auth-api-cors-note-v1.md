@@ -1,6 +1,4 @@
 ---
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
 ms.subservice: external
 ms.topic: include

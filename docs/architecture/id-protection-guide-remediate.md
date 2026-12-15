@@ -5,7 +5,6 @@ ms.reviewer: gasinh
 ms.service: entra-id-protection
 ms.topic: concept-article
 ms.date: 10/31/2025
-
 #CustomerIntent: As an IT administrator, I want to use Microsoft Entra ID Protection to identify and remediate identity risks so that I can protect users that access enterprise-managed resources.
 ---
 # Microsoft Entra ID Protection scenario: User identity risk self-remediation for enterprise-managed resources

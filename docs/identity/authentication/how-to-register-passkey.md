@@ -8,7 +8,6 @@ ms.collection: M365-identity-device-management
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1013
 ai-usage: ai-assisted
 # Customer intent: As an identity administrator, I want to understand how users will register a passkey using a browser on Windows, iOS, or Android.
-
 ---
 # Register a synced passkey (FIDO2)
 

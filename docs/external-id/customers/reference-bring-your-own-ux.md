@@ -7,7 +7,6 @@ ms.topic: reference
 ms.date: 11/13/2026
 ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-generated
-
 #customer intent: As an application developer, I want the BYO UX handoff and completion contract so that my self-hosted page can handle authentication and resume the relying application's authorization flow.
 ---
 
@@ -183,6 +182,6 @@ Microsoft-hosted consent or account-selection pages can still appear during norm
 
 ## Related content
 
-- [Bring Your Own UX authentication overview](concept-bring-your-own-ux.md).
-- [Configure Bring Your Own UX authentication](how-to-configure-bring-your-own-ux.md).
-- [Native authentication flow concepts](~/identity-platform/concept-native-authentication-flow.md).
+- [Bring Your Own UX authentication overview](concept-bring-your-own-ux.md)
+- [Configure Bring Your Own UX authentication](how-to-configure-bring-your-own-ux.md)
+- [Native authentication flow concepts](~/identity-platform/concept-native-authentication-flow.md)

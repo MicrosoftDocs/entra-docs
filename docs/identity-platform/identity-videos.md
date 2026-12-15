@@ -1,12 +1,9 @@
 ---
 title: Microsoft identity platform videos
 description: A list of videos about modern authentication and the Microsoft identity platform
-manager: pmwongera
 ms.custom: has-adal-ref
 ms.date: 01/06/2023
-ms.reviewer:
 ms.service: identity-platform
-
 ms.topic: concept-article
 #Customer intent: As a developer, I want to learn about the Microsoft identity platform and its key components and capabilities, so that I can implement secure authentication in my applications using the Microsoft Authentication Libraries (MSAL).
 ---

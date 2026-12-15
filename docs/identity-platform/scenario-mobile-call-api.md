@@ -1,10 +1,7 @@
 ---
 title: Call a web API from a mobile app
 description: Learn how to build a mobile app that calls web APIs. (Call a web API.)
-manager: pmwongera
-ms.custom: 
 ms.date: 05/18/2020
-ms.reviewer: jmprieur
 ms.service: identity-platform
 ms.subservice: workforce
 ms.topic: how-to

@@ -2,12 +2,8 @@
 title: "Quickstart: Add sign-in with Microsoft Identity to an ASP.NET Core web app"
 description: In this quickstart, you learn how an app implements Microsoft sign-in on an ASP.NET Core web app by using OpenID Connect
 ROBOTS: NOINDEX
-manager: pmwongera
-ms.custom:
 ms.date: 11/22/2021
-ms.reviewer: jmprieur
 ms.service: identity-platform
-
 ms.topic: quickstart
 #Customer intent: As an application developer, I want to know how to write an ASP.NET Core web app that can sign in personal accounts, as well as work and school accounts, from any Microsoft Entra instance.
 ---

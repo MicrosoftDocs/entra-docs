@@ -2,7 +2,6 @@
 title: 'Best practices for securely deploying Microsoft Entra ID Governance '
 description: This article provides best practices for securing deploying Microsoft Entra ID Governance.
 services: entra-id-governance
-documentationcenter: ''
 ms.topic: best-practice
 ms.date: 04/09/2025
 ms.custom: sfi-ga-nochange

@@ -1,14 +1,10 @@
 ---
 title: Create a REST API for the OnTokenIssuanceStart event in Azure Functions
 description: Learn how to use the Authentication events trigger for Azure Functions library to create a trigger function that uses the token issuance start event.  
-manager: pmwongera
-ms.custom: 
 ms.date: 05/04/2025
-ms.reviewer: stsoneff
 ms.service: identity-platform
 ms.topic: how-to
 zone_pivot_groups: custom-auth-extension
-
 #Customer intent: As a developer, I want to create an Azure Function app with for a token issuance start event using the Azure Functions client library for .NET, and deploy it to the Azure portal, or create the app directly on the Azure portal.
 ---
 

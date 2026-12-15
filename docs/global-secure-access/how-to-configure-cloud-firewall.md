@@ -7,7 +7,6 @@ ms.date: 04/17/2026
 ms.custom: it-pro
 ms.reviewer: shkhalid
 ai-usage: ai-assisted
-
 #customer intent: As a Global Secure Access administrator, I want to learn how to configure and use cloud firewall to protect against unauthorized internet access from branch offices using Remote Networks for Internet Access.
 ---
 

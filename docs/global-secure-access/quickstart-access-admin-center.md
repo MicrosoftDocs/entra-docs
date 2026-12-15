@@ -4,9 +4,7 @@ description: Learn how to access the Global Secure Access area of the Microsoft 
 ms.topic: quickstart
 ms.date: 03/13/2026
 ai-usage: ai-assisted
-
 #customer intent: As a decision maker, I want learn how to access the Global Secure Access area of the Microsoft Entra admin center so that I can understand how to configure and use the product.
-
 ---
   
 # Quickstart: Access the Global Secure Access area of the Microsoft Entra admin center

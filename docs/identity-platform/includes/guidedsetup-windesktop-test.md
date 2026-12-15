@@ -1,12 +1,9 @@
 ---
 title: include file
 description: include file
-manager: pmwongera
-editor: ''
 ms.service: identity-platform
 ms.topic: include
 ms.date: 04/10/2019
-ms.reviewer: jmprieur
 ms.custom: include file, sfi-image-nochange
 ---
 

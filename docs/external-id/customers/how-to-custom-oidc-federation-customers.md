@@ -6,7 +6,6 @@ ms.date: 10/12/2026
 ms.reviewer: brozbab
 ms.custom: it-pro, msecd-doc-authoring-1026
 ai-usage: ai-assisted
-
 #customer intent: As a developer, devops, or it administrator, I want to learn how to add an OpenID Connect identity provider for my external tenant.
 ---
 # Add OpenID Connect as an external identity provider

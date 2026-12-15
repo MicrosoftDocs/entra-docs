@@ -1,9 +1,11 @@
 ---
 title: Enable and support passkeys in Authenticator for Microsoft Entra ID
 description: Learn about Authenticator-specific requirements, configuration, and troubleshooting for passkeys in Microsoft Authenticator for Microsoft Entra ID.
+author: shivani-gupta7
+ms.author: guptashi
 ms.topic: how-to
-ms.date: 10/02/2026
-ms.reviewer: mjsantani, guptashi, tilarso
+ms.date: 11/18/2026
+ms.reviewer: mjsantani, guptashi
 ms.collection: M365-identity-device-management
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-108
 ai-usage: ai-assisted
@@ -32,7 +34,7 @@ Before you follow the steps in this article, enable passkeys and create a passke
     iOS | `cable.auth.com`<br>`app-site-association.cdn-apple.com`<br>`app-site-association.networking.apple`
 
   > [!NOTE]
-  > On iOS, users can only register attested passkeys directly in the Authenticator app. On Android, users can register attested passkeys directly in the Authenticator app and by using a cross-device registration flow.
+  > Users can't use cross-device registration if you enable attestation.
 
 To learn more about FIDO2 support, see [Support for FIDO2 authentication with Microsoft Entra ID](concept-fido2-compatibility.md).
 
@@ -88,7 +90,7 @@ When attestation is enabled, Microsoft Entra ID verifies the legitimacy of the p
 > [!NOTE]
 > For both iOS and Android, Authenticator attestation relies upon Apple and Google services to verify the authenticity of the Authenticator app. Heavy service usage can make passkey registration fail, and users might need to try again. If Apple and Google services are down, Authenticator attestation blocks registration that requires attestation until services are restored. To monitor the status of Google Play Integrity service, see [Google Play Status Dashboard](https://status.play.google.com/). To monitor the status of the iOS App Attest service, see [System Status](https://developer.apple.com/system-status/).
 
-On iOS, users can only register attested passkeys directly in the Authenticator app. On Android, users can register attested passkeys directly in the Authenticator app and by using a cross-device registration flow.
+Users can only register attested passkeys directly in the Authenticator app. Cross-device registration flows don't support registration of attested passkeys.
 
 ## Authenticator AAGUIDs
 
@@ -196,14 +198,12 @@ Here are some workarounds:
 
   <sup>1</sup>For users to register new sign-in methods, your grant control for the mobile policy needs to match your Conditional Access policy to register [Security info](https://mysignins.microsoft.com/security-info).
 
-- You can exclude the **Microsoft Authenticator Credential Registration** resource from the Conditional Access policy.
+- [Available for testing starting Jan 30, 2027] You can exclude the **Microsoft Authenticator Credential Registration** resource from the Conditional Access policy. To use this resource for passkey registration, you must also opt in users by using the Microsoft Graph API.
 
   > [!NOTE]
-  > The Microsoft Authenticator Credential Registration resource will be available in November 2026. Before you can exclude the resource from a Conditional Access policy, you must provision the Microsoft Authenticator Credential Registration enterprise application in your tenant.
+  > The Microsoft Authenticator Credential Registration resource will be available in Jan 2027. It won't be available for testing until Jan 30, 2027. Before you can exclude the resource from a Conditional Access policy, you must provision the Microsoft Authenticator Credential Registration enterprise application in your tenant.
 
-  As a Cloud Application Administrator or Application Administrator:
-
-  1. Manually provision the **Microsoft Authenticator Credential Registration** app by using one of the [supported methods for creating an enterprise application from a multitenant app](/entra/identity/enterprise-apps/create-service-principal-cross-tenant?pivots=ms-graph). Use the following details:
+  1. As a **Cloud Application Administrator** or **Application Administrator**, manually provision the **Microsoft Authenticator Credential Registration** app by using one of the [supported methods for creating an enterprise application from a multitenant app](~/identity/enterprise-apps/create-service-principal-cross-tenant.md?pivots=ms-graph). Use the following details:
 
       - **App ID**: `6aa00308-ea33-4caa-90d6-ae905d8cb51b`
       - **Required role**: Cloud Application Administrator or Application Administrator
@@ -216,7 +216,22 @@ Here are some workarounds:
       }
       ```
 
-  1. After you provision the app, **Microsoft Authenticator Credential Registration** appears as a resource in Conditional Access. Exclude it from any Conditional Access policies scoped to **All resources** to unblock passkey registration in Microsoft Authenticator.
+  1. As a **Conditional Access Administrator**, opt in users to the dedicated registration resource. In Microsoft Graph Explorer, use the `Policy.ReadWrite.ConditionalAccess` permission to make a `PATCH` request to `https://graph.microsoft.com/beta/identity/conditionalAccess/settings` with the following body:
+
+      ```json
+      {
+        "authenticatorPasskeyRegistrationResourceMapping": {
+          "isEnabled": true,
+          "includeUsers": ["All"]
+        }
+      }
+      ```
+
+      To opt in selected users instead, replace `"All"` with their tenant user object IDs. Updating `includeUsers` replaces the existing list.
+
+  1. This workaround requires Microsoft Authenticator version **6.2607.4697 or later** for Android and version **6.8.56 or later** for iOS.
+
+  1. As a **Conditional Access Administrator**, exclude **Microsoft Authenticator Credential Registration** from the Conditional Access policies scoped to **All resources** that block passkey registration.
 
 > [!NOTE]
 > With any workaround, users must also satisfy any Conditional Access policy that targets **Register security info** or they can't register the passkey. If you have other conditions set up with the **All resources** policies, those conditions must be met when the passkey is registered.

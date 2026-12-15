@@ -1,7 +1,6 @@
 ---
 title: Provide risk feedback in Microsoft Entra ID Protection
 description: How and why should you provide feedback on ID Protection risk detections.
-
 ms.topic: how-to
 ms.date: 05/27/2025
 ms.reviewer: cokoopma

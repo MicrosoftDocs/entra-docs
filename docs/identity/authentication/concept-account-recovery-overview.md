@@ -9,9 +9,7 @@ ms.date: 11/13/2026
 author: rogulati
 ms.author: rogulati
 ai-usage: ai-assisted
-
 #customer intent: As an identity administrator, I want to understand how account recovery works in Microsoft Entra ID so that I can evaluate whether to deploy it for users who lose all their authentication methods.
-
 ---
 
 # Account recovery overview in Microsoft Entra ID
