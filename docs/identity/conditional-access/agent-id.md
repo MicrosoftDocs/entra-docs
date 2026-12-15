@@ -5,10 +5,11 @@ author: gracenagy
 ms.author: gracenagy
 ms.service: entra-id
 ms.topic: concept-article
-ms.date: 07/31/2026
+ms.date: 11/11/2026
 ms.reviewer: yoelhor, kvenkit
-ms.custom: msecd-doc-authoring-1017
+ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-assisted
+# Customer intent: As an identity and security administrator, I want to identify the agent's access pattern and policy subject so that I can choose the correct Conditional Access guidance.
 ---
 
 # Conditional Access for agents
@@ -75,7 +76,7 @@ Agents can access Microsoft Entra-protected resources using one of the following
 
 | If the agent                                                         | Access pattern                                                        | Policy target                              | Guidance                                                                           |
 | -------------------------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------------------ | ---------------------------------------------------------------------------------- |
-| Accesses downstream resources for a signed-in user                   | On-behalf-of (OBO), also known as delegated access                    | Users and groups                           | [Agent OAuth flows: On-behalf-of](../../agent-id/agent-on-behalf-of-oauth-flow.md) |
+| Accesses resources on behalf of a human user                          | Delegated access                                                      | Users and groups                           | [Secure assistive agents with Conditional Access (preview)](policy-assistive-agents.md); [OAuth on-behalf-of flow](../../agent-id/agent-on-behalf-of-oauth-flow.md) for that specific implementation |
 | Accesses resources with its own agent identity and no signed-in user | Application-only, also known as client credentials or app-only access | Agent identity or agent identity blueprint | [Secure autonomous agents with Conditional Access](policy-autonomous-agents.md)    |
 | Accesses resources through its own user account                      | Agent-user access                                                     | Agent's user account                       | [Secure agents that act as users with Conditional Access](policy-agent-user.md)    |
 
@@ -85,14 +86,16 @@ An agent can use more than one access pattern. Create separate policies for each
 
 ### Agents that act on behalf of a user
 
-The most common access pattern is the on-behalf-of (OBO) flow. In the OBO flow, a user signs in to an agent application. The agent accesses downstream resources with the user's identity and delegated permissions. For example, when an agent reads your emails, it accesses your mailbox *on your behalf*. For more information about how the OBO flow works for agents, see [Agent OAuth flows: On-behalf-of](../../agent-id/agent-on-behalf-of-oauth-flow.md).
+In delegated access, an agent accesses resources with a human user's identity and delegated permissions. The human user is the token subject. Conditional Access evaluates policies assigned to that **user**. Assignments can target the user directly, through a group, or through another supported user-targeting mechanism. Selecting an agent identity as the policy subject doesn't cover agent requests made on behalf of the user.
+
+Assistive agents use this access model and can run locally or in the cloud. Assistive-agent protections in Microsoft Entra Conditional Access are in preview. They add a layer of protection and more precise scoping alongside existing user policies. For example, an additional policy can block access through a supported high-risk assistive agent. The user's direct access remains subject to applicable user policies. For configuration guidance, see [Secure assistive agents with Conditional Access (preview)](policy-assistive-agents.md).
 
 > [!NOTE]
-> The on-behalf-of flow is also known as delegated access. "On-behalf-of" describes the authentication flow, not the type of agent. These interactive agents involve a user interface for human interaction. Any agent can use this flow when a signed-in user is present and the agent needs to access resources with that user's identity and permissions.
+> Acting on behalf of a user describes the access relationship. The OAuth on-behalf-of (OBO) flow is a specific authentication flow, not a type of agent. Not all delegated access uses this flow.
 
-In this flow, the agent can't reuse the user's original token because it was issued for a different audience. Instead, the agent uses the OBO flow to exchange tokens with Microsoft Entra ID, obtaining a new token scoped to the target resource. This token exchange is also evaluated by Conditional Access, letting admins enforce granular controls over which resources agents can access on behalf of the user.
+The most common access pattern is the on-behalf-of (OBO) flow. In this flow, a user signs in to an agent application.
 
-Because the signed-in user is the token subject in this flow, Conditional Access evaluates policies assigned to that **user**, whether the user is targeted directly, through a group, or through another supported user-targeting mechanism. Selecting an agent identity as the policy subject doesn't cover agent requests made on behalf of the user.
+The agent can't reuse the user's original token because it was issued for a different audience. Instead, the agent uses the OBO flow to exchange tokens with Microsoft Entra ID, obtaining a new token scoped to the target resource. This token exchange is also evaluated by Conditional Access, letting admins enforce granular controls over which resources agents can access on behalf of the user. For more information about this specific flow, see [Agent OAuth flows: On-behalf-of](../../agent-id/agent-on-behalf-of-oauth-flow.md).
 
 <a name='agents-acting-as-an-application'></a>
 
@@ -153,6 +156,8 @@ As the number of agent identities grows, individually managing each one across e
 For a policy example, see [Allow approved agents by using custom security attributes](policy-autonomous-agents.md#use-custom-security-attributes).
 
 ## Boundaries and limitations
+
+Assistive-agent conditions apply only to supported authentication paths that pass agent identity to Microsoft Entra. Discovering an agent or assigning it an Agent ID doesn't, by itself, establish this coverage. If agent identity isn't available and assistive-agent conditions don't apply, applicable user-based policies continue to govern the request. For more information, see [Supported scenarios and limitations for assistive-agent policies](policy-assistive-agents.md#supported-scenarios-and-limitations).
 
 Conditional Access policies don't apply when:
 

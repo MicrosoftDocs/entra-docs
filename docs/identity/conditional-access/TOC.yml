@@ -98,6 +98,8 @@
     href: howto-target-agent-identities.md
   - name: Secure agents
     items:
+    - name: Secure assistive agents (preview)
+      href: policy-assistive-agents.md
     - name: Secure autonomous agents
       href: policy-autonomous-agents.md
     - name: Secure agents that act as users
