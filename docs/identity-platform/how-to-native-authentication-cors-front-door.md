@@ -2,8 +2,8 @@
 title: Configure an Azure Front Door CORS proxy
 description: Adapt the Azure Front Door CORS proxy template for Embedded native authentication with a custom-domain authority, explicit browser policy, and uncached API routes.
 ms.topic: how-to
-ms.custom: msecd-doc-authoring-1030
-ms.date: 11/13/2026
+ms.custom: msecd-doc-authoring-1026
+ms.date: 12/15/2026
 ai-usage: ai-generated
 #customer intent: As an application developer, I want a custom-domain CORS edge so that my browser application can call the Native Authentication API without changing its transaction contract.
 ---
@@ -11,6 +11,8 @@ ai-usage: ai-generated
 # Configure an Azure Front Door CORS proxy for embedded native authentication
 
 Configure Cross-Origin Resource Sharing (CORS) on your tenant's verified custom authentication domain with Azure Front Door. Start with a configured app and tenant domain setup. The edge forwards preflight and credential requests to the service; it doesn't need a separate origin just to answer `OPTIONS`.
+
+Use this approach for production browser applications that need CORS policy at the custom-domain edge. Before production use, complete the deployment validation and operational review described in this guide.
 
 Use these CORS rules for single-page applications with Embedded native authentication and Bring Your Own UX (BYO UX) websites. Android and iOS apps using native HTTP transports don't require CORS configuration.
 
@@ -292,7 +294,7 @@ Supply the tenant and DNS values, then connect the verified custom domain to thi
 1. In the Azure portal, open the Front Door profile's **Domains** page. Confirm domain validation, endpoint and route association, and the managed certificate are ready before sending authentication traffic. Use the actual DNS zone's relative record name if your DNS provider expects it.
 1. Configure the application with the adapted `CORS_PROXY_ENDPOINT`, such as `https://login.contoso.com/<tenant-GUID>`. For this edge deployment, the service authority and browser transport prefix have the same value: use it for `auth.authority` and `customAuth.authApiProxyUrl`, and add the custom domain host to `auth.knownAuthorities`.
 
-Don't use `FRONTDOOR_ENDPOINT`, the managed service-origin host, or the old `onmicrosoft.com` path as the application's service authority. The JavaScript SDK retains absolute HAL URLs: valid links already use the custom domain and receive its CORS policy. `authApiProxyUrl` doesn't rewrite them.
+Don't use `FRONTDOOR_ENDPOINT`, the managed service-origin host, or the old `onmicrosoft.com` path as the application's service authority. Requests use the configured custom domain and receive its CORS policy.
 
 For a custom client, validate absolute and relative service-returned links against the custom domain and tenant-GUID prefix. Preserve the remaining path, query, method IDs, and current continuation token. For an SDK client, verify that its requests stay on this custom-domain route and check how it validates returned links.
 

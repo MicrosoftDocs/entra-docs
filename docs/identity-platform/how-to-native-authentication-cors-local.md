@@ -2,15 +2,15 @@
 title: Configure a local CORS proxy for Embedded native authentication
 description: Configure a loopback CORS proxy for Embedded native authentication with a custom-domain upstream and bounded request forwarding.
 ms.topic: how-to
-ms.custom: msecd-doc-authoring-1030
-ms.date: 11/13/2026
+ms.custom: msecd-doc-authoring-1026
+ms.date: 12/16/2026
 ai-usage: ai-generated
 #customer intent: As an application developer, I want a local CORS proxy so that I can develop a browser integration with native authentication.
 ---
 
 # Configure a local CORS proxy for embedded native authentication
 
-Configure a local Cross-Origin Resource Sharing (CORS) proxy for direct API or custom-client development. Start with a configured app and your tenant's verified custom authentication domain. The examples adapt the JavaScript sample's proxy files; they don't change how the SDK handles absolute HAL links. Keep the proxy on your development computer.
+Configure a local Cross-Origin Resource Sharing (CORS) proxy for browser development with Embedded native authentication. Start with a configured app and your tenant's verified custom authentication domain. The examples support V2 operations and adapt the JavaScript sample's proxy files. Keep the proxy on your development computer for local development and debugging, not shared test environments or production.
 
 CORS applies to browser API calls from single-page applications with Embedded native authentication and Bring Your Own UX (BYO UX) websites. Native Android and iOS HTTP clients don't need this CORS proxy.
 
@@ -26,14 +26,13 @@ CORS applies to browser API calls from single-page applications with Embedded na
 
 - An external tenant and a [configured application](how-to-native-authentication-configure-app.md).
 - A [tenant-verified custom authentication domain](~/external-id/customers/how-to-custom-url-domain.md), such as `login.contoso.com`, and the tenant GUID.
-- Node.js 22 and npm 10, or a supported sample toolchain from the [SDK quickstart](quickstart-native-authentication.md).
-- The React Next.js sample from the [SDK quickstart](quickstart-native-authentication.md), for its local proxy files.
-- A browser client that can validate and route service links through this transport.
-- Ports 3000 and 3001 available for the application and proxy.
+- Node.js and npm versions that meet the [Angular prerequisites](tutorial-native-authentication-angular.md#prerequisites) or [React Next.js prerequisites](tutorial-native-authentication-react.md#prerequisites) for your chosen sample.
+- An Angular or React Next.js sample checkout from the [JavaScript sample repository](https://github.com/Azure-Samples/ms-identity-ciam-native-javascript-samples).
+- Port 3001 available for the proxy.
 
 ## Create the local proxy
 
-The [sample revision](https://github.com/Azure-Samples/ms-identity-ciam-native-javascript-samples/tree/49c4e250a1e6eb97e2b813e9fce6670c996a2808/typescript/native-auth/react-nextjs-sample) includes `proxy.config.js` and `cors.js`. Apply the following changes in your local sample checkout.
+The [sample revision](https://github.com/Azure-Samples/ms-identity-ciam-native-javascript-samples/tree/49c4e250a1e6eb97e2b813e9fce6670c996a2808/typescript/native-auth/react-nextjs-sample) includes `proxy.config.js` and `cors.js`. Apply the following changes in your local Angular or React Next.js sample checkout.
 
 1. Replace `proxy.config.js` with the following configuration. Replace the example custom domain and tenant GUID with your values.
 
@@ -110,13 +109,23 @@ The [sample revision](https://github.com/Azure-Samples/ms-identity-ciam-native-j
             const split = raw.indexOf("?");
             const path = split < 0 ? raw : raw.slice(0, split);
             const query = split < 0 ? "" : raw.slice(split);
-            if (!path.startsWith(`${config.localApiPath}/`) ||
-                /[\\#\u0000-\u0020]/.test(raw) || /%(2f|5c|25)/i.test(path)) {
+            if (/[\\#\u0000-\u0020]/.test(raw) || /%(2f|5c|25)/i.test(path)) {
                 return reply(400, "proxy_path_rejected");
             }
-            const apiPath = path.slice(config.localApiPath.length);
-            const target = new URL(`${authority.href}${apiPath}${query}`);
-            if (target.pathname !== `${tenantPath}${apiPath}` ||
+            let apiPath;
+            let targetPath;
+            if (path.startsWith(`${config.localApiPath}/`)) {
+                apiPath = path.slice(config.localApiPath.length);
+                targetPath = `${tenantPath}${apiPath}`;
+            } else if (path.slice(0, tenantPath.length + 1).toLowerCase() ===
+                `${tenantPath}/`.toLowerCase()) {
+                apiPath = path.slice(tenantPath.length);
+                targetPath = path;
+            } else {
+                return reply(400, "proxy_path_rejected");
+            }
+            const target = new URL(`${authority.origin}${targetPath}${query}`);
+            if (target.pathname !== targetPath ||
                 target.search !== query || target.hash) {
                 return reply(400, "proxy_path_rejected");
             }
@@ -204,19 +213,28 @@ The 1-MiB body bound and 30-second upstream deadline are local proxy limits, not
 
 ## Start the proxy
 
-Run the application and proxy in separate terminals in the sample directory. The transport helper in the next section is for a direct API or custom client, not an automatic change to the SDK's network implementation.
+Start the proxy from the sample directory and keep its terminal running. The example binds to the loopback address `127.0.0.1` on port 3001.
 
-1. Start the proxy:
+- Run the proxy script:
 
     ```bash
     npm run cors
     ```
 
-1. In another terminal, run `npm run dev` for the React Next.js sample. Open `http://localhost:3000`.
-
 ## Route the browser's requests
 
-Use the local proxy for browser transport without changing the service authority. The JavaScript SDK's `customAuth.authApiProxyUrl` doesn't remap absolute HAL links, and it has no supported URL-rewrite setting. Setting that option alone therefore doesn't route every SDK request through localhost. For SDK integration, use [CORS policy on the custom-domain edge](how-to-native-authentication-cors-front-door.md) and see [SDK compatibility](how-to-migrate-native-authentication-v1-v2.md#sdk-compatibility).
+Use the local proxy for browser transport without changing the service authority. The JavaScript SDK resolves returned HAL links, including absolute links, against the origin of `customAuth.authApiProxyUrl`, preserving their paths and query strings. For production SDK integration, use [CORS policy on the custom-domain edge](how-to-native-authentication-cors-front-door.md) and see [SDK compatibility](how-to-migrate-native-authentication-v1-v2.md#sdk-compatibility).
+
+1. Open `src/app/config/auth-config.ts` for Angular or `src/config/auth-config.ts` for React Next.js. Keep `auth.authority` set to your external tenant's service authority.
+1. Set `customAuth.authApiProxyUrl` to `http://localhost:3001/api`.
+
+The proxy handles both the SDK's initial requests and requests that follow service-returned links for the configured tenant. No custom transport helper is required for SDK calls.
+
+For example, a request to `http://localhost:3001/<tenant-GUID>/api/v2.0/signin/start` forwards to `https://<custom-domain>/<tenant-GUID>/api/v2.0/signin/start`, with the query string preserved.
+
+### Direct API clients
+
+For a custom client that calls the API without the SDK, use the following transport helper.
 
 1. Configure your custom client's service authority as `https://<tenant-verified-custom-domain>/<tenant-GUID>`, matching `proxy.config.js`. Keep `http://localhost:3001/api` as a separate transport prefix.
 1. Route requests through a checked transport helper such as the following. Replace the example authority with your configured authority. Use the helper from your custom client's API calls; it doesn't intercept or modify SDK calls.
@@ -234,7 +252,10 @@ Use the local proxy for browser transport without changing the service authority
             /(?:^|\/)(?:\.|%2e){1,2}(?:\/|$)/i.test(rawPath)) {
             throw new Error("Ambiguous service link.");
         }
-        const selected = new URL(href, `${serviceAuthority.href}/`);
+        const selected = new URL(
+            href.startsWith(`${serviceAuthority.pathname.slice(1)}/`) ? `/${href}` : href,
+            `${serviceAuthority.href}/`
+        );
         const query = href.includes("?") ? href.slice(href.indexOf("?")) : "";
         const prefix = `${serviceAuthority.pathname}/`;
         if (selected.protocol !== "https:" || selected.origin !== serviceAuthority.origin ||
@@ -275,21 +296,18 @@ For example, `https://login.contoso.com/<tenant-GUID>/api/v2.0/signin/start` map
 
 This implementation answers validated preflight locally with HTTP `204`. The service can also answer native `OPTIONS` with an empty HTTP `200`, but doesn't supply the allowed-origin policy. Verify the browser-to-proxy exchange, including the status and required CORS response headers.
 
-1. Open the browser's developer tools and confirm that your custom client's authentication requests use the local proxy, including requests selected through absolute and relative service links.
 1. Check preflight for JSON `POST`, password-update `PUT`, and the headers your client sends. Confirm an exact `Access-Control-Allow-Origin`, the allowed method and headers, and no `Access-Control-Allow-Credentials`.
-1. Complete the journeys your app implements, including authorization challenge, form-encoded token exchange, additional authentication, and password-reset polling. Confirm that returned links stay on the configured tenant route.
 1. Check that an unapproved origin, an unsupported requested header, another tenant path, and an unsupported method fail without an upstream credential request.
-1. Confirm that non-success responses reach the app with their status, body, and applicable retry guidance intact. Don't automatically replay credentials after an ambiguous failure.
+1. Confirm that the proxy preserves upstream non-success status codes, response bodies, and applicable retry headers.
 1. Confirm that a redirect or unreachable upstream produces an explicit proxy failure. Check `Cache-Control: no-store` and keep authentication bodies out of diagnostics.
 
 Don't change the loopback binding to publish this development server. For shared hosting, use a deployment that meets the [shared proxy contract](concept-native-authentication-cors.md#proxy-contract).
 
 ## Clean up resources
 
-End the local test by signing out and stopping both processes.
+Stop the proxy when you finish local testing.
 
-1. Sign out of the sample.
-1. Stop its application and proxy processes in their terminals.
+- Stop the proxy process in its terminal.
 
 Keep credentials and authentication responses out of saved diagnostics.
 
@@ -297,3 +315,4 @@ Keep credentials and authentication responses out of saved diagnostics.
 
 - [Embedded native authentication CORS concepts](concept-native-authentication-cors.md).
 - [Configure an app for Embedded native authentication](how-to-native-authentication-configure-app.md).
+- [JavaScript SDK quickstart](quickstart-native-authentication.md).

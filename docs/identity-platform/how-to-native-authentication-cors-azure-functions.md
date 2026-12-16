@@ -2,8 +2,8 @@
 title: Configure an Azure Functions CORS proxy
 description: Adapt and deploy the Azure Functions CORS proxy sample for Embedded native authentication with a tenant-verified custom-domain authority.
 ms.topic: how-to
-ms.custom: msecd-doc-authoring-1030
-ms.date: 11/13/2026
+ms.custom: msecd-doc-authoring-1026
+ms.date: 12/15/2026
 ai-usage: ai-generated
 #customer intent: As an application developer, I want an Azure Functions CORS proxy so that my browser application can call the Native Authentication API through a bounded transport.
 ---
@@ -11,6 +11,8 @@ ai-usage: ai-generated
 # Configure an Azure Functions CORS proxy for embedded native authentication
 
 Use an Azure Functions HTTP trigger for Cross-Origin Resource Sharing (CORS) between your custom browser client and the Native Authentication API. Start with a configured app and tenant-verified custom domain. This guide adapts the sample's handler and configuration, then deploys its Flex Consumption infrastructure.
+
+Use the adapted handler for Native Authentication V2 browser applications in hosted, non-production test environments. It isn't appropriate for production as provided.
 
 CORS applies to browser API calls from single-page applications with Embedded native authentication and Bring Your Own UX (BYO UX) websites. Native Android and iOS HTTP clients don't need this CORS proxy.
 
@@ -54,7 +56,7 @@ Use the [sample revision](https://github.com/Azure-Samples/ms-identity-extid-cor
 
 ## Configure preflight and forwarding
 
-The pinned handler constructs a `ciamlogin.com` host and an `onmicrosoft.com` tenant path from `TENANT_SUBDOMAIN`. That isn't the current custom-domain/GUID authority contract. Keep the sample's HTTP trigger and Axios transport, but change the authority and forwarding policy.
+The pinned handler constructs a `ciamlogin.com` host and an `onmicrosoft.com` tenant path from `TENANT_SUBDOMAIN`. This guide instead uses a tenant-verified custom-domain/GUID authority. Keep the sample's HTTP trigger and Axios transport, but change the authority and forwarding policy.
 
 1. Replace `src\functions\httpProxyFunction.js` with the following handler. `SERVICE_AUTHORITY` and `CORS_ALLOWED_ORIGIN` are settings added by this guide, not settings supplied by the unchanged sample.
 
@@ -71,6 +73,7 @@ The pinned handler constructs a `ciamlogin.com` host and an `onmicrosoft.com` te
         new URL(allowedOrigin).origin !== allowedOrigin) {
         throw new Error("Configure an HTTPS custom authority, tenant GUID, and exact browser origin.");
     }
+    const tenantPathPattern = /^\/(?:[^/]+\.onmicrosoft\.com|[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12})(?:\/|$)/i;
     const allowedHeaders = [
         "content-type", "accept", "client-request-id",
         "x-client-sku", "x-client-ver", "x-client-os", "x-client-cpu",
@@ -119,14 +122,17 @@ The pinned handler constructs a `ciamlogin.com` host and an `onmicrosoft.com` te
                     /[\\\u0000-\u0020]/.test(path) || /%(2f|5c|25)/i.test(path)) {
                     return fail(400, "proxy_path_rejected");
                 }
-                const target = new URL(`${authority.href}${path}${incoming.search}`);
-                if (target.pathname !== `${authority.pathname}${path}` ||
+                const tenantPrefix = path.match(tenantPathPattern)?.[0];
+                const apiPath = tenantPrefix ? `/${path.slice(tenantPrefix.length)}` : path;
+                const targetPath = tenantPrefix ? path : `${authority.pathname}${path}`;
+                const target = new URL(`${authority.origin}${targetPath}${incoming.search}`);
+                if (target.pathname !== targetPath ||
                     target.search !== incoming.search || target.hash) {
                     return fail(400, "proxy_path_rejected");
                 }
                 const method = request.method === "OPTIONS"
                     ? request.headers.get("access-control-request-method") : request.method;
-                if (!allows(path, method)) {
+                if (!allows(apiPath, method)) {
                     return fail(405, "proxy_method_or_path_rejected");
                 }
                 if (request.method === "OPTIONS") {
@@ -187,7 +193,7 @@ The pinned handler constructs a `ciamlogin.com` host and an `onmicrosoft.com` te
     ```
 
 1. If your application uses additional API headers, review and add their exact names to `allowedHeaders`. Don't add browser cookies, bearer authorization, function keys, or proxy credentials. The handler forwards the validated `Origin` consistently for native and OAuth calls.
-1. Keep `extensions.http.routePrefix` set to `""` in `host.json`. The browser-facing paths are `/api/v2.0/...` and `/oauth2/v2.0/...`; the handler adds the configured tenant authority.
+1. Keep `extensions.http.routePrefix` set to `""` in `host.json`. The handler preserves paths prefixed with a tenant GUID or an `onmicrosoft.com` tenant name. If neither prefix is present, it prepends the tenant-GUID path configured in `SERVICE_AUTHORITY`.
 
 The handler answers validated preflight locally with HTTP `204`; it doesn't invoke an authentication operation. The service also supports empty HTTP `200` native preflight, without an additional feature flag. Neither behavior supplies your origin policy automatically.
 
@@ -269,11 +275,12 @@ Supply your own nonsecret domain and origin values, then deploy the adapted proj
     ```
 
 1. Select the subscription and a supported location when prompted. Record the HTTPS endpoint printed for the `proxy` service. `SERVICE_PROXY_NAME` and `AZURE_FUNCTION_NAME` identify the deployed function app.
-1. Configure your custom client's service authority as the custom-domain/GUID authority. Use the function's HTTPS endpoint as its transport prefix, without a tenant path or an added `/api` prefix. The [local guide's checked transport helper](how-to-native-authentication-cors-local.md#route-the-browsers-requests) can use this endpoint as `proxyPrefix`.
+1. For a direct API client, configure its service authority as the custom-domain/GUID authority. Use the function's root HTTPS endpoint as its transport prefix. The [local guide's checked transport helper](how-to-native-authentication-cors-local.md#direct-api-clients) can use this endpoint as `proxyPrefix`.
+1. For JavaScript SDK applications, keep `auth.authority` set to your external tenant's custom-domain authority, such as `https://login.contoso.com/<tenant-GUID>`. Set `customAuth.authApiProxyUrl` to the function's root URL, such as `https://<function-host>`.
 
-The function endpoint is a transport prefix, not your service authority. A request to `<function-endpoint>/api/v2.0/signin/start` forwards to `https://<custom-domain>/<tenant-GUID>/api/v2.0/signin/start`. Validate service-returned links against the custom authority before mapping them to this transport.
+The function endpoint is a transport prefix, not your service authority. A request to `<function-endpoint>/api/v2.0/signin/start` forwards to `https://<custom-domain>/<tenant-GUID>/api/v2.0/signin/start`. For direct API clients, validate service-returned links against the custom authority before mapping them to this transport.
 
-The JavaScript SDK's `customAuth.authApiProxyUrl` doesn't remap absolute HAL links and has no supported URL-rewrite setting. Setting `authApiProxyUrl` to the Functions endpoint alone doesn't route all SDK requests through the proxy. For SDK calls that retain absolute service links, configure [CORS policy at the custom-domain edge](how-to-native-authentication-cors-front-door.md).
+The JavaScript SDK resolves returned HAL links, including absolute links, against the proxy origin while preserving their paths and query strings.
 
 ## Verify the deployed proxy
 
@@ -289,7 +296,7 @@ Check the browser-facing endpoint and the complete authentication journey.
 
     Expect HTTP `204`, the exact allowed origin, allowed methods and headers, and no credentials header. Repeat with an unapproved origin or header and confirm rejection.
 
-1. In browser developer tools, check JSON `POST` and password-update `PUT` preflight. Confirm that authorization challenge and token exchange retain their form encoding and that current returned links remain on the configured tenant route.
+1. In browser developer tools, check JSON `POST` and password-update `PUT` preflight. Confirm that authorization challenge and token exchange retain their form encoding, requests that follow returned links use the proxy host, and tenant paths aren't duplicated.
 1. Complete the journeys your app implements, including any additional authentication and password-update polling. Confirm that service errors, status codes, and `Retry-After` reach the client unchanged.
 1. Check that cookies and proxy secrets aren't forwarded, responses have `Cache-Control: no-store`, and diagnostics contain no authentication bodies or full URLs. Check explicit failure behavior without replaying credentials.
 

@@ -3,7 +3,8 @@ title: Create and manage downloadable access review history report
 description: Using Microsoft Entra access reviews, you can download a review history for access reviews in your organization.
 ms.subservice: access-reviews
 ms.topic: how-to
-ms.date: 03/12/2026
+ms.date: 12/16/2026
+ms.custom: msecd-doc-authoring-1026
 #Customer Intent: As an IT admin, I want to create and manage downloadable access review history reports so that I can gain insight into the decisions made during access reviews in my organization.
 ---
 
@@ -36,6 +37,9 @@ Review history and request review history are available for any user if they're 
 ## How to download review history reports
 
 Once a review history report is created, you can download it. All reports that are created are available for download for 30 days in CSV format.
+
+> [!NOTE]
+> Access review data is retained for a rolling 12-month period. Data older than 12 months is unavailable.
 
 1. Select **Review History** under **Identity Governance**. All review history reports that you created are available.
 1. Select the report you wish to download.

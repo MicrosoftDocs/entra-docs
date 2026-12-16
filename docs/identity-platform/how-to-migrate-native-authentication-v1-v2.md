@@ -2,7 +2,7 @@
 title: Migrate Embedded native authentication from V1 to V2
 description: Update a V1 integration for response-driven Embedded native authentication, including SDK interfaces, authorization, attributes, errors, and tokens.
 ms.topic: how-to
-ms.date: 12/15/2026
+ms.date: 12/16/2026
 ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-generated
 #customer intent: As an application developer, I want to migrate my V1 integration so that my app follows the V2 authentication contract.
@@ -49,7 +49,7 @@ If you use a custom domain, apply it consistently to OAuth authorization start, 
     - **iOS and macOS:** Create `MSALCIAMAuthority` with the full URL and pass it to `MSALNativeAuthPublicClientApplicationConfig(clientId:authority:challengeTypes:)`. Don't use the `tenantSubdomain` convenience initializer, which constructs the default login host.
     - **JavaScript:** Set `auth.authority` to the full service authority and `auth.knownAuthorities` to an array containing only the verified hostname.
 
-1. For SDK browser calls, set the required `customAuth.authApiProxyUrl` string to the same full custom-domain authority and configure CORS at that edge. This route doesn't use an application proxy's local transport prefix. Apply the [shared proxy contract](concept-native-authentication-cors.md#proxy-contract) for origins, preflight, SDK headers, and success and error responses.
+1. For JavaScript SDK calls from browser applications, configure a CORS proxy to handle cross-origin requests. See [Native authentication CORS concepts](concept-native-authentication-cors.md) for requirements and proxy configuration guidance.
 1. For direct HTTP integration, resolve relative returned links against the service authority. Before sending credentials or continuation tokens, reject an unexpected hostname or tenant path. If your browser integration uses proxy transport mapping, apply it only after validating the service destination.
 
 CORS and proxy configuration apply to cross-origin browser calls from SPAs with Embedded native authentication and BYO UX websites. Android and iOS apps using native HTTP transports call their configured service authority directly and don't need a CORS proxy. For these non-browser clients, retain the SDK's documented authority configuration if you don't use a custom domain. Validate returned links against the configured authority in either case.
@@ -62,13 +62,13 @@ Use a Microsoft Authentication Library (MSAL) release that supports the V2 inter
 | --- | --- | --- |
 | **Android** | [MSAL for Android](https://github.com/AzureAD/microsoft-authentication-library-for-android/) (`com.microsoft.identity.client:msal`) 8.7.0 or later. | `INativeAuthPublicClientApplication.signInV2`, `signUpV2`, and `resetPasswordV2`; unified `NativeAuthResultV2` results. |
 | **iOS and macOS** | Use the latest stable release of [MSAL for iOS and macOS](https://github.com/AzureAD/microsoft-authentication-library-for-objc/releases). | `MSALNativeAuthPublicClientApplication` V2 entry points; scenario-specific parameter types, shared `MSALNativeAuthFlowDelegate`, and typed per-state delegates. |
-| **JavaScript and TypeScript** | [MSAL for JavaScript releases](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases) (`@azure/msal-browser`) 5.29.1 or later. | `ICustomAuthPublicClientApplicationV2` with `signInV2`, `signUpV2`, and `resetPasswordV2`; use the matching V2 input, result, and state types. |
+| **JavaScript and TypeScript** | [MSAL for JavaScript releases](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases) (`@azure/msal-browser`). | `ICustomAuthPublicClientApplicationV2` with `signInV2`, `signUpV2`, and `resetPasswordV2`; use the matching V2 input, result, and state types. |
 
 Display only methods returned for the transaction. Use the shared [method and journey matrix](../external-id/customers/concept-supported-features-customers.md#methods-and-journeys-by-approach) for service capabilities, then check the selected SDK implementation:
 
 - **Android:** Email and SMS strong-auth registration, activation-code submission, and resend are implemented. Other enrollment channels aren't implemented.
 - **Apple:** Registration, verification, and MFA resend have implementations. Use the returned states to identify the methods available for the current transaction.
-- **JavaScript:** The V2 interfaces are experimental and aren't intended for production applications. The package implements method selection, MFA, registration, activation, and resend. Use each returned state to determine the next step.
+- **JavaScript:** The V2 SDK APIs are generally available in MSAL Browser. The package implements method selection, MFA, registration, activation, and resend. Use each returned state to determine the next step.
 
 ### Android migration
 
@@ -100,7 +100,7 @@ For Swift examples, see [Use embedded native authentication V2 in an iOS app](ho
 
 ### JavaScript migration
 
-The factory remains `CustomAuthPublicClientApplication.create(customAuthConfig)` and returns `ICustomAuthPublicClientApplicationV2`. The [unified JavaScript samples](https://github.com/Azure-Samples/ms-identity-ciam-native-javascript-samples) include a React Next.js sample that demonstrates the matching V2 interfaces.
+The factory remains `CustomAuthPublicClientApplication.create(customAuthConfig)` and returns `ICustomAuthPublicClientApplicationV2`. The [JavaScript SDK overview](concept-native-authentication-javascript-sdk.md) describes the shared state and error contract. The [unified JavaScript samples](https://github.com/Azure-Samples/ms-identity-ciam-native-javascript-samples/tree/c599ab8c02caa0e7fa63232b9745a6db598ca781/typescript/native-auth) demonstrate the matching V2 interfaces in React Next.js and Angular.
 
 - Replace V1 entry points with `signInV2`, `signUpV2`, and `resetPasswordV2`, passing the intended scopes and claims.
 - Check `result.isFailed()` before inspecting state. Then use `result.isState("stateName")` and retain `result.state`.
@@ -112,7 +112,7 @@ The factory remains `CustomAuthPublicClientApplication.create(customAuthConfig)`
 
 Follow the [React quickstart](quickstart-native-authentication.md#get-the-sample) to set up the sample, configure the custom-domain edge, and select V2. The sample uses the SDK's default scopes without custom claims; supply any required scopes and claims when starting your own journey.
 
-The SDK leaves absolute HAL links unchanged. Links for the configured custom-domain authority reach the same edge without local remapping. Preserve opaque links and follow the [service authority and proxy transport guidance](concept-native-authentication-cors.md#service-authority-and-proxy-transport), rather than repairing links to another authority.
+For browser integrations, the CORS proxy must accept tenant-prefixed service paths and preserve query strings. See [service authority and proxy transport](concept-native-authentication-cors.md#service-authority-and-proxy-transport).
 
 <a id="roll-out-test-journeys"></a>
 
