@@ -100,6 +100,8 @@
           href: how-to-native-authentication-configure-app.md
         - name: SDK quickstart
           href: quickstart-native-authentication.md
+        - name: JavaScript SDK overview
+          href: concept-native-authentication-javascript-sdk.md
         - name: Use embedded native authentication on iOS
           href: how-to-native-authentication-ios.md
         - name: Flow and actions
@@ -174,6 +176,8 @@
               href: tutorial-single-page-app-react-configure-authentication.md
             - name: Sign in users
               href: tutorial-single-page-app-react-sign-in-sign-out.md
+            - name: Embedded native authentication
+              href: tutorial-native-authentication-react.md
         - name: Angular
           items:
             - name: Prepare your app
@@ -182,6 +186,8 @@
               href: tutorial-single-page-apps-angular-sign-in-users-app.md
             - name: Extract user data and test app
               href: tutorial-single-page-apps-angular-extract-user-data.md
+            - name: Embedded native authentication
+              href: tutorial-native-authentication-angular.md
     - name: Samples
       displayName: code samples, example code, code snippets
       href: sample-v2-code.md#single-page-applications
