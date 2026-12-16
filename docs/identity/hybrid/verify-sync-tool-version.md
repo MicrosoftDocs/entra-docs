@@ -4,7 +4,6 @@ description: This article describes the steps to verify the version of the provi
 ms.topic: how-to
 ms.tgt_pltfrm: na
 ms.date: 04/09/2025
-ms.subservice: hybrid
 ---
 
 # Verify your version of the provisioning agent or connect sync

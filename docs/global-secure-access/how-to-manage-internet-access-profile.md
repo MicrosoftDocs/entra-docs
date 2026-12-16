@@ -2,7 +2,7 @@
 title: How to manage the Internet Access profile
 description: Learn how to manage the Internet Access traffic forwarding profile for Microsoft Entra Internet Access.
 ms.topic: how-to
-ms.date: 10/27/2026
+ms.date: 12/15/2026
 ms.subservice: entra-internet-access 
 ms.reviewer: katabish
 ai-usage: ai-assisted
@@ -13,7 +13,7 @@ ai-usage: ai-assisted
 
 ## Overview
 
-The Internet Access traffic forwarding profile routes internet traffic through the Global Secure Access client and remote networks. Enabling this traffic forwarding profile allows users to connect to the internet in a controlled and secure way. You can configure which traffic to include or exclude from Global Secure Access based on IP addresses, IP address ranges, IP subnets, and Fully Qualified Domain Names (FQDNs). You can also deploy Global Secure Access side by side with another Secure Web Gateway (SWG) vendor by using the **Custom Acquire** policy to selectively acquire specific traffic, or the **Agentic Acquire** policy to acquire traffic from local AI agents (such as GitHub Copilot CLI or Claude CLI), while using other vendors for rest of the internet.
+The Internet Access traffic forwarding profile routes internet traffic through the Global Secure Access client and remote networks. Enabling this traffic forwarding profile allows users to connect to the internet in a controlled and secure way. You can configure which traffic to include or exclude from Global Secure Access based on IP addresses, IP address ranges, IP subnets, and Fully Qualified Domain Names (FQDNs). You can also deploy Global Secure Access side by side with another Secure Web Gateway (SWG) vendor by using the **Custom Acquire** policy to selectively acquire specific traffic, or by setting the profile's **Source matching conditions** to **Agents** to acquire traffic from local AI agents only, while using other vendors for the rest of the internet.
 
 ## Prerequisites
 
@@ -24,7 +24,7 @@ To enable the Internet Access forwarding profile for your tenant, you must have:
 
 ## Internet Access traffic forwarding profile policies
 
-View the policies that relate to the Internet Access traffic forwarding profile. There are six policies in total. To view them:
+View the policies that relate to the Internet Access traffic forwarding profile. To view them:
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as a [Global Secure Access Administrator](/azure/active-directory/roles/permissions-reference#global-secure-access-administrator).
 1. Browse to **Global Secure Access** > **Connect** > **Traffic forwarding**.
 1. Select the **View** link in the Internet Access policies section.
@@ -35,7 +35,8 @@ The Internet Access policies include:
 - **Microsoft Traffic Bypass** Contains predefined Microsoft endpoints that are explicitly excluded from the Internet traffic profile and are instead acquired using Microsoft traffic profile. You can't change rules in this policy.
 - **Custom Acquire** Contains user-defined traffic/endpoints that are explicitly *acquired* by the Internet traffic profile. Unlike the **Default Acquire** policy, which is limited to ports 80 and 443 over TCP, Custom Acquire lets you selectively acquire traffic for specific IP addresses, IP address ranges, IP subnets, and Fully Qualified Domain Names (FQDNs) on any ports and protocol (TCP or UDP) you specify. This lets you deploy Global Secure Access side by side with another Secure Web Gateway (SWG) vendor: Global Secure Access acquires the traffic you specify (for example, `chat.com`), while the other vendor covers the rest of your internet traffic.
 - **Default Acquire** Contains predefined traffic that gets acquired by the Internet traffic profile. This includes internet traffic on ports 80, 443 over TCP. The policy takes lowest precedence after all bypass and custom acquire rules are evaluated. You can't change rules in this policy.
-- **Agentic Acquire** A special policy that signals the Global Secure Access client to acquire all web traffic that originates from local AI agents running on the device, such as GitHub Copilot CLI, Claude CLI, and similar local agents. Enable it to deploy Global Secure Access for agentic (AI agent) protection side by side with another SWG vendor that covers user traffic. You can't change rules in this policy.
+
+To acquire traffic from local AI agents only, configure **Source matching conditions** on the profile's **Basics** page. For more information, see [How to enable agentic acquire policy](#how-to-enable-agentic-acquire-policy).
 
 ## Apply security policies to acquired traffic
 
@@ -107,14 +108,25 @@ The `0.0.0.0/0` destination covers IPv4, not IPv6. You can restrict the port ran
 Acquisition wildcard syntax doesn't define firewall-rule FQDN matching behavior. For firewall configuration and the specific-port acquisition example, see [Configure cloud firewall for Global Secure Access clients](how-to-configure-cloud-firewall-clients.md).
 
 ## How to enable agentic acquire policy
-1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as a [Global Secure Access Administrator](/en-us/azure/active-directory/roles/permissions-reference#global-secure-access-administrator).
-2. Browse to **Global Secure Access** > **Connect** > **Traffic forwarding**.
-3. In the Internet Access traffic forwarding profile area, in the **Internet Access policies** section, select the **View** link.
-4. For first time setup, click the **Create Agentic Acquire** button to create the policy. If policy is already created, use the toggle to enable it. Click **OK** when prompted.
-5. Disable the **Custom Acquire** and **Default Acquire** policy using the toggles next to them. Click **OK** when prompted.
+
+Use the Internet Access profile's source matching conditions to forward traffic from local AI agents, such as GitHub Copilot CLI or Claude Code, to Global Secure Access while another SWG vendor handles user traffic.
+
+For the current list of supported local agent types by operating system, see the [Microsoft Defender for Endpoint AI agent support matrix](/defender-endpoint/ai-agent-support-matrix#ai-agent-discovery-support).
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as a [Global Secure Access Administrator](reference-role-based-permissions.md#global-secure-access-administrator).
+1. Browse to **Global Secure Access** > **Connect** > **Traffic forwarding**.
+1. Select the **Internet traffic forwarding profile**.
+1. On the **Basics** page, set **Status** to **Enable**.
+1. Under **Source matching conditions**, select **Agents** (**Match traffic from local agents only**).
+
+    :::image type="content" source="media/how-to-manage-internet-access-profile/source-matching-conditions.png" alt-text="Screenshot of the Internet traffic forwarding profile Basics page showing the Any and Agents source matching options." lightbox="media/how-to-manage-internet-access-profile/source-matching-conditions.png":::
+
+1. Select **Save**.
+
+The **Agents** option limits acquisition to traffic from local agents. The **Any** option (**Match traffic from all sources**) doesn't restrict acquisition by source. Acquisition rules still determine which destinations, ports, and protocols the profile acquires.
 
 > [!NOTE]
-> Agentic Acquire is only supported on Windows and Mac platforms. Minimum required client version for Windows is **2.31.125** and for Mac is **1.1.26030604**.
+> Agentic acquire is supported only on Windows and macOS. For Windows, use the recommended Global Secure Access client version **2.35.136** or later. The minimum required client version for macOS is **1.1.26030604**.
 
 ## User and group assignments
 You can scope the Internet Access profile to specific users and groups.

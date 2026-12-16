@@ -5,9 +5,9 @@ author: gracenagy
 ms.author: gracenagy
 ms.service: entra-id
 ms.topic: how-to
-ms.date: 07/31/2026
+ms.date: 11/11/2026
 ms.reviewer: kvenkit
-ms.custom: msecd-doc-authoring-1017
+ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-assisted
 #customer intent: As an identity administrator, I want to target agents in Conditional Access policies so that each policy applies to the correct agent identity or agent user account.
 ---
@@ -16,9 +16,13 @@ ai-usage: ai-assisted
 
 Use this article to select agent identities or agent user accounts in a Conditional Access policy, choose target resources, configure supported conditions, and select access controls.
 
-The available conditions and controls depend on the token subject. To choose the right subject before you build the policy, see [Conditional Access for agents overview](agent-id.md).
+This article covers policies that target agent identities or agent user accounts, not human users accessing resources through assistive agents. To configure policies for supported assistive agents acting on behalf of human users, see [Secure assistive agents with Conditional Access (preview)](policy-assistive-agents.md). That guidance covers user assignments, supported authentication paths, and its own prerequisites.
 
 ## Prerequisites
+
+The available conditions and controls depend on the token subject. To choose the right subject before you build the policy, see [Conditional Access for agents overview](agent-id.md).
+
+For the agent identity or agent user account procedures in this article, you need:
 
 - One of the following license plans:
 	- **Microsoft 365 E7**, which includes Agent 365 and Microsoft Entra Suite, to provide governance of user and agent identities.
@@ -59,7 +63,7 @@ Keep in mind the following important details when selecting agent assignments:
 
 - Policies targeting all users don't include agent's user accounts.
 - The **agent users** option targets agents' user accounts. This option is currently in Preview.
-- Agent-based policies apply when agents access resources using their own identity, not on behalf of a user.
+- The **Agents** assignment targets agent identities and agent user accounts, not delegated access on behalf of human users. For supported assistive-agent access on behalf of a human user, see [Secure assistive agents with Conditional Access (preview)](policy-assistive-agents.md).
 - Targeting a blueprint automatically covers all agent identities derived from it, including ones added in the future. For more information, see [Agent identity blueprints](agent-id.md#conditional-access-policies-and-agent-identity-blueprints).
 
 ## Target resources
@@ -88,7 +92,9 @@ The network settings control agent access based on where they run, such as cloud
 
 ## Conditions
 
-Conditions are the signals that Conditional Access evaluates when deciding whether to apply a policy. The available conditions depend on whether the policy targets agent identities, agents' user accounts, or users in OBO flows.
+Conditions are the signals that Conditional Access evaluates when deciding whether to apply a policy. This section covers conditions for agent identities and agent user accounts.
+
+For conditions and controls for supported assistive agents acting on behalf of human users, see [Secure assistive agents with Conditional Access (preview)](policy-assistive-agents.md).
 
 Not all agents run the same way. Some agents run directly from the cloud similar to SaaS applications (for example, Copilot Studio hosted agents) with no associated device. Others run on managed endpoints. This distinction determines which Conditional Access controls can be enforced. For more information about agents, see [What is Windows 365 for Agents?](/windows-365/agents/introduction-windows-365-for-agents).
 
