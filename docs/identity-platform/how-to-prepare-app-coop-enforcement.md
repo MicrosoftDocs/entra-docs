@@ -6,7 +6,7 @@ ms.author: ahmemohamed
 ms.service: identity-platform
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1026
-ms.date: 09/24/2026
+ms.date: 12/15/2026
 ai-usage: ai-generated
 #customer intent: As an application developer, I want to make my apps compatible with Microsoft Entra COOP policy so that users can keep signing in and my apps mitigate popup-based social engineering threats.
 ---
@@ -33,6 +33,18 @@ For migration instructions, see [Migrate from MSAL Browser v4 to v5](/entra/msal
 
 1. Update your MSAL.js package to the latest supported version (v5).
 1. Test interactive sign-in to confirm that popups complete successfully with COOP enabled.
+
+## Use request-level COOP handling with MSAL.js
+
+MSAL Browser 5.27.0 and later supports the popup origin check done (POCD) parameter. This lets MSAL signal when Microsoft Entra can omit the enforcing COOP header for an individual authentication request. Unlike setting `coopEnforcement` to `false`, POCD doesn't disable enforcement across the entire application.
+
+This capability is available to both first-party and third-party applications. Continue to prefer a COOP-compatible flow and keep the default origin check enabled. For supported scenarios and configuration instructions, see [POCD configuration guidance](https://github.com/AzureAD/microsoft-authentication-library-for-js/blob/696779f9dd4b845902f441b40a3ee541e5eeb31a/lib/msal-browser/docs/configuration.md#the-pocd-parameter). For version information, see the [MSAL Browser 5.27.0 release notes](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases/tag/msal-browser-v5.27.0).
+
+> [!WARNING]
+> Disabling the origin check causes MSAL to send `pocd=1` without verifying the hosting environment.
+> Review the documented security requirements before using this option or legacy polling.
+
+Updating MSAL doesn't automatically remove an existing app-wide COOP exception. Validate your authentication flows before removing an exception.
 
 ## Manage COOP policy enforcement
 

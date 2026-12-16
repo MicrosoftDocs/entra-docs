@@ -4,7 +4,6 @@ description: This article describes how you can configure accidental deletion pr
 ms.topic: how-to
 ms.tgt_pltfrm: na
 ms.date: 04/09/2025
-ms.subservice: hybrid
 ---
 
 # How to prevent accidental deletions
