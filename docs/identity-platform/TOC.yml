@@ -100,6 +100,8 @@
           href: how-to-native-authentication-configure-app.md
         - name: SDK quickstart
           href: quickstart-native-authentication.md
+        - name: Use embedded native authentication on iOS
+          href: how-to-native-authentication-ios.md
         - name: Flow and actions
           href: concept-native-authentication-flow.md
         - name: User attributes
@@ -467,6 +469,8 @@
           href: how-to-native-authentication-configure-app.md
         - name: Embedded native authentication SDK quickstart
           href: quickstart-native-authentication.md
+        - name: Use embedded native authentication on iOS
+          href: how-to-native-authentication-ios.md
         - name: Authenticate an embedded webview
           href: how-to-native-authentication-webview-sso.md
 - name: Service, daemon, script

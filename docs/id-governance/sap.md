@@ -101,7 +101,7 @@ You can also use Microsoft Entra ID to provision workers into Active Directory, 
 
 In addition to assigning users to roles via group memberships provisioned through SAP Cloud Identity Services, you can also integrate Microsoft Entra entitlement management with SAP Cloud Identity Access Governance (IAG). This integration enables you to add SAP IAG business roles as resources in entitlement management catalogs, so you can grant users access to SAP applications through Microsoft Entra access packages. You can then automate role assignments in SAP IAG and downstream SAP applications, based on approvals in Microsoft Entra.
 
-For more information, see [Microsoft Entra SAP IAG integration (Preview)](entitlement-management-sap-integration.md).
+For more information, see [Microsoft Entra SAP IAG integration](entitlement-management-sap-integration.md).
 
 
 ## Trigger custom workflows

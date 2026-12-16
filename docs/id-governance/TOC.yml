@@ -20,7 +20,7 @@
     href: ~/architecture/governance-deployment-intro.md
   - name: Microsoft Entra SAP IAG integration
     href: entitlement-management-sap-integration.md
-  - name: Integrate SAP Access Control (Preview)
+  - name: Integrate SAP Access Control
     href: entitlement-management-sap-ac-integration.md
   - name: Configure Snowflake access governance (Preview)
     href: entitlement-management-snowflake-configure.md

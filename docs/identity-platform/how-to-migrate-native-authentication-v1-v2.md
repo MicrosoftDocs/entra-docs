@@ -2,7 +2,7 @@
 title: Migrate Embedded native authentication from V1 to V2
 description: Update a V1 integration for response-driven Embedded native authentication, including SDK interfaces, authorization, attributes, errors, and tokens.
 ms.topic: how-to
-ms.date: 11/17/2026
+ms.date: 12/15/2026
 ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-generated
 #customer intent: As an application developer, I want to migrate my V1 integration so that my app follows the V2 authentication contract.
@@ -56,12 +56,12 @@ CORS and proxy configuration apply to cross-origin browser calls from SPAs with 
 
 ## SDK compatibility
 
-Use the following Microsoft Authentication Library (MSAL) versions or later for V1-to-V2 migration. See the linked SDK documentation for platform prerequisites and setup instructions.
+Use a Microsoft Authentication Library (MSAL) release that supports the V2 interfaces for your platform. See the linked SDK documentation for platform prerequisites and setup instructions.
 
-| Platform | SDK and minimum version | V2 interface |
+| Platform | SDK requirements | V2 interface |
 | --- | --- | --- |
 | **Android** | [MSAL for Android](https://github.com/AzureAD/microsoft-authentication-library-for-android/) (`com.microsoft.identity.client:msal`) 8.7.0 or later. | `INativeAuthPublicClientApplication.signInV2`, `signUpV2`, and `resetPasswordV2`; unified `NativeAuthResultV2` results. |
-| **iOS and macOS** | [MSAL for iOS and macOS releases](https://github.com/AzureAD/microsoft-authentication-library-for-objc/releases) 2.18.1 or later. | `MSALNativeAuthPublicClientApplication` V2 entry points; scenario-specific parameter types, shared `MSALNativeAuthFlowDelegate`, and typed per-state delegates. |
+| **iOS and macOS** | Use the latest stable release of [MSAL for iOS and macOS](https://github.com/AzureAD/microsoft-authentication-library-for-objc/releases). | `MSALNativeAuthPublicClientApplication` V2 entry points; scenario-specific parameter types, shared `MSALNativeAuthFlowDelegate`, and typed per-state delegates. |
 | **JavaScript and TypeScript** | [MSAL for JavaScript releases](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases) (`@azure/msal-browser`) 5.29.1 or later. | `ICustomAuthPublicClientApplicationV2` with `signInV2`, `signUpV2`, and `resetPasswordV2`; use the matching V2 input, result, and state types. |
 
 Display only methods returned for the transaction. Use the shared [method and journey matrix](../external-id/customers/concept-supported-features-customers.md#methods-and-journeys-by-approach) for service capabilities, then check the selected SDK implementation:
@@ -89,7 +89,7 @@ The [Android sample](https://github.com/Azure-Samples/ms-identity-ciam-native-au
 
 Use `MSALNativeAuthSignInParametersV2`, `MSALNativeAuthSignUpParametersV2`, and `MSALNativeAuthResetPasswordParametersV2` with their respective V2 entry points.
 
-The [iOS sample](https://github.com/Azure-Samples/ms-identity-ciam-native-auth-ios-sample) demonstrates V1 and V2 journeys. Follow the sample's setup instructions for its platform requirements.
+For Swift examples, see [Use embedded native authentication V2 in an iOS app](how-to-native-authentication-ios.md). The [iOS sample](https://github.com/Azure-Samples/ms-identity-ciam-native-auth-ios-sample) demonstrates V1 and V2 journeys. Follow the sample's setup instructions for its platform requirements.
 
 - Implement `MSALNativeAuthFlowDelegate` and each required per-state protocol. The callback handler needs to conform to the corresponding state protocol.
 - Handle `onFlowCompleted(result:scenario:)` and `onFlowError(error:scenario:)`. Missing state-protocol implementation produces `isNotImplemented`.
