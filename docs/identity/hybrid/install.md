@@ -4,7 +4,6 @@ description: This article describes the steps required to install either cloud s
 ms.topic: install-set-up-deploy
 ms.tgt_pltfrm: na
 ms.date: 09/18/2025
-ms.subservice: hybrid
 ---
 # Install your synchronization tool
 The following document provides the steps to install either cloud sync or Microsoft Entra Connect.  
