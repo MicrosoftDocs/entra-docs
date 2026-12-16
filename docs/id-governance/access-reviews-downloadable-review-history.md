@@ -39,7 +39,7 @@ Review history and request review history are available for any user if they're 
 Once a review history report is created, you can download it. All reports that are created are available for download for 30 days in CSV format.
 
 > [!NOTE]
-> Access review data is retained for a rolling one-year period. Only data from the past year is available.
+> Access review data is retained for a rolling 12-month period. Data older than 12 months is unavailable.
 
 1. Select **Review History** under **Identity Governance**. All review history reports that you created are available.
 1. Select the report you wish to download.
