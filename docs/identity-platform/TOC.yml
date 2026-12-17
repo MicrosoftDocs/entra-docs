@@ -807,6 +807,9 @@
           href: /entra/msal/python/
     - name: Protocol reference (OAuth, OIDC, SAML)
       items:
+        - name: OAuth and OIDC protocol versions
+          displayName: OAuth 2.1, 2026-08, RFC 8414, RFC 9207, MCP
+          href: oauth-oidc-protocol-versions.md
         - name: OAuth 2.0 application types
           displayName: App types, OAuth
           href: v2-app-types.md

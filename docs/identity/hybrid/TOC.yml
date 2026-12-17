@@ -145,7 +145,7 @@
           items:
             - name: Configure scoping filters and attribute mapping (preview)
               href: cloud-sync/how-to-configure-entra-to-active-directory.md
-            - name: Preserve a group's organizational unit (preview)
+            - name: Preserve a group's organizational unit
               href: cloud-sync/how-to-preserve-group-organizational-unit-entra-to-active-directory.md
             - name: Directory extensions and custom attributes - Microsoft Entra ID to AD
               href: cloud-sync/custom-attribute-mapping-entra-to-active-directory.md
