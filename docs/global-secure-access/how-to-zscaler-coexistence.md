@@ -376,14 +376,6 @@ Configure the Internet Access profile to acquire traffic from local agents only:
 
 Source matching doesn't replace acquisition rules. The Internet Access profile's acquisition and bypass rules still determine which destinations, ports, and protocols it acquires from local agents.
 
-### Configure Zscaler Internet Access for users
-
-Keep Zscaler Internet Access enabled to handle user internet traffic:
-
-1. Follow [Configure Zscaler Internet Access](#configure-zscaler-internet-access) to configure the forwarding profile, app profile, and Zscaler Client Connector.
-1. Include the [Global Secure Access service FQDN and IP bypasses](#global-secure-access-service-fqdns-and-ips-bypasses) in the Zscaler app profile.
-1. Verify that Zscaler Client Connector **Internet Security** has **Service Status** set to `ON` and **Authentication Status** set to `Authenticated`.
-
 ### Verify agent and user traffic flow
 
 After the updated forwarding profile reaches the device, verify that each solution handles the intended traffic:
