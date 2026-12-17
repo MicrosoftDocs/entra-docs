@@ -4,8 +4,8 @@ description: Understand how Embedded native authentication gives your applicatio
 ms.service: identity-platform
 ms.subservice: external
 ms.topic: overview
-ms.date: 12/16/2026
-ms.custom: msecd-doc-authoring-1026
+ms.date: 12/17/2026
+ms.custom: msecd-doc-authoring-1033
 ai-usage: ai-assisted
 #customer intent: As an application developer, I want to understand Embedded native authentication so that I can choose and implement an application-managed authentication experience.
 author: adamstoffel
@@ -60,7 +60,7 @@ For supported custom authentication extension events, see the [approach comparis
 
 ## Integration responsibilities
 
-Use the configuration guide and API references for a direct integration, or use a documented JavaScript, Android, or Apple SDK. Follow the [SDK quickstart](quickstart-native-authentication.md) for a React Next.js sample or the [iOS guide](how-to-native-authentication-ios.md) for Swift examples. SDK entry points and supported continuation interfaces are specific to the package and platform.
+Use the configuration guide and API references for a direct integration, or use a documented JavaScript, Android, or Apple SDK. Follow the [SDK quickstart](quickstart-native-authentication.md) for a React Next.js sample, the [Android guide](how-to-native-authentication-android.md) for Kotlin examples, or the [iOS guide](how-to-native-authentication-ios.md) for Swift examples. SDK entry points and supported continuation interfaces are specific to the package and platform.
 
 For JavaScript and TypeScript, use the generally available V2 SDK APIs in MSAL Browser. The [JavaScript SDK overview](concept-native-authentication-javascript-sdk.md) describes the shared entry points, result states, and error handling. SDK availability doesn't change the service methods enabled for your tenant or the availability of other platform SDKs.
 
@@ -111,6 +111,7 @@ For native authentication, when reauthentication is required by the policy, Micr
 ## Next steps
 
 - [Run the SDK sign-in quickstart](quickstart-native-authentication.md).
+- [Use embedded native authentication V2 in an Android app](how-to-native-authentication-android.md).
 - [Use embedded native authentication V2 in an iOS app](how-to-native-authentication-ios.md).
 - [Configure an application for native authentication](how-to-native-authentication-configure-app.md).
 - [Implement the Native Authentication API](reference-native-authentication.md).
