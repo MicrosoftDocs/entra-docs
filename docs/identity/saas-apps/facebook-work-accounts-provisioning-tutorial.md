@@ -2,7 +2,7 @@
 title: Configure Meta Work Accounts for automatic user provisioning with Microsoft Entra ID
 description: Learn how to automatically provision and de-provision user accounts from Microsoft Entra ID to Meta Work Accounts.
 ms.topic: how-to
-ms.date: 12/09/2026
+ms.date: 12/15/2026
 ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-assisted
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to Facebook Work Accounts so that I can streamline the user management process and ensure that users have the appropriate access to Facebook Work Accounts.
@@ -29,7 +29,7 @@ This article describes the steps you need to perform in both Meta Work Accounts 
 > * Remove users in Meta Work Accounts when they don't require access anymore
 > * Keep user attributes synchronized between Microsoft Entra ID and Meta Work Accounts
 > * Single sign-on to Meta Work Accounts (recommended)
-
+> * OAuth2 client credentials grant authentication supported
 ## Prerequisites
 
 The scenario outlined in this article assumes that you already have the following prerequisites:
@@ -75,15 +75,11 @@ This section guides you through the steps to configure the Microsoft Entra provi
 
     [!INCLUDE [provisioning-oauth-azure-portal](~/includes/provisioning-oauth-azure-portal.md)]
 
-1. Select **OAuth2 Client Credentials Grant** as the Authentication Method.
-
-   1. Enter the **Client ID** and **Client Secret** retrieved from Netskope.
-
-   1. Select **Test Connection** to ensure Microsoft Entra ID can connect to  Meta Work Accounts.
-   
-   1. If the connection fails, ensure your  Meta Work Accounts account has Admin permissions and try again.
+1. If you selected **OAuth2 client credentials grant** as the authentication method, input the **Tenant URL**, the **Client identifier**, the **Client secret** and the **OAuth token endpoint** which you have copied from Meta Work Accounts.
 
       ![Screenshot of showing the test connection.](./media/facebook-work-accounts-provisioning-tutorial/oauth2-entra-configuration.png)
+
+1. Select **Test Connection** to ensure Microsoft Entra ID can connect to Meta work accounts. If the connection fails, ensure your Meta work accounts account has Admin permissions and try again.
 
 1. Select **Create** to create your configuration.	
 

@@ -2,7 +2,7 @@
 title: Set up SMS and voice with your own telephony provider in the Microsoft Entra admin center (CYOT)
 description: Use the Microsoft Entra admin center to set up your telephony integration, validate evaluation mode, and gradually roll out SMS and voice delivery.
 ms.topic: how-to
-ms.date: 10/30/2026
+ms.date: 12/17/2026
 ai-usage: ai-assisted
 # Customer intent: As an identity administrator, I want to use the Microsoft Entra admin center to configure and test SMS and voice with my telephony provider.
 ---
@@ -158,6 +158,10 @@ Create a profile for each intended channel. The wizard carries over the current 
     :::image type="content" source="media/choose-your-own-telephony-set-up/target-users.png" alt-text="Redacted screenshot of Target users with the carried-over targeting notice and included group values obscured." lightbox="media/choose-your-own-telephony-set-up/target-users.png":::
 
 ### Start in evaluation mode
+
+Start with **Evaluation** to verify that your integration can process authentication requests from Microsoft Entra. The **Evaluation sampling percentage** determines what share of eligible requests your integration processes for validation. Microsoft continues to deliver SMS messages and voice calls, so this mode doesn't test delivery through your provider.
+
+After evaluation succeeds, switch to **Production** when you're ready to test live SMS or voice delivery through your provider. Set **Traffic routed through provider percentage** to a low value. Confirm that users receive their codes and can complete verification, then gradually increase the percentage.
 
 1. On **Profile plan**, select **Evaluation**. Review the **Evaluation sampling percentage**, then select **Next**.
 

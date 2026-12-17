@@ -108,6 +108,8 @@ items:
           href: ~/identity-platform/how-to-native-authentication-configure-app.md?toc=/entra/external-id/toc.json&bc=/entra/external-id/breadcrumb/toc.json
         - name: SDK quickstart
           href: ~/identity-platform/quickstart-native-authentication.md?toc=/entra/external-id/toc.json&bc=/entra/external-id/breadcrumb/toc.json
+        - name: Use embedded native authentication on Android
+          href: ~/identity-platform/how-to-native-authentication-android.md?toc=/entra/external-id/toc.json&bc=/entra/external-id/breadcrumb/toc.json
         - name: Use embedded native authentication on iOS
           href: ~/identity-platform/how-to-native-authentication-ios.md?toc=/entra/external-id/toc.json&bc=/entra/external-id/breadcrumb/toc.json
         - name: Flow and actions

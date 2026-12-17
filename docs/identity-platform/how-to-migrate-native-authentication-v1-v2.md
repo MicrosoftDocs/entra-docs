@@ -2,8 +2,8 @@
 title: Migrate Embedded native authentication from V1 to V2
 description: Update a V1 integration for response-driven Embedded native authentication, including SDK interfaces, authorization, attributes, errors, and tokens.
 ms.topic: how-to
-ms.date: 12/16/2026
-ms.custom: msecd-doc-authoring-1030
+ms.date: 12/17/2026
+ms.custom: msecd-doc-authoring-1033
 ai-usage: ai-generated
 #customer intent: As an application developer, I want to migrate my V1 integration so that my app follows the V2 authentication contract.
 ---
@@ -60,7 +60,7 @@ Use a Microsoft Authentication Library (MSAL) release that supports the V2 inter
 
 | Platform | SDK requirements | V2 interface |
 | --- | --- | --- |
-| **Android** | [MSAL for Android](https://github.com/AzureAD/microsoft-authentication-library-for-android/) (`com.microsoft.identity.client:msal`) 8.7.0 or later. | `INativeAuthPublicClientApplication.signInV2`, `signUpV2`, and `resetPasswordV2`; unified `NativeAuthResultV2` results. |
+| **Android** | Use the latest stable release of [MSAL for Android](https://github.com/AzureAD/microsoft-authentication-library-for-android/releases) (`com.microsoft.identity.client:msal`). | `INativeAuthPublicClientApplication.signInV2`, `signUpV2`, and `resetPasswordV2`; unified `NativeAuthResultV2` results. |
 | **iOS and macOS** | Use the latest stable release of [MSAL for iOS and macOS](https://github.com/AzureAD/microsoft-authentication-library-for-objc/releases). | `MSALNativeAuthPublicClientApplication` V2 entry points; scenario-specific parameter types, shared `MSALNativeAuthFlowDelegate`, and typed per-state delegates. |
 | **JavaScript and TypeScript** | [MSAL for JavaScript releases](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases) (`@azure/msal-browser`). | `ICustomAuthPublicClientApplicationV2` with `signInV2`, `signUpV2`, and `resetPasswordV2`; use the matching V2 input, result, and state types. |
 
@@ -74,9 +74,10 @@ Display only methods returned for the transaction. Use the shared [method and jo
 
 Keep the existing client factory, but replace V1 parameter objects with `NativeAuthSignInParametersV2`, `NativeAuthSignUpParametersV2`, and `NativeAuthResetPasswordParametersV2`. Pass them to `signInV2`, `signUpV2`, and `resetPasswordV2`. Select V2 through these entry points, not a configuration flag.
 
-The [Android sample](https://github.com/Azure-Samples/ms-identity-ciam-native-auth-android-sample) demonstrates V1 and V2 journeys.
+For Kotlin examples, see [Use embedded native authentication V2 in an Android app](how-to-native-authentication-android.md). The [Android sample](https://github.com/Azure-Samples/ms-identity-ciam-native-auth-android-sample) demonstrates V1 and V2 journeys.
 
 - Dispatch `NativeAuthResultV2` after every entry point and continuation. Retain the returned `nextState`.
+- Handle `AuthMethodSelectionRequired` by showing the returned `authMethods` and passing the user's choice to `nextState.selectAuthMethod(method)`.
 - Classify rejected attributes with `NativeAuthErrorV2.isInvalidAttributes()` and retry `AttributesRequiredStateV2.submitAttributes(...)` on the retained state. Attribute-validation errors don't expose a new state.
 - Handle `NativeAuthResultV2.StrongAuthRegistrationRequired` with `nextState.selectAuthMethod(method, verificationContact)`. Handle `StrongAuthVerificationRequired` with `nextState.submitChallenge(code)` or `nextState.resendChallenge()`.
 - Handle `SignInAfterSignUpRequired` and `SignInAfterResetPasswordRequired` separately from `Complete`. Call `nextState.signIn()` when sign-in is wanted; only `Complete` represents token acquisition.

@@ -2,8 +2,8 @@
 title: Configure an app for Embedded native authentication
 description: Register an application, enable native authentication, associate a user flow, and prepare permissions and policies for direct API calls.
 ms.topic: how-to
-ms.custom: msecd-doc-authoring-1030
-ms.date: 11/17/2026
+ms.custom: msecd-doc-authoring-1033
+ms.date: 12/17/2026
 ai-usage: ai-generated
 #customer intent: As an application developer, I want to configure a direct API application so that I can run native authentication journeys in my external tenant.
 ---
@@ -119,7 +119,7 @@ Inline method registration has a separate contract from profile attribute collec
 
 ## Verify the configuration
 
-Use the [API reference](reference-native-authentication.md) for a direct integration, run the [React Next.js quickstart](quickstart-native-authentication.md), or [integrate MSAL into an iOS app](how-to-native-authentication-ios.md). Validate the selected integration with your application and user flow.
+Use the [API reference](reference-native-authentication.md) for a direct integration. For an SDK integration, run the [React Next.js quickstart](quickstart-native-authentication.md) or follow the guide for [Android](how-to-native-authentication-android.md) or [iOS](how-to-native-authentication-ios.md). Validate the selected integration with your application and user flow.
 
 1. Start authorization. An unauthenticated request normally returns `401 InsufficientAuthorization` with a continuation token and enabled journey links.
 1. Confirm that the intended journey link is present. If it isn't, check the app's user-flow association and policy configuration instead of constructing a missing URL.

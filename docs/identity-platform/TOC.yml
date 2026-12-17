@@ -102,6 +102,8 @@
           href: quickstart-native-authentication.md
         - name: JavaScript SDK overview
           href: concept-native-authentication-javascript-sdk.md
+        - name: Use embedded native authentication on Android
+          href: how-to-native-authentication-android.md
         - name: Use embedded native authentication on iOS
           href: how-to-native-authentication-ios.md
         - name: Flow and actions
@@ -475,6 +477,8 @@
           href: how-to-native-authentication-configure-app.md
         - name: Embedded native authentication SDK quickstart
           href: quickstart-native-authentication.md
+        - name: Use embedded native authentication on Android
+          href: how-to-native-authentication-android.md
         - name: Use embedded native authentication on iOS
           href: how-to-native-authentication-ios.md
         - name: Authenticate an embedded webview
