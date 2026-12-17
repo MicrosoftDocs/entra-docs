@@ -6,7 +6,7 @@ ms.author: dhanyahk
 ms.service: entra-id
 ms.subservice: hybrid-cloud-sync
 ms.topic: how-to
-ms.date: 12/11/2026
+ms.date: 12/15/2026
 ms.custom: msecd-doc-authoring-1033
 ai-usage: ai-generated
 #customer intent: As a hybrid identity administrator, I want to configure password writeback for cloud-managed users provisioned to AD so that they can access applications that require an AD password.
@@ -48,7 +48,7 @@ To enable password writeback for your provisioned users:
 
 ## Supported password operations
 
-Password writeback updates the provisioned AD account when a supported password reset or change succeeds in Microsoft Entra ID. UPAD supports voluntary password changes in **My Account / My Sign-ins**. An end user's forced password change is supported after an administrator reset, and an administrator's forced change of their own password is supported after a reset. Don't assume that a forced change solely at first sign-in or password expiration is supported. For support by operation and interface, see the [password operation support matrix](../../authentication/tutorial-enable-cloud-sync-sspr-writeback.md#password-operation-support-matrix).
+[!INCLUDE [Cloud Sync password writeback operation support matrix](~/includes/entra-cloud-sync-password-writeback-operations-matrix.md)]
 
 The **Reset password** flow in SSPR is one validation and recovery option when SSPR is configured for the user. You can also use another supported password operation, such as an administrator reset in the Microsoft Entra admin center.
 
