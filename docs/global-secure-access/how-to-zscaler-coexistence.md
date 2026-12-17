@@ -1,9 +1,9 @@
 ---
 title: Configure Microsoft and Zscaler for a Unified SASE Solution
-description: "Learn how to deploy Microsoft Global Secure Access alongside Zscaler Private Access and Internet Access. Covers four integration scenarios with step-by-step configuration, verification, and traffic testing procedures."
+description: "Learn how to deploy Microsoft Global Secure Access alongside Zscaler Private Access and Internet Access. Covers five integration scenarios, including agentic traffic, with configuration, verification, and traffic testing procedures."
 #customer intent: As a network administrator, I want to configure Microsoft and Zscaler SSE for unified SASE solutions so that I can enhance security and connectivity in my organization.  
 ms.topic: how-to
-ms.date: 05/26/2026
+ms.date: 12/17/2026
 ms.subservice: entra-private-access
 ms.reviewer: shkhalid
 ai-usage: ai-assisted
@@ -25,29 +25,35 @@ This guide outlines how to configure and deploy Microsoft Entra solutions alongs
 
     In this scenario, Global Secure Access handles private application traffic. Zscaler only captures Internet traffic. Therefore, the Zscaler Private Access module is disabled from the Zscaler portal.
 
-2. [**Microsoft Entra Private Access with Zscaler Private Access and Zscaler Internet Access**](#microsoft-entra-private-access-with-zscaler-private-access-and-zscaler-internet-access)
+1. [**Microsoft Entra Private Access with Zscaler Private Access and Zscaler Internet Access**](#microsoft-entra-private-access-with-zscaler-private-access-and-zscaler-internet-access)
 
     In this scenario, both clients handle traffic for separate private applications. Global Secure Access handles private applications in Microsoft Entra Private Access. Private applications in Zscaler use the Zscaler Private Access module. Zscaler Internet Access handles Internet traffic.
 
 
-3. [**Microsoft traffic with Zscaler Private Access and Zscaler Internet Access**](#microsoft-traffic-with-zscaler-private-access-and-zscaler-internet-access)
+1. [**Microsoft traffic with Zscaler Private Access and Zscaler Internet Access**](#microsoft-traffic-with-zscaler-private-access-and-zscaler-internet-access)
 
     In this scenario, Global Secure Access handles all Microsoft 365 traffic. Zscaler Private Access handles Private application traffic and Zscaler Internet Access handles Internet traffic.
 
-4. [**Microsoft Entra Internet Access and Microsoft traffic with Zscaler Private Access**](#microsoft-entra-internet-access-and-microsoft-traffic-with-zscaler-private-access)
+1. [**Microsoft Entra Internet Access and Microsoft traffic with Zscaler Private Access**](#microsoft-entra-internet-access-and-microsoft-traffic-with-zscaler-private-access)
 
     In this scenario, Global Secure Access handles Internet and Microsoft 365 traffic. Zscaler only captures Private application traffic. Therefore, the Zscaler Internet Access module is disabled from the Zscaler portal.
 
+1. [**Microsoft Entra Internet Access for agentic traffic with Zscaler Internet Access for users**](#microsoft-entra-internet-access-for-agentic-traffic-with-zscaler-internet-access-for-users)
+
+    In this scenario, Microsoft Entra Internet Access acquires traffic from local AI agents, while Zscaler Internet Access handles user internet traffic.
+
 ## Prerequisites
 
-To configure Microsoft and Zscaler for a unified SASE solution, start by setting up Microsoft Entra Internet Access and Microsoft Entra Private Access. Next, configure Zscaler Private Access and Zscaler Internet Access. Finally, make sure to establish the required FQDN and IP bypasses to ensure smooth integration between the two platforms.
+Complete the prerequisites for the scenarios you plan to deploy. For the agentic traffic scenario, you need Microsoft Entra Internet Access and Zscaler Internet Access; Microsoft Entra Private Access, its private network connector, and Zscaler Private Access aren't required.
+
+To configure Microsoft and Zscaler for scenarios that include private access, start by setting up Microsoft Entra Internet Access and Microsoft Entra Private Access. Next, configure Zscaler Private Access and Zscaler Internet Access. Finally, make sure to establish the required FQDN and IP bypasses to ensure smooth integration between the two platforms.
 - Set up Microsoft Entra Internet Access and Microsoft Entra Private Access. These products make up the Global Secure Access solution.
 - Set up Zscaler Private Access and Internet Access
 - Configure the Global Secure Access FQDN and IP bypasses
 
 ### Prerequisites for Microsoft Global Secure Access
 
-To set up Microsoft Entra Global Secure Access and test all four scenarios described in this article:
+To set up Microsoft Entra Global Secure Access and test the scenarios described in this article:
 - Enable and disable different Microsoft Global Secure Access traffic forwarding profiles for your Microsoft Entra tenant. For more information about enabling and disabling profiles, see [Global Secure Access traffic forwarding profiles](concept-traffic-forwarding.md).
 - Install and configure the Microsoft Entra private network connector. For information on how to install and configure the connector, see [How to configure connectors](how-to-configure-connectors.md).
     > [!NOTE]
@@ -354,3 +360,36 @@ Test traffic flow:
 1. Sign in to Zscaler Internet Access (ZIA) admin portal and browse to **Analytics** > **Web Insights** > **Logs**. Validate traffic related to Microsoft 365 and Internet Traffic such as Instagram.com, Outlook Online, and SharePoint Online is missing from ZIA logs.
 1. In the system tray, right-click **Global Secure Access Client** and then select **Advanced Diagnostics**. In the **Traffic** dialog box, select **Stop collecting**.
 1. Scroll to observe that the Global Secure Access client **isn't** capturing traffic from the private application. Also, observe that the Global Secure Access client **is** capturing traffic for Microsoft 365 and other internet traffic.
+
+## Microsoft Entra Internet Access for agentic traffic with Zscaler Internet Access for users
+
+Use this scenario to route traffic from supported local AI agents, such as GitHub Copilot CLI or Claude Code, through Microsoft Entra Internet Access while Zscaler Internet Access continues to handle user internet traffic. Both clients run on the same device. The Internet Access profile's **Source matching conditions** distinguish local agent traffic from user traffic, rather than relying only on the destination.
+
+### Configure Microsoft Entra Internet Access for local agents
+
+Configure the Internet Access profile to acquire traffic from local agents only:
+
+1. Review the [Internet Access profile prerequisites](how-to-manage-internet-access-profile.md#prerequisites), including the required administrator role and licensing.
+1. Install and configure the Global Secure Access client on supported Windows or macOS devices. For supported local agent types and client version requirements, see [How to enable agentic acquire policy](how-to-manage-internet-access-profile.md#how-to-enable-agentic-acquire-policy).
+1. Follow [How to enable agentic acquire policy](how-to-manage-internet-access-profile.md#how-to-enable-agentic-acquire-policy) to enable the Internet Access profile and set **Source matching conditions** to **Agents** (**Match traffic from local agents only**). Don't select **Any**, which doesn't restrict acquisition by source.
+1. Keep the Microsoft traffic forwarding profile disabled for this scenario so that it doesn't separately acquire user Microsoft 365 traffic.
+
+Source matching doesn't replace acquisition rules. The Internet Access profile's acquisition and bypass rules still determine which destinations, ports, and protocols it acquires from local agents.
+
+### Configure Zscaler Internet Access for users
+
+Keep Zscaler Internet Access enabled to handle user internet traffic:
+
+1. Follow [Configure Zscaler Internet Access](#configure-zscaler-internet-access) to configure the forwarding profile, app profile, and Zscaler Client Connector.
+1. Include the [Global Secure Access service FQDN and IP bypasses](#global-secure-access-service-fqdns-and-ips-bypasses) in the Zscaler app profile.
+1. Verify that Zscaler Client Connector **Internet Security** has **Service Status** set to `ON` and **Authentication Status** set to `Authenticated`.
+
+### Verify agent and user traffic flow
+
+After the updated forwarding profile reaches the device, verify that each solution handles the intended traffic:
+
+1. In the Global Secure Access client, open **Advanced Diagnostics** and confirm that the Internet Access forwarding profile is applied and **Health Check** reports no failures.
+1. On the **Traffic** tab, select **Start collecting**.
+1. Use a supported local AI agent to generate internet traffic to a destination covered by the Internet Access profile's acquisition rules and not excluded by a bypass rule. Confirm that the traffic appears in Global Secure Access client diagnostics and in **Global Secure Access** > **Monitor** > **Traffic logs** in the Microsoft Entra admin center.
+1. Open the same destination in a web browser. Confirm that this user traffic isn't acquired by the Global Secure Access client and appears in **Analytics** > **Web Insights** > **Logs** in the Zscaler Internet Access admin portal.
+1. In the Global Secure Access client **Traffic** tab, select **Stop collecting**.
