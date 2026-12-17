@@ -304,15 +304,6 @@ Configure the Internet Access profile to acquire traffic from local agents only:
 
 Source matching doesn't replace acquisition rules. The Internet Access profile's acquisition and bypass rules still determine which destinations, ports, and protocols it acquires from local agents.
 
-### Configure Palo Alto Prisma Access for users
-
-Keep Prisma Access configured to handle user internet traffic:
-
-1. Set up and configure [GlobalProtect for mobile users](https://docs.paloaltonetworks.com/prisma-access/administration/prisma-access-mobile-users/mobile-users-globalprotect/set-up-globalprotect-mobile-users) and install the GlobalProtect client on the same devices as the Global Secure Access client.
-1. In Strata Cloud Manager, browse to **Workflows** > **Prisma Access Setup** > **GlobalProtect** > **GlobalProtect App** > **Tunnel Settings**. Under **Split Tunneling**, apply the Global Secure Access domain and route exclusions listed under **Tunnel Settings** in this article's prerequisites. Keep other user internet traffic routed through Prisma Access.
-1. Select **Push Config**, and then select **Push**. Verify that the configuration reaches the client under **Manage** > **Operations** > **Push Status**.
-1. Confirm that the GlobalProtect client is connected to Prisma Access.
-
 ### Verify agent and user traffic flow
 
 After the updated forwarding profile reaches the device, verify that each solution handles the intended traffic:
