@@ -7,7 +7,7 @@ ms.reviewer: ramical
 ms.service: entra
 ms.subservice: architecture
 ms.topic: concept-article
-ms.date: 12/10/2026
+ms.date: 12/18/2026
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1026
 #customer intent: As an IT administrator, I want to prepare for and execute tenant-scoped recovery so that I can maximize coverage across failure modes.
@@ -95,7 +95,7 @@ To ensure business continuity following an unintended or malicious change, proac
  - **Direct Microsoft Graph API exports** provide supplementary coverage for objects outside TCM scope.
  - **Non-Microsoft configuration management tools** support abstraction, normalization, and declarative reapplication workflows.
 
-  Store exports from different mechanisms in an external version-controlled repository. Set retention periods to meet your organization's Recovery Point Objectives (RPO). Logically separate exports from capture mechanisms. Remember that TCM snapshots cover only supported resources and can't reapply configuration outside that scope. [Recoverability best practices](recoverability-overview.md) provides API examples and tooling options.
+  Store exports from different mechanisms in an external version-controlled repository. Set retention periods to meet your organization's Recovery Point Objectives (RPO). Logically separate exports from capture mechanisms. Remember that TCM snapshots cover only supported resources and can't reapply configuration outside that scope. [Recoverability best practices](recoverability-overview.md) provides API examples and tooling options. Use the [critical configuration inventory](recoverability-overview.md#capture-critical-configurations-outside-backup-and-recovery-coverage) to identify high-value settings to capture separately.
 
   > [!NOTE]
   > Plan for circular dependencies when using external repositories like GitHub or Azure DevOps for recovery. If these platforms rely on the same Microsoft Entra ID tenant for authentication, a catastrophic misconfiguration (such as a global Conditional Access lockout) can prevent access to the scripts and configuration files that you need for remediation.
@@ -146,13 +146,17 @@ Recovery models in Microsoft Entra depend on an object's lifecycle state: soft d
 
 ### Prioritize recovery actions
 
-After establishing administrative access and assessing the incident, use the following recovery priorities. Adjust the sequence for your tenant's dependencies and tested recovery runbook. These priorities guide your recovery scope and don't describe the service's internal execution order.
+Microsoft Entra Backup and Recovery doesn't require you to restore object types in a particular order for supported soft-delete recovery. Restored objects retain their original object IDs. Supported static group membership links are recovered whether you restore users before or after their groups, provided both objects are restored.
+
+This guidance doesn't extend to unsupported relationships, such as group owner, manager, or sponsor links, or to recreating hard-deleted objects. See [link recovery limitations](~/backup/troubleshooting.md#link-recovery-limitations) and [Recreate following hard deletion](#recreate-following-hard-deletion).
+
+After establishing administrative access and assessing the incident, use the following optional business-driven recovery priorities. Adjust the sequence for your organization's needs and tested recovery runbook. These priorities aren't technical ordering requirements and don't describe the service's internal execution order.
 
 1. Prioritize business-critical applications. Include both the applications and their related service principals in the recovery scope.
 1. Recover critical user accounts early. Prioritize privileged administrators, C-suite accounts, and any other accounts your organization identifies as essential.
-1. Recover Conditional Access policies and named locations next. These define access controls, and the relatively small number of policies can allow recovery to complete quickly. Validate the restored configuration before re-enabling policies that were disabled during incident response.
-1. Recover groups next. Groups also determine access to applications and resources.
-1. Recover the remaining user accounts last. This helps ensure the necessary access configurations are in place when users sign in. Validate that restored users have the intended access.
+1. Prioritize Conditional Access policies and named locations. These define access controls, and the relatively small number of policies can allow recovery to complete quickly. Validate the restored configuration before re-enabling policies that were disabled during incident response.
+1. Prioritize groups that determine access to applications and resources.
+1. Recover the remaining user accounts after higher-priority resources. This helps ensure the necessary access configurations are in place when users sign in. Validate that restored users have the intended access.
 
 For supported objects, [scope Microsoft Entra Backup and Recovery jobs](~/backup/recover-objects.md) to selected object types or specific object IDs as needed.
 
@@ -251,6 +255,12 @@ To protect the most sensitive systems when an incident occurs in the broader env
 ## Frequently asked questions about tenant recovery
 
 Use these answers to choose a recovery approach and clarify responsibility for restoring your tenant's known-good state.
+
+### Should I recover Microsoft Entra ID into a different tenant?
+
+Microsoft doesn't recommend restoring Microsoft Entra ID from one tenant into another. Microsoft Entra ID has a different recovery model from on-premises Active Directory and relies on tenant and object IDs. The target tenant has a different tenant ID, and objects recreated there have new object IDs. Services, permissions, and relationships that reference the original identifiers need to be reconfigured. Recreating every dependency can be impractical and can leave users unable to access their resources.
+
+Recovery should take place within the original tenant. Use [Microsoft Entra Backup and Recovery](~/backup/overview.md) for supported recovery scenarios. If you're locked out, follow the [tenant lockout recovery guidance](#recover-from-customer-microsoft-entra-id-tenant-lockout) to regain access to the existing tenant.
 
 ### When should recovery be performed through Microsoft Entra Backup and Recovery?
 
