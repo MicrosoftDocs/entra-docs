@@ -260,7 +260,7 @@ Use these answers to choose a recovery approach and clarify responsibility for r
 
 ### Can I recover Microsoft Entra ID into another tenant?
 
-No. [Microsoft Entra Backup and Recovery](~/backup/overview.md) doesn't support restoring Microsoft Entra ID into another tenant. Microsoft Entra ID has a different recovery model from on-premises Active Directory and relies on tenant and object IDs. The target tenant has a different tenant ID, and objects recreated there have new object IDs. Services, permissions, and relationships that reference the original identifiers need to be reconfigured. Recreating every dependency can be impractical and can leave users unable to access their resources.
+[Microsoft Entra Backup and Recovery](~/backup/overview.md) doesn't support restoring Microsoft Entra ID into another tenant. Microsoft Entra ID has a different recovery model from on-premises Active Directory and relies on tenant and object IDs. The target tenant has a different tenant ID, and objects recreated there have new object IDs. Services, permissions, and relationships that reference the original identifiers need to be reconfigured. Recreating every dependency can be impractical and can leave users unable to access their resources.
 
 Recover within the original tenant. If you're locked out, follow the [tenant lockout recovery guidance](#recover-from-customer-microsoft-entra-id-tenant-lockout) to regain access to the existing tenant.
 
