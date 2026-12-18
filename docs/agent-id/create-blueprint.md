@@ -3,7 +3,7 @@ title: Create an agent identity blueprint
 description: Learn how to create an agent identity blueprint for one or more agent identities by using Microsoft Graph APIs and PowerShell.
 titleSuffix: Microsoft Entra Agent ID
 ms.topic: how-to
-ms.date: 11/06/2026
+ms.date: 12/18/2026
 ms.reviewer: dastrock
 ai-usage: ai-assisted
 #customer-intent: As a developer or IT administrator, I want to create an agent identity blueprint that defines the security and permissions template for my agent identities, so that I can manage agents with consistent security policies.
@@ -27,8 +27,7 @@ To create an agent identity blueprint, you need:
 - [Privileged Role Administrator](../identity/role-based-access-control/permissions-reference.md#privileged-role-administrator) role is the least privileged role required to grant Microsoft Graph Application permissions.
 - [Cloud Application Administrator](../identity/role-based-access-control/permissions-reference.md#cloud-application-administrator) or [Application Administrator](../identity/role-based-access-control/permissions-reference.md#application-administrator) is required to grant Microsoft Graph delegated permissions.
 - If the organization-wide setting **Users can create agent blueprints** is set to **Yes**, any user within the tenant can create an agent identity blueprint and its agent identity blueprint principal. Otherwise, both [Agent ID Developer](../identity/role-based-access-control/permissions-reference.md#agent-id-developer) and [Agent ID Administrator](../identity/role-based-access-control/permissions-reference.md#agent-id-administrator) roles can create agent identity blueprints and agent identity blueprint principals.
-    - [Agent ID Developer](../identity/role-based-access-control/permissions-reference.md#agent-id-developer) can configure federated identity credentials on an agent identity blueprint.
-    - [Agent ID Administrator](../identity/role-based-access-control/permissions-reference.md#agent-id-administrator) can configure federated identity credentials on an agent identity blueprint and is required to add a secret or certificate credential.
+- To configure federated identity credentials, client secrets, or certificates, you must be an owner of the agent identity blueprint or have the [Agent ID Administrator](../identity/role-based-access-control/permissions-reference.md#agent-id-administrator) role. Owners don't need an administrator role to manage credentials.
 - If using PowerShell, version 7 is required.
 
 [!INCLUDE [blueprint-owner-delegated-permission](includes/blueprint-owner-delegated-permission.md)]
