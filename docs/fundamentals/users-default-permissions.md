@@ -111,6 +111,8 @@ To use Privileged Access Management (PIM) to make a group eligible for a role as
 
 The following tables describe the specific permissions in Microsoft Entra ID that member users have over objects they own. Users have these permissions only on objects that they own.
 
+Like application registration and service principal owners, [agent identity blueprint owners](~/agent-id/agent-owners-sponsors-managers.md#owner-access-and-permissions) can manage all properties of the blueprints they own, including credentials.
+
 #### Owned application registrations
 
 Users can perform the following actions on owned application registrations:

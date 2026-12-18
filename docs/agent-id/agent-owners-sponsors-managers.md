@@ -3,7 +3,7 @@ title: Administrative relationships in Microsoft Entra Agent ID (Owners, sponsor
 description: Learn about the administrative model for agents in Microsoft Entra, including the roles of owners, sponsors, and managers in maintaining secure operations, business accountability, and compliance oversight.
 titleSuffix: Microsoft Entra Agent ID
 ms.topic: concept-article
-ms.date: 04/16/2026
+ms.date: 12/17/2026
 ms.reviewer: jawoods
 #customer-intent: As an IT administrator or business stakeholder, I want to understand the administrative model for agents, so that I can properly assign owners, sponsors, and managers to ensure secure operations, business accountability, and compliance oversight.
 ---
@@ -31,6 +31,8 @@ Owners can modify properties that the sponsor can't, like authentication propert
 ### Owner access and permissions
 
 Owners have administrative privileges scoped to their assigned agent identity blueprint or agent identity. They can edit settings, manage credentials, change configurations, and assign more owners.
+
+Like application registration and service principal owners, agent identity blueprint owners can manage all properties of the blueprints they own, including credentials.
 
 Owners of an agent identity blueprint or agent identity blueprint principal can also create agent identities from that blueprint using delegated permissions, without needing an Agent ID Administrator or Agent ID Developer role. The calling application must be granted one of the following delegated permissions: `AgentIdentity.Create.All`, `AgentIdentity.ReadWrite.All`, or `AgentIdentity.ReadWrite.ManagedBy`.
 
