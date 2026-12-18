@@ -107,11 +107,9 @@ Store configuration baselines in a version-controlled repository (such as Azure 
 
 ### Capture critical configurations outside Backup and Recovery coverage
 
-Microsoft Entra Backup and Recovery restores only [supported objects, properties, and links](~/backup/scope-supported-objects-limitations.md). A supported object type doesn't imply that every property or relationship is covered. Include the following high-value configurations in your business continuity plan when they're used in your tenant.
+Use the following examples to identify configurations to capture separately for your business continuity plan. Adapt the list to your tenant's dependencies and review [Microsoft Entra Backup and Recovery coverage](~/backup/scope-supported-objects-limitations.md) during recovery drills.
 
-Use these examples as a starting point for your recovery plan. Identify any additional configurations that are critical to your organization. Review current Microsoft Entra Backup and Recovery coverage during recovery drills.
-
-These gaps concern recovery through Microsoft Entra Backup and Recovery; native soft-delete restoration can preserve additional object state.
+Coverage varies by property and relationship, not just object type. Native soft-delete restoration can preserve additional object state.
 
 - **Group owners**: Missing owner links can leave recovered groups without their intended delegated administrators, delaying membership and access-management tasks. Export [group owner relationships](/graph/api/group-list-owners), including group and owner object IDs.
 
@@ -125,15 +123,15 @@ These gaps concern recovery through Microsoft Entra Backup and Recovery; native 
 
 - **Cross-tenant access settings**: Lost partner restrictions or trust settings can block legitimate collaboration or permit external access that your organization intended to restrict. Export default and partner configurations through the [cross-tenant access policy APIs](/graph/api/resources/crosstenantaccesspolicy), including partner tenant IDs.
 
-- **Application redirect URIs and exposed API definitions**: Incorrect redirect URIs can break application sign-in. Missing exposed API definitions can disrupt dependent clients' authorization and access. Export relevant properties through the [application API](/graph/api/resources/application). Record application-side dependencies and compare individual settings with supported coverage.
+- **Application redirect URIs and exposed API definitions**: Incorrect redirect URIs can break application sign-in. Missing exposed API definitions can disrupt dependent clients' authorization and access. Export relevant properties through the [application API](/graph/api/resources/application). Record application-side dependencies.
 
 - **Application claims policies, home realm discovery policies, and associations**: Missing policies or associations can change the claims applications receive or how users are directed to authenticate, disrupting sign-in and authorization. Capture policy definitions and application associations. See [application recovery considerations](~/backup/recover-applications.md#application-and-service-principal-properties-not-supported-by-backup-and-recovery).
 
 - **Application Proxy configuration**: Missing publishing settings or connector dependencies can leave an application unavailable externally even when its directory object has been recovered. Capture exportable `onPremisesPublishing` settings and connector dependencies. See [Application Proxy recovery considerations](~/backup/recover-applications.md#application-and-service-principal-properties-not-supported-by-backup-and-recovery).
 
-Store these baselines in an access-controlled, versioned repository with retention aligned to your recovery objectives. Include referenced object IDs and relationships, and test that the captured information is sufficient for your recovery scenario. Plan how administrators can access the baselines if tenant sign-in is disrupted.
+Store baselines in an access-controlled, versioned repository with retention aligned to your recovery objectives. Include referenced object IDs and relationships, and plan for administrator access during tenant sign-in disruptions.
 
-Export settings through supported APIs where available, and manually document any settings that aren't exported. Maintain tested procedures for reapplying configurations, and document any additional privileged-access configuration in your recovery runbook.
+Use your recovery runbook to document settings that APIs don't export and any additional privileged-access configuration. Test that the retained information and reapplication procedures meet your recovery needs.
 
 Don't store passwords, private keys, or client-secret values in configuration exports or source-control repositories. Keep any retained secrets in an appropriately secured secrets-management system, such as Azure Key Vault, and document credential rotation or re-registration procedures separately. For application secrets, see [Prepare for application recovery](~/backup/recover-applications.md#prepare-for-recovery).
 
