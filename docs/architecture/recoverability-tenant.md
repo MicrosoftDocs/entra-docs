@@ -256,11 +256,13 @@ To protect the most sensitive systems when an incident occurs in the broader env
 
 Use these answers to choose a recovery approach and clarify responsibility for restoring your tenant's known-good state.
 
-### Should I recover Microsoft Entra ID into a different tenant?
+<a name='should-i-recover-microsoft-entra-id-into-a-different-tenant'></a>
 
-Microsoft doesn't recommend restoring Microsoft Entra ID from one tenant into another. Microsoft Entra ID has a different recovery model from on-premises Active Directory and relies on tenant and object IDs. The target tenant has a different tenant ID, and objects recreated there have new object IDs. Services, permissions, and relationships that reference the original identifiers need to be reconfigured. Recreating every dependency can be impractical and can leave users unable to access their resources.
+### Can I recover Microsoft Entra ID into another tenant?
 
-Recovery should take place within the original tenant. Use [Microsoft Entra Backup and Recovery](~/backup/overview.md) for supported recovery scenarios. If you're locked out, follow the [tenant lockout recovery guidance](#recover-from-customer-microsoft-entra-id-tenant-lockout) to regain access to the existing tenant.
+No. [Microsoft Entra Backup and Recovery](~/backup/overview.md) doesn't support restoring Microsoft Entra ID into another tenant. Microsoft Entra ID has a different recovery model from on-premises Active Directory and relies on tenant and object IDs. The target tenant has a different tenant ID, and objects recreated there have new object IDs. Services, permissions, and relationships that reference the original identifiers need to be reconfigured. Recreating every dependency can be impractical and can leave users unable to access their resources.
+
+Recover within the original tenant. If you're locked out, follow the [tenant lockout recovery guidance](#recover-from-customer-microsoft-entra-id-tenant-lockout) to regain access to the existing tenant.
 
 ### When should recovery be performed through Microsoft Entra Backup and Recovery?
 
