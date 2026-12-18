@@ -116,7 +116,7 @@ Organizations might need to monitor for and alert on the creation of new Microso
 
 | What to monitor| Risk level| Where| Filter/sub-filter| Notes |
 | - | - | - | - | - |
-| Creation of a new Microsoft Entra tenant, using an identity from your tenant. | Medium | Microsoft Entra audit logs | Category: Directory Management<br><br>Activity: Create Company | Target(s) shows the created TenantID |
+| Creation of a new Microsoft Entra tenant, using an identity from your tenant. | Medium | Microsoft Entra audit logs in the newly created tenant | Category: Directory Management<br><br>Activity: Create Company | Target(s) shows the created TenantID |
 
 ### Private network connector
 
