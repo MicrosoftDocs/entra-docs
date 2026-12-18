@@ -16,8 +16,6 @@ ai-usage: ai-generated
 
 In this quickstart, you configure a React Next.js sample for Embedded native authentication with Microsoft Authentication Library (MSAL) for JavaScript 5.31.0 or later. The email-and-password journey uses a tenant-verified custom domain with Cross-Origin Resource Sharing (CORS) at the edge.
 
-[!INCLUDE [native-authentication-public-preview](~/external-id/includes/native-authentication-public-preview.md)]
-
 ## Prerequisites
 
 - An external tenant and a public client application configured for Embedded native authentication. Complete [Configure an application](how-to-native-authentication-configure-app.md).

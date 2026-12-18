@@ -18,8 +18,6 @@ Use a resource access token to open an authenticated web page inside your native
 
 You need a native app with a working sign-in flow and a web resource that can validate bearer tokens. This resource-token flow provides single sign-on (SSO) to that resource in the embedded webview.
 
-[!INCLUDE [native-authentication-public-preview](~/external-id/includes/native-authentication-public-preview.md)]
-
 The resource-token pattern for embedded webviews is generally available. It establishes a session for your web resource, independently of the Native Authentication API's support contract.
 
 <a id="implement-single-sign-on-from-native-apps-to-embedded-web-views"></a>

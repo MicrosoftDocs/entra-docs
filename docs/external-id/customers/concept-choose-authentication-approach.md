@@ -4,7 +4,7 @@ description: Compare Microsoft Entra External ID authentication approaches to ch
 ai-usage: ai-assisted
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1030
-ms.date: 11/17/2026
+ms.date: 12/17/2026
 #customer intent: As an IT administrator, architect, or application developer, I want to compare authentication approaches so that I can choose an appropriate experience and ownership model for each customer-facing app.
 ---
 
@@ -28,7 +28,7 @@ Choose how your customer-facing application presents Microsoft Entra External ID
 
 All approaches use user flows and authentication policies configured in Microsoft Entra External ID. External ID provides the authentication service; the approaches differ in how the interface is hosted and integrated.
 
-For each application, consider your sign-up, sign-in, account recovery, identity provider, and policy requirements. Confirm that your chosen integration supports those journeys by using the [methods and journeys comparison](concept-supported-features-customers.md#methods-and-journeys-by-approach). Feature availability can differ by approach and API or SDK version.
+For each application, consider your sign-up, sign-in, account recovery, identity provider, and policy requirements. Confirm that your chosen integration supports those journeys by using the [methods and journeys comparison](concept-supported-features-customers.md#methods-and-journeys-by-approach).
 
 <a name="representative-scenarios"></a>
 
@@ -43,7 +43,7 @@ Match each requirement to a candidate, then verify its journeys and integration 
 | **An authentication website with its own UI and release cycle** | [Bring Your Own UX](#when-to-use-bring-your-own-ux). | Review the website and domain requirements for one or more applications. Plan the website's API and browser integration. |
 | **Different interaction requirements across applications** | Combine approaches. | Evaluate each application's interface, integration, session, and journey requirements. |
 
-[!INCLUDE [authentication-approaches-preview](../includes/authentication-approaches-preview.md)]
+[!INCLUDE [bring-your-own-ux-preview](../includes/bring-your-own-ux-preview.md)]
 
 Plan how your team updates the authentication interface:
 
@@ -63,7 +63,9 @@ Evaluate Microsoft-hosted authentication when you want authentication pages host
 
 ## Embedded native authentication
 
-Evaluate Embedded native authentication when you want authentication interactions integrated into your application's interface. Your team builds the screens and handles credentials, state, and integration. Confirm platform and SDK support in the [native authentication overview](../../identity-platform/concept-native-authentication.md). For method and journey support, use the [methods and journeys comparison](concept-supported-features-customers.md#methods-and-journeys-by-approach) and [browser fallback requirements](~/identity-platform/concept-native-authentication-web-fallback.md).
+Evaluate Embedded native authentication when you want authentication interactions integrated into your application's interface. Your team builds the screens and handles credentials, state, and integration. For integration options, see the [native authentication overview](../../identity-platform/concept-native-authentication.md). For method and journey support, use the [methods and journeys comparison](concept-supported-features-customers.md#methods-and-journeys-by-approach) and [browser fallback requirements](~/identity-platform/concept-native-authentication-web-fallback.md).
+
+If your app already uses V1, see the [Native Authentication API V1 reference](~/identity-platform/reference-native-authentication-api-v1.md).
 
 The Native Authentication API V2 requires a [tenant-verified custom domain](concept-custom-url-domain.md) for browser-based apps, such as single-page applications (SPAs), to help protect against cross-site request forgery (CSRF). Also plan a cross-origin resource sharing (CORS) proxy or edge policy for cross-origin browser calls. Non-browser clients, such as Android and iOS apps using native HTTP transports, don't require a custom domain or CORS configuration. Enable the required methods in your tenant and test the journeys your app needs.
 
@@ -104,7 +106,9 @@ Use the [authentication approach support matrix](concept-supported-features-cust
 
 ### Supported languages and frameworks
 
-For Microsoft-hosted integration, see [Samples by app type and language](samples-ciam-all.md) and [Register an app](../../identity-platform/quickstart-register-app.md). For Embedded native authentication, confirm platform and SDK requirements in the [native authentication overview](../../identity-platform/concept-native-authentication.md). For BYO UX, plan a self-hosted browser authorization flow with a web-type redirect URI.
+For Microsoft-hosted integration, see [Samples by app type and language](samples-ciam-all.md) and [Register an app](../../identity-platform/quickstart-register-app.md). For Embedded native authentication, see the [native authentication overview](../../identity-platform/concept-native-authentication.md).
+
+For BYO UX, plan a self-hosted browser authorization flow with a web-type redirect URI. You can use the Microsoft Authentication Library (MSAL) in the relying application. MSAL isn't supported on the custom authentication page.
 
 <a name="next-steps"></a>
 

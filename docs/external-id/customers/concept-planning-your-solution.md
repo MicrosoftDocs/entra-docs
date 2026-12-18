@@ -3,7 +3,7 @@ title: Plan a Deployment
 description: Plan a Microsoft Entra External ID deployment, from creating an external tenant and choosing an authentication approach to integrating and securing sign-in.
 ai-usage: ai-assisted
 ms.topic: concept-article
-ms.date: 11/17/2026
+ms.date: 12/17/2026
 ms.custom: it-pro, seo-july-2024, msecd-doc-authoring-1030
 #customer intent: As an application developer or IT administrator, I want to plan a customer identity deployment so that I can configure and secure sign-in for my applications.
 ---
@@ -122,7 +122,7 @@ Customize the sign-in look and feel and extend it with your own business logic. 
 
 - **Customize branding** *(Microsoft-hosted pages)*. Apply your logo, colors, and language strings to the sign-in pages. See [Customize the sign-in look and feel](concept-branding-customers.md).
 - **Use a custom URL domain where required.** The Native Authentication API V2 requires a tenant-verified custom domain for browser-based apps, such as SPAs, but not for non-browser clients, such as iOS and Android apps using native HTTP transports. BYO UX requires a tenant-verified custom domain. See [Custom URL domain](concept-custom-url-domain.md).
-- **Add custom authentication extensions.** Extend the flow with server-side logic. Event availability can differ by approach and API or SDK version. See [Custom authentication extensions](concept-custom-extensions.md).
+- **Add custom authentication extensions.** Extend the flow with server-side logic. See [Custom authentication extensions](concept-custom-extensions.md) for the events your authentication approach supports.
 
 ## Next steps
 - [Start a free trial](https://aka.ms/ciam-free-trial?wt.mc_id=ciamcustomertenantfreetrial_linkclick_content_cnl) or [create your external tenant](how-to-create-external-tenant-portal.md).

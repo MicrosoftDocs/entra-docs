@@ -4,7 +4,7 @@ description: Understand Bring Your Own UX authentication in Microsoft Entra Exte
 author: adamstoffel
 ms.author: adamstoffel
 ms.topic: overview
-ms.date: 11/13/2026
+ms.date: 12/17/2026
 ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-generated
 #customer intent: As an application developer, I want to understand Bring Your Own UX authentication so that I can design a self-hosted authentication page with clear application and service responsibilities.
@@ -36,7 +36,9 @@ The relying application and self-hosted page have separate endpoints and respons
 
 The self-hosted page URL isn't the relying application's OAuth reply URL. Your team owns the page's hosting, maintenance, monitoring, and integration code.
 
-The relying application uses the same OAuth or Microsoft Authentication Library (MSAL) integration as a Microsoft-hosted flow. Use the maintained [authorization-code flow](~/identity-platform/v2-oauth2-auth-code-flow.md) and [MSAL guidance](~/identity-platform/msal-overview.md) for that application. BYO UX implementation focuses on the authentication website's handoff, API calls, and browser completion.
+The relying application uses the same OAuth or Microsoft Authentication Library (MSAL) integration as a Microsoft-hosted flow. See the [authorization-code flow](~/identity-platform/v2-oauth2-auth-code-flow.md) and [MSAL guidance](~/identity-platform/msal-overview.md) for that application.
+
+MSAL isn't supported on the custom authentication page you host. Use the Native Authentication API directly to handle the handoff, authentication steps, and browser completion.
 
 ### BYO UX and the other authentication choices
 

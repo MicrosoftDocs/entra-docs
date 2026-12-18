@@ -3,7 +3,7 @@ title: What are risk detections?
 description: Explore the full list of risk detections and their corresponding risk event types, along with a description of each risk event type.
 ms.service: entra-id-protection
 ms.topic: reference
-ms.date: 12/08/2026
+ms.date: 12/18/2026
 ms.reviewer: lvandenende
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1033
@@ -68,6 +68,7 @@ Select a risk detection from the list to view the description of the risk detect
 | [Suspicious credential addition](#suspicious-credential-addition) | Real-time | Premium | suspiciousCredentialAddition |
 | [Suspicious sending patterns](#suspicious-sending-patterns) | Offline | Premium | suspiciousSendingPatterns |
 | [User reported suspicious activity](#user-reported-suspicious-activity) | Offline | Premium | userReportedSuspiciousActivity |
+| [Weak or common password used](#weak-or-common-password-used) | Real-time | Premium | WeakCommonCredential |
 
 ^ The riskEventType for **Additional risk detected** detection is *generic* for tenants with Microsoft Entra ID Free or Microsoft Entra ID P1. We detected something risky, but the details aren't available without a Microsoft Entra ID P2 license.
 
@@ -305,7 +306,7 @@ This risk detection is reported when abnormal GraphAPI traffic or directory enum
 
 ### Suspicious authentication identifier reuse
 
-This risk detection identifies sign-ins associated with authentication identifiers, such as a correlation ID, browser ID, or nonce, that show unusual reuse across multiple users or tenants. These identifiers aren't normally shared, so reuse might indicate that an attacker is using the same identifier across multiple accounts and that the user's account is compromised.
+This risk detection identifies sign-ins associated with authentication identifiers that show unusual reuse across multiple users or tenants. These identifiers aren't normally shared, so reuse might indicate that an attacker is using the same identifier across multiple accounts and the user's account is compromised.
 
 - Calculated offline.
 - License requirement: Microsoft Entra ID Free or Microsoft Entra ID P1.
@@ -331,4 +332,11 @@ This risk detection type is discovered using information provided by [Microsof
 This risk detection is reported when a user denies a multifactor authentication (MFA) prompt and reports it as suspicious activity. An MFA prompt not initiated by a user might mean their credentials are compromised. For this detection to work, you must have the **Report suspicious activity** feature turned on. For more information, see [Configure Microsoft Entra MFA settings](../identity/authentication/howto-mfa-mfasettings.md#report-suspicious-activity).
 
 - Calculated offline
+- License requirement: Microsoft Entra ID P2
+
+### Weak or common password used
+
+This detection identifies users signing in with passwords that match commonly used or known weak passwords. Microsoft Entra ID Protection uses leaked credential intelligence to identify frequently compromised passwords and evaluates credentials during authentication. When a user's credential matches, the user's risk is elevated.
+
+- Calculated in real-time
 - License requirement: Microsoft Entra ID P2

@@ -2,7 +2,7 @@
 title: Multifactor Authentication
 description: Explore multifactor authentication in Microsoft Entra External ID, including methods, policies, and availability for each authentication approach.
 ms.topic: concept-article
-ms.date: 11/13/2026
+ms.date: 12/17/2026
 ms.custom: it-pro, references_regions, msecd-doc-authoring-1030
 ai-usage: ai-assisted
 #customer intent: As an application developer or IT administrator, I want to understand multifactor authentication methods and policies so that I can secure apps in my external tenant.
@@ -14,7 +14,7 @@ Multifactor authentication (MFA) in Microsoft Entra External ID helps protect yo
 
 [!INCLUDE [authentication-approaches](../includes/applies-to-authentication-approaches.md)]
 
-The following methods can be configured in an external tenant. Runtime method and registration support depends on the selected authentication approach and API/SDK version.
+You can configure the following methods in an external tenant. Your authentication approach determines which methods users can register and use.
 
 - Email one-time passcode (OTP).
 - [SMS-based authentication](#sms-based-authentication), available as an add-on.
@@ -24,8 +24,6 @@ The following methods can be configured in an external tenant. Runtime method an
 ## Authentication approach applicability
 
 Configure MFA policies and methods in your external tenant. Confirm method coverage and registration requirements in the [MFA support matrix](concept-supported-features-customers.md#multifactor-authentication-behavior). For policy enforcement and browser fallback support, see the [integration and policy comparison](concept-supported-features-customers.md#integration-policy-and-sessions-by-approach).
-
-[!INCLUDE [native-authentication-public-preview](../includes/native-authentication-public-preview.md)]
 
 With the Native Authentication API, inline registration uses the returned `enroll` and `activate` operations and can satisfy the policy without a separate MFA challenge. Complete required verification after sign-up or password reset before requesting tokens or completing a BYO UX browser flow.
 
@@ -57,7 +55,7 @@ This later-operation step-up capability applies to Microsoft-hosted authenticati
 
 When you select identity provider options in your user flows, you define the first-factor authentication methods for sign-up and sign-in. Second-factor verification methods for MFA are configured in the Microsoft Entra admin center under **Entra ID** > **Authentication methods**.
 
-With Microsoft-hosted authentication, the first-factor choice determines which second-factor methods are available for [multifactor authentication (MFA)](how-to-multifactor-authentication-customers.md). Availability through the Native Authentication API or SDK is scoped separately in the comparison.
+With Microsoft-hosted authentication, the first-factor choice determines which second-factor methods are available for [multifactor authentication (MFA)](how-to-multifactor-authentication-customers.md). See the comparison for other authentication approaches.
 
 The following method combinations describe Microsoft-hosted coverage. For the Native Authentication API and BYO UX, the supported second factors are email and SMS, subject to the same restriction against reusing email OTP as both factors.
 

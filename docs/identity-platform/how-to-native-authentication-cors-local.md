@@ -18,8 +18,6 @@ CORS applies to browser API calls from single-page applications with Embedded na
 
 [!INCLUDE [applies-to-authentication-native](../external-id/includes/applies-to-authentication-native.md)]
 
-[!INCLUDE [native-authentication-public-preview](~/external-id/includes/native-authentication-public-preview.md)]
-
 <a id="test-a-browser-cors-proxy-for-native-authentication"></a>
 
 ## Prerequisites

@@ -2,7 +2,7 @@
 title: Enable self-service password reset
 description: Learn how to enable self-service password reset so your customers can reset their own passwords without admin assistance.
 ms.topic: how-to
-ms.date: 11/11/2026
+ms.date: 12/17/2026
 ms.custom: it-pro, sfi-image-nochange, msecd-doc-authoring-1030
 ai-usage: ai-assisted
 #Customer intent: As an it admin, I want to enable self-service password reset so my customers can reset their own passwords without admin assistance.
@@ -16,7 +16,7 @@ Self-service password reset (SSPR) in Microsoft Entra External ID gives customer
 
 ## How the password reset process works
 
-For Microsoft-hosted authentication, self-service password reset (SSPR) supports email one-time passcode (Email OTP) and SMS. When SSPR is enabled, users who forget their password can verify their identity using a configured recovery method. After entering the passcode, the user is prompted to create a new password. Password-recovery availability through the Native Authentication API or SDK is scoped separately in the comparison.
+For Microsoft-hosted authentication, self-service password reset (SSPR) supports email one-time passcode (Email OTP) and SMS. When SSPR is enabled, users who forget their password can verify their identity using a configured recovery method. After entering the passcode, the user is prompted to create a new password. See the comparison for recovery methods supported by other authentication approaches.
 
 The Microsoft-hosted password-reset process works as follows:
 

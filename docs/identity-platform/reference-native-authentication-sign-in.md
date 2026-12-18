@@ -26,8 +26,6 @@ The examples use a [tenant-verified custom-domain authority](reference-native-au
 
 ## Start sign-in discovery
 
-[!INCLUDE [native-authentication-public-preview](../external-id/includes/native-authentication-public-preview.md)]
-
 The diagram shows one possible sign-in sequence. Policy requirements can add, repeat, or reorder actions; always follow the current response.
 
 :::image type="complex" source="media/native-authentication-v2/native-sign-in-sequence.svg" alt-text="Sequence diagram of native sign-in, credential verification, additional policy interactions, and authorization-code exchange." lightbox="media/native-authentication-v2/native-sign-in-sequence.svg":::

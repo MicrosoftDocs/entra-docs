@@ -4,7 +4,7 @@ description: Reference the browser handoff, initialization envelopes, continuati
 author: adamstoffel
 ms.author: adamstoffel
 ms.topic: reference
-ms.date: 11/13/2026
+ms.date: 12/17/2026
 ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-generated
 #customer intent: As an application developer, I want the BYO UX handoff and completion contract so that my self-hosted page can handle authentication and resume the relying application's authorization flow.
@@ -49,6 +49,8 @@ The browser-facing proxy URL is a transport route, not the service authority. Re
 The OAuth request carries the relying application's `client_id`, registered `redirect_uri`, requested scopes, `response_type=code`, and application state. The `redirect_uri` is the relying application's web-type reply URL, not the self-hosted page URL. Both public and confidential relying applications use a web-type reply URL for BYO UX.
 
 The relying application uses the same OAuth or Microsoft Authentication Library (MSAL) integration as a Microsoft-hosted flow. It validates the OAuth response, including its original state, and redeems the code. Use the maintained [authorization-code protocol reference](~/identity-platform/v2-oauth2-auth-code-flow.md) and [MSAL guidance](~/identity-platform/msal-overview.md). Keep confidential-client credentials on the server, outside the browser page.
+
+MSAL isn't supported on the custom authentication page. That page calls the Native Authentication API directly.
 
 ## Authorization handoff
 

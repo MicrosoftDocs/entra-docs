@@ -2,7 +2,7 @@
 title: Custom Authentication Extensions
 description: Use Microsoft Entra External ID custom authentication extensions to customize attribute collection, email passcode delivery, and token issuance.
 ms.topic: concept-article
-ms.date: 11/13/2026
+ms.date: 12/17/2026
 ms.custom: it-pro, msecd-doc-authoring-1030
 ai-usage: ai-assisted
 #customer intent: As a developer or IT administrator, I want to understand custom authentication extension events so that I can customize attribute collection, email passcode delivery, and token issuance.
@@ -15,11 +15,9 @@ Custom authentication extensions add business logic at specific events in Micros
 
 ## Event coverage by authentication approach
 
-[!INCLUDE [native-authentication-public-preview](../includes/native-authentication-public-preview.md)]
-
 Tenant, application, and user-flow configuration define the extension and the event listener. The event also needs a supported execution point in the selected integration. Sharing tenant policies doesn't imply that every authentication approach executes every event.
 
-Confirm event availability for your approach and API or SDK version in the [custom authentication extension event comparison](concept-supported-features-customers.md#custom-authentication-extension-applicability).
+Check which events your authentication approach supports in the [custom authentication extension event comparison](concept-supported-features-customers.md#custom-authentication-extension-applicability).
 
 Use the event's documented inputs and responses. Support for the four documented events doesn't establish password-migration hooks, password-update synchronization, or arbitrary context propagation. For architectural guidance, see [Choose an authentication approach](concept-choose-authentication-approach.md).
 

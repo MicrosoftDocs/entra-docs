@@ -12,7 +12,7 @@ ai-usage: ai-generated
 
 With embedded native authentication, you build the screens in your iOS app and Microsoft Entra External ID determines which step comes next. For example, after you submit an email address, the service might ask for a password or offer a choice of methods. Wait for that response before you show the next screen.
 
-Native authentication V2 is generally available on iOS. This guide uses the Microsoft Authentication Library (MSAL) for iOS and macOS. Installing the SDK doesn't enable authentication methods or single sign-on in your tenant.
+This guide uses the Microsoft Authentication Library (MSAL) for iOS and macOS. Installing the SDK doesn't enable authentication methods or single sign-on in your tenant.
 
 ## Prerequisites
 

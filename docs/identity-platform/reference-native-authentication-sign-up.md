@@ -26,8 +26,6 @@ The examples use a [tenant-verified custom-domain authority](reference-native-au
 
 ## Start sign-up
 
-[!INCLUDE [native-authentication-public-preview](../external-id/includes/native-authentication-public-preview.md)]
-
 The diagram shows a response-driven sign-up sequence. The user flow determines the sign-up method, and the current response determines which attributes and interactions are required.
 
 :::image type="complex" source="media/native-authentication-v2/native-sign-up-sequence.svg" alt-text="Sequence diagram of native sign-up with response-defined attribute collection, verification, and authorization-code exchange." lightbox="media/native-authentication-v2/native-sign-up-sequence.svg":::
