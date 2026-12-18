@@ -1,7 +1,7 @@
 ---
 title: Access token claims reference
 description: Claims reference with details on the claims included in access tokens issued by the Microsoft identity platform.
-ms.date: 05/26/2023
+ms.date: 12/17/2026
 ms.service: identity-platform
 ms.topic: reference
 #Customer intent: As a developer using the Microsoft identity platform, I want to understand the different access token claims, so that I can use them in my application.
@@ -45,7 +45,7 @@ The Microsoft identity platform uses some claims to help secure tokens for reuse
 | `nbf` | int, a Unix timestamp | Specifies the time after which the JWT can be processed. | |
 | `exp` | int, a Unix timestamp | Specifies the expiration time before which the JWT can be accepted for processing. A resource may reject the token before this time as well. The rejection can occur for a required change in authentication or when a token is revoked. | |
 | `aio` | Opaque String | An internal claim used by Microsoft Entra ID to record data for token reuse. Resources shouldn't use this claim. | |
-| `acr` | String, a `0` or `1`, only present in v1.0 tokens | A value of `0` for the "Authentication context class" claim indicates the end-user authentication didn't meet the requirements of ISO/IEC 29115. | |
+| `acr` | String, a `0` or `1`, only present in v1.0 tokens | This is a legacy claim and should not be used. | |
 | `amr` | JSON array of strings | Identifies the authentication method of the subject of the token. | |
 | `appid` | String, a GUID, only present in v1.0 tokens | The application ID of the client using the token. The application can act as itself or on behalf of a user. The application ID typically represents an application object, but it can also represent a service principal object in Microsoft Entra ID. |  `appid` may be used in authorization decisions. |
 | `azp` | String, a GUID, only present in v2.0 tokens | A replacement for `appid`. The application ID of the client using the token. The application can act as itself or on behalf of a user. The application ID typically represents an application object, but it can also represent a service principal object in Microsoft Entra ID. | `azp` may be used in authorization decisions. |
