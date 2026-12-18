@@ -146,17 +146,13 @@ Recovery models in Microsoft Entra depend on an object's lifecycle state: soft d
 
 ### Prioritize recovery actions
 
-Microsoft Entra Backup and Recovery doesn't require you to restore object types in a particular order for supported soft-delete recovery. Restored objects retain their original object IDs. Supported static group membership links are recovered whether you restore users before or after their groups, provided both objects are restored.
-
-This guidance doesn't extend to unsupported relationships, such as group owner, manager, or sponsor links, or to recreating hard-deleted objects. See [link recovery limitations](~/backup/troubleshooting.md#link-recovery-limitations) and [Recreate following hard deletion](#recreate-following-hard-deletion).
-
-After establishing administrative access and assessing the incident, use the following optional business-driven recovery priorities. Adjust the sequence for your organization's needs and tested recovery runbook. These priorities aren't technical ordering requirements and don't describe the service's internal execution order.
+Microsoft Entra Backup and Recovery doesn't require a particular order for restoring supported soft-deleted objects because their original object IDs are preserved. Supported static group membership links are recovered whether you restore users before or after their groups, provided both objects are restored. The following sequence reflects suggested business priorities, not technical restore-order requirements:
 
 1. Prioritize business-critical applications. Include both the applications and their related service principals in the recovery scope.
 1. Recover critical user accounts early. Prioritize privileged administrators, C-suite accounts, and any other accounts your organization identifies as essential.
-1. Prioritize Conditional Access policies and named locations. These define access controls, and the relatively small number of policies can allow recovery to complete quickly. Validate the restored configuration before re-enabling policies that were disabled during incident response.
-1. Prioritize groups that determine access to applications and resources.
-1. Recover the remaining user accounts after higher-priority resources. This helps ensure the necessary access configurations are in place when users sign in. Validate that restored users have the intended access.
+1. Recover Conditional Access policies and named locations next. These define access controls, and the relatively small number of policies can allow recovery to complete quickly.
+1. Recover groups next. Groups also determine access to applications and resources.
+1. Recover the remaining user accounts last. This helps ensure the necessary access configurations are in place when users sign in. Validate that restored users have the intended access.
 
 For supported objects, [scope Microsoft Entra Backup and Recovery jobs](~/backup/recover-objects.md) to selected object types or specific object IDs as needed.
 
