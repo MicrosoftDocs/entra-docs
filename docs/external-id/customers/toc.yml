@@ -106,24 +106,26 @@ items:
           href: ~/identity-platform/concept-native-authentication.md?toc=/entra/external-id/toc.json&bc=/entra/external-id/breadcrumb/toc.json
         - name: Configure an application
           href: ~/identity-platform/how-to-native-authentication-configure-app.md?toc=/entra/external-id/toc.json&bc=/entra/external-id/breadcrumb/toc.json
-        - name: SDK quickstart
+        - name: JavaScript SDK quickstart
           href: ~/identity-platform/quickstart-native-authentication.md?toc=/entra/external-id/toc.json&bc=/entra/external-id/breadcrumb/toc.json
-        - name: Use embedded native authentication on Android
+        - name: Android SDK
           href: ~/identity-platform/how-to-native-authentication-android.md?toc=/entra/external-id/toc.json&bc=/entra/external-id/breadcrumb/toc.json
-        - name: Use embedded native authentication on iOS
+        - name: iOS SDK
           href: ~/identity-platform/how-to-native-authentication-ios.md?toc=/entra/external-id/toc.json&bc=/entra/external-id/breadcrumb/toc.json
         - name: Flow and actions
           href: /entra/identity-platform/concept-native-authentication-flow?toc=/entra/external-id/toc.json&bc=/entra/external-id/breadcrumb/toc.json
         - name: User attributes
           href: /entra/identity-platform/concept-native-authentication-user-attributes?toc=/entra/external-id/toc.json&bc=/entra/external-id/breadcrumb/toc.json
         - name: Browser integration and CORS
-          href: /entra/identity-platform/concept-native-authentication-cors?toc=/entra/external-id/toc.json&bc=/entra/external-id/breadcrumb/toc.json
-        - name: Local CORS proxy
-          href: ~/identity-platform/how-to-native-authentication-cors-local.md?toc=/entra/external-id/toc.json&bc=/entra/external-id/breadcrumb/toc.json
-        - name: Azure Functions CORS proxy
-          href: ~/identity-platform/how-to-native-authentication-cors-azure-functions.md?toc=/entra/external-id/toc.json&bc=/entra/external-id/breadcrumb/toc.json
-        - name: Azure Front Door CORS proxy
-          href: ~/identity-platform/how-to-native-authentication-cors-front-door.md?toc=/entra/external-id/toc.json&bc=/entra/external-id/breadcrumb/toc.json
+          items:
+            - name: Overview
+              href: /entra/identity-platform/concept-native-authentication-cors?toc=/entra/external-id/toc.json&bc=/entra/external-id/breadcrumb/toc.json
+            - name: Local proxy
+              href: ~/identity-platform/how-to-native-authentication-cors-local.md?toc=/entra/external-id/toc.json&bc=/entra/external-id/breadcrumb/toc.json
+            - name: Azure Functions proxy
+              href: ~/identity-platform/how-to-native-authentication-cors-azure-functions.md?toc=/entra/external-id/toc.json&bc=/entra/external-id/breadcrumb/toc.json
+            - name: Azure Front Door proxy
+              href: ~/identity-platform/how-to-native-authentication-cors-front-door.md?toc=/entra/external-id/toc.json&bc=/entra/external-id/breadcrumb/toc.json
         - name: Authenticate an embedded webview
           href: ~/identity-platform/how-to-native-authentication-webview-sso.md?toc=/entra/external-id/toc.json&bc=/entra/external-id/breadcrumb/toc.json
         - name: Web fallback

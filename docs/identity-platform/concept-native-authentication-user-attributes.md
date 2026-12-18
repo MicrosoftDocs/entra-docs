@@ -22,8 +22,6 @@ Native authentication user attributes are values that your application collects 
 
 ## Descriptors define the form
 
-[!INCLUDE [native-authentication-public-preview](../external-id/includes/native-authentication-public-preview.md)]
-
 A response with `action: collectAttributes` contains an `attributes` array and a `submitAttributes` link. Use the descriptors for the current interaction when deciding which values need user input.
 
 | Descriptor | Client use |

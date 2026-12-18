@@ -22,8 +22,6 @@ Use these CORS rules for single-page applications with Embedded native authentic
 
 [!INCLUDE [applies-to-authentication-native](../external-id/includes/applies-to-authentication-native.md)]
 
-[!INCLUDE [native-authentication-public-preview](~/external-id/includes/native-authentication-public-preview.md)]
-
 <a id="configure-a-production-cors-proxy-for-native-authentication"></a>
 
 ## Prerequisites

@@ -16,8 +16,6 @@ ai-usage: ai-generated
 
 Configure your application registration and user flow before calling the Native Authentication API. This guide prepares a public client application for Embedded native authentication through direct API calls or an SDK.
 
-[!INCLUDE [native-authentication-public-preview](~/external-id/includes/native-authentication-public-preview.md)]
-
 ## Prerequisites
 
 - An [external tenant](../external-id/customers/how-to-create-external-tenant-portal.md).

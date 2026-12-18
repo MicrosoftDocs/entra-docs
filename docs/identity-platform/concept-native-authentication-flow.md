@@ -22,8 +22,6 @@ The native authentication flow is a response-driven transaction. Microsoft Entra
 
 ## Authorization surrounds the journey
 
-[!INCLUDE [native-authentication-public-preview](../external-id/includes/native-authentication-public-preview.md)]
-
 The initial authorization challenge request contains the application ID, requested scopes, and optional claims. If authentication is required, its `401 InsufficientAuthorization` response contains a continuation token and journey links. This response is an invitation to interact, not a failed password check.
 
 Use the configured service authority consistently for authorization, native interactions, and token exchange. The Native Authentication API V2 requires a tenant-verified custom domain for browser-based apps, such as SPAs, but not for non-browser clients, such as iOS and Android apps using native HTTP transports. The examples use a custom domain and tenant GUID. See [Operations and authority](reference-native-authentication.md#operations-and-authority).

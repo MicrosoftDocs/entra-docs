@@ -16,8 +16,6 @@ ai-usage: ai-assisted
 
 An Embedded native authentication interaction can require behavior that your app can't complete natively. Browser fallback is a recovery path that starts a separate, configured browser sign-in. It doesn't resume the native transaction.
 
-[!INCLUDE [native-authentication-public-preview](~/external-id/includes/native-authentication-public-preview.md)]
-
 <a name="web-fallback-flow"></a>
 
 ## Service-required and client-initiated fallback

@@ -22,8 +22,6 @@ CORS applies to browser API calls from single-page applications with Embedded na
 
 [!INCLUDE [applies-to-authentication-native](../external-id/includes/applies-to-authentication-native.md)]
 
-[!INCLUDE [native-authentication-public-preview](~/external-id/includes/native-authentication-public-preview.md)]
-
 ## Prerequisites
 
 - An Azure subscription and permission to deploy subscription-scoped templates and create the resource group. The template also creates Azure role assignments, so the deployment identity needs `Microsoft.Authorization/roleAssignments/write` at the resource scopes. **Contributor** alone doesn't grant that action; use an appropriately scoped role-assignment operator rather than granting tenant-wide administration.

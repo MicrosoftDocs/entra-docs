@@ -27,8 +27,6 @@ In this tutorial, you:
 
 [!INCLUDE [applies-to-authentication-native](../external-id/includes/applies-to-authentication-native.md)]
 
-[!INCLUDE [native-authentication-public-preview](~/external-id/includes/native-authentication-public-preview.md)]
-
 ## Prerequisites
 
 - An external tenant and public client application configured according to [Configure an application for native authentication](how-to-native-authentication-configure-app.md).

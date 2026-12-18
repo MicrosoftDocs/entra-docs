@@ -24,8 +24,6 @@ For existing V1 integrations, use the [V1 API reference](reference-native-authen
 
 ## Prerequisites
 
-[!INCLUDE [native-authentication-public-preview](../external-id/includes/native-authentication-public-preview.md)]
-
 - An [application configured for native authentication](how-to-native-authentication-configure-app.md).
 - Password reset enabled for the tenant and customer, with a usable recovery method. See [Enable self-service password reset](../external-id/customers/how-to-enable-password-reset-customers.md).
 - The delegated permissions and consent required for a target API, if you request an API scope.

@@ -2,7 +2,7 @@
 title: Identity Providers
 description: Explore identity providers in Microsoft Entra External ID, including email, social accounts, and federation, to plan customer sign-up and sign-in.
 ms.topic: concept-article
-ms.date: 11/12/2026
+ms.date: 12/17/2026
 ai-usage: ai-assisted
 ms.custom: it-pro, seo-july-2024, msecd-doc-authoring-1030
 #customer intent: As a Microsoft Entra External ID administrator, I want to configure identity providers so that customers can sign up and sign in to my applications.
@@ -25,11 +25,9 @@ This article describes the identity providers that are available for primary aut
 
 Configure identity providers in your external tenant. Confirm sign-up, sign-in, and recovery availability for each required method in the [methods and journeys comparison](concept-supported-features-customers.md#methods-and-journeys-by-approach). Review [Choose an authentication approach](concept-choose-authentication-approach.md) for architectural guidance and [Supported features](concept-supported-features-customers.md) for tenant capabilities.
 
-[!INCLUDE [native-authentication-public-preview](../includes/native-authentication-public-preview.md)]
-
 For integration guidance, see the [Native Authentication API reference](~/identity-platform/reference-native-authentication.md), [platform-specific SDK guidance](~/identity-platform/concept-native-authentication.md#how-to-use-native-authentication), or [Bring Your Own UX requirements](concept-choose-authentication-approach.md#when-to-use-bring-your-own-ux).
 
-The provider-specific page interactions below describe Microsoft-hosted authentication. Configuring a provider in your tenant doesn't make it available through every Native Authentication API or SDK contract; verify the selected integration in the comparison.
+The provider-specific page interactions below describe Microsoft-hosted authentication. Check the comparison to see which providers your authentication approach supports.
 
 ## Email and password sign-in
 

@@ -98,20 +98,28 @@
           href: how-to-migrate-native-authentication-v1-v2.md
         - name: Configure an application
           href: how-to-native-authentication-configure-app.md
-        - name: SDK quickstart
+        - name: JavaScript SDK quickstart
           href: quickstart-native-authentication.md
         - name: JavaScript SDK overview
           href: concept-native-authentication-javascript-sdk.md
-        - name: Use embedded native authentication on Android
+        - name: Android SDK
           href: how-to-native-authentication-android.md
-        - name: Use embedded native authentication on iOS
+        - name: iOS SDK
           href: how-to-native-authentication-ios.md
         - name: Flow and actions
           href: concept-native-authentication-flow.md
         - name: User attributes
           href: concept-native-authentication-user-attributes.md
         - name: Browser integration and CORS
-          href: concept-native-authentication-cors.md
+          items:
+            - name: Overview
+              href: concept-native-authentication-cors.md
+            - name: Local proxy
+              href: how-to-native-authentication-cors-local.md
+            - name: Azure Functions proxy
+              href: how-to-native-authentication-cors-azure-functions.md
+            - name: Azure Front Door proxy
+              href: how-to-native-authentication-cors-front-door.md
         - name: Web fallback and transaction boundaries
           href: concept-native-authentication-web-fallback.md
     - name: Security
@@ -203,12 +211,6 @@
           href: scenario-spa-acquire-token.md
         - name: Call a web API
           href: scenario-spa-call-api.md
-        - name: Embedded native authentication local CORS proxy
-          href: how-to-native-authentication-cors-local.md
-        - name: Embedded native authentication Azure Functions CORS proxy
-          href: how-to-native-authentication-cors-azure-functions.md
-        - name: Embedded native authentication Azure Front Door CORS proxy
-          href: how-to-native-authentication-cors-front-door.md
 - name: Web app
   items:
     - name: Web app authentication
