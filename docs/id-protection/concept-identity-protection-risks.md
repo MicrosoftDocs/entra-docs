@@ -3,7 +3,7 @@ title: What are risk detections?
 description: Explore the full list of risk detections and their corresponding risk event types, along with a description of each risk event type.
 ms.service: entra-id-protection
 ms.topic: reference
-ms.date: 12/08/2026
+ms.date: 12/18/2026
 ms.reviewer: lvandenende
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1033
@@ -305,7 +305,7 @@ This risk detection is reported when abnormal GraphAPI traffic or directory enum
 
 ### Suspicious authentication identifier reuse
 
-This risk detection identifies sign-ins associated with authentication identifiers, such as a correlation ID, browser ID, or nonce, that show unusual reuse across multiple users or tenants. These identifiers aren't normally shared, so reuse might indicate that an attacker is using the same identifier across multiple accounts and that the user's account is compromised.
+This risk detection identifies sign-ins associated with authentication identifiers that show unusual reuse across multiple users or tenants. These identifiers aren't normally shared, so reuse might indicate that an attacker is using the same identifier across multiple accounts and the user's account is compromised.
 
 - Calculated offline.
 - License requirement: Microsoft Entra ID Free or Microsoft Entra ID P1.
