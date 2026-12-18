@@ -79,6 +79,8 @@ If you're building an iOS app using one of the following methods, use the **Mobi
 
 ## What are the restrictions of redirect URIs for Microsoft Entra applications?
 
+Your tenant administrator can apply additional [redirect URI restrictions through app management policies](~/identity/enterprise-apps/configure-app-management-redirect-uri-restrictions.md), including scheme, domain, and wildcard restrictions. These policies control app configuration changes and don't replace the platform requirements below.
+
 The Microsoft Entra application model specifies the following restrictions to redirect URIs:
 
 * Redirect URIs must begin with the scheme `https`, with [exceptions for some localhost](#localhost-exceptions) redirect URIs.
