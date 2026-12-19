@@ -3,7 +3,6 @@ title: Conditional Access Optimization Agent phased rollout
 description: Learn about the phased rollout capability for the Security Copilot for Microsoft Entra optimization agent.
 ms.reviewer: jodah
 ms.date: 05/22/2026
-
 ms.service: entra-id
 ms.subservice: conditional-access
 ms.topic: concept-article

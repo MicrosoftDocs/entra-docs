@@ -5,9 +5,7 @@ ms.topic: reference
 ms.service: global-secure-access
 ms.date: 03/30/2026
 ms.reviewer: abhijeetsinha
-
 #customer intent: As an IT admin, I want to know which certifications Global Secure Access supports so that I can ensure compliance with industry standards.
-
 ---
 # Global Secure Access certifications
 Global Secure Access supports compliance across different regulated industries and global markets. This article lists the current certifications and updates as Global Secure Access acquires new certifications.

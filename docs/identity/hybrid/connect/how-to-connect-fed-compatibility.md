@@ -1,7 +1,6 @@
 ---
 title: Microsoft Entra federation compatibility list
 description: This page has non-Microsoft identity providers that can be used to implement single sign-on.
-
 ms.assetid: 22c8693e-8915-446d-b383-27e9587988ec
 ms.tgt_pltfrm: na
 ms.topic: how-to

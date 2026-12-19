@@ -4,7 +4,6 @@ description: Discover how linkable identifiers like session IDs and unique token
 ms.topic: how-to
 ms.date: 09/02/2026
 ai-usage: ai-assisted
-ms.subservice: hybrid
 ms.custom: msecd-doc-authoring-106
 ms.reviewer: vranganathan
 #customer intent: As a security analyst, I want to use linkable identifiers in Microsoft Entra tokens so that I can trace and investigate identity-related activities across Microsoft 365 services.

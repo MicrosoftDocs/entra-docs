@@ -1,11 +1,8 @@
 ---
 title: Road to the cloud - Case studies to reduce your dependency on traditional on-premises Active Directory services
 description: Learn about case studies to reduce your dependency on traditional on-premises Active Directory services.
-documentationCenter: ''
-manager: pmwongera
 ms.topic: how-to
 ms.date: 01/04/2026
-
 ms.custom: references_regions
 ms.subservice: architecture
 ---

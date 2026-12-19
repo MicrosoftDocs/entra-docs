@@ -5,7 +5,6 @@ ms.topic: how-to
 ms.date: 03/13/2026
 ms.reviewer: abhijeetsinha
 ai-usage: ai-assisted
-
 # Customer intent: As an IT admin, I want to apply security policies to remote network traffic so that I can protect branch offices and remote locations without installing the client on individual devices.
 ---
 

@@ -1,9 +1,7 @@
 ---
 title: Configure desktop apps that call web APIs
 description: Learn how to configure the code of a desktop app that calls web APIs
-manager: pmwongera
 ms.date: 04/09/2024
-ms.reviewer: jmprieur
 ms.service: identity-platform
 ms.subservice: workforce
 ms.topic: how-to

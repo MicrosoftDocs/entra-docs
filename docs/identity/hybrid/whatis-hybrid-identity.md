@@ -5,7 +5,6 @@ keywords: introduction to Azure AD Connect, Azure AD Connect overview, what is A
 ms.assetid: 59bd209e-30d7-4a89-ae7a-e415969825ea
 ms.topic: overview
 ms.date: 04/09/2025
-ms.subservice: hybrid
 ---
 # What is hybrid identity with Microsoft Entra ID?
 

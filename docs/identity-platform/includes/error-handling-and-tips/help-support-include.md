@@ -1,6 +1,5 @@
 ---
 ms.service: identity-platform
-manager: pmwongera
 ms.topic: include
 ms.date: 01/27/2023
 ---

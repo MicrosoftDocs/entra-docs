@@ -3,9 +3,8 @@ title: Configure Transport Layer Security Inspection Policies
 description: Learn how to configure a Transport Layer Security inspection policy and assign it to users in your organization.
 ms.topic: how-to 
 ms.reviewer: teresayao
-ms.date: 08/28/2026
-
-
+ms.date: 12/18/2026
+ai-usage: ai-assisted
 #customer intent: As a Global Secure Access administrator, I want to configure a context-aware Transport Layer Security inspection policy and assign the policy to users in my organization.   
 ---
 
@@ -65,7 +64,7 @@ To test the configuration:
 
 1. Set up the Global Secure Access client:
     - Disable secure DNS and built-in DNS.  
-    - Block QUIC traffic from your device. QUIC isn't supported in Microsoft Entra Internet Access. Most websites support fallback to TCP when QUIC can't be established. For an improved user experience, deploy a Windows Firewall rule that blocks outbound UDP 443: `New-NetFirewallRule -DisplayName "Block QUIC" -Direction Outbound -Action Block -Protocol UDP -RemotePort 443`.   
+    - Acquire and block QUIC traffic with cloud firewall because TLS inspection doesn't inspect QUIC. HTTP applications that support fallback can use HTTP/2 or HTTP/1.1 over TCP; applications without fallback might lose connectivity. Known client issues can also cause QUIC failures on some platforms even when traffic is allowed, but don't rely on these failures to enforce inspection. See [Control QUIC traffic on UDP port 443](how-to-configure-cloud-firewall-clients.md#control-quic-traffic-on-udp-port-443).
     - Make sure Internet Access Traffic Forwarding is enabled.   
 1. Open a browser on a client device and test various websites. Inspect the certificate information and confirm the Global Secure Access certificate.
 :::image type="content" source="media/how-to-transport-layer-security/certificate-viewer.png" alt-text="Screenshot of the Certificate Viewer with the Global Secure Access certificate highlighted.":::    

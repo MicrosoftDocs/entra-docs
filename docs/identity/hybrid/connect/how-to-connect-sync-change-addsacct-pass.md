@@ -1,7 +1,6 @@
 ---
 title: 'Microsoft Entra Connect Sync:  Changing the AD DS account password'
 description: This topic document describes how to update Microsoft Entra Connect after the password of the AD DS account is changed.
-
 keywords: AD DS account, Active Directory account, password
 ms.assetid: 76b19162-8b16-4960-9e22-bd64e6675ecc
 ms.tgt_pltfrm: na

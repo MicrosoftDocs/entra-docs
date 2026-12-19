@@ -4,13 +4,14 @@ title: Microsoft Entra architecture documentation
 summary: Learn how to securely manage access to your services and resources using Microsoft Entra ID.
 
 metadata:
-  title: Microsoft Entra architecture documentation 
+  title: Microsoft Entra architecture documentation
   description: "Learn how to securely manage access to your services and resources using Microsoft Entra ID."
-  manager: martinco
   ms.date: 07/26/2023
   ms.service: entra
   ms.subservice: architecture
   ms.topic: landing-page
+  ai-usage: ai-assisted
+  ms.custom: msecd-doc-authoring-108
 
 # linkListType: architecture | concept | deploy | download | get-started | how-to-guide | learn | overview | quickstart | reference | tutorial | video | whats-new
 

@@ -4,7 +4,6 @@ description: Learn how you can protect your tenant by enabling the Insider Risk 
 ms.topic: how-to
 ms.date: 04/09/2025
 ms.reviewer: poulomib
-
 # Customer intent: As an IT admin, I need to make sure that high risk users are blocked from certain activities.
 ---
 

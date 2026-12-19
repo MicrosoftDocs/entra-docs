@@ -1,13 +1,9 @@
 ---
 title: Developer’s Guide to Requesting Permissions and Consent in Microsoft Identity Platform
 description: Learn how developers can request for permissions through consent in the Microsoft identity platform endpoint.
-manager: pmwongera
 ms.date: 05/21/2025
-ms.reviewer: jawoods, ludwignick, phsignor
 ms.service: identity-platform
-
 ms.topic: concept-article
-
 #Customer intent: As a developer building an application that requires user consent for accessing resources or APIs, I want to understand the different types of consent available (static, incremental, dynamic) and how to request permissions through consent, so that I can implement the appropriate consent approach in my application and provide a better user experience.
 ---
 # Developer’s guide to requesting permissions and consent in Microsoft Identity Platform
@@ -36,7 +32,7 @@ If the user hasn't consented to any of the scopes in the request, they get a pro
 Allowing an application to request permissions dynamically through the `scope` parameter gives developers full control over your user's experience. You front load your consent experience and ask for all permissions in one initial authorization request. If your application requires a large number of permissions, you can gather those permissions from the user incrementally as they try to use certain features of the application over time.
 
 > [!IMPORTANT]
-> Dynamic consent can be convenient, but presents a significant challenge for permissions that require admin consent. The admin consent experience in the **App registrations** and **Enterprise applications** blades in the portal doesn't know about those dynamic permissions at consent time. We recommend that a developer list all the admin privileged permissions that the application needs in the portal. 
+> Dynamic consent can be convenient, but presents a significant challenge for permissions that require admin consent. The admin consent experience in the **App registrations** and **Enterprise applications** blades in the portal doesn't know about those dynamic consent permissions at consent time. We recommend that a developer list all the admin privileged permissions that the application needs in the portal. 
 > 
 > This enables tenant admins to consent on behalf of all their users in the portal once. Users don't need to go through the consent experience for those permissions on sign in. The alternative is to use dynamic consent for those permissions. To grant admin consent, an individual admin signs in to the app, triggers a consent prompt for the appropriate permissions, and selects **consent for my entire org** in the consent dialogue.
 

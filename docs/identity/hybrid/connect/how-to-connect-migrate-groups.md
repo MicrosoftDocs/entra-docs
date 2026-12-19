@@ -1,7 +1,6 @@
 ---
 title: 'Microsoft Entra Connect: Migrate groups from one forest to another'
 description: This article describes the steps needed to successfully migrate groups from one forest to another for Microsoft Entra Connect.
-
 ms.topic: how-to
 ms.date: 04/09/2025
 ms.subservice: hybrid-connect

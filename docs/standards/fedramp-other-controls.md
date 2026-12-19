@@ -4,7 +4,6 @@ description: Detailed guidance on how to configure additional controls to meet F
 ms.service: entra
 ms.subservice: standards
 ms.topic: how-to
-manager: martinco
 author: janicericketts
 ms.author: jricketts
 ms.reviewer: martinco, gasinh

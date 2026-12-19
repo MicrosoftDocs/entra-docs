@@ -1,7 +1,6 @@
 ---
 title: Global Secure Access egress IP ranges
 description: Reference list of the egress IP ranges that Global Secure Access uses for outbound internet traffic, so you can allowlist them on target services.
-manager: dougeby
 ms.topic: reference
 ms.date: 08/28/2025
 ms.service: global-secure-access

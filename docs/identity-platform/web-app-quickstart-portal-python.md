@@ -2,11 +2,8 @@
 title: "Quickstart: Add sign-in with Microsoft to a Python web app"
 description: In this quickstart, learn how a Python web app can sign in users, get an access token from the Microsoft identity platform, and call the Microsoft Graph API.
 ROBOTS: NOINDEX
-manager: dougeby
-ms.custom:
 ms.date: 12/19/2023
 ms.service: identity-platform
-
 ms.topic: quickstart
 #Customer intent: As a Python web app developer, I want to add sign-in with Microsoft functionality to my application, so that users can sign in with their Microsoft accounts and access the Microsoft Graph API.
 ---

@@ -1,7 +1,6 @@
 ---
 title: Configure Microsoft Entra ID for CMMC compliance
 description: Learn how to configure Microsoft Entra ID to meet CMMC requirements.
-manager: martinco
 ms.service: entra
 ms.subservice: standards
 ms.topic: concept-article

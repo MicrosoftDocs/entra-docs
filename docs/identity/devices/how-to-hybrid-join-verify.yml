@@ -12,7 +12,6 @@ metadata:
     - has-azure-ad-ps-ref
     - azure-ad-ref-level-one-done
     - ge-structured-content-pilot
-
 title: |
   Verify Microsoft Entra hybrid join
 

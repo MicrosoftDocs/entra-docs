@@ -1,9 +1,7 @@
 ---
 title: How to call a downstream web API from a daemon app
 description: Learn how to build a daemon app that calls a web API.
-manager: dougeby
 ms.date: 03/25/2025
-ms.reviewer: jmprieur
 ms.service: identity-platform
 ms.subservice: workforce
 ms.topic: how-to

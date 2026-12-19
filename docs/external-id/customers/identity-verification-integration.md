@@ -8,7 +8,6 @@ ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1026
 ms.date: 10/20/2026
 ai-usage: ai-generated
-
 #customer intent: As an application developer, I want to choose an identity verification integration pattern so that I can meet my application's identity proofing, privacy, and credential reuse needs.
 ---
 

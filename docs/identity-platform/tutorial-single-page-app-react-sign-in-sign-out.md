@@ -1,7 +1,6 @@
 ---
 title: "Tutorial: Sign in and sign out of a React single-page app (SPA)"
 description: Learn how to test sign-in and sign-out in a React single-page app (SPA) using the Microsoft identity platform.
-manager: pmwongera
 ms.date: 09/25/2023
 ms.service: identity-platform
 ms.topic: tutorial

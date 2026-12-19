@@ -1,21 +1,20 @@
 ---
 layout: Conceptual
-title: Preserve a group's organizational unit (Preview)
+title: Preserve a group's organizational unit
 author: dhanyahk
 ms.author: dhanyahk
-manager: mwongerapk
 ms.reviewer: marshmacy
 ms.service: entra-id
 ms.subservice: hybrid-cloud-sync
 ms.topic: how-to
-ms.date: 08/20/2026
+ms.date: 12/17/2026
 description: Set up the GroupDN directory extension so a group keeps its original organizational unit and common name after you convert its Source of Authority to Microsoft Entra ID.
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1023
 #customer intent: As a hybrid identity administrator, I want to capture a group's distinguished name before I convert its Source of Authority so that the group keeps its original organizational unit and name in Active Directory.
 ---
 
-# Preserve a group's organizational unit and name when you convert Source of Authority (preview)
+# Preserve a group's organizational unit and name when you convert Source of Authority
 
 When you convert a group's Source of Authority (SOA) to Microsoft Entra ID, the group's original organizational unit (OU) isn't detected automatically. Use the `GroupDN` directory extension to capture the group's distinguished name (DN) before you convert its SOA, then reference that extension in the OU and common name (CN) mapping expressions.
 

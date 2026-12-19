@@ -1,10 +1,8 @@
 ---
 title: "Tutorial: Sign in users in .NET MAUI shell app using an external tenant"
 description: This tutorial demonstrates how to add sign-in and sign-out code in .NET Multi-platform App UI (.NET MAUI) and how to run the app on the Android platform.
-manager: pmwongera
 ms.service: identity-platform
 ms.topic: tutorial
-ms.custom:
 ms.date: 03/12/2025
 ---
 

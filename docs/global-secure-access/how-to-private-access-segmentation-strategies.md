@@ -6,9 +6,7 @@ ms.date: 03/17/2026
 ms.reviewer: katabish
 ms.service: global-secure-access
 ai-usage: ai-assisted
-
 #Customer intent: As an IT administrator, I want to understand how to transition from broad VPN replacement with Quick Access to granular per-application segmentation so I can enforce least privilege access for my users.
-
 ---
 
 # Private Access segmentation strategies for Global Secure Access

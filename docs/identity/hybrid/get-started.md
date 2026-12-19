@@ -1,7 +1,6 @@
 ---
 title: 'Get started integrating with Microsoft Entra ID'
 description: Start integrating on-premises Active Directory with Microsoft Entra ID by choosing and configuring Cloud Sync or Connect Sync for users, groups, and devices.
-
 ms.topic: get-started
 ms.tgt_pltfrm: na
 ms.date: 10/06/2026

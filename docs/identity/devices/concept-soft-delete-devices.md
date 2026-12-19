@@ -5,9 +5,7 @@ ms.service: entra-id
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-108
 ms.date: 04/05/2026
-
 #customer intent: As an IT admin, I want to understand how device soft delete works in Microsoft Entra ID so that I can recover accidentally deleted devices and preserve critical device data like BitLocker recovery keys.
-
 ---
 
 # Device soft delete overview (preview)

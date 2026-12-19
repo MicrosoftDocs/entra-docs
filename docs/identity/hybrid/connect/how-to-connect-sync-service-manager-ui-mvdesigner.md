@@ -1,14 +1,12 @@
 ---
 title: Microsoft Entra Connect MV Designer'
 description: Understand the Metaverse Designer tab in the Synchronization Service Manager for Microsoft Entra Connect.
-
 ms.assetid: abaa9eb2-f105-42d1-b00a-2a63129a8ffb
 ms.tgt_pltfrm: na
 ms.topic: how-to
 ms.date: 04/09/2025
 ms.subservice: hybrid-connect
 ms.custom: H1Hack27Feb2017
-
 ---
 # Sync Service Manager Metaverse Designer
 

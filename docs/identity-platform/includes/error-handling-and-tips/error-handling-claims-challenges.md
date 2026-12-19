@@ -1,8 +1,6 @@
 ---
 ms.date: 11/25/2020
 ms.service: identity-platform
-manager: pmwongera
-
 ms.topic: include
 # Purpose:
 # Ingested by Microsoft identity platform articles in /articles/active-directory/develop/* that document the error handling Conditional Access and claims challenges for the different platforms.

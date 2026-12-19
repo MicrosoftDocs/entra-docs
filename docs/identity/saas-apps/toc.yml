@@ -3332,6 +3332,8 @@
         href: auditboard-provisioning-tutorial.md
       - name: Autodesk SSO
         href: autodesk-sso-provisioning-tutorial.md
+      - name: Awaio
+        href: awaio-provisioning-tutorial.md
       - name: Azure Databricks SCIM Connector
         href: azure-databricks-provisioning-tutorial.md
       - name: Azure Databricks with Private Link Workspace
@@ -3422,8 +3424,6 @@
         href: connecter-provisioning-tutorial.md
       - name: Contentful
         href: contentful-provisioning-tutorial.md
-      - name: Contentstack
-        href: contentstack-provisioning-tutorial.md
       - name: Comeet Recruiting Software
         href: comeet-recruiting-software-provisioning-tutorial.md
       - name: Cornerstone OnDemand

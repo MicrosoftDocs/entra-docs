@@ -1,11 +1,8 @@
 ---
 title: Security guidance - Monitor and detect cyberthreats
 description: Improve your security posture with the Microsoft Entra Zero Trust assessment to monitor and detect threats.
-
 ms.topic: concept-article
 ms.date: 09/11/2025
-
-manager: pmwongera
 ms.reviewer: ramical
 #Customer Intent: As an IT admin, I want to understand how to monitor and detect cyberthreats so that I can strengthen my organization's security posture.
 ---

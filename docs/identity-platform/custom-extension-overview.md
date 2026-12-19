@@ -1,15 +1,10 @@
 ---
 title: Custom authentication extensions overview 
 description: Use Microsoft Entra custom authentication extensions to customize your user's sign-in experience by using REST APIs or outbound webhooks.
-manager: pmwongera
-ms.custom: 
 ms.date: 06/25/2025
-ms.reviewer: jasuri
 ms.service: identity-platform
-
 ms.topic: concept-article
 titleSuffix: Microsoft identity platform
-
 #Customer intent: As a developer integrating external systems with Microsoft Entra ID, I want to create custom authentication extensions using a REST API, so that I can customize the authentication experience and add business logic based on event types and HTTP response payloads.
 ---
 
@@ -137,6 +132,6 @@ For more information, see [Create a custom authentication extension for account 
 ## Related content
 
 - Learn more about [custom claims providers](custom-claims-provider-overview.md)
-- [Create custom authentication extensions for attribute collection start and submit events](custom-extension-attribute-collection.md) with a sample OpenID Connect application
-- [Configure a custom email provider for one time passcode send events](custom-extension-email-otp-get-started.md)
+- [Create a custom authentication extension for OnAttributeCollectionStart and OnAttributeCollectionSubmit events](custom-extension-attribute-collection.md) with a sample OpenID Connect application
+- [Configure a custom email provider for the OnOtpSend event](custom-extension-email-otp-get-started.md)
 - [Create a custom authentication extension for account recovery claim validation](tutorial-custom-authentication-extension-account-recovery.md)

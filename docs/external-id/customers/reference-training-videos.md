@@ -4,8 +4,6 @@ description: Explore Microsoft Entra External ID training, live demos, and video
 ms.topic: concept-article
 ms.date: 09/16/2025
 ms.custom: it-pro
-
-
 #Customer intent: As a developer, IT admin, or business decision maker, I want to learn how to use Microsoft Entra External ID through training modules, live demos, and videos so that I can create secure sign-up experiences and protect access with multifactor authentication.
 ---
 # Microsoft Entra External ID training, live demo, and videos

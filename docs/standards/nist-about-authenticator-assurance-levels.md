@@ -4,7 +4,6 @@ description: An overview of authenticator assurance levels as applied to Microso
 ms.service: entra
 ms.subservice: standards
 ms.topic: how-to
-manager: martinco
 author: janicericketts
 ms.author: jricketts
 ms.reviewer: martinco, gasinh

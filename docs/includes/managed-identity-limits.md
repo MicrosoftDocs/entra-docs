@@ -1,14 +1,11 @@
 ---
- title: include file
- description: include file
- 
- author: daveba
- ms.service: entra-id
- ms.subservice: managed-identities
-  ms.topic: include
- ms.date: 07/13/2021
- ms.author: daveba
- ms.custom: include file
+title: include file
+description: include file
+ms.service: entra-id
+ms.subservice: managed-identities
+ms.topic: include
+ms.date: 07/13/2021
+ms.custom: include file
 ---
 
 - Each managed identity counts towards the object quota limit in a Microsoft Entra tenant as described in [Microsoft Entra service limits and restrictions](~/identity/users/directory-service-limits-restrictions.md).

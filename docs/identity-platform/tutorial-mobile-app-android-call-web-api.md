@@ -1,12 +1,9 @@
 ---
 title: Call a protected web API in an Android app using the Microsoft identity platform
 description: The tutorials provide a step-by-step guide on how to call a protected web API in Android app for authentication. 
-manager: pmwongera
 ms.service: identity-platform
 ms.topic: tutorial
 ms.date: 01/27/2025
-ms.custom:
-
 #Customer intent: As a developer, I want to authenticate users from a sample Android mobile app so that I can experience how Microsoft Entra External ID
 ---
 
@@ -31,7 +28,7 @@ In this tutorial, you:
 #### [External tenant configuration](#tab/android-external)
 
 - [Tutorial: Add add sign-in to an Android app by using Microsoft identity platform](tutorial-mobile-app-android-sign-in-sign-out.md)
-- An API registration that exposes at least one scope (delegated permissions) and one app role (application permission) such as *ToDoList.Read*. If you haven't already, follow the instructions for [call an API in a sample Android mobile app](quickstart-native-authentication-android-call-api.md) to have a functional protected ASP.NET Core web API. Make sure you complete the following steps:
+- An API registration that exposes at least one scope (delegated permissions) and one app role (application permission) such as *ToDoList.Read*. If you haven't already, follow the [ASP.NET Core web API quickstart](quickstart-web-api-dotnet-protect-app.md?tabs=aspnet-core) to have a functional protected ASP.NET Core web API. Make sure you complete the following steps:
 
     - Register a web API application
     - Configure API scopes

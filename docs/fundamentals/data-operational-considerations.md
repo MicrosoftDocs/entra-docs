@@ -1,12 +1,10 @@
 ---
 title: Data operational considerations
 description: Learn how
-manager: martinco
 ms.topic: concept-article
 ms.date: 01/31/2023
 ms.reviewer: jricketts
 ms.custom: "it-pro"
-ms.collection:
 # Customer intent: As a Microsoft Entra user, I want to understand the data operational considerations, so that I can ensure the security and proper usage of my data.
 ---
 

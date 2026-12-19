@@ -1,7 +1,6 @@
 ---
 title: Delegated administration in Microsoft Entra ID
 description: The relationship between older delegated admin permissions and new granular delegated admin permissions in Microsoft Entra ID
-keywords: 
 ms.reviewer: yuank
 ms.date: 12/13/2024
 ms.topic: overview

@@ -1,6 +1,8 @@
 ---
 title: Risk-based anti-bot verification (CAPTCHA) for telephony-based sign-in
 description: Learn about risk-based anti-bot verification before Microsoft Entra ID sends SMS messages or places voice calls for telephony-based sign-in.
+author: lebaro-msft
+ms.author: lebaro
 ms.topic: concept-article
 ms.date: 10/14/2026
 ai-usage: ai-assisted

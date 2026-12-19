@@ -5,7 +5,6 @@ ms.topic: how-to
 ms.date: 06/19/2025
 ms.custom: ai-gen-description
 ai-usage: ai-assisted
-
 #customer intent: As an IT admin, I want to integrate Darwinbox HR with Microsoft Entra ID so that I can automate user provisioning and lifecycle workflows.
 --- 
 

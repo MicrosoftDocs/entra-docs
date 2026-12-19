@@ -1,7 +1,7 @@
 ---
 title: Create and manage a catalog of resources in entitlement management
 description: Learn how to create a new container of resources and access packages in entitlement management.
-editor: HANKI
+author: HANKI
 ms.subservice: entitlement-management
 ms.topic: how-to
 ms.date: 07/15/2024

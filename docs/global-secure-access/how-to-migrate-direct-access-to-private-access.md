@@ -5,9 +5,7 @@ ms.service: global-secure-access
 ms.topic: how-to
 ms.date: 03/27/2026
 ms.reviewer: buzaher
-
 #customer intent: As a security administrator, I want to migrate from DirectAccess to Microsoft Entra Private Access so that I can provide secure, identity-aware access to private resources without the limitations of legacy VPN solutions.
-
 ---
 
 # Migrate from DirectAccess to Microsoft Entra Private Access

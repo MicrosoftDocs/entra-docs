@@ -1,9 +1,7 @@
 ---
 title: "How to configure app instance property lock in your applications"
 description: How to increase app security by configuring property modification locks for sensitive properties of the application.
-manager: pmwongera
 ms.date: 10/01/2026
-ms.reviewer: 
 ms.service: identity-platform
 ms.topic: how-to
 ms.custom: sfi-image-nochange

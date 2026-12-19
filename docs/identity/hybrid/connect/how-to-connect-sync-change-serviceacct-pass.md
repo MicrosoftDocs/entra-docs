@@ -5,15 +5,18 @@ keywords: Azure AD sync service account, password
 ms.assetid: 76b19162-8b16-4960-9e22-bd64e6675ecc
 ms.tgt_pltfrm: na
 ms.topic: how-to
-ms.date: 04/09/2025
+ms.date: 12/10/2026
 ms.subservice: hybrid-connect
-ms.custom: sfi-ga-nochange, sfi-image-nochange
+ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1033
+ai-usage: ai-assisted
 ---
 # Changing the ADSync service account password
-If you change the ADSync service account password, the Synchronization Service doesn't start correctly until you abandon the encryption key and reinitialized the ADSync service account password. 
+This article describes how to abandon the encryption key and reinitialize the ADSync service account password for Microsoft Entra Connect build 1.1.443.0 or earlier.
 
 >[!IMPORTANT]
-> If you use Connect with a build from 2017 March or earlier, then you should not reset the password on the service account since Windows destroys the encryption keys for security reasons. You can't change the account to any other account without reinstalling Microsoft Entra Connect. If you upgrade to a build from 2017 April or later, then it is supported to change the password on the service account, but you can't change the account used. 
+> **Do not use the procedures in this article with Microsoft Entra Connect Sync builds released in April 2017 or later.** These builds handle encryption key changes automatically when you change the ADSync service account password. Using these procedures with these builds might cause unexpected synchronization behavior.
+>
+> If you use Microsoft Entra Connect with a build from March 2017 or earlier, don't reset the service account password because Windows destroys the encryption keys for security reasons. You can't change the account to any other account without reinstalling Microsoft Entra Connect. **For builds released in April 2017 or later, including currently supported versions, you can change the service account password, but you can't change the account used.**
 
 Microsoft Entra Connect, as part of the Synchronization Services uses an encryption key to store the passwords of the AD DS Connector account and ADSync service account.  These accounts are encrypted before they're stored in the database. 
 

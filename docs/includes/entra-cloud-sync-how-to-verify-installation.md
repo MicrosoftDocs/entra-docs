@@ -1,14 +1,10 @@
 ---
 title: Include file
 description: Include file
-
-author: omondiatieno
-manager: mwongerapk
 ms.service: entra-id
 ms.topic: include
 ms.date: 09/23/2025
 ms.subservice: hybrid-cloud-sync
-ms.author: jomondi
 ---
 
 Agent verification occurs in the Azure portal and on the local server that runs the agent.

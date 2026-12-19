@@ -1,19 +1,18 @@
 ---
 layout: Conceptual
-title: "Tutorial: Govern access to an on-premises app (Preview)"
+title: "Tutorial: Microsoft Entra on-premises app access"
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/tutorial-users-groups-provisioning-walkthrough
 uhfHeaderId: MSDocsHeader-Entra
 breadcrumb_path: /entra/breadcrumb/toc.json
-author: dhanyahk
 ms.author: dhanyahk
 ms.reviewer: marshmacy
 ms.service: entra-id
-manager: pmwongera
 description: Provision cloud-managed users and a security group to Active Directory with Microsoft Entra Cloud Sync, so cloud group members can sign in to a Kerberos app.
+author: dhanyahk
 ms.topic: tutorial
-ms.date: 08/20/2026
+ms.date: 12/11/2026
 ms.subservice: hybrid-cloud-sync
-ms.custom: no-azure-ad-ps-ref, msecd-doc-authoring-1023
+ms.custom: no-azure-ad-ps-ref, msecd-doc-authoring-1033
 ai-usage: ai-assisted
 #customer intent: As a hybrid identity administrator, I want to provision cloud-managed users and their group membership to Active Directory so that I can govern access to an on-premises Kerberos application from Microsoft Entra ID.
 ---
@@ -180,10 +179,15 @@ The provisioned AD DS account exists so that Kerberos works. It isn't a second i
 
 Ada Whitfield signs in to Microsoft Entra ID with a passwordless method such as Windows Hello for Business or a FIDO2 security key. With [Cloud Kerberos Trust](/windows/security/identity-protection/hello-for-business/deploy/hybrid-cloud-kerberos-trust) configured, Microsoft Entra ID issues a Kerberos ticket for the on-premises domain, and the expense application accepts it and authorizes her through her membership in the AD DS group that provisioning maintains.
 
-Because authentication happens in the cloud, on-premises access also picks up multifactor authentication and Conditional Access policies.
+Provisioning and cloud Kerberos trust don't by themselves establish multifactor authentication or Conditional Access enforcement for every on-premises application request. Verify the controls supported by the application's actual access path.
 
-> [!IMPORTANT]
-> This works for applications that use Kerberos. Applications that require a password directly, such as LDAP bind or Kerberos with a password, aren't supported for cloud-managed users, because there's no AD DS password to present.
+This passwordless flow is for applications that support Kerberos. If your application instead collects an AD DS password, such as for a Lightweight Directory Access Protocol (LDAP) bind, configure [password writeback for cloud-managed users provisioned to AD](how-to-configure-password-writeback.md).
+
+For a password-based application, also validate the password flow after provisioning:
+
+1. Complete the [common password writeback enablement procedure](../../authentication/tutorial-enable-cloud-sync-sspr-writeback.md#enable-password-writeback-in-sspr) for cloud-managed users provisioned to AD.
+1. Complete a supported password reset or change for a test user whose AD account was successfully provisioned, following the UPAD password writeback validation procedure.
+1. Sign in to the application with that user's AD account and new password. Verify authentication as well as group-based authorization.
 
 ## Lock the objects so changes come only from Microsoft Entra ID
 
@@ -230,16 +234,12 @@ To stop provisioning an object without a Source of Authority change, remove it f
 ## What provisioning produces
 
 - Objects are created, or matched and updated, in the target OU based on your scope and attribute mappings.
-- Changes in Microsoft Entra ID flow to AD DS on the recurring schedule. For a Source of Authority converted object, changing a managed attribute directly in AD DS causes Cloud Sync to skip the object. For more information, see [Cloud skips changes made in AD after SOA conversion](how-to-configure-entra-to-active-directory.md#cloud-skips-changes-made-in-ad-after-soa-conversion).
+- Changes in Microsoft Entra ID flow to AD DS on the recurring schedule. Direct AD DS edits to managed attributes might be overwritten. For SOA-converted objects, the reverse AD-to-Microsoft Entra ID flow skips changes from AD; that doesn't mean cloud-to-AD provisioning stops. For more information, see [Provisioning directions after SOA conversion](how-to-configure-entra-to-active-directory.md#cloud-skips-changes-made-in-ad-after-soa-conversion).
 - For the full matching, update, and delete behavior, see [How provisioning to Active Directory works](how-provisioning-to-active-directory-works.md).
-
-## Next step
-
-> [!div class="nextstepaction"]
-> [Configure AD user and group enforcement](how-to-active-directory-object-enforcement.md)
 
 ## Related content
 
+- [Configure AD user and group enforcement](how-to-active-directory-object-enforcement.md)
 - [Overview of provisioning from Microsoft Entra ID to Active Directory](overview-provision-entra-id-to-active-directory.md)
 - [Deployment options for provisioning to Active Directory](concept-deployment-options-provision-to-active-directory.md)
 - [Configure provisioning to Active Directory](how-to-configure-entra-to-active-directory.md)

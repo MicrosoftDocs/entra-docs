@@ -4,7 +4,6 @@ description: "Gain visibility into application traffic to gain insights into app
 ms.topic: overview
 ms.date: 03/19/2026
 ms.reviewer: kerenSemel
-
 #customer intent: As an IT admin, I want to analyze and visualize application use to better understand organizational usage patterns.
 ---
 <!-- The images in this article use approved, fictitious company names from https://microsoft.sharepoint.com/:b:/r/sites/CELAWeb-Copyrights-Trademarks-And-Patents/Shared%20Documents/Approved%20Fictitious%20Company%20Names%20and%20Domain%20Names%20-%20Oct%202024.pdf?csf=1&web=1&e=2JKgvG. -->

@@ -1,11 +1,8 @@
 ---
 title: Tutorial - Web app accesses Microsoft Graph as the app
 description: In this tutorial, you learn how to access data in Microsoft Graph from a web app running in Azure App Service using managed identities.
-manager: pmwongera
 ms.date: 02/17/2024
-ms.reviewer: stsoneff
 ms.service: identity-platform
-ms.subservice:
 ms.topic: tutorial
 ms.custom: sfi-image-nochange
 #Customer intent: As an application developer, I want to learn how to access data in Microsoft Graph by using managed identities.

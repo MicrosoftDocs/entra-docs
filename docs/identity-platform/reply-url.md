@@ -1,9 +1,7 @@
 ---
 title: Redirect URI (reply URL) best practices and limitations
 description: A description of the best practices and limitations of redirect URIs in the Microsoft identity platform.
-manager: pmwongera
 ms.date: 05/14/2025
-ms.reviewer: jmprieur
 ms.service: identity-platform
 ms.topic: concept-article
 ms.custom: sfi-ropc-nochange, sfi-image-nochange
@@ -80,6 +78,8 @@ If you're building an iOS app using one of the following methods, use the **Mobi
 | Desktop or mobile applications running on Windows or on a machine connected to a Windows domain (AD or Azure AD joined) using Windows Integrated Auth Flow instead of Web account manager | A desktop or mobile application that should be automatically signed in after the user has signed into the windows PC system with an Entra credential | Windows Integrated Auth Flow [learn more](v2-oauth2-auth-code-flow.md) |
 
 ## What are the restrictions of redirect URIs for Microsoft Entra applications?
+
+Your tenant administrator can apply additional [redirect URI restrictions through app management policies](~/identity/enterprise-apps/configure-app-management-redirect-uri-restrictions.md), including scheme, domain, and wildcard restrictions. These policies control app configuration changes and don't replace the platform requirements below.
 
 The Microsoft Entra application model specifies the following restrictions to redirect URIs:
 

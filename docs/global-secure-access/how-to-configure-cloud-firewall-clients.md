@@ -1,16 +1,15 @@
 ---
-title: Configure cloud firewall for Global Secure Access clients (preview)
+title: Configure cloud firewall for Global Secure Access clients
 description: Learn how to configure cloud firewall for traffic from Global Secure Access clients and verify Allow and Block decisions in Microsoft Entra Internet Access.
 ms.topic: how-to
 ms.subservice: entra-internet-access
-ms.date: 10/27/2026
+ms.date: 12/18/2026
 ms.custom: it-pro
 ai-usage: ai-generated
-
 # Customer intent: As a Global Secure Access administrator, I want to configure cloud firewall policies for client traffic and verify enforcement.
 ---
 
-# Configure cloud firewall for Global Secure Access clients (preview)
+# Configure cloud firewall for Global Secure Access clients
 
 <!--
 DRAFT: Final product and editorial review is required before publication.
@@ -25,6 +24,8 @@ Cisco descriptions. Other sample rules and the policy list retain test descripti
 Cloud firewall in Microsoft Entra Internet Access helps you control outbound network access by applying **Allow** or **Block** rules to internet traffic. Use cloud firewall to restrict access to specific destinations, ports, and protocols.
 
 This article describes how to create a cloud firewall policy for traffic from Global Secure Access clients, configure rules, apply the policy through a security profile, and verify traffic decisions.
+
+Cloud firewall is generally available for Global Secure Access clients on Windows, iOS, and Android. Cloud firewall for the macOS client remains in preview.
 
 For branch-office traffic forwarded through a remote network, see [Configure cloud firewall for remote networks](how-to-configure-cloud-firewall.md).
 
@@ -96,7 +97,7 @@ Rules have unique priorities within a policy. A lower number has a higher priori
 
 ## Create a cloud firewall policy
 
-The **Cloud firewall policies** page lists saved policies and their default actions. The preview banner identifies client cloud firewall policies as a preview feature.
+The **Cloud firewall policies** page lists saved policies and their default actions. The following screenshot shows an earlier preview banner. For current platform availability, see the introduction to this article.
 
 :::image type="content" source="media/how-to-configure-cloud-firewall-clients/cloud-firewall-policies.png" alt-text="Screenshot showing the Cloud firewall policies page, Create firewall policy command, a sample policy with default Allow action, and the client preview banner." lightbox="media/how-to-configure-cloud-firewall-clients/cloud-firewall-policies.png":::
 
@@ -201,7 +202,7 @@ To block this traffic, configure a rule for the intended destinations with proto
 Ensure the Internet Access traffic forwarding profile acquires UDP port `443` for those destinations. The acquisition screenshot in this article doesn't include UDP port 443; add the appropriate **Custom Acquire** rule for this scenario. **Default Acquire** on TCP port 443 doesn't acquire UDP port 443.
 
 > [!IMPORTANT]
-> The preview supports QUIC acquisition and blocking, but not end-to-end QUIC forwarding. You can configure **Allow** for UDP port 443, but this doesn't enable supported end-to-end QUIC connectivity. Global Secure Access client gaps remain even when the firewall rule allows the traffic.
+> Cloud firewall supports QUIC traffic acquisition and blocking. However, known client issues can affect QUIC connectivity on some platforms, so connections might succeed or fail depending on the client platform and application, even when a firewall rule allows UDP port 443. Browsers and other HTTP applications that support fallback can use HTTP/2 or HTTP/1.1 over TCP when QUIC fails. Applications without a fallback mechanism might lose connectivity.
 
 ## Apply the policy through a security profile
 
@@ -259,17 +260,19 @@ For more information, see [Global Secure Access network traffic logs](how-to-vie
 | TCP on ports 80 and 443 is acquired, but another port or UDP isn't. | Check the acquisition configuration for the required destination, port, and protocol. |
 | A different rule is associated with the connection. | Review overlapping rules, priorities, and the destination information in the connection log. |
 | A UDP request times out. | Verify that the service responds without the Block rule, correlate the request with a connection log, and test an unaffected control destination. |
-| QUIC fails despite an Allow rule for UDP port 443. | Confirm acquisition and the matching firewall decision. The preview supports QUIC acquisition and blocking, not end-to-end QUIC forwarding. |
+| QUIC fails despite an Allow rule for UDP port 443. | Confirm acquisition and the matching firewall decision. Known client issues can cause QUIC failures on some platforms even when the firewall allows the traffic. HTTP applications that support fallback can use HTTP/2 or HTTP/1.1 over TCP; applications without fallback might lose connectivity. |
 | A hostname Block rule doesn't stop direct-IP access. | Check whether a destination FQDN was available for that connection. Review matching IP rules and the policy's default Allow action. |
 | Policy changes don't appear to apply. | Allow for the policy propagation interval and retry with a new connection. |
 
-## Preview considerations
+## Known limitations
 
-The Internet Access traffic forwarding profile doesn't acquire DNS traffic in this preview, including with wildcard acquisition rules. Cloud firewall therefore doesn't support filtering DNS traffic. FQDN-based firewall rules match connections to named destinations; they don't filter DNS queries.
+The Internet Access traffic forwarding profile doesn't acquire DNS traffic, including with wildcard acquisition rules. Cloud firewall therefore doesn't support filtering DNS traffic. FQDN-based firewall rules match connections to named destinations; they don't filter DNS queries.
 
 The examples in this article cover IPv4 traffic over TCP and UDP. The `0.0.0.0/0` acquisition destination doesn't include IPv6, and these instructions don't configure IPv6 protection.
 
-QUIC acquisition and blocking are supported; end-to-end QUIC forwarding isn't supported in this preview. FQDN rules require a destination name at the time of the firewall decision and don't replace IP-based restrictions.
+QUIC acquisition and blocking are supported, but known client issues can affect connectivity on some platforms even when traffic is allowed. For connectivity and application fallback considerations, see [Control QUIC traffic on UDP port 443](#control-quic-traffic-on-udp-port-443).
+
+FQDN rules require a destination name at the time of the firewall decision and don't replace IP-based restrictions.
 
 ## Next steps
 

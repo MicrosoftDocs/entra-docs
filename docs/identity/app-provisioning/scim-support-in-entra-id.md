@@ -4,11 +4,9 @@ description: Learn how Microsoft Entra ID supports the SCIM standard both as a p
 ms.topic: article
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: pmwongera
 ms.date: 03/31/2026
 ms.reviewer: chmutali
 ai-usage: ai-assisted
-
 #customer intent: Learn about SCIM support in Microsoft Entra ID, including how to provision users and groups to SaaS applications or into Microsoft Entra using SCIM APIs.
 ---
 

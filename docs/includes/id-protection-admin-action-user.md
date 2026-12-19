@@ -1,10 +1,7 @@
 ---
-author: joflore
 ms.service: entra-id-protection
-
 ms.topic: include
 ms.date: 10/06/2025
-ms.author: joflore
 ---
 
 Taking action on the user level applies to all the detections currently associated with that user. If the action buttons are greyed out, you need a higher privileged role. Administrators can take action on users and choose to:

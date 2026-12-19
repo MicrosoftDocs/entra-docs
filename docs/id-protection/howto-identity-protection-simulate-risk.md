@@ -1,7 +1,6 @@
 ---
 title: Simulate Risk Detections in Microsoft Entra ID Protection for Enhanced Security
 description: Learn how to simulate risk detections in Microsoft Entra ID Protection to enhance security. Test risk-based policies effectively.
-
 ms.topic: how-to
 ms.date: 05/27/2026
 ms.reviewer: chuqiaoshi

@@ -1,7 +1,6 @@
 ---
 title: Secure Microsoft Entra Domain Services | Microsoft Docs
 description: Learn how to disable weak ciphers, old protocols, and NTLM password hash synchronization for a Microsoft Entra Domain Services managed domain.
-
 ms.assetid: 6b4665b5-4324-42ab-82c5-d36c01192c2a
 ms.topic: how-to
 ms.date: 03/14/2025

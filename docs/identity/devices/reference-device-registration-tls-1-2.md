@@ -1,12 +1,9 @@
 ---
 title: TLS 1.2 enforcement - Microsoft Entra Registration Service
 description: Remove support for TLS 1.0 and 1.1 for the Microsoft Entra Device Registration Service
-
-
 ms.topic: reference
 ms.date: 06/27/2025
 ms.reviewer: spunukol
-
 ---
 # Enforce TLS 1.2 for the Microsoft Entra Registration Service
 

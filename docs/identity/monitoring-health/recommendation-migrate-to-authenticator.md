@@ -4,7 +4,6 @@ description: Learn the importance of migrating your users to the Microsoft authe
 ms.topic: how-to
 ms.date: 04/28/2026
 ms.reviewer: jadedsouza
-
 # Customer intent: As an IT admin, I want to make sure that my users are using the most secure multi-factor authentication method available in Microsoft Entra ID.
 ---
 
