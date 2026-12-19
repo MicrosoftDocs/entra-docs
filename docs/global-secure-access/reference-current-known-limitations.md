@@ -200,12 +200,14 @@ The client only tunnels traffic sent using sockets. It doesn't tunnel traffic in
 #### Multi-session
 The Global Secure Access client doesn't support concurrent sessions on the same machine. This limitation applies to Remote Desktop Protocol (RDP) servers and Virtual Desktop Infrastructure (VDI) solutions like Azure Virtual Desktop (AVD) that are configured for multi-session.
 
-#### QUIC not supported for Internet Access
-End-to-end QUIC forwarding isn't supported in Internet Access. Cloud firewall for clients supports QUIC acquisition and blocking in preview.
+<a id="quic-not-supported-for-internet-access"></a>
+
+#### QUIC connectivity for Internet Access
+Cloud firewall is generally available for the Windows client and supports QUIC traffic acquisition and blocking. However, known client issues can affect QUIC connectivity, so connections might succeed or fail depending on the application, even when a firewall rule allows UDP port `443`. Browsers and other HTTP applications that support fallback can use HTTP/2 or HTTP/1.1 over TCP when QUIC fails. Applications without a fallback mechanism might lose connectivity.
 > [!TIP]
 > QUIC is currently supported in Private Access and Microsoft 365 workloads.
 
-Keep QUIC enabled in browsers. Use **Custom Acquire** to acquire UDP traffic on destination port `443` for the intended destinations, and use cloud firewall to block that traffic. Apply the firewall policy through the security profile for the intended users. Applications that support fallback can then use HTTPS over TCP. **Default Acquire** on TCP port `443` doesn't acquire UDP port `443`, and an **Allow** rule doesn't enable supported end-to-end QUIC forwarding. For configuration and verification steps, see [Control QUIC traffic on UDP port 443](how-to-configure-cloud-firewall-clients.md#control-quic-traffic-on-udp-port-443).
+Keep QUIC enabled in browsers. To prevent QUIC connections from bypassing Internet Access inspection, use **Custom Acquire** to acquire UDP traffic on destination port `443` for the intended destinations, and use cloud firewall to block that traffic. Apply the firewall policy through the security profile for the intended users. Applications that support fallback can then use HTTPS over TCP. **Default Acquire** on TCP port `443` doesn't acquire UDP port `443`. For configuration and verification steps, see [Control QUIC traffic on UDP port 443](how-to-configure-cloud-firewall-clients.md#control-quic-traffic-on-udp-port-443).
 
 #### WSL 2 connectivity
 When the Global Secure Access client for Windows is enabled on the host machine, outgoing connections from the Windows Subsystem for Linux (WSL) 2 environment might be blocked. To fix this issue, create a `.wslconfig` file that sets dnsTunneling to **false**. This way, all traffic from the WSL bypasses Global Secure Access and goes directly to the network. For more information, see [Advanced settings configuration in WSL](/windows/wsl/wsl-config#wslconfig).
@@ -231,12 +233,14 @@ For network traffic that is tunneled to the cloud service, the application serve
 - The Global Secure Access client doesn't support network **shared** mode because it might block the network traffic of the virtual machine.
 - If the network is in **shared** mode, you can install the Global Secure Access client on a virtual machine running macOS, as long as the client isn't also installed on the host machine.
 
-#### QUIC not supported for Internet Access
-End-to-end QUIC forwarding isn't supported in Internet Access. Cloud firewall for clients supports QUIC acquisition and blocking in preview.
+<a id="quic-not-supported-for-internet-access-1"></a>
+
+#### QUIC connectivity for Internet Access
+Cloud firewall for the macOS client remains in preview and supports QUIC traffic acquisition and blocking. However, known client issues can affect QUIC connectivity, so connections might succeed or fail depending on the application, even when a firewall rule allows UDP port `443`. Browsers and other HTTP applications that support fallback can use HTTP/2 or HTTP/1.1 over TCP when QUIC fails. Applications without a fallback mechanism might lose connectivity.
 > [!TIP]
 > QUIC is currently supported in Private Access and Microsoft 365 workloads.
 
-Keep QUIC enabled in browsers. Use **Custom Acquire** to acquire UDP traffic on destination port `443` for the intended destinations, and use cloud firewall to block that traffic. Apply the firewall policy through the security profile for the intended users. Applications that support fallback can then use HTTPS over TCP. **Default Acquire** on TCP port `443` doesn't acquire UDP port `443`, and an **Allow** rule doesn't enable supported end-to-end QUIC forwarding. For configuration and verification steps, see [Control QUIC traffic on UDP port 443](how-to-configure-cloud-firewall-clients.md#control-quic-traffic-on-udp-port-443).
+Keep QUIC enabled in browsers. To prevent QUIC connections from bypassing Internet Access inspection, use **Custom Acquire** to acquire UDP traffic on destination port `443` for the intended destinations, and use cloud firewall to block that traffic. Apply the firewall policy through the security profile for the intended users. Applications that support fallback can then use HTTPS over TCP. **Default Acquire** on TCP port `443` doesn't acquire UDP port `443`. For configuration and verification steps, see [Control QUIC traffic on UDP port 443](how-to-configure-cloud-firewall-clients.md#control-quic-traffic-on-udp-port-443).
 
 ### [Android client](#tab/android-client)
 Known limitations for the Global Secure Access client for Android include:

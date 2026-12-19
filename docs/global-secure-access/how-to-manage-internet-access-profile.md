@@ -48,7 +48,7 @@ For example, a cloud firewall rule for UDP traffic doesn't cause the **Default A
 
 Choose the configuration steps for your traffic source:
 
-- [Configure cloud firewall for Global Secure Access clients (preview)](how-to-configure-cloud-firewall-clients.md).
+- [Configure cloud firewall for Global Secure Access clients](how-to-configure-cloud-firewall-clients.md).
 - [Configure cloud firewall for remote networks](how-to-configure-cloud-firewall.md).
 
 For broader acquisition, see [Acquire traffic with wildcard destinations](#acquire-traffic-with-wildcard-destinations-preview).
@@ -103,7 +103,7 @@ Keep the bypass policies in place. Traffic matching a bypass rule remains exclud
 The `0.0.0.0/0` destination covers IPv4, not IPv6. You can restrict the port ranges and destinations instead of using this broad acquisition configuration.
 
 > [!IMPORTANT]
-> QUIC acquisition and blocking through cloud firewall are supported in the preview, but end-to-end QUIC forwarding isn't supported. An Allow rule for UDP port 443 doesn't enable supported end-to-end QUIC connectivity.
+> Cloud firewall supports QUIC traffic acquisition and blocking. However, known client issues can affect QUIC connectivity on some platforms, so connections might succeed or fail depending on the client platform and application, even when a firewall rule allows UDP port 443. Browsers and other HTTP applications that support fallback can use HTTP/2 or HTTP/1.1 over TCP when QUIC fails. Applications without a fallback mechanism might lose connectivity. Cloud firewall is generally available on Windows, iOS, and Android, and remains in preview on macOS.
 
 Acquisition wildcard syntax doesn't define firewall-rule FQDN matching behavior. For firewall configuration and the specific-port acquisition example, see [Configure cloud firewall for Global Secure Access clients](how-to-configure-cloud-firewall-clients.md).
 

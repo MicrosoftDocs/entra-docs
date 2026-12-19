@@ -378,7 +378,7 @@ items:
         href: how-to-configure-threat-intelligence.md
       - name: Configure cloud firewall for remote networks
         href: how-to-configure-cloud-firewall.md
-      - name: Configure cloud firewall for Global Secure Access clients (preview)
+      - name: Configure cloud firewall for Global Secure Access clients
         href: how-to-configure-cloud-firewall-clients.md
       - name: Configure network content filtering
         href: how-to-network-content-filtering.md
