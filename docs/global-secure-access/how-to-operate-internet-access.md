@@ -2,7 +2,7 @@
 title: Operate Microsoft Entra Internet Access
 description: "Post-deployment operations guide for Microsoft Entra Internet Access, the secure web gateway (SWG) capability, covering alerting, health checks, web filtering policy management, integration, and automation."
 ms.topic: how-to
-ms.date: 05/04/2026
+ms.date: 12/18/2026
 ms.reviewer: matursca
 ai-usage: ai-assisted
 ---
@@ -205,7 +205,7 @@ Validate each prerequisite before testing prompt injection enforcement. If any p
 | --- | --- | --- | --- | --- |
 | 1 | TLS inspection applies to target AI sites | On the test device, navigate to the target AI site. Select the lock icon in the browser address bar and inspect the certificate. | The certificate is the Global Secure Access inspection certificate (not the site's native certificate). | Verify the prompt policy rules include the correct endpoint and conversation scheme. For logged-out users, confirm the correct backend URL is configured (for example, `https://chatgpt.com/backend-anon/f/conversation` for ChatGPT). See [TLS inspection certificate lifecycle](#tls-inspection-certificate-lifecycle). |
 | 2 | TLS inspection works for other policy types | Test a different policy type that relies on TLS inspection, such as web content filtering or a content policy (for example, blocking file downloads). | The expected block page or error appears. | Confirm the correct root certificate is installed in the **Trusted Root Certification Authorities** store on the client device. Review the [TLS inspection tutorial](tutorial-internet-access-tls-inspection.md) to enable TLS inspection. |
-| 3 | QUIC is disabled | Check the browser flag at `edge://flags/#enable-quic` (or equivalent for Chrome). Also verify the registry: `HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge` → `QuicAllowed` = `0`. | QUIC is set to **Disabled** via Group Policy or registry. | Disable QUIC persistently using Group Policy or registry—browser settings can reset after updates. See [QUIC enforcement](#quic-enforcement) for all methods. |
+| 3 | QUIC traffic is acquired and blocked | Make a connection to a target AI site with QUIC enabled in the browser. Verify acquisition and a matching cloud firewall **Block** decision for UDP port `443`. | QUIC is blocked and the browser uses HTTPS over TCP with the Global Secure Access inspection certificate. | Review acquisition, firewall rules, and the assigned security profile. Don't rely on client connectivity failures as evidence of blocking. See [QUIC enforcement](#quic-enforcement). |
 | 4 | Device health check passes | Open the **Global Secure Access client Health Check** on the test device. | All checks pass: device is Microsoft Entra joined, tunneling/engine/policy retriever services running, driver running, policy server reachable, forwarding profile registry exists. | Address each failing check individually. Focus on connectivity and service status before retesting prompt injection. |
 
 #### Test prompt injection enforcement
@@ -260,32 +260,17 @@ Microsoft recommends certificates with a validity period of at least **6 months*
 9. Verify from a client device that inspected sites show the new inspection certificate (check the lock icon in the browser).
 10. Monitor the TLS inspection failure rate for 24 hours using the [TLS inspection status KQL query](#kql-queries-for-internet-access-monitoring). If failures spike, revert to the previous certificate and investigate trust deployment gaps.
 
+<a id="disable-quic-via-group-policy-recommended"></a>
+<a id="disable-quic-via-registry"></a>
+<a id="disable-quic-via-browser-settings-non-persistent"></a>
+
 ### QUIC enforcement
 
-Global Secure Access doesn't acquire QUIC traffic. If QUIC is enabled on a device, TLS inspection doesn't work for sites that negotiate QUIC—this group includes ChatGPT, Claude, Gemini, and most AI sites.
+TLS inspection doesn't inspect QUIC traffic. To prevent QUIC connections from bypassing inspection, keep QUIC enabled in browsers and use **Custom Acquire** and cloud firewall to acquire and block UDP traffic on destination port `443` for the intended destinations. Link the firewall policy to a security profile and apply it to the intended users. For configuration and verification steps, see [Control QUIC traffic on UDP port 443](how-to-configure-cloud-firewall-clients.md#control-quic-traffic-on-udp-port-443).
 
-> [!WARNING]
-> Browser and OS updates can re-enable QUIC even if it was previously disabled. Use Group Policy or registry enforcement for persistent configuration.
+Cloud firewall supports QUIC traffic acquisition and blocking. However, known client issues can affect QUIC connectivity on some platforms, so connections might succeed or fail depending on the client platform and application, even when a firewall rule allows UDP port `443`. Browsers and other HTTP applications that support fallback can use HTTP/2 or HTTP/1.1 over TCP when QUIC fails. Applications without a fallback mechanism might lose connectivity.
 
-#### Disable QUIC via Group Policy (recommended)
-
-1. Open the Group Policy Editor (`gpedit.msc`).
-2. Navigate to **Computer Configuration** > **Administrative Templates** > **Microsoft Edge**.
-3. Locate the **Allows QUIC protocol** policy and set it to **Disabled**.
-4. Run `gpupdate /force` from an elevated command prompt, or restart the device.
-
-#### Disable QUIC via registry
-
-Verify the following registry value is set:
-
-```
-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge
-QuicAllowed = 0 (DWORD)
-```
-
-#### Disable QUIC via browser settings (non-persistent)
-
-Navigate to `edge://flags/#enable-quic` and set the flag to **Disabled**. This setting may reset after browser updates—use Group Policy or registry for persistent enforcement.
+Don't rely on these connectivity failures to enforce inspection. Verify acquisition, a matching cloud firewall **Block** decision, and the Global Secure Access inspection certificate on the fallback HTTPS connection. For client health check considerations, see [Troubleshoot QUIC acquisition and blocking](troubleshoot-global-secure-access-client-diagnostics-health-check.md#troubleshoot-quic-acquisition-and-blocking).
 
 ## Integration and automation
 

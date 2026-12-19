@@ -138,7 +138,7 @@ Only one cloud firewall policy can be linked to a baseline profile. Linking a cl
 
 - It may take 15-20 minutes for any firewall policy updates to take effect.
 
-- Cloud firewall capability isn't currently supported with Global Secure Access clients. 
+- For client traffic, see [Configure cloud firewall for Global Secure Access clients](how-to-configure-cloud-firewall-clients.md). Cloud firewall is generally available on Windows, iOS, and Android, and remains in preview on macOS.
 
 ## Next steps
 

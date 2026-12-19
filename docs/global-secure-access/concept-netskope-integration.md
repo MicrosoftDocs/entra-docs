@@ -196,7 +196,7 @@ To enforce the Global Secure Access security profile and TLS inspection policy, 
 ### Validate your configuration 
 Because of token life validity on the Global Secure Access client, changes to the Security Profile policy or the ATP policy can take up to one hour to apply. 
 
-To ensure that TLS inspection works as expected, disable QUIC protocol support for your browsers. To disable QUIC, see [QUIC not supported for Internet Access](troubleshoot-global-secure-access-client-diagnostics-health-check.md#quic-not-supported-for-internet-access). For more detail, see the troubleshooting section [TLS inspection only works on some sites](#tls-inspection-only-works-on-some-sites).   
+To ensure that TLS inspection works as expected, acquire and block QUIC traffic with cloud firewall so that HTTP applications that support fallback can use HTTP/2 or HTTP/1.1 over TCP. Applications without fallback might lose connectivity. For configuration and verification steps, see [Control QUIC traffic on UDP port 443](how-to-configure-cloud-firewall-clients.md#control-quic-traffic-on-udp-port-443). For more detail, see the troubleshooting section [TLS inspection only works on some sites](#tls-inspection-only-works-on-some-sites).
 
 > [!IMPORTANT]
 > Before proceeding, validate your configuration settings.   
@@ -216,7 +216,7 @@ To validate your configuration settings:
 To test your ATP policies, use the European Institute for Computer Antivirus Research (EICAR) anti-malware test file. For more advanced testing, engage your security or red teams. For the EICAR test:
 1. Sign in to the test device by using a test user targeted by the Conditional Access policy you created. 
 1. Download the [EICAR test file](http://secure.eicar.org/eicar_com.zip). If Microsoft Defender SmartScreen blocks the download, select **More actions**, then select **Keep**.
-1. Disable QUIC protocol support for your browsers. To disable QUIC, see [QUIC not supported for Internet Access](troubleshoot-global-secure-access-client-diagnostics-health-check.md#quic-not-supported-for-internet-access).    
+1. Verify QUIC acquisition and blocking with cloud firewall. See [Troubleshoot QUIC acquisition and blocking](troubleshoot-global-secure-access-client-diagnostics-health-check.md#troubleshoot-quic-acquisition-and-blocking).
    
 ### Test DLP policies 
 To test the DLP policy:
@@ -320,7 +320,7 @@ To check if TLS inspection is working correctly, go to the website you'd like to
 If you configured TLS inspection correctly, waited at least 10 minutes after configuring it, and still don't see TLS sessions issued by Microsoft Global Secure Access Intermediate, check the configuration of your host file. 
    
 ### TLS inspection only works on some sites 
-The Global Secure Access client doesn't currently intercept requests that use the QUIC protocol. The Global Secure Access client has a check for QUIC status within **Advanced diagnostics** > **Health check**. To disable QUIC in your browser, see [QUIC not supported for Internet Access](troubleshoot-global-secure-access-client-diagnostics-health-check.md#quic-not-supported-for-internet-access). 
+TLS inspection doesn't inspect QUIC traffic. Cloud firewall can acquire and block QUIC traffic so that HTTP applications that support fallback can use HTTP/2 or HTTP/1.1 over TCP. Known client issues can also cause QUIC connectivity failures on some platforms even when a firewall rule allows the traffic; those failures don't establish that inspection is enforced. Verify acquisition and a matching cloud firewall **Block** decision. Applications without fallback might lose connectivity. For configuration and health check considerations, see [Troubleshoot QUIC acquisition and blocking](troubleshoot-global-secure-access-client-diagnostics-health-check.md#troubleshoot-quic-acquisition-and-blocking).
 
 ### Check which Netskope web category a URL maps to 
 To ensure Netskope policies are set to the correct web or application categories, refer to the Netskope URL categorization lookup: [www.netskope.com/url-lookup](https://www.netskope.com/url-lookup). To successfully access the lookup tool, the request must go through Netskope proxies, which requires at least one Netskope policy to be configured and linked to the security profile in use. **Note**: web categories Education, Government, Finance, and Health and Medicine aren't inspected by default. 

@@ -85,7 +85,7 @@ Keep QUIC enabled in browsers. Prompt injection protection relies on TLS inspect
 1. Verify that the client acquires the connection and that **Traffic logs** record a **Block** decision for the UDP port `443` connection. A timeout alone doesn't prove cloud firewall blocking.
 1. Confirm that the browser falls back to HTTPS over TCP and that the certificate for the target AI site is the Global Secure Access inspection certificate.
 
-Cloud firewall for clients supports QUIC acquisition and blocking in preview, not end-to-end QUIC forwarding. An **Allow** rule for UDP port `443` doesn't enable supported end-to-end QUIC connectivity. For prerequisites, configuration, and verification steps, see [Control QUIC traffic on UDP port 443](how-to-configure-cloud-firewall-clients.md#control-quic-traffic-on-udp-port-443).
+Cloud firewall supports QUIC traffic acquisition and blocking. However, known client issues can affect QUIC connectivity on some platforms, so connections might succeed or fail depending on the client platform and application, even when a firewall rule allows UDP port `443`. Browsers and other HTTP applications that support fallback can use HTTP/2 or HTTP/1.1 over TCP when QUIC fails. Applications without a fallback mechanism might lose connectivity. An **Allow** rule doesn't enable TLS inspection of QUIC traffic; use the **Block** configuration described earlier for prompt injection protection. For prerequisites, configuration, and verification steps, see [Control QUIC traffic on UDP port 443](how-to-configure-cloud-firewall-clients.md#control-quic-traffic-on-udp-port-443).
 
 ## 5. Confirm successful prompt injection protection
 
