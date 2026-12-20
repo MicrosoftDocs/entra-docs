@@ -2,7 +2,7 @@
 title: How to view Model Context Protocol (MCP) traffic logs in Global Secure Access (Preview)
 description: Learn how to monitor and analyze Model Context Protocol (MCP) traffic between AI agents and remote MCP servers using the Global Secure Access Generative AI Insights page.
 ms.topic: how-to
-ms.date: 03/31/2026
+ms.date: 12/16/2026
 ms.service: global-secure-access
 ai-usage: ai-assisted
 #Customer intent: As an IT admin, I want to view and analyze MCP traffic logs so I can discover which remote MCP servers are in use, understand tool invocations, and enforce security controls on AI agent communications.
@@ -102,6 +102,7 @@ Use this information to assess risk and determine whether to allow or block traf
 
 ## Next steps
 
+- [MCP server discovery in Global Secure Access](concept-mcp-server-discovery.md)
 - [View network traffic logs](how-to-view-traffic-logs.md)
 - [Access the Global Secure Access audit logs](how-to-access-audit-logs.md)
 - [Microsoft Sentinel integration](how-to-sentinel-integration.md)

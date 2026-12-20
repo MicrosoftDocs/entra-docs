@@ -2,7 +2,7 @@
 title: AI agent discovery in Global Secure Access (preview)
 description: Learn how Global Secure Access uses network traffic to discover managed, shadow, and unclassified AI agents, and investigate their activity.
 ms.topic: concept-article
-ms.date: 11/22/2026
+ms.date: 12/16/2026
 ms.reviewer: kerenSemel
 ai-usage: ai-assisted
 #customer intent: As a security admin, I want to discover the AI agents that reach the internet from my environment, including custom and unclassified agents, so I can see who uses them and decide which agents to control.
@@ -143,6 +143,7 @@ After you review discovered agents, you can move from visibility to control:
 ## Related content
 
 - [Shadow AI discovery in Global Secure Access](concept-shadow-ai-discovery.md)
+- [MCP server discovery in Global Secure Access](concept-mcp-server-discovery.md)
 - [How to view Model Context Protocol (MCP) traffic logs in Global Secure Access](how-to-view-model-context-protocol-logging.md)
 - [Configure Global Secure Access MCP firewall to secure MCP traffic](how-to-configure-mcp-firewall.md)
 - [Configure Secure Web and AI Gateway for Microsoft Copilot Studio agents](how-to-secure-web-ai-gateway-agents.md)

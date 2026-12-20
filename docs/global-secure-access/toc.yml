@@ -185,12 +185,17 @@ items:
     items:
     - name: Application Usage Analytics
       href: overview-application-usage-analytics.md
-    - name: Shadow AI discovery
-      href: concept-shadow-ai-discovery.md
-    - name: AI agent discovery (preview)
-      href: concept-ai-agent-discovery.md
-    - name: Generative AI Insights (preview)
-      href: concept-generative-ai-insights.md
+    - name: AI discovery and insights
+      expanded: false
+      items:
+      - name: Shadow AI discovery
+        href: concept-shadow-ai-discovery.md
+      - name: AI agent discovery (preview)
+        href: concept-ai-agent-discovery.md
+      - name: MCP server discovery (preview)
+        href: concept-mcp-server-discovery.md
+      - name: Generative AI Insights (preview)
+        href: concept-generative-ai-insights.md
 - name: How-to guides
   expanded: true
   items:
