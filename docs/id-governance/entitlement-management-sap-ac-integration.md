@@ -1,16 +1,15 @@
 ---
-title: Microsoft Entra SAP Access Control integration (Preview)
+title: Microsoft Entra SAP Access Control integration
 description: Learn how to integrate SAP Access Control (SAP AC/GRC) with Microsoft Entra ID Governance so users can request SAP business roles through entitlement management access packages.
 author: sponnada
 ms.author: sriponnada
-manager: teeearls
 ms.service: entra-id-governance
 ms.subservice: entitlement-management
 ms.topic: how-to
 ms.date: 09/08/2026
 ---
 
-# Microsoft Entra SAP Access Control integration (Preview)
+# Microsoft Entra SAP Access Control integration
 
 Microsoft Entra ID Governance integrates with SAP Access Control (SAP AC), part of the SAP Governance, Risk and Compliance solution (SAP GRC), so you can govern SAP access from Microsoft Entra. With this integration, you add SAP business roles as resources in entitlement management catalogs and let users request them through Microsoft Entra access packages, while SAP AC continues to run its own approval, risk analysis, and provisioning workflows.
 
@@ -37,33 +36,6 @@ The [SAP Identity Access Governance (IAG) integration](entitlement-management-sa
 - SAP Cloud Connector provides the secure tunnel from SAP BTP to the on-premises SAP AC system. SAP AC is never exposed directly to the internet.
 - SAP AC processes the request using its existing business roles, workflows, approvals, and risk controls.
 - Microsoft Entra polls SAP AC for request status through the same chain, and updates the access-package assignment when SAP completes its workflow. Status reconciliation can take up to 10 minutes.
-
-The following diagram shows the request and status-reconciliation path across Microsoft Entra, SAP BTP, and the on-premises SAP AC system.
-
-```mermaid
-flowchart LR
-    subgraph MS["Microsoft cloud"]
-        EM["Microsoft Entra ID Governance<br/>Entitlement management"]
-        KV["Azure Key Vault<br/>SAP BTP client secret"]
-    end
-    subgraph BTP["SAP Business Technology Platform"]
-        IS["SAP Integration Suite<br/>iFlows: REST to SOAP"]
-    end
-    subgraph ONPREM["Customer network (on-premises)"]
-        CC["SAP Cloud Connector<br/>secure tunnel"]
-        AC["SAP AC<br/>SAP GRC"]
-    end
-    KV -. "connector reads secret" .-> EM
-    EM -- "1. REST call with OAuth token" --> IS
-    IS -- "2. SOAP via virtual host" --> CC
-    CC -- "3. SOAP" --> AC
-    AC -. "4. request status (polled)" .-> CC
-    CC -. "status" .-> IS
-    IS -. "status" .-> EM
-```
-
-<!-- Alternative static image (add screenshots/diagram export if Mermaid isn't preferred):
-[![Architecture diagram showing the request path from Microsoft Entra ID Governance through SAP BTP Integration Suite and SAP Cloud Connector to on-premises SAP AC.](media/entitlement-management-sap-ac-integration/sap-ac-architecture.png)](media/entitlement-management-sap-ac-integration/sap-ac-architecture.png#lightbox) -->
 
 ## License requirements
 
@@ -162,7 +134,7 @@ For the preview, the integration is distributed as a downloadable ZIP package of
 
 ### Import the integration package
 
-1. Download the integration-flow ZIP package from the preview team's GitHub repository (`<add GitHub branch archive URL in the format https://github.com/microsoft/REPOSITORY/archive/refs/heads/main.zip>`).
+1. Download the integration-flow ZIP package
 1. Sign in to your SAP BTP subaccount and open **SAP Integration Suite** > **Design** > **Integrations**.
 1. Select **Import** and upload the ZIP file.
 1. Confirm that the imported package and all of its integration flows are listed. The package contains one flow for each SAP AC web service the integration uses.
@@ -305,4 +277,4 @@ Catalog administrators can now add SAP AC business roles to entitlement manageme
 
 - [Create an access package in entitlement management](entitlement-management-access-package-create.md)
 - [Request access to an access package](entitlement-management-request-access.md)
-- [Microsoft Entra SAP IAG integration (Preview)](entitlement-management-sap-integration.md)
+- [Microsoft Entra SAP IAG integration](entitlement-management-sap-integration.md)

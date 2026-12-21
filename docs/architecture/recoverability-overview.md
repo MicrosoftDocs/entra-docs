@@ -2,8 +2,11 @@
 title: Recoverability best practices in Microsoft Entra ID
 description: Learn the best practices for increasing recoverability.
 ms.topic: best-practice
-ms.date: 11/03/2025
+ms.date: 12/18/2026
 ms.subservice: architecture
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1026
+#customer intent: As an IT administrator, I want to prepare my tenant and retain critical configuration baselines so that I can recover from accidental or malicious changes.
 ---
 
 # Recoverability best practices
@@ -54,6 +57,8 @@ Recoverability is a shared responsibility between Microsoft as your cloud servic
 
 You can use the tools and services that Microsoft provides to prepare for deletions and misconfigurations.
 
+For guidance on choosing a recovery approach and defining customer-owned runbooks, see [Frequently asked questions about tenant recovery](recoverability-tenant.md#frequently-asked-questions-about-tenant-recovery).
+
 ## Business continuity and disaster planning
 
 Restoring a hard-deleted or misconfigured item is a resource-intensive process. You can minimize the resources needed by planning ahead. Consider having a specific team of admins in charge of restorations.
@@ -99,6 +104,36 @@ Select required APIs and export technology based on your deployed resources. Alt
 - **Third‑party solutions**—To export, normalize, and store Microsoft Entra configurations in declarative formats, evaluate non-Microsoft configuration management and infrastructure‑as‑code tools. These solutions might abstract underlying APIs, simplify large‑scale configuration capture, and support repeatable comparison and settings reapplication as part of recovery workflows.
 
 Store configuration baselines in a version-controlled repository (such as Azure DevOps or GitHub) with a sufficient retention period. Logically separate and independently manage configuration extracts that you obtain using different capture mechanisms. For example, while TCM snapshots and direct Microsoft Graph API exports can contribute to an overall known good state, don't combine them, even when they have the same format (such as JSON). The reason is that the TCM snapshot scope limits them to supported resources and properties that you can't rely upon to recreate or reapply configuration outside that supported scope.
+
+### Capture critical configurations outside Backup and Recovery coverage
+
+Use the following examples to identify configurations to capture separately for your business continuity plan. Adapt the list to your tenant's dependencies and review [Microsoft Entra Backup and Recovery coverage](~/backup/scope-supported-objects-limitations.md) during recovery drills.
+
+Coverage varies by property and relationship, not just object type. Native soft-delete restoration can preserve additional object state.
+
+- **Group owners**: Missing owner links can leave recovered groups without their intended delegated administrators, delaying membership and access-management tasks. Export [group owner relationships](/graph/api/group-list-owners), including group and owner object IDs.
+
+- **Dynamic group membership rules and processing state**: Incorrect rules or paused processing can leave users with unintended group-based access even after the group is recovered. Export membership rules and processing state through the [group API](/graph/api/resources/group).
+
+- **User manager and sponsor relationships**: Missing links can disrupt workflows that rely on managers or sponsors and obscure who is responsible for a user's continued access. Export [manager relationships](/graph/api/user-list-manager) and [sponsor relationships](/graph/api/user-list-sponsors), including related object IDs.
+
+- **Custom directory role definitions and assignments**: Missing assignments can prevent administrators from performing recovery tasks. Incorrect role definitions or scopes can grant broader permissions than intended. Export definitions and assignments through the [role management APIs](/graph/api/resources/rolemanagement), including permissions, principal IDs, role definition IDs, and scopes.
+
+- **Administrative units, membership, and scoped role assignments**: Incorrect membership or role scopes can block delegated administrators from managing required resources or extend their authority beyond intended boundaries. Export properties, membership or dynamic rules, and scoped role assignments through the [administrative unit APIs](/graph/api/resources/administrativeunit).
+
+- **Cross-tenant access settings**: Lost partner restrictions or trust settings can block legitimate collaboration or permit external access that your organization intended to restrict. Export default and partner configurations through the [cross-tenant access policy APIs](/graph/api/resources/crosstenantaccesspolicy), including partner tenant IDs.
+
+- **Application redirect URIs and exposed API definitions**: Incorrect redirect URIs can break application sign-in. Missing exposed API definitions can disrupt dependent clients' authorization and access. Export relevant properties through the [application API](/graph/api/resources/application). Record application-side dependencies.
+
+- **Application claims policies, home realm discovery policies, and associations**: Missing policies or associations can change the claims applications receive or how users are directed to authenticate, disrupting sign-in and authorization. Capture policy definitions and application associations. See [application recovery considerations](~/backup/recover-applications.md#application-and-service-principal-properties-not-supported-by-backup-and-recovery).
+
+- **Application Proxy configuration**: Missing publishing settings or connector dependencies can leave an application unavailable externally even when its directory object has been recovered. Capture exportable `onPremisesPublishing` settings and connector dependencies. See [Application Proxy recovery considerations](~/backup/recover-applications.md#application-and-service-principal-properties-not-supported-by-backup-and-recovery).
+
+Store baselines in an access-controlled, versioned repository with retention aligned to your recovery objectives. Include referenced object IDs and relationships, and plan for administrator access during tenant sign-in disruptions.
+
+Use your recovery runbook to document settings that APIs don't export and any additional privileged-access configuration. Test that the retained information and reapplication procedures meet your recovery needs.
+
+Don't store passwords, private keys, or client-secret values in configuration exports or source-control repositories. Keep any retained secrets in an appropriately secured secrets-management system, such as Azure Key Vault, and document credential rotation or re-registration procedures separately. For application secrets, see [Prepare for application recovery](~/backup/recover-applications.md#prepare-for-recovery).
 
 ### Commonly used Microsoft Graph APIs
 

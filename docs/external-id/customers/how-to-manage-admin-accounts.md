@@ -5,7 +5,6 @@ ms.topic: how-to
 ms.date: 04/17/2026
 ms.custom: it-pro
 ai-usage: ai-assisted
-
 ---
 # Add and manage admin accounts
 

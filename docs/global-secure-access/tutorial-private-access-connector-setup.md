@@ -30,7 +30,7 @@ This video covers most steps across the Private Access tutorials including conne
 
 ## Background
 
-Before enabling Microsoft Entra Private Access policies, you should validate your test environment and deploy at least one Private Network Connector. The connector is the outbound bridge between Microsoft's service edge and your internal resources.
+Before configuring any Microsoft Entra Private Access applications, you should validate your test environment meets the prerequisites and deploy at least one Private Network Connector. The connector is the bridge between Microsoft's service edge and your internal resources and uses only outbound connectivity from your internal network.
 
 ## Key concepts
 
@@ -59,23 +59,18 @@ Before enabling Microsoft Entra Private Access policies, you should validate you
 1. Select **Download connector service**.
 1. Copy the downloaded package to your connector server (if you didn't download it directly).
 1. On the connector server, run the installer with local administrator privileges.
-1. Complete sign-in when prompted using an account with the Global Admin role.
+1. Complete sign-in when prompted using an account with the Application Admin role.
+1. Wait for installation and registration to complete.
+1. Run the Connector Diagnostics to verify proper connectivity and function.
+   - You can launch of the Connector Diagnostics from the system tray or directly from `C:/Program Files/Microsoft Entra Private Network Connector/ConnectorDiagnosticsTool.exe`.
 
-> [!NOTE]
-> 
-> You only need Global Admin to register the first Private Network Connector in a tenant. Subsequent connector registrations can be done with the Application Admin role.
-
-7. Wait for installation and registration to complete.
-8. Run the Connector Diagnostics to verify proper connectivity and function.
-   - Default location is `C:/Program Files/Microsoft Entra Private Network Connector/ConnectorDiagnosticsTool.exe`.
-
-![Screenshot that shows connector health check results with successful connectivity.](media/tutorial-private-access-connector-setup/connector-health-check.png)
+:::image type="content" source="media/tutorial-private-access-connector-setup/connector-health-check.png" alt-text="Screenshot of the Connector Diagnostics Health Check tab showing that all eight checks passed." lightbox="media/tutorial-private-access-connector-setup/connector-health-check.png":::
 
 ### Step 3: Verify connector registration in the Microsoft Entra admin center
 
 1. Return to **Global Secure Access** > **Connect** > **Connectors and sensors**.
 1. Confirm your newly installed connector appears in the connector list.
-1. Verify connector health/status shows as **Active**.
+1. Verify connector status shows as **Active**.
 1. Open the connector details and confirm key metadata such as:
    - Machine Name
    - External IP

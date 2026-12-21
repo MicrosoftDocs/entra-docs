@@ -1,7 +1,7 @@
 ---
 title: Delegation and roles in entitlement management
 description: Learn how to delegate access governance from IT administrators to department managers and project managers so that they can manage access themselves.
-editor: markwahl-msft
+author: markwahl-msft
 ms.subservice: entitlement-management
 ms.topic: concept-article
 ms.date: 02/20/2024
@@ -82,6 +82,8 @@ Entitlement management has the following roles that are defined for each particu
 | Catalog reader | `44272f93-9762-48e8-af59-1b5351b1d6b3` | View existing access packages within a catalog. |
 | Access package manager | `7f480852-ebdc-47d4-87de-0d8498384a83` | Create new access packages from existing resources in catalog, and edit and manage all existing access packages within the catalog. |
 | Access package assignment manager | `e2182095-804a-4656-ae11-64734e9b7ae5` | For existing access packages in the catalog, can assign users and remove users. Cannot create or edit access packages themselves. |
+
+You can select **Catalog owner**, **Access package manager**, or **Access package assignment manager** as an approver in an access package policy (preview). Requests are routed to users assigned the selected role in that catalog. See [Change approval settings for an access package](entitlement-management-access-package-approval-policy.md#approval).
 
 Also, the chosen approver and a requestor of an access package have rights, although they're not roles.
 

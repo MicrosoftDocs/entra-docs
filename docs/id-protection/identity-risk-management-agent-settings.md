@@ -1,7 +1,6 @@
 ---
 title: Identity Risk Management Agent Settings
 description: Learn how to configure the settings for the Identity Risk Management Agent in Microsoft Entra ID Protection.
-
 ms.topic: concept-article
 ms.date: 10/20/2025
 ms.reviewer: chuqiaoshi

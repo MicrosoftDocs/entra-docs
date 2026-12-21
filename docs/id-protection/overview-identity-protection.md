@@ -1,7 +1,6 @@
 ---
 title: What is Microsoft Entra ID Protection?
 description: Automation to detect, remediate, investigate, and analyze risk data with Microsoft Entra ID Protection
-
 ms.topic: overview
 ms.date: 10/30/2025
 ms.reviewer: chuqiaoshi

@@ -1,7 +1,6 @@
 ---
 title: What are Microsoft Entra registered devices?
 description: Learn how Microsoft Entra registered devices provide your users with support for bring your own device (BYOD) or mobile device scenarios.
-
 ms.topic: concept-article
 ms.date: 06/27/2025
 ms.reviewer: sandeo

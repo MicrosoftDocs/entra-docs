@@ -1,11 +1,8 @@
 ---
 title: Tutorial - Clean up resources
 description: In this tutorial, you learn how to clean up the Azure resources allocated while creating the web app.
-manager: pmwongera
 ms.date: 02/17/2024
-ms.reviewer: stsoneff
 ms.service: identity-platform
-ms.subservice:
 ms.topic: tutorial
 ms.custom: sfi-image-nochange
 #Customer intent: As an application developer, I want to learn how to access Azure Storage for an app using managed identities.

@@ -2,7 +2,6 @@
 title: Validate an OIDC app for Microsoft Entra App Gallery onboarding
 description: Use the Microsoft Entra App Validator browser extension to validate your single-tenant or multitenant OpenID Connect app and generate a Test ID for app gallery publishing.
 author: HildaK-pm
-manager: msteele
 ms.service: entra-id
 ms.subservice: enterprise-apps
 ms.topic: how-to
@@ -11,7 +10,6 @@ ms.author: hkinyunyu
 ms.reviewer: hkinyunyu
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1013
 ai-usage: ai-assisted
-
 # Customer intent: As an ISV application developer, I want to validate my single-tenant or multitenant OIDC application using the Microsoft Entra App Validator browser extension so I can generate a Test ID and publish my app to the Microsoft Entra app gallery.
 ---
 

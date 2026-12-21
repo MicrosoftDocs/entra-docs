@@ -3,8 +3,9 @@ title: Externally determine the approval requirements for an access package usin
 description: A how-to guide on dynamically determining the approval requirements for an access package externally using a custom extension.
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 11/04/2025
-
+ms.date: 11/24/2026
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1032
 #Customer Intent: As an IT admin, I want to create custom extensions so that I can determine approvers of an access package externally.
 ---
 
@@ -14,6 +15,8 @@ ms.date: 11/04/2025
 In entitlement management, approvers for access package requests can either be directly assigned, or determined dynamically. Entitlement management natively supports dynamically determining approvers such as the requestors manager, their second-level manager, or a sponsor from a connected organization:
 
 :::image type="content" source="media/entitlement-management-dynamic-approval/native-support-diagram.png" alt-text="Screenshot of native support of approvers in Entitlement management." lightbox="media/entitlement-management-dynamic-approval/native-support-diagram.png":::
+
+You can also select **Catalog owner**, **Access package manager**, or **Access package assignment manager** as a native approver option (preview). These options use role assignments in the access package's catalog and don't require a custom extension. See [Change approval settings for an access package](entitlement-management-access-package-approval-policy.md#approval).
 
 With the introduction of [custom extensions](entitlement-management-logic-apps-integration.md) calling out to [Azure Logic Apps](/azure/logic-apps/logic-apps-overview) you are now able to dynamically determine approval requirements for each access package assignment request based on your organizations specific business logic. The access package assignment request process will pause until your business logic hosted in Azure Logic Apps returns a [approval stage](/graph/api/resources/accesspackageapprovalstage) which will then be leveraged in the subsequent approval process via the [My Access portal](https://myaccess.microsoft.com). For example, if access requests must be approved by the department head of the person requesting an access package this feature allows you to query an external system, such as your human resources (HR) system, to on-the-fly look up the current department head and assign them as the approver for the given access request.
 
@@ -125,7 +128,9 @@ With the logic app configured for communication with Microsoft Entra, you can no
 1. On the HTTP pane under **Parameters**, scroll down to **Body** and enter your logic data based on the parameters you want to query for. For more information, see: [Call external HTTP or HTTPS endpoints from workflows in Azure Logic Apps](/azure/connectors/connectors-native-http?tabs=standard).
     :::image type="content" source="media/entitlement-management-dynamic-approval/logic-app-business-logic.png" alt-text="Screenshot of adding business logic to logic app.":::
     > [!NOTE]
-    > For an example of the body action see: [HTTP action example](entitlement-management-dynamic-approval.md#http-action-example).
+    > The callback can return the person for whom access is requested, also known as the assignee or target, as an approver, allowing them to approve their own request. Entitlement management prevents self-approval with its built-in approval options. However, this extensibility pattern gives you full flexibility to determine approvers and doesn't enforce this protection. You are responsible for ensuring that your business logic excludes the person receiving access from the approvers returned in the callback if you want to prevent self-approval.
+    >
+    > For an example of the HTTP request body, see [HTTP action example](entitlement-management-dynamic-approval.md#http-action-example).
 1. When finished adding your business logic, select **save**.
 
 

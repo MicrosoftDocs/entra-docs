@@ -4,13 +4,11 @@ description: Learn PCI-DSS defined approach requirements for installing and main
 ms.service: entra
 ms.subservice: standards
 ms.topic: how-to
-manager: martinco
 ms.reviewer: martinco, jricketts
 author: janicericketts
 ms.author: jricketts
 ms.date: 04/18/2023
 ms.custom: it-pro
-ms.collection:
 ---
 
 # Microsoft Entra ID and PCI-DSS Requirement 1

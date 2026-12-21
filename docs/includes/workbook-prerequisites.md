@@ -1,11 +1,9 @@
 ---
 title: how to access workbooks
 description: include file Microsoft Entra workbook instructions
-author: shlipsey3
 ms.service: entra-id
 ms.topic: include
 ms.date: 03/04/2024
-ms.author: sarahlipsey
 ms.custom: include file
 ---
 

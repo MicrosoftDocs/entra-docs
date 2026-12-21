@@ -1,7 +1,7 @@
 ---
 title: Review your access to resources in access reviews
 description: Learn how to review your own access to resources in access reviews.
-editor: markwahl-msft
+author: markwahl-msft
 ms.subservice: access-reviews
 ms.topic: how-to
 ms.date: 03/12/2026

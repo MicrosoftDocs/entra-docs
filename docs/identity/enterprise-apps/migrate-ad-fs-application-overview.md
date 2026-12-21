@@ -5,7 +5,6 @@ ms.topic: concept-article
 ms.date: 06/10/2024
 ms.reviewer: smriti3
 ms.custom: not-enterprise-apps
-
 #customer intent: As an IT admin responsible for migrating applications from AD FS to Microsoft Entra ID, I want to use the AD FS application migration wizard to assess the compatibility of my applications, prioritize them for migration, run migration tests, and receive guidance on configuring new Microsoft Entra applications, so that I can efficiently migrate my applications to the new platform.
 ---
 

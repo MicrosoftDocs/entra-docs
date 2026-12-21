@@ -1,9 +1,7 @@
 ---
 title: Troubleshoot a custom authentication extension
 description: Troubleshoot and monitor your custom claims provider API.  Learn how to use logging and Microsoft Entra sign-in logs to find errors and issues in your custom claims provider API.
-manager: pmwongera
 ms.date: 04/10/2024
-ms.reviewer: jasuri
 ms.service: identity-platform
 ms.topic: troubleshooting
 titleSuffix: Microsoft identity platform
@@ -233,5 +231,5 @@ One of the most common issues is that your custom claims provider API doesn't re
 
 ## See also
 
-- [Create a REST API with a token issuance start event](custom-extension-tokenissuancestart-setup.md)
-- [Custom claims provider reference](custom-claims-provider-reference.md) article.
+- [Create a REST API for the OnTokenIssuanceStart event in Azure Functions](custom-extension-tokenissuancestart-setup.md)
+- [OnTokenIssuanceStart event reference](custom-claims-provider-reference.md) article.

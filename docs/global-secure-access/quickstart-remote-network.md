@@ -4,9 +4,7 @@ description: Learn how to Create a remote network, apply Conditional Access, and
 ms.topic: quickstart
 ms.date: 03/13/2026
 ai-usage: ai-assisted
-
 #customer intent: As an administrator, I want learn how to create a remote network so that I can begin acquiring remote network traffic in Global Secure Access.
-
 ---
   
 # Quickstart: Create a remote network, apply Conditional Access, and review the logs

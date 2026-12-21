@@ -18,6 +18,8 @@ Snowflake is available in the following [national cloud deployments](/graph/depl
 
 [!INCLUDE [national-clouds-global-and-usgov](~/identity/saas-apps/includes/national-clouds-global-and-usgov.md)]
 
+For information about governing access to Snowflake roles, see [Configure Snowflake access governance (Preview)](~/id-governance/entitlement-management-snowflake-configure.md).
+
 ## Prerequisites
 
 To configure Microsoft Entra integration with Snowflake, you need the following items:
@@ -214,5 +216,6 @@ Once you've validated that SSO works and rolled it out in your organization, we 
 
 ## Related content
 
+* For information about governing access to Snowflake roles, see [Configure Snowflake access governance (Preview)](~/id-governance/entitlement-management-snowflake-configure.md).
 * Snowflake supports [automated user provisioning and deprovisioning](snowflake-provisioning-tutorial.md).
 * Once you configure Snowflake you can enforce Session control, which protects exfiltration and infiltration of your organization’s sensitive data in real time. Session control extends from Conditional Access. [Learn how to enforce session control with Microsoft Defender for Cloud Apps](/cloud-app-security/proxy-deployment-aad).

@@ -5,10 +5,8 @@ ms.topic: concept-article
 ms.date: 10/21/2026
 ms.subservice: hybrid-cloud-sync
 ms.custom: customer-intent, msecd-doc-authoring-1028
-
 #customer intent: As an IT architect or administrator, I want to evaluate migrating from Microsoft Entra Connect to Cloud Sync so that I can make informed decisions about modernizing my hybrid identity infrastructure.
 ai-usage: ai-assisted
-
 ---
 
 # Migrate from Microsoft Entra Connect Sync to Cloud Sync: decision guide

@@ -2,9 +2,10 @@
 title: Reset a user's password
 description: Instructions about how to reset a user's password using Microsoft Entra ID.
 ms.topic: how-to
-ms.date: 08/27/2025
+ms.date: 12/08/2026
 ms.reviewer: jeffsta
 ms.custom: ge-structured-content-pilot, sfi-image-nochange
+ai-usage: ai-assisted
 #Customer Intent: As an IT admin, I want to reset a user's password so that I can help users regain access to their accounts.
 ---
 
@@ -49,6 +50,10 @@ Follow these steps:
    > When you're using Microsoft Entra ID, Microsoft Entra ID autogenerates a temporary password for the user. When using Active Directory on-premises, you create the password for the user.
 
 1. Copy the password and give it to the user. The user must change the password during the next sign-in process.
+
+1. If you also need to revoke the user's existing sessions, go to the user's **Overview** page and select **Revoke sessions**. A password reset alone doesn't revoke all refresh tokens, including those issued to confidential clients.
+
+    Revoking sessions affects all of the user's refresh tokens, including tokens issued through non-password authentication. For more information and other steps to protect a compromised account, see [Revoke user access](~/identity/users/users-revoke-access.md).
 
 > [!NOTE]
 > The temporary password never expires. The next time the user signs in, the password still works, regardless of how much time has passed since the temporary password was generated.

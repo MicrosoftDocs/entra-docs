@@ -1,13 +1,11 @@
 ---
 title: Tutorial to configure Conditional Access policies in Cloudflare Access
 description: Configure Conditional Access to enforce application and user policies in Cloudflare Access.
-manager: martinco
 ms.topic: tutorial
 ms.date: 04/18/2024
 ms.reviewer: gasinh
 ms.collection: M365-identity-device-management
 ms.custom: not-enterprise-apps
-
 #customer intent: I'm an administrator configuring access policies in Cloudflare Access, and I want to learn how to configure Conditional Access policies in Microsoft Entra ID. I need to enforce organizational policies and provide secure access to self-hosted, SaaS, or nonweb apps.
 ---
 

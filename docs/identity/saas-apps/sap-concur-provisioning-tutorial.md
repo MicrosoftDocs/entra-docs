@@ -1,11 +1,8 @@
 ---
 title: Automate User provisioning into SAP Concur with Microsoft Entra ID
 description: Learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to SAP Concur using SAP Cloud Identity Services.
-
-manager: TeeEarls
 ms.topic: how-to
 ms.date: 10/01/2024
-
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to SAP Concur.
 --- 
 

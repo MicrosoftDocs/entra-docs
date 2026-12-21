@@ -3,7 +3,6 @@ title: Delegate approvals and access reviews in My Access (Preview)
 description: Learn how to delegate approvals and access reviews to another user in My Access.
 ms.topic: how-to
 ms.date: 06/03/2026
-
 #Customer Intent: As an access package approver or access reviewer, I want to delegate approvals and access reviews so that designated individuals can respond when I'm not available.
 ---
 

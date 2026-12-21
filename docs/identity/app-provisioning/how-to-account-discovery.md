@@ -7,9 +7,7 @@ ms.reviewer: arvinh
 ms.service: entra-id
 ms.subservice: app-provisioning
 ai-usage: ai-assisted
-
 #Customer intent: As an IT administrator, I want to discover existing users and groups in target applications and match them to Microsoft Entra ID identities so I can identify unmanaged accounts and bring them under governance.
-
 ---
 
 # Discover identities in target applications with account discovery 
@@ -25,8 +23,10 @@ Account discovery retrieves users and groups from a target application and class
 This classification gives you visibility into who has access to your applications and helps you identify identities that should be governed, reassigned, or removed.
 
 > [!IMPORTANT]
-> Group discovery is currently in preview.
+> Group discovery, including group memberships, is currently in preview.
 > This information relates to a prerelease product that might be substantially modified before release. Microsoft makes no warranties, expressed or implied, with respect to the information provided here.
+
+In addition to account discovery, Microsoft Entra can also discover the agent non-human identities in an application that have excessive privileges. For more information, see [Detection and remediation of overprivileged agent identities (Preview)](/entra/id-governance/dynamic-permissions-overview).
 
 ## Prerequisites
 
@@ -46,7 +46,7 @@ Before you can use account discovery, the following must be in place:
 
 Account discovery is enabled for all provisioning connectors except those listed below. For account discovery to work, the target application must implement SCIM pagination as described in [RFC 7644, Section 3.4.2.4](https://datatracker.ietf.org/doc/html/rfc7644#section-3.4.2.4). Discovery outcomes vary depending on whether the target application supports listing users and groups and pagination through its SCIM API. If your discovery report has zero results, verify that you configured a single direct matching attribute (no expressions) in your attribute mappings. Next, verify with the application vendor that the application supports pagination in accordance with [RFC 7644, Section 3.4.2.4](https://datatracker.ietf.org/doc/html/rfc7644#section-3.4.2.4).
 
-The following connectors and provisioning scenarios don't support user or group discovery at this time: Adobe Identity Management, Amazon Web Services (AWS), Cloud sync, Cross-tenant synchronization and cross-cloud synchronization, Freshservice, Group provisioning to Active Directory, HR provisioning (Workday, SAP SuccessFactors, HiBob, and API-driven provisioning), LinkedIn Learning, LinkedIn Sales Navigator, N-able, ServiceNow, and Snowflake.
+The following connectors and provisioning scenarios don't support user or group discovery at this time: Adobe Identity Management, Amazon Web Services (AWS), Cloud sync, Cross-tenant synchronization and cross-cloud synchronization, Freshservice, Group provisioning to Active Directory, HR provisioning (Workday, SAP SuccessFactors, HiBob, and API-driven provisioning), LinkedIn Learning, LinkedIn Sales Navigator, N-able, and ServiceNow.
 
 The following connectors and provisioning scenarios support user discovery, but don't support group discovery at this time: ECMA, Google Cloud, and Google Workspace.
 
@@ -90,6 +90,14 @@ Unassigned identities match a user or group in Microsoft Entra ID based on the m
 ### Assigned identities
 
 Assigned identities match a user or group in Microsoft Entra ID that's already assigned to the application. These identities are fully managed by the provisioning service. No action is needed unless you want to review or update their attribute mappings.
+
+### Review group memberships
+
+You can view the number of members in each discovered group and review its membership.
+
+1. Find the discovered group in the discovery results.
+1. Review the member count for the group.
+1. Select the member count to view the list of members in the group.
 
 ## Assign correlated users to your enterprise application and/or access packages
 

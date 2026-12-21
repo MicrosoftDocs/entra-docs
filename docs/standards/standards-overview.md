@@ -4,7 +4,6 @@ description: You can configure Microsoft Entra ID to meet governmental and indus
 ms.service: entra
 ms.subservice: standards
 ms.topic: concept-article
-manager: martinco
 author: janicericketts
 ms.author: jricketts
 ms.reviewer: gasinh

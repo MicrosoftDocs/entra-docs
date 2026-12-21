@@ -8,7 +8,6 @@ ms.subservice: architecture
 ms.topic: concept-article
 ms.date: 06/22/2026
 ai-usage: ai-assisted
-
 #CustomerIntent: As an IT admin, I want to learn about Microsoft Entra tenant architecture for collaborating production tenants so that I can identify my needs and compare architectural options.
 ---
 # Microsoft Entra tenant estate guidance for collaborating production tenants

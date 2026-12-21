@@ -1,9 +1,7 @@
 ---
 title: "How to configure an application to expose a web API"
 description: In this how-to guide, register a web API with the Microsoft identity platform and configure its scopes, exposing it to clients for permissions-based access to the API's resources.
-manager: pmwongera
 ms.date: 05/14/2025
-ms.reviewer: sureshja
 ms.service: identity-platform
 ms.topic: how-to
 ms.custom: sfi-image-nochange

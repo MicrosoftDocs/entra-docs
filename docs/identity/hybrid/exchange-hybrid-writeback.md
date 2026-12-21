@@ -4,7 +4,6 @@ description: This article describes the Exchange hybrid writeback feature with s
 ms.topic: concept-article
 ms.tgt_pltfrm: na
 ms.date: 04/09/2025
-ms.subservice: hybrid
 ms.custom: sfi-image-nochange
 ---
 

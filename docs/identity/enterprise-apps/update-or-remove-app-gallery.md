@@ -2,7 +2,6 @@
 title: Update or remove your app from the Microsoft Entra App Gallery
 description: Learn how to submit a request to update your application's listing or remove your application from the Microsoft Entra App Gallery.
 author: HildaK-pm
-manager: msteele
 ms.service: entra-id
 ms.subservice: enterprise-apps
 ms.topic: tutorial
@@ -11,7 +10,6 @@ ms.author: hkinyunyu
 ms.reviewer: hkinyunyu
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1013
 ai-usage: ai-assisted
-
 #customer intent: As a developer, I want to learn how to update or remove my app from Microsoft Entra application gallery, so that it is not publicly available for users to add to their tenants.
 ---
 

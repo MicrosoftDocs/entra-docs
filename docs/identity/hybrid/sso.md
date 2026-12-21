@@ -4,7 +4,6 @@ description: This article describes how you can configure the synchronization to
 ms.topic: get-started
 ms.tgt_pltfrm: na
 ms.date: 04/09/2025
-ms.subservice: hybrid
 ---
 
 # Get started with single sign-on

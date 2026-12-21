@@ -4,7 +4,6 @@ description: This article describes how to use on-demand provisioning with Micro
 ms.topic: how-to
 ms.tgt_pltfrm: na
 ms.date: 04/09/2025
-ms.subservice: hybrid
 ---
 
 # On-demand provisioning using cloud sync

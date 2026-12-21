@@ -2,7 +2,6 @@
 title: Create a custom authentication extension for account recovery claim validation
 description: Learn how to set up a custom authentication extension that validates Verified ID claims during Microsoft Entra account recovery using an Azure Function and REST API.
 ms.date: 04/22/2026
-ms.reviewer: rohulati
 ms.service: identity-platform
 ms.topic: how-to
 titleSuffix: Microsoft identity platform

@@ -4,7 +4,6 @@ description: Guidance on achieving NIST authenticator assurance level 2 (AAL2) w
 ms.service: entra
 ms.subservice: standards
 ms.topic: how-to
-manager: martinco
 author: janicericketts
 ms.author: jricketts
 ms.reviewer: martinco, gasinh

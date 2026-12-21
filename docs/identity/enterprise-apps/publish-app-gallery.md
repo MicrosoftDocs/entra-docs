@@ -2,7 +2,6 @@
 title: Publish your app to Microsoft Entra App Gallery
 description: Learn how to publish a validated app to Microsoft Entra App Gallery.
 author: HildaK-pm
-manager: msteele
 ms.service: entra-id
 ms.subservice: enterprise-apps
 ms.topic: tutorial

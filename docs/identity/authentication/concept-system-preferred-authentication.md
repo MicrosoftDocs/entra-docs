@@ -6,7 +6,6 @@ ms.date: 10/23/2026
 ms.reviewer: msft-poulomi
 ms.custom: msecd-doc-authoring-1012
 ai-usage: ai-assisted
-
 # Customer intent: As an identity administrator, I want to encourage users to sign in with the most secure authentication method so that I can improve my organization's sign-in security.
 ---
 

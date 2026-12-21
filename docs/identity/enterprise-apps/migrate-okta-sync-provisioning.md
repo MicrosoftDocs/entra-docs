@@ -1,7 +1,6 @@
 ---
 title: Tutorial to migrate Okta sync provisioning to Microsoft Entra Connect-based synchronization
 description: Migrate user provisioning from Okta to Microsoft Entra ID. See how to use Microsoft Entra Connect server or Microsoft Entra cloud provisioning.
-manager: martinco
 ms.topic: tutorial
 ms.date: 12/04/2024
 ms.reviewer: gasinh

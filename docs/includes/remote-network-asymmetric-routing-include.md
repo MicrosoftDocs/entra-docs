@@ -1,12 +1,8 @@
 ---
-ms.author: jayrusso
-author: HULKsmashGithub
-manager: dougeby
 ms.service: global-secure-access
 ms.topic: include
 ms.date: 04/15/2026
 ms.custom: include file
-
 ---
 
 When you connect an Azure virtual machine (VM) to a Global Secure Access remote network, you can't use Remote Desktop Protocol (RDP) as-is to connect to the VM by using its public IP address. If you disconnect the remote network, RDP works again. Asymmetric routing causes this behavior and is expected.

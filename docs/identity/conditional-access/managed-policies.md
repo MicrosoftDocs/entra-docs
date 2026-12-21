@@ -5,7 +5,7 @@ ms.service: entra-id
 ms.subservice: conditional-access
 ms.topic: concept-article
 ms.date: 05/28/2026
-ms.reviewer: swethar
+ms.reviewer: anksridhar
 ms.custom: sfi-image-nochange
 ai-usage: ai-assisted
 ---
@@ -56,6 +56,7 @@ These Microsoft-managed policies allow administrators to make simple modificatio
 - [Multifactor authentication and reauthentication for risky sign-ins](#multifactor-authentication-and-reauthentication-for-risky-sign-ins)
 - [Block access for high-risk users](#block-access-for-high-risk-users)
 - [Require remediation for high-risk users](#require-remediation-for-high-risk-users)
+- [Block high-risk service principals](#block-high-risk-service-principals)
 - [Require phishing resistant authentication for admins](/microsoft-365/baseline-security-mode/baseline-security-mode-settings) (Baseline security mode policy)
 
 ## How to access and manage Microsoft-managed policies
@@ -157,7 +158,7 @@ Administrators can review policy impact in report-only mode, exclude emergency a
 
 ### Require remediation for high-risk users
 
-This policy requires users identified as high risk by Microsoft Entra ID Protection to remediate their risk before continuing to access organizational resources. A new security group is created alongside this policy to scope the affected users. Instead of blocking access entirely, this policy uses [adaptive risk remediation](/entra/id-protection/concept-identity-protection-user-experience) to guide users through the appropriate recovery flow based on their authentication method and the type of threat detected. For more information about the remediation experience, see [User self-remediation with Microsoft Entra ID Protection](/entra/id-protection/concept-identity-protection-user-experience).
+This policy requires users identified as high risk by Microsoft Entra ID Protection to remediate their risk before continuing to access organizational resources. A new security group named “Conditional Access: User Risk remediation” is created alongside this policy to scope the affected users. Microsoft populates this group with eligible active users registered for MFA, up to the tenant’s available Microsoft Entra ID P2 license count. Instead of blocking access entirely, this policy uses [adaptive risk remediation](/entra/id-protection/concept-identity-protection-user-experience) to guide users through the appropriate recovery flow based on their authentication method and the type of threat detected. For more information about the remediation experience, see [User self-remediation with Microsoft Entra ID Protection](/entra/id-protection/concept-identity-protection-user-experience).
 
 > [!NOTE]
 > **Hybrid tenants:** Eligible tenants have password hash sync enabled, so affected users can self-remediate through a secure password change after completing MFA. Ensure your users are registered for MFA. For more information, see [Considerations for cloud and hybrid users](/entra/id-protection/howto-identity-protection-remediate-unblock#considerations-for-cloud-and-hybrid-users).
@@ -165,6 +166,7 @@ This policy requires users identified as high risk by Microsoft Entra ID Protect
 This policy targets:
 
 - Organizations with Microsoft Entra ID P2 licenses
+- Organizations that don't already have an enabled customer-managed Conditional Access policy targeting user risk. Microsoft skips tenants that already have an enabled customer-managed Conditional Access policy targeting user risk. Existing user risk policies in Report-only or Off state don't prevent this Microsoft-managed policy from being created. This check is specific to user risk policies, not all Conditional Access policies.
 
 Key considerations:
 
@@ -173,7 +175,28 @@ Key considerations:
 - Authentication strength and sign-in frequency (every time) are automatically applied to ensure users reauthenticate with the required strength after session revocation.
 - This policy isn't supported for external and guest users.
   
-Administrators can review policy impact in report-only mode, exclude emergency access accounts, and move the policy to On when ready.
+Administrators can review policy impact in report-only mode, exclude emergency access accounts, and turn the policy On before the scheduled enforcement date. If the policy remains in Report-only, Microsoft automatically enables it according to the schedule communicated to your tenant.
+
+### Block high-risk service principals
+
+This policy helps protect your organization by blocking token requests from high-risk service principals. Microsoft Entra ID Protection uses [workload identity risk detections](/entra/id-protection/concept-workload-identity-risk#workload-identity-risk-detections), such as leaked credentials and suspicious sign-ins, to assess the likelihood that a service principal has been compromised.
+
+> [!NOTE]
+> This policy applies only to **single-tenant service principals** for applications registered in your tenant. It doesn't cover **multitenant service principals**, even if Microsoft Entra ID Protection identifies them as high risk.
+
+This policy targets:
+
+- All supported service principals in your tenant, except those you exclude
+- All resources and client app types
+
+Key considerations:
+
+- This policy evaluates service principal risk, not user risk or sign-in risk.
+- It doesn't apply to user accounts, managed identities, or Microsoft applications.
+- Administrators can exclude individual service principals or use filters based on custom security attributes. Only the policy state and exclusions are editable.
+- Blocking token requests can interrupt applications and automated processes. Work with application owners to [investigate risky workload identities](/entra/id-protection/concept-workload-identity-risk#investigate-risky-workload-identities) before enforcement.
+
+In eligible tenants, the policy starts in **Report-only** mode and doesn't block access. Administrators can review the **Report-only** tab in the [service principal sign-in logs](workload-identity.md#sign-in-logs) to see which requests the policy would block. If the policy remains in **Report-only**, Microsoft automatically enables it according to the schedule communicated to your tenant.
 
 ## Upgrade from security defaults
 

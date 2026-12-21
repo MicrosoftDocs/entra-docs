@@ -1,10 +1,9 @@
 ---
 title: Issue verifiable credentials by presenting claims from an existing verifiable credential
 description: Learn how to use a quickstart to create custom credentials from other Verifiable Credential attestation.
-documentationCenter: ''
 ms.topic: how-to
 ms.date: 01/21/2025
-#Customer intent: As a verifiable credentials administrator, I want to create a verifiable credential for self-asserted claims scenario. 
+#Customer intent: As a verifiable credentials administrator, I want to create a verifiable credential for self-asserted claims scenario.
 ---
 
 # Issue verifiable credentials by presenting claims from an existing verifiable credential

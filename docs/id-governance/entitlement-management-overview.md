@@ -1,7 +1,7 @@
 ---
 title: What is entitlement management?
 description: Get an overview of entitlement management and how you can use it to manage access to groups, applications, and SharePoint Online sites for internal and external identities.
-editor: markwahl-msft
+author: markwahl-msft
 ms.subservice: entitlement-management
 ms.topic: reference
 ms.date: 11/25/2024
@@ -63,7 +63,8 @@ Entitlement management introduces the concept of an *access package*. An access 
 - Assignment to Microsoft Entra enterprise applications, including SaaS applications and custom-integrated applications that support federation/single sign-on and/or provisioning
 - Membership of SharePoint Online sites
 - API permissions, for agents with agent IDs or service principals, as part of Microsoft Entra Agent ID
-- SAP IAG business roles and other access rights, in preview
+- SAP IAG business roles and other access rights
+- [Snowflake account, database, and application roles](entitlement-management-snowflake-configure.md), in preview
 
 You can also control access to other resources that rely upon Microsoft Entra security groups or Microsoft 365 Groups. For example:
 

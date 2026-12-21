@@ -3,7 +3,6 @@ title: Configure Vbrick Rev Cloud for automatic user provisioning with Microsoft
 description: Learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to Vbrick Rev Cloud.
 ms.topic: how-to
 ms.date: 04/06/2026
-
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to Vbrick Rev Cloud so that I can streamline the user management process and ensure that users have the appropriate access to Vbrick Rev Cloud.
 --- 
 

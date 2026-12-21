@@ -1,7 +1,6 @@
 ---
 title: 'What is the Microsoft Entra Connect Administration Agent - Microsoft Entra Connect'
 description: Describes the tools that are used to synchronize and monitor your on-premises environment with Microsoft Entra ID.
-
 ms.topic: overview
 ms.date: 04/09/2025
 ms.subservice: hybrid-connect

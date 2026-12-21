@@ -1,7 +1,6 @@
 ---
 title: Managed identities glossary
 description: A comprehensive glossary of terms related to managed identities for Azure resources.
-ms.reviewer: arluca
 ms.topic: reference
 ms.date: 08/19/2025
 ---

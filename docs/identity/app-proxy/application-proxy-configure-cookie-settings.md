@@ -6,7 +6,6 @@ ms.topic: how-to
 ms.date: 03/25/2026
 ms.reviewer: KaTabish
 ai-usage: ai-assisted
-
 #customer intent: As an IT admin, I want to understand and configure application proxy cookie settings so that I can secure access to on-premises applications.
 ---
 

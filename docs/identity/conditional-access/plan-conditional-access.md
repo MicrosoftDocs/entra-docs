@@ -3,8 +3,6 @@ title: Plan Your Microsoft Entra Conditional Access Deployment
 description: Plan your Conditional Access policies to balance security and productivity. Learn how to design and deploy effective policies for your organization.
 ms.topic: how-to
 ms.date: 06/01/2026
-manager: martinco
-ms.reviewer: joflore
 ms.custom:
   - sfi-image-nochange
   - ai-gen-docs-bap

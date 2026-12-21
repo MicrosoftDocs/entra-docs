@@ -1,8 +1,6 @@
 ---
 title: "Quickstart: Add sign in to a Node.js/Express web app"
 description: Learn how to run a sample Node.js/Express web app to sign in users
- 
- 
 ms.custom: devx-track-js
 ROBOTS: NOINDEX
 ms.topic: concept-article

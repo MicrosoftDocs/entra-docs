@@ -1,10 +1,8 @@
 ---
- author: justinha
- ms.service: entra-id
- ms.topic: include
- ms.date: 02/12/2025
- ms.author: justinha
- ms.custom: include file
+ms.service: entra-id
+ms.topic: include
+ms.date: 02/12/2025
+ms.custom: include file
 ---
 - To edit the expiration date for a standard QR code, click **Edit**. Edit the expiration date and save the changes.
 

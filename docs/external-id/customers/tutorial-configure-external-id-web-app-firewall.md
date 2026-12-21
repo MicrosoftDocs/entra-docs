@@ -5,7 +5,6 @@ ms.reviewer: kengaderdus
 ms.topic: how-to
 ms.custom: it-pro
 ms.date: 01/09/2025
-
 #CustomerIntent: As an IT administrator, I want to learn how to enable the Azure Web Application Firewall (WAF) service for a Microsoft Entra External ID tenant with an Azure WAF so that I can protects web applications from common exploits and vulnerabilities.
 ---
 # Configure Microsoft Entra External ID with Azure Web Application Firewall

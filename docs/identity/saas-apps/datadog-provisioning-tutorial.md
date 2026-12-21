@@ -1,10 +1,8 @@
 ---
 title: Configure Datadog for automatic user provisioning with Microsoft Entra ID
 description: Learn how to automatically provision and de-provision user accounts from Microsoft Entra ID to Datadog.
-
 ms.topic: how-to
-ms.date: 03/05/2026
-
+ms.date: 12/02/2026
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to Datadog so that I can streamline the user management process and ensure that users have the appropriate access to Datadog.
 --- 
 
@@ -22,6 +20,10 @@ Datadog supports the following provisioning and access capabilities:
 > * Remove users in Datadog when they don't require access anymore.
 > * Keep user attributes synchronized between Microsoft Entra ID and Datadog.
 > * [Single sign-on](datadog-tutorial.md) to Datadog (recommended).
+> * long lived bearer token and workload identity federation (WIF) authentication supported.
+
+> [!NOTE]
+> Group provisioning is turned off by default. To provision groups and group memberships to Datadog, enable group provisioning under **Mappings** in your Datadog provisioning configuration. For steps, see [Configure automatic user provisioning to Datadog](#step-5-configure-automatic-user-provisioning-to-datadog).
 
 ## Prerequisites
 
@@ -81,7 +83,20 @@ The following procedure explains how to configure the Microsoft Entra provisioni
 
 	![Screenshot of Provisioning tab automatic.](common/application-provisioning.png)
 
-1. In the **Tenant URL** field, input your Datadog Tenant URL and Secret Token. Select **Test Connection** to ensure Microsoft Entra ID can connect to Datadog. If the connection fails, ensure your Datadog account has the required admin permissions and try again.
+1.  Under **Authentication** method, choose the **workload identity based authentication** option.
+
+	![Screenshot of showing the workload identity based authentication.](./media/datadog-provisioning-tutorial/authentication.png)
+
+1. In the **Application API URL**, paste the application API URL value.
+1. Register a new workload identity or select one already configured for this integration.
+1. Keep the Entra configuration open. Copy the **Token Issuer**, **JWKS URL**, **Subject** **Audience**, and **Authorized Party** values from it into Datadog.
+
+1. In the **OAuth token endpoint** and **Client identifier** fields, please input their respective values, please refer to the [Microsoft’s
+workload identity setup guide](https://github.com/AzureAD/SCIMReferenceCode/blob/master/Workload-Identity-Federation-for-SCIM-Provisioning.md#wif-configuration-flow-3-step-admin-setup).
+
+1. Select **Test Connection** to ensure Microsoft Entra ID can connect to Datadog. If the connection fails, ensure your Datadog account has Admin permissions and try again.
+
+1. For **Long lived bearer token** authentication method, in the **Tenant URL** field, input your Datadog Tenant URL and Secret Token. Select **Test Connection** to ensure Microsoft Entra ID can connect to Datadog. If the connection fails, ensure your Datadog account has the required admin permissions and try again.
 
    ![Screenshot of Provisioning test connection.](common/provisioning-test-connection.png)
 
@@ -104,6 +119,23 @@ The following procedure explains how to configure the Microsoft Entra provisioni
    |title|string|||
    |emails[type eq "work"].value|String|||
    |name.formatted|String|||
+
+1. **Optional**: To provision groups to Datadog, enable group provisioning. Group provisioning is turned off by default.
+
+   1. Under the **Mappings** section, select **Provision Microsoft Entra ID Groups**.
+   1. Set **Enabled** to **Yes**.
+   1. Select **Save**.
+
+   > [!NOTE]
+   > If you don't enable group provisioning, only users are provisioned to Datadog. Existing user provisioning isn't affected by this setting.
+
+1. Review the group attributes that are synchronized from Microsoft Entra ID to Datadog in the **Attribute-Mapping** section. The attributes selected as **Matching** properties are used to match the groups in Datadog for update operations. Select the **Save** button to commit any changes.
+
+   |Attribute|Type|Supported for filtering|Required by Datadog|
+   |---|---|---|---|
+   |displayName|String|&check;|&check;|
+   |externalId|String|||
+   |members|Reference|||
 
 1. To configure scoping filters, see the [Define scoping filters for provisioning user accounts](~/identity/app-provisioning/define-conditional-rules-for-provisioning-user-accounts.md).
 

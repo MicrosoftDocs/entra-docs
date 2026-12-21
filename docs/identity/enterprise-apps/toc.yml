@@ -155,6 +155,8 @@ items:
       href: create-service-principal-cross-tenant.md
     - name: Configure app management policies
       href: configure-app-management-policies.md
+    - name: Restrict redirect URIs with app management policies
+      href: configure-app-management-redirect-uri-restrictions.md
     - name: Configure Single sign-on
       items:
       - name: Enable Single sign-on with SAML
@@ -343,6 +345,8 @@ items:
       href: methods-for-removing-user-access.md
     - name: Restrict password addition to apps
       href: block-password-addition.md
+    - name: Restrict multitenant apps
+      href: restrict-multitenant-apps.md
   - name: Resources
     items:
         - name: Migration resources

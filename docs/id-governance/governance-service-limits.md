@@ -3,7 +3,6 @@ title: Microsoft Entra ID Governance service limits
 description: This article details service limits for offerings within Microsoft Entra ID Governance
 ms.topic: concept-article
 ms.date: 12/10/2024
-
 #Customer Intent: As a customer, I want to become informed on service limits for offerings within Microsoft Entra ID Governance so that restraints are understood and can be accounted for.
 ---
 
@@ -27,6 +26,8 @@ This article contains the default usage constraints for the Microsoft Entra ID G
 |Catalogs     |   7,500 per tenant      |
 |Connected Organizations     |  2,500 per tenant       |
 |Custom extensions     |  500 per tenant       |
+|Delegated role assignments     |  500,000 per tenant       |
+|Delegated role assignments for a single principal     |  1,000 per principal       |
 |Policies - An access package assignment policy specifies the policy by which users can request or be assigned an access package    |  25,000 per tenant       |
 |Connected Organizations referenced in a single policy as part of the 'Users who can request access' definition    |  1,000 per policy       |
 |Combined number of users and groups explicitly referenced in a single policy as part of the 'Users who can request access' definition.     |  500 per policy       |

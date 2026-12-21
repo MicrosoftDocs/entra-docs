@@ -4,7 +4,6 @@ description: Learn how to get index the employeeId attribute to automate user ac
 ms.topic: how-to
 ms.date: 07/24/2025
 ms.reviewer: cmmdesai
-
 #customer intent: As a customer, I want to ensure efficient automation of user account creation and updates from Microsoft Inbound Provisioning to on-premises Active Directory.
 ---
 

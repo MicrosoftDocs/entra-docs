@@ -1,10 +1,7 @@
 ---
-author: joflore
 ms.service: entra-id-protection
-
 ms.topic: include
 ms.date: 10/06/2025
-ms.author: joflore
 ---
 
 If the action buttons are greyed out, you need a higher privileged role. Administrators can take action on risky sign-in events and choose to:

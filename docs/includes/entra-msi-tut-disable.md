@@ -1,12 +1,9 @@
 ---
 title: include file
 description: include file
-
-author: MarkusVi
 ms.service: entra-id
 ms.topic: include
 ms.date: 01/14/2020
-ms.author: markvi
 ms.custom: include file
 ---
 

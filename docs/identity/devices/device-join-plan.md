@@ -1,7 +1,6 @@
 ---
 title: Plan your Microsoft Entra join deployment
 description: Explains the steps that are required to implement Microsoft Entra joined devices in your environment.
-
 ms.topic: how-to
 ms.date: 06/17/2026
 ms.reviewer: sandeo

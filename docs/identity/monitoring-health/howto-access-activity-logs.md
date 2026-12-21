@@ -6,9 +6,7 @@ ms.date: 06/24/2026
 ms.reviewer: egreenberg
 ms.custom: msecd-doc-authoring-1016
 ai-usage: ai-assisted
-
 # Customer intent: As an IT admin, I want to learn about the different ways to access activity logs in Microsoft Entra ID so that I can choose the right method for my scenario and organization.
-
 ---
 
 # How to access activity logs in Microsoft Entra ID

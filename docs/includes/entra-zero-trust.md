@@ -2,10 +2,6 @@
 ms.service: entra-id
 ms.topic: include
 ms.date: 02/13/2023
-ms.author: joflore
-author: MicrosoftGuyJFlo
-manager: dougeby
-
 ms.custom: zt-include
 ---
 ## Zero Trust

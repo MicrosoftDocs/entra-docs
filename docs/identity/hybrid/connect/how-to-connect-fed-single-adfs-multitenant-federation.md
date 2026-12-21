@@ -2,7 +2,6 @@
 title: Federating multiple Microsoft Entra IDs with single AD FS
 description: In this document, you'll learn how to federate multiple Microsoft Entra IDs with a single AD FS.
 keywords: federate, ADFS, AD FS, multiple tenants, single AD FS, one ADFS, multi-tenant federation, multi-forest adfs, aad connect, federation, cross-tenant federation
-
 ms.tgt_pltfrm: na
 ms.custom: no-azure-ad-ps-ref
 ms.topic: how-to

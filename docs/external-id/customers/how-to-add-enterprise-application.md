@@ -4,7 +4,6 @@ description: Learn how to add enterprise applications to your Microsoft Entra ex
 ms.topic: how-to
 ms.date: 07/17/2025
 ms.custom: it-pro
-
 #Customer intent: As an IT admin, I want to add an enterprise application to my Microsoft Entra tenant, so that I can provide my organization with access to pre-integrated applications from the gallery.
 ---
 # Add an enterprise application to your external tenant

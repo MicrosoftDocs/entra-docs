@@ -1,7 +1,6 @@
 ---
 title: Set up self-service group management after Group SOA conversion
 description: Configure self-service group management in Microsoft Entra for security groups, mail-enabled security groups, and distribution groups after SOA conversion.
-ms.subservice: hybrid
 ms.topic: how-to
 ms.date: 08/01/2025
 ms.reviewer: mbhargav

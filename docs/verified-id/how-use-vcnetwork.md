@@ -1,7 +1,6 @@
 ---
 title: Use the Microsoft Entra Verified ID Network
 description: In this article, you learn how to use the Microsoft Entra Verified ID Network to verify credentials.
-documentationCenter: ''
 ms.topic: how-to
 ms.date: 04/30/2025
 #Customer intent: As a verifiable credentials administrator, I want to configure verifying credentials from another party.

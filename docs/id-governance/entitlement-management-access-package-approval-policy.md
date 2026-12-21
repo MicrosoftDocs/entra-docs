@@ -23,6 +23,8 @@ In the Approval section, you specify whether an approval is required when identi
 - If one of the selected approved in a stage denies a request before another approver in that stage approves it, or if no one approves, the request terminates and the identity doesn't receive access.
 - The approver can be a specified identity or member of a group, the requestor's Manager, Internal sponsor, or External sponsor depending on who the policy is governing access.
 
+You can also select **Catalog owner**, **Access package manager**, or **Access package assignment manager** as an approver (preview). These options route requests to users assigned the selected role in the access package's catalog. For more information about these catalog-specific roles, see [Delegation and roles in entitlement management](entitlement-management-delegate.md#entitlement-management-roles).
+
 For a demonstration of how to add approvers to a request policy, watch the following video:
 
 >[!VIDEO https://learn-video.azurefd.net/vod/player?id=15df4213-d77d-4c88-b5c4-9ccfb261eefa]

@@ -1,7 +1,6 @@
 ---
 title: How to connect a remote network when your CPE is behind NAT - Microsoft Entra Global Secure Access
 description: Configure a Global Secure Access remote network when your customer premises equipment sits behind an upstream NAT router, using IKEv2 NAT Traversal (NAT-T).
-ms.author: abhijeetsinha
 ms.reviewer: abhijeetsinha
 ms.service: global-secure-access
 ms.topic: how-to

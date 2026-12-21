@@ -1,7 +1,6 @@
 ---
 title: Configure F5 BIG-IP Access Policy Manager for Kerberos authentication
 description: Learn how to implement secure hybrid access (SHA) with single sign-on (SSO) to Kerberos applications by using F5 BIG-IP advanced configuration.
-manager: martinco
 ms.topic: how-to
 ms.date: 04/18/2024
 ms.reviewer: gasinh

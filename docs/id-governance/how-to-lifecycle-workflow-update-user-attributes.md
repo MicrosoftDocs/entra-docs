@@ -6,7 +6,6 @@ ms.topic: how-to
 ms.date: 05/01/2026
 ms.custom: template-how-to
 ai-usage: ai-assisted
-
 #Customer Intent: As an IT admin, I want to update user attributes automatically using Lifecycle Workflows so that user information stays accurate throughout the identity lifecycle.
 ---
 

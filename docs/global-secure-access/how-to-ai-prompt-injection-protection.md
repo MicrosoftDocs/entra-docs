@@ -6,9 +6,7 @@ ms.date: 08/28/2026
 ms.reviewer: KaTabish
 ms.custom: sfi-image-nochange
 ai-usage: ai-assisted
-
 #customer intent: As a security administrator, I want to configure the AI Gateway prompt injection protection policies so that I can safeguard AI applications against malicious inputs.
-
 ---
 
 # Protect enterprise generative AI applications with prompt injection protection

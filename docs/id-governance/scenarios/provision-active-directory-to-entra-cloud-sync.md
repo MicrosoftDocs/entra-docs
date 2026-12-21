@@ -4,7 +4,6 @@ description: This article a tutorial on how to provision users and groups using 
 ms.service: entra-id-governance
 ms.topic: how-to
 ms.date: 04/09/2025
-ms.subservice:
 ---
 
 # Govern cloud users and groups that are provisioned from Active Directory using Microsoft Entra ID Governance

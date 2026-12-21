@@ -1,9 +1,7 @@
 ---
 title: Call a web API from a web app
 description: Learn how to build a web app that calls protected web APIs using the Microsoft identity platform. Explore options for ASP.NET Core, ASP.NET, Java, Node.js, and Python.
-manager: pmwongera
 ms.date: 03/21/2025
-ms.reviewer: jmprieur
 ms.service: identity-platform
 ms.subservice: workforce
 ms.topic: how-to

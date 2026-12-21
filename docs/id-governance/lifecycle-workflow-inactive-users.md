@@ -4,7 +4,6 @@ description: This article walks you through managing inactive users with Lifecyc
 ms.subservice: lifecycle-workflows
 ms.topic: how-to #Required; leave this attribute/value as-is
 ms.date: 03/12/2026
-
 #Customer Intent: As an IT administrator, I want to automate managing users with Lifecycle Workflows so that management and security is streamlined.
 ---
 

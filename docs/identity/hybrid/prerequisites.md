@@ -4,7 +4,6 @@ description: This article describes the prerequisites required to integrate with
 ms.topic: concept-article
 ms.tgt_pltfrm: na
 ms.date: 09/29/2025
-ms.subservice: hybrid
 ---
 
 # Prerequisites for integrating with Active Directory

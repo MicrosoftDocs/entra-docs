@@ -1,12 +1,9 @@
 ---
 title: Acquire and cache tokens with Microsoft Authentication Library (MSAL)
 description: Learn about acquiring and caching tokens using MSAL.
-manager: pmwongera
 ms.date: 05/14/2025
-ms.reviewer: 
 ms.service: identity-platform
 ms.topic: concept-article
-
 #Customer intent: As an application developer, I want to learn about acquiring and caching tokens so my app can support authentication and authorization.
 ---
 

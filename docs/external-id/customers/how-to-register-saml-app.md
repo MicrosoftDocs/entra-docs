@@ -4,7 +4,6 @@ description: Learn how to create and register a SAML app with External ID for cu
 ms.topic: how-to
 ms.date: 06/26/2025
 ms.custom: it-pro
-
 #Customer intent: As a dev, devops, or it admin, I want to learn about how to register a SAML app through the Microsoft Entra admin center.
 ---
 # Register a SAML app in your external tenant 

@@ -1,9 +1,7 @@
 ---
-author: kenwith
 ms.service: entra-id
 ms.topic: include
 ms.date: 01/31/2025
-ms.author: kenwith
 ms.custom: Identity-Managed-Definition
 ---
 

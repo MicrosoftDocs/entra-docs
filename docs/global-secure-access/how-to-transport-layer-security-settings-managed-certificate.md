@@ -5,7 +5,6 @@ ms.topic: how-to
 ms.reviewer: teresayao
 ms.date: 08/28/2026
 ai-usage: ai-assisted
-
 #customer intent: As a Global Secure Access administrator, I want Microsoft to manage the certificate authority that supports TLS inspection for my organization.
 ---
 

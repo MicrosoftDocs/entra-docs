@@ -29,10 +29,10 @@ The Microsoft Entra Internet Access capabilities relevant to Defender for Cloud 
 | Network content filtering and data loss prevention (block or allow by MIME type) | [Configure network content filtering](/entra/global-secure-access/how-to-network-content-filtering) |
 | Microsoft Purview Data Loss Prevention integration (sensitive information types in file uploads) | [Configure a data loss prevention profile](/entra/global-secure-access/how-to-full-data-loss-protection) |
 | Netskope Advanced Threat Protection and data loss prevention integration | [Netskope Advanced Threat Protection and data loss prevention integration](/entra/global-secure-access/concept-netskope-integration) |
-| Cloud firewall (non-HTTP traffic; now scoped to Remote Networks branch internet traffic only) | [Configure cloud firewall](/entra/global-secure-access/how-to-configure-cloud-firewall) |
+| Cloud firewall (generally available for Windows, iOS, and Android clients; preview for macOS clients; also supports remote networks) | [Configure cloud firewall for clients](how-to-configure-cloud-firewall-clients.md) and [Configure cloud firewall for remote networks](how-to-configure-cloud-firewall.md) |
 
 > [!NOTE]
-> Internet Access currently acquires TCP traffic only. UDP and QUIC aren't yet supported for Internet Access; traffic to UDP ports 80 and 443 isn't tunneled, and clients fall back to HTTPS over TCP. UDP and QUIC are supported for Private Access and Microsoft 365 workloads, but those are outside the scope of this article.
+> The Internet Access **Default Acquire** policy acquires TCP traffic on ports 80 and 443. Use **Custom Acquire** to acquire additional TCP or UDP traffic and cloud firewall to allow or block it. Cloud firewall supports QUIC traffic acquisition and blocking, but known client issues can affect QUIC connectivity on some platforms even when a firewall rule allows the traffic. HTTP applications that support fallback can use HTTP/2 or HTTP/1.1 over TCP when QUIC fails; applications without fallback might lose connectivity. For configuration and limitations, see [Configure cloud firewall for clients](how-to-configure-cloud-firewall-clients.md). UDP and QUIC are supported for Private Access and Microsoft 365 workloads, but those are outside the scope of this article.
 
 ## Summary of Microsoft Defender for Cloud Apps
 

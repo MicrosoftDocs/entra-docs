@@ -4,7 +4,6 @@ description: Learn about the new features and documentation improvements in Micr
 ms.topic: whats-new
 ms.date: 07/17/2026
 ai-usage: ai-assisted
-
 ---
 
 # What's new in Microsoft Entra RBAC documentation

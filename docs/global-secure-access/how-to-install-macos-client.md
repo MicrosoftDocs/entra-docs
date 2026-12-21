@@ -6,7 +6,6 @@ ms.date: 08/21/2026
 ms.reviewer: lirazbarak
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1024
 # Customer intent: As an IT admin, I want to deploy the Global Secure Access client on macOS devices so that my organization's network traffic is protected.
-
 ---
 # Install the Global Secure Access client for macOS
 

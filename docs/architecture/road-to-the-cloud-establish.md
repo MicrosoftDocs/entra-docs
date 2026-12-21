@@ -1,7 +1,6 @@
 ---
 title: Road to the cloud - Establish a footprint for moving identity and access management from Active Directory to Microsoft Entra ID
 description: Establish a Microsoft Entra footprint as part of planning your migration of IAM from Active Directory to Microsoft Entra ID.
-documentationCenter: ''
 ms.topic: how-to
 ms.date: 07/27/2023
 ms.custom: references_regions

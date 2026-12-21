@@ -1,7 +1,6 @@
 ---
 title: What is a Microsoft Entra hybrid joined device?
 description: Learn how Microsoft Entra hybrid joined devices connect Active Directory and Microsoft Entra ID, and how Cloud Sync synchronizes their computer objects.
-
 ms.topic: concept-article
 ms.date: 10/06/2026
 ms.custom: msecd-doc-authoring-1023

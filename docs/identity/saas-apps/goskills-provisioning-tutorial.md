@@ -1,10 +1,8 @@
 ---
 title: Configure GoSkills for automatic user provisioning with Microsoft Entra ID
 description: Learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to GoSkills.
-
 ms.topic: how-to
 ms.date: 04/08/2026
-
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to GoSkills so that I can streamline the user management process and ensure that users have the appropriate access to GoSkills.
 --- 
 

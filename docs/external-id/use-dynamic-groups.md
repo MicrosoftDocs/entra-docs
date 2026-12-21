@@ -5,7 +5,6 @@ ms.topic: how-to
 ms.date: 10/21/2024
 ms.custom: it-pro
 ms.collection: M365-identity-device-management
-
 # Customer intent: As an administrator managing user access in Microsoft Entra B2B collaboration, I want to create dynamic membership groups based on user attributes, so that I can automatically add or remove members from security groups and provide access to applications or cloud resources.
 ---
 
