@@ -261,7 +261,12 @@ Select **Some** or **All** based on the scope of your deployment.
 Based on your scope, one of the following happens:
 
 - **User is in MDM scope:** If you have a Microsoft Entra ID P1 or P2 subscription, MDM enrollment is automated along with Microsoft Entra join. All scoped users must have an appropriate license for your MDM. If MDM enrollment fails in this scenario, Microsoft Entra join is rolled back.
-- **User is not in MDM scope:** If users aren't in MDM scope, Microsoft Entra join completes without any MDM enrollment. This scope results in an unmanaged device.
+- **User is not in MDM scope:** If users aren't in MDM scope, Microsoft Entra join completes without any MDM enrollment. This scope results in an unmanaged device. MDM enrollment restrictions, including restrictions configured in Entra are not evaluated. The device remains joined to Microsoft Entra ID and the join is not rolled back.
+
+For information about modifying which users can join a device, see [Users might join devices to Entra ID](https://learn.microsoft.com/entra/identity/devices/device-join-plan#users-might-join-devices-to-microsoft-entra-id).
+
+> [!NOTE]
+> Changes to MDM user scope or group membership might not take effect immediately. During propagation, device join requests might be evaluated using a previous configuration.
 
 ### MDM URLs
 
