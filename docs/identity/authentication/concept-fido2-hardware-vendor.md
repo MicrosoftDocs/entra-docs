@@ -44,7 +44,7 @@ Microsoft ingests the latest version of the FIDO Alliance MDS every month. There
 
 ## FIDO2 security keys eligible for attestation with Microsoft Entra ID
 
-The following table includes each FIDO2 security key model listed in MDS version 297 that's eligible for attestation with Microsoft Entra ID. For each model, the table shows its Authenticator Attestation Globally Unique Identifier (AAGUID) and feature capabilities.
+The following table includes each FIDO2 security key model listed in MDS version 302 that's eligible for attestation with Microsoft Entra ID. For each model, the table shows its Authenticator Attestation Globally Unique Identifier (AAGUID) and feature capabilities.
 
 Description|AAGUID|Bio|USB|NFC|BLE
 -----------|------|---------|-----|----|------
@@ -156,6 +156,7 @@ ID-One Key|82b0a720-127a-4788-b56d-d1d4b2d82eac|&#10060;|&#x2705;|&#x2705;|&#100
 ID-One Key|f2145e86-211e-4931-b874-e22bba7d01cc|&#10060;|&#x2705;|&#x2705;|&#10060;
 IDCore 3121 Fido|e86addcd-7711-47e5-b42a-c18257b0bf61|&#10060;|&#10060;|&#x2705;|&#10060;
 IDEMIA Access FIDO Smart Card|6169eb16-f87a-42d8-978d-e1ac0c3f319f|&#10060;|&#10060;|&#x2705;|&#10060;
+IDEMIA Cosmo FIDO R2 USB-C FIPS E|23485084-2d0d-49e1-9b7d-b1a63cd8c891|&#10060;|&#x2705;|&#x2705;|&#10060;
 IDEMIA ID-ONE Card|8d1b1fcb-3c76-49a9-9129-5515b346aa02|&#10060;|&#x2705;|&#x2705;|&#10060;
 IDEMIA SOLVO Fly 80 R3 FIDO Card c|dda9aa35-aaf1-4d3c-b6db-7902fd7dbbbf|&#10060;|&#10060;|&#x2705;|&#10060;
 IDEMIA SOLVO Fly 80 R3 FIDO Card e|def8ab1a-9f91-44f1-a103-088d8dc7d681|&#10060;|&#10060;|&#x2705;|&#10060;
@@ -196,6 +197,7 @@ OneSpan DIGIPASS FX7-C|30b5035e-d297-4ff7-030b-addc96ba6a98|&#10060;|&#x2705;|&#
 OneSpan FIDO Touch|30b5035e-d297-4fc1-b00b-addc96ba6a97|&#10060;|&#x2705;|&#10060;|&#x2705;
 OnlyKey Secp256R1 FIDO2 CTAP2 Authenticator|998f358b-2dd2-4cbe-a43a-e8107438dfb3|&#10060;|&#10060;|&#10060;|&#10060;
 OpenSK authenticator|664d9f67-84a2-412a-9ff7-b4f7d8ee6d05|&#10060;|&#x2705;|&#10060;|&#10060;
+PalmFaith Scout FIDO2 Authenticator|efa165bc-fa36-4b4d-90e8-f8caeb88602c|&#x2705;|&#x2705;|&#10060;|&#10060;
 Pone Biometrics OFFPAD Authenticator|69700f79-d1fb-472e-bd9b-a3a3b9a9eda0|&#x2705;|&#10060;|&#10060;|&#x2705;
 Precision InnaIT Key FIDO 2 Level 2 certified|88bbd2f0-342a-42e7-9729-dd158be5407a|&#x2705;|&#x2705;|&#10060;|&#10060;
 RSA Authenticator 4 for Android|59f85fe7-faa5-4c92-9f52-697b9d4d5473|&#x2705;|&#10060;|&#10060;|&#10060;
@@ -205,6 +207,7 @@ Safenet eToken FIDO|efb96b10-a9ee-4b6c-a4a9-d32125ccd4a4|&#10060;|&#x2705;|&#100
 SafeNet eToken Fusion|74820b05-a6c9-40f9-8fb0-9f86aca93998|&#10060;|&#x2705;|&#10060;|&#10060;
 SafeNet eToken Fusion CC|23786452-f02d-4344-87ed-aaf703726881|&#10060;|&#x2705;|&#10060;|&#10060;
 SafeNet eToken Fusion NFC 930C FIDO2.1|9152406a-de8e-46dd-8685-3875c067e486|&#10060;|&#x2705;|&#x2705;|&#10060;
+SafeNet IDPrime CL FIDO2.1 - Desfire EV3C Enterprise Extended|0b4f3699-4016-4fa5-8e32-9948e0dce59c|&#10060;|&#10060;|&#x2705;|&#10060;
 SECORA ID Key S USB by Infineon Consumer Edition|9a272558-5cfa-4424-be37-65509677b77d|&#10060;|&#10060;|&#x2705;|&#10060;
 SECORA ID Key S USB by Infineon Enterprise Edition|18852056-063b-4042-9814-7d0d383081f9|&#10060;|&#10060;|&#x2705;|&#10060;
 SECORA ID V2 by Infineon Consumer Edition|55fd881f-40ba-4eaf-8435-42c5fed08b76|&#10060;|&#10060;|&#x2705;|&#10060;
@@ -265,7 +268,7 @@ VeriMark Guard Fingerprint Key|d94a29d9-52dd-4247-9c2d-8b818b610389|&#x2705;|&#1
 VeriMark NFC+ USB-A Security Key|76692dc1-c56a-48d9-8e7d-31b5ced430ac|&#10060;|&#x2705;|&#x2705;|&#10060;
 VeriMark NFC+ USB-C Security Key|ee7fa1e0-9539-432f-bd43-9c2fc6d4f311|&#10060;|&#x2705;|&#x2705;|&#10060;
 VeriMark(TM) Guard 2.1 Fingerprint Security Key|09619fbf-d75e-4a62-be1d-fe4d240864ae|&#x2705;|&#x2705;|&#10060;|&#10060;
-VeroCard FIDO2 Authenticator|99ed6c29-4573-4847-816d-78ad8f1c75ef|&#10060;|&#10060;|&#10060;|&#x2705;
+Keyek FIDO2 Authenticator|99ed6c29-4573-4847-816d-78ad8f1c75ef|&#10060;|&#10060;|&#10060;|&#x2705;
 VinCSS FIDO2 Authenticator|5fdb81b8-53f0-4967-a881-f5ec26fe4d18|&#10060;|&#10060;|&#10060;|&#10060;
 VinCSS FIDO2 Fingerprint|9012593f-43e4-4461-a97a-d92777b55d74|&#x2705;|&#x2705;|&#x2705;|&#x2705;
 WebComm OETHenticator|6e34341a-88c7-483d-b777-a425c355be93|&#10060;|&#x2705;|&#10060;|&#10060;
