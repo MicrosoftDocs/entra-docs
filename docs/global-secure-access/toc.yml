@@ -305,8 +305,10 @@ items:
       - name: Connectors
         expanded: false
         items:
-          - name: Configure connectors
+          - name: Configure Windows connectors
             href: how-to-configure-connectors.md
+          - name: Configure Linux connectors (preview)
+            href: how-to-configure-linux-connectors.md
           - name: Enable Multi-Geo capability
             href: how-to-enable-multi-geo.md
           - name: Register connector - silent install
@@ -525,8 +527,10 @@ items:
     href: reference-ciphers.md
   - name: Global Secure Access FAQs
     href: resource-faq.yml
-  - name: Connector version history
+  - name: Windows connector version history
     href: reference-version-history.md
+  - name: Linux connector version history (preview)
+    href: reference-linux-connector-release-history.md
   - name: Private Access Sensor version history
     href: reference-private-access-sensor-release-history.md
   - name: Windows client version history

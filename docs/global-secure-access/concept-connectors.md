@@ -1,8 +1,8 @@
 ---
 title: Microsoft Entra Private Network Connectors
-description: Learn how Microsoft Entra private network connectors work and how Microsoft Entra Private Access and application proxy use them.
+description: Learn how Microsoft Entra private network connectors work, compare Windows and Linux deployments, and plan connector maintenance.
 ms.topic: concept-article
-ms.date: 03/12/2026
+ms.date: 12/22/2026
 ai-usage: ai-assisted
 ---
 
@@ -14,18 +14,23 @@ Connectors make Microsoft Entra Private Access and application proxy possible. T
 
 ## What is a private network connector?
 
-Private network connectors are lightweight agents that you install on Windows Server inside your network. They create outbound connections to the Private Access and application proxy services to reach back-end resources.
+Private network connectors are lightweight agents that you deploy inside your network. They create outbound connections to Microsoft Entra cloud services to reach back-end resources.
+
+Connectors are available in two deployment options:
+
+| Connector | Deployment model | Service |
+| --- | --- | --- |
+| Windows | Windows services installed on Windows Server. | Microsoft Entra Private Access and Microsoft Entra application proxy. |
+| Linux (preview) | A Linux container deployed on an Ubuntu host with Docker Engine and Docker Compose v2. | Microsoft Entra Private Access. |
 
 Users connect to the cloud service, which routes traffic to apps through the connectors. For an architecture overview, see [Using Microsoft Entra application proxy to publish on-premises apps for remote users](../identity/app-proxy/overview-what-is-app-proxy.md).
 
-To set up and register a connector with the application proxy service:
+To deploy and register a connector, follow the instructions for your platform:
 
-1. Open outbound ports 80 and 443, and allow access to the required service and Microsoft Entra ID URLs.
-1. Sign in to the Microsoft Entra admin center and run the installer on an on-premises Windows Server machine.
-1. Start the connector so that it listens to the application proxy service.
-1. Add the on-premises application to Microsoft Entra ID, and set the user-facing URLs.
+- [Configure Windows connectors](how-to-configure-connectors.md).
+- [Configure Linux connectors (preview)](how-to-configure-linux-connectors.md).
 
-For more information about setup, see [How to configure private network connectors for Microsoft Entra Private Access and application proxy](how-to-configure-connectors.md).
+Both deployment options require connectivity to the private resources and the service endpoints. They use different installation, logging, and update procedures.
 
 Connectors and the service handle high availability. You can add or remove connectors at any time.
 
@@ -49,7 +54,9 @@ Learn more in [Microsoft Entra private network connector groups](concept-connect
 
 The service routes new requests to an available connector. If a connector is temporarily unavailable, it doesn't receive traffic.
 
-Connectors are stateless and store no configuration data on the machine. They store only the settings for connecting to the service and the authentication certificate. When they connect to the service, they pull the required configuration data and refresh it every few minutes. To learn more about maintenance on connectors, see [How to configure private network connectors for Microsoft Entra Private Access and Microsoft Entra application proxy](how-to-configure-connectors.md).
+Connectors retrieve application configuration from the service and refresh it periodically. They retain the registration settings and authentication certificates needed to connect to the service. Linux deployments also retain container configuration and runtime settings on the host. Preserve these files when you upgrade a Linux connector.
+
+For platform-specific maintenance, see [Configure Windows connectors](how-to-configure-connectors.md) or [Configure Linux connectors](how-to-configure-linux-connectors.md#upgrade-a-connector).
 
 ### Connector status
 
@@ -60,7 +67,11 @@ You can view the status of connectors in the Microsoft Entra admin center:
 
 ### Logs
 
-Connectors are installed on Windows Server, so they have most of the same management tools. You can use Windows event logs and Windows performance counters to monitor connectors.
+Use the logging tools for the connector's host platform.
+
+#### Windows connector logs
+
+You can use Windows event logs and Windows performance counters to monitor Windows connectors.
 
 Connectors have both **Admin** and **Session** logs. The **Admin** log includes key events and their errors. The **Session** log includes all the transactions and their processing details.
 
@@ -73,9 +84,15 @@ To view the logs:
 
    The **Session** log is typically used for troubleshooting and is disabled by default. Enable it to start collecting events, and disable it when you no longer need it.
 
+#### Linux connector logs
+
+Linux connector deployment configures persistent logging through `systemd-journald`. Logs remain available when the container is recreated. Use the connector's journal namespace to view logs with `journalctl`, rather than `docker logs`. For commands, see [View Linux connector logs](how-to-configure-linux-connectors.md#view-connector-logs).
+
 ### Service state
 
-The connector consists of two Windows services: the actual connector and the updater. Both of them must run all the time. You can examine the state of the services in the **Services** window.
+The Windows connector consists of two Windows services: the connector and the updater. Both must run all the time. You can examine their state in the **Services** window.
+
+The Linux connector runs in a Docker container. Use Docker commands to check and manage the container, and verify that the connector appears as **Active** in the Microsoft Entra admin center. For commands, see [Manage the Linux connector](how-to-configure-linux-connectors.md#manage-the-connector).
 
 ## Handling connector server problems
 
@@ -89,6 +106,10 @@ Use this sequence to keep the service stable and minimize disruption when connec
 
 ## Connector updates
 
+Update procedures differ by platform. Don't use Windows installer or updater instructions for a Linux connector.
+
+### Windows connector updates
+
 Microsoft Entra ID occasionally provides automatic updates for the connectors that you deploy. Connectors poll the updater service for updates. When a newer version is available for an automatic update, the connectors update themselves. As long as the updater service is running, your connectors can update to the latest major connector release automatically. If you don't see the updater service on your server, you need to reinstall your connector to get updates.
 
 Not all releases are scheduled for automatic updates. Monitor the [version history page](reference-version-history.md) to see whether an update is deployed automatically or requires a manual deployment in the Microsoft Entra portal. If you need to do a manual update, on the server that hosts your connector, go to the [connector download page](https://download.msappproxy.net/subscription/d3c8b69d-6bf7-42be-a529-3fe9c2e70c90/connector/download) and select **Download**. This action starts an update for the local connector.
@@ -98,17 +119,27 @@ In tenants that have multiple connectors, automatic updates target one connector
 - You have only one connector. To avoid downtime and provide higher availability, add a second connector and a connector group.  
 - The update starts while a connector processes a transaction. The initial transaction is lost, but the browser automatically retries the operation, or you can refresh the page. The re-sent request is routed to a backup connector.
 
-For details about previous versions and their changes, see [Microsoft Entra private network connector: Version release history](reference-version-history.md).
+For details about previous versions and their changes, see [Windows connector version release history](reference-version-history.md).
+
+### Linux connector updates
+
+Upgrade Linux connectors manually with the `upgrade-linux-connector-all-in-one.sh` script from the Linux connector package. The script preserves connector identity, registration, certificates, and customer settings. You don't need to register the connector again.
+
+Container recreation briefly interrupts traffic on that connector. Upgrade redundant connectors one at a time and verify each connector before proceeding to the next.
+
+For instructions, see [Upgrade a Linux connector](how-to-configure-linux-connectors.md#upgrade-a-connector). For changes in each version, see [Linux connector version release history](reference-linux-connector-release-history.md).
 
 ## Security and networking
 
-Connectors can be installed anywhere on the network that allows them to send requests to the Private Access and application proxy services. What's important is that the computer running the connector also has access to your apps and resources.
+Connectors can be deployed anywhere on the network that allows them to send requests to the cloud service for their deployment option. The host running the connector also needs access to your apps and resources.
 
 You can install connectors inside your corporate network or on a virtual machine (VM) that runs in the cloud. Connectors can run within a perimeter network, but it's not necessary because all traffic is outbound for network security.
 
 Connectors only send outbound requests. The outbound traffic is sent to the service and to the published resources and applications. You don't have to open inbound ports because traffic flows both ways after a session is established. You also don't have to configure inbound access through your firewalls.
 
 ## Performance and scalability
+
+The performance estimates in this section describe Windows connector deployments.
 
 Scale for the Private Access and application proxy services is transparent, but scale is a factor for connectors. You need to have enough connectors to handle peak traffic.
 
@@ -129,6 +160,8 @@ Another factor that affects performance is the quality of the networking between
 For guidance on where to install connectors and how to optimize your network, see [Optimize traffic flow with Microsoft Entra application proxy](../identity/app-proxy/application-proxy-network-topology.md).
 
 ## Configure dynamic and AutoReuse TCP port ranges
+
+This section applies to Windows connectors.
 
 Private network connectors initiate outbound TCP and UDP connections to configured destinations. Each connection requires an available source port on the connector host.
  
@@ -198,7 +231,9 @@ Expected values:
 
 ## Specifications and sizing requirements
 
-The following specifications are recommended for each Microsoft Entra private network connector:
+The following specifications and throughput guidance apply to Windows connectors. For Linux host prerequisites, see [Configure Linux connectors](how-to-configure-linux-connectors.md#prerequisites).
+
+The following specifications are recommended for each Windows connector:
 
 - **Memory**: 8 GiB or more.
 - **CPU**: Four CPU cores or more.
@@ -228,6 +263,8 @@ To learn more, see [Best practices for high availability of connectors](../ident
 
 ## Domain joining
 
+This section applies to Windows connectors and application proxy scenarios.
+
 Connectors can run on a machine that isn't domain joined. However, if you want SSO to applications that use integrated Windows authentication, you need a domain-joined machine. In this case, the connector machines must be joined to a domain that can perform KCD on behalf of the users for the published applications.
 
 You can also join connectors to:
@@ -236,6 +273,8 @@ You can also join connectors to:
 - Read-only domain controllers.
 
 ## Connector deployments in hardened environments
+
+The following Windows-specific considerations supplement the network requirements for connectors:
 
 Usually, connector deployment is straightforward and requires no special configuration. But consider these unique conditions:
 
@@ -247,7 +286,9 @@ Usually, connector deployment is straightforward and requires no special configu
 
 To provide a secure service, connectors have to authenticate toward the service, and the service has to authenticate toward the connector. This authentication uses client and server certificates when the connectors initiate the connection. This way, the administrator's username and password aren't stored on the connector machine.
 
-The certificates are specific to the service. They're created during the initial registration and automatically renewed every couple of months.
+The certificates are specific to the service. They're created during the initial registration and automatically renewed every couple of months. Ensure that the connector can reach the documented service destinations so that renewal can succeed.
+
+The following certificate-store and PowerShell procedures apply to Windows connectors. For Linux registration and upgrade procedures, see [Configure Linux connectors](how-to-configure-linux-connectors.md).
 
 After the first successful certificate renewal, the connector service has no permission to remove the old certificate from the local machine store. If the certificate expires or the service doesn't use it, you can delete it safely.
 
@@ -268,12 +309,16 @@ To learn how to verify the certificate and troubleshoot problems, see [Troublesh
 
 You don't need to delete unused connectors manually. The service tags inactive connectors as `_inactive_` and removes them after 10 days.
 
-To uninstall a connector, uninstall both the connector service and the updater service. Then, restart the computer.
+To uninstall a Windows connector, uninstall both the connector service and the updater service. Then, restart the computer. These Windows service instructions don't apply to Linux containers.
 
 If connectors that you expect to be active appear as inactive in a connector group, a firewall might be blocking the required ports. For more information about configuring outbound firewall rules, see [Work with existing on-premises proxy servers](../identity/app-proxy/application-proxy-configure-connectors-with-proxy-servers.md).
 
 ## Related content
 
+- [Configure Windows connectors](how-to-configure-connectors.md)
+- [Configure Linux connectors (preview)](how-to-configure-linux-connectors.md)
+- [Windows connector version release history](reference-version-history.md)
+- [Linux connector version release history](reference-linux-connector-release-history.md)
 - [Microsoft Entra private network connector groups](concept-connector-groups.md)
 - [Troubleshoot application proxy and connector errors](../identity/app-proxy/application-proxy-troubleshoot.md)
 - [Create an unattended installation script for the Microsoft Entra private network connector](how-to-register-connector-powershell.md)
