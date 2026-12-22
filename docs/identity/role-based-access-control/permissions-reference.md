@@ -771,7 +771,7 @@ Not every role returned by PowerShell or Microsoft Graph API is visible in Micro
 
 This role has been deprecated by the Commerce team and shouldn't be assigned.
 
-Removing this role assignment from a user has no impact. For general information about identifying and managing Microsoft Entra role assignments, see [Assign Microsoft Entra roles](manage-roles-portal) and [List unifiedRoleAssignments](/graph/api/rbacapplication-list-roleassignments?view=graph-rest-1.0). To remove an assignment by its assignment ID, see [Remove-MgRoleManagementDirectoryRoleAssignment](/powershell/module/microsoft.graph.identity.governance/remove-mgrolemanagementdirectoryroleassignment?view=graph-powershell-1.0) or [Delete unifiedRoleAssignment](/graph/api/unifiedroleassignment-delete?view=graph-rest-1.0).
+Removing this role assignment from a user has no impact. For general information about identifying and managing Microsoft Entra role assignments, see [Assign Microsoft Entra roles](manage-roles-portal.md) and [List unifiedRoleAssignments](/graph/api/rbacapplication-list-roleassignments). To remove an assignment by its assignment ID, see [Remove-MgRoleManagementDirectoryRoleAssignment](/powershell/module/microsoft.graph.identity.governance/remove-mgrolemanagementdirectoryroleassignment) or [Delete unifiedRoleAssignment](/graph/api/unifiedroleassignment-delete).
 
 ## Next steps
 
