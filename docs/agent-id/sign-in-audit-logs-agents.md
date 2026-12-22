@@ -101,9 +101,9 @@ To get started, use Graph Explorer to query sign-in logs.
 
 ### Retrieve agent identity sign-in events
 
-This request is limited to service principal sign-in events where the agent type is `AgentIdentity`. It doesn't retrieve all agent-related sign-in types. The Microsoft Graph API documents separate event-type filters for sign-in categories, so use the filter that matches the sign-in flow you need to investigate. For example, use the following request for the service-principal category:
+This request is limited to service principal sign-in events where the agent type is `agenticAppInstance` (shown as **Agent Identity** in the Microsoft Entra admin center). It doesn't retrieve all agent-related sign-in types. The Microsoft Graph API documents separate event-type filters for sign-in categories, so use the filter that matches the sign-in flow you need to investigate. For example, use the following request for the service-principal category:
 
 ```http
-GET https://graph.microsoft.com/beta/auditLogs/signIns?$filter=signInEventTypes/any(t: t eq 'servicePrincipal') and agent/agentType eq 'AgentIdentity'
+GET https://graph.microsoft.com/beta/auditLogs/signIns?$filter=signInEventTypes/any(t: t eq 'servicePrincipal') and agent/agentType eq 'agenticAppInstance'
 ```
 ---

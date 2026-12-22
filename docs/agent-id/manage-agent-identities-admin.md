@@ -114,7 +114,7 @@ To view agent sign-in logs:
 This Microsoft Graph example retrieves only service principal sign-in events for agent identities. It doesn't return every sign-in type associated with agents; see [Microsoft Entra Agent ID logs](sign-in-audit-logs-agents.md) for the other log types and filtering options.
 
 ```http
-GET https://graph.microsoft.com/beta/auditLogs/signIns?$filter=signInEventTypes/any(t: t eq 'servicePrincipal') and agent/agentType eq 'AgentIdentity'
+GET https://graph.microsoft.com/beta/auditLogs/signIns?$filter=signInEventTypes/any(t: t eq 'servicePrincipal') and agent/agentType eq 'agenticAppInstance'
 ```
 
 For full details on log types and access methods, see [Microsoft Entra Agent ID logs](sign-in-audit-logs-agents.md).
