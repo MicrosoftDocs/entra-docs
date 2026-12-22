@@ -732,6 +732,10 @@ The following roles should not be used. They have been deprecated and will be re
 * Device Users
 * Email Verified User Creator
 * Mailbox Administrator
+* Modern Commerce Administrator
+
+* Modern Commerce User
+
 * Workplace Device Join
 
 ## Roles not shown in the portal
@@ -747,7 +751,8 @@ Not every role returned by PowerShell or Microsoft Graph API is visible in Micro
 | Directory Synchronization Accounts | Not shown because it shouldn't be used | [Directory Synchronization Accounts documentation](#directory-synchronization-accounts) |
 | Guest User | Not shown because it can't be used | NA |
 | Microsoft 365 Support Engineer | Not shown because it shouldn't be used | [Microsoft 365 Support Engineer documentation](#microsoft-365-support-engineer) |
-| Modern Commerce Administrator | Not shown because it can't be used | [Modern Commerce Administrator](#modern-commerce-administrator) |
+| Modern Commerce Administrator | Deprecated | [Modern Commerce Administrator](#modern-commerce-administrator) |
+| Modern Commerce User | Deprecated | [Modern Commerce User](#modern-commerce-user) |
 | Partner Tier 1 Support | Not shown because it shouldn't be used | [Partner Tier1 Support documentation](#partner-tier1-support) |
 | Partner Tier 2 Support | Not shown because it shouldn't be used | [Partner Tier2 Support documentation](#partner-tier2-support) |
 | Restricted Guest User | Not shown because it can't be used | NA |
@@ -761,6 +766,12 @@ Not every role returned by PowerShell or Microsoft Graph API is visible in Micro
 ### Modern Commerce Administrator
 
 [!INCLUDE [modern-commerce-administrator](includes/modern-commerce-administrator.md)]
+
+### Modern Commerce User
+
+This role has been deprecated by the Commerce team and shouldn't be assigned.
+
+Removing this role assignment from a user has no impact. For general information about identifying and managing Microsoft Entra role assignments, see [Assign Microsoft Entra roles](manage-roles-portal) and [List unifiedRoleAssignments](/graph/api/rbacapplication-list-roleassignments?view=graph-rest-1.0). To remove an assignment by its assignment ID, see [Remove-MgRoleManagementDirectoryRoleAssignment](/powershell/module/microsoft.graph.identity.governance/remove-mgrolemanagementdirectoryroleassignment?view=graph-powershell-1.0) or [Delete unifiedRoleAssignment](/graph/api/unifiedroleassignment-delete?view=graph-rest-1.0).
 
 ## Next steps
 
