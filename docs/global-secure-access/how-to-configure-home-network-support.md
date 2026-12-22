@@ -9,16 +9,13 @@ ai-usage: ai-assisted
 # Customer intent: As an administrator, I want to configure home network support so users can access directly connected local resources without disconnecting Microsoft Entra Private Access.
 ---
 
-# Configure home network support for Microsoft Entra Private Access (preview)
+# Configure home network support for Microsoft Entra Private Access
 
 Home network support in Microsoft Entra Private Access helps users connect to resources on their directly connected local network while Private Access remains enabled. For example, users can connect to a home printer, router, wireless display adapter, or locally hosted virtual machine without disconnecting the Global Secure Access client.
 
 This capability is useful when a Private Access application segment overlaps the user's local subnet. An organization might configure a broad private IP range, such as `10.0.0.0/8` or `192.168.0.0/16`, while a user's home network uses an address within the same range. Without home network support, the Global Secure Access client can acquire traffic intended for the local resource and route it through Private Access, breaking local access.
 
 When **Prefer Local Network** is enabled, the client identifies the directly connected local subnet and sends matching traffic directly to the local network.
-
-> [!NOTE]
-> Home network support is currently in preview. This information relates to a prerelease product that might be substantially modified before release. Microsoft makes no warranties, expressed or implied, with respect to the information provided here. For more information, see the [Microsoft Entra preview terms](https://azure.microsoft.com/support/legal/preview-supplemental-terms/).
 
 ## Prerequisites
 
