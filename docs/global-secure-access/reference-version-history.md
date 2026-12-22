@@ -1,18 +1,20 @@
 ---
-title: Microsoft Entra private network connector version release notes
-description: This article lists all releases of Microsoft Entra private network connector and describes new features and fixed issues.
+title: Microsoft Entra private network connector for Windows version release notes
+description: Review Windows releases of the Microsoft Entra private network connector, including new features, fixed issues, and update availability.
 ms.topic: reference
-ms.date: 12/21/2026
+ms.date: 12/22/2026
 ai-usage: ai-assisted
 ---
 
-# Microsoft Entra private network connector: version release history
+# Microsoft Entra private network connector for Windows: version release history
 ## Overview
 
-This article lists the versions and features of the Microsoft Entra private network connector. The Microsoft Entra ID team regularly updates the private network connector with new features and functionality. Look into the release notes for information on whether the connector version will be pushed for automatic update or available for download and manual update only.     
+This article lists the Windows versions and features of the Microsoft Entra private network connector. The Microsoft Entra ID team regularly updates the private network connector with new features and functionality. Look into the release notes for information on whether the connector version will be pushed for automatic update or available for download and manual update only.
+
+For the container-based Linux connector, see [Linux connector version release history](reference-linux-connector-release-history.md). Windows and Linux connectors have separate packages and update procedures.
 
 > [!IMPORTANT]
-> Microsoft Entra application proxy and Microsoft Entra Private Access use the private network connector.
+> Microsoft Entra application proxy and Microsoft Entra Private Access use the Windows private network connector.
 
 Make sure that auto updates are enabled for your connectors to get the latest features and bug fixes. Microsoft Support might ask you to install the latest connector version to resolve a problem.
 

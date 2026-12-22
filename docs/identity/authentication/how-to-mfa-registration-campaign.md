@@ -2,7 +2,7 @@
 title: Run a Registration Campaign to Set Up a Passkey or Microsoft Authenticator
 description: Learn how to run a registration campaign in Microsoft Entra ID to nudge users toward passkeys or Microsoft Authenticator for stronger sign-in security.
 ms.topic: how-to
-ms.date: 12/09/2026
+ms.date: 12/22/2026
 ms.reviewer: marisanchez
 ai-usage: ai-assisted
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1026
@@ -518,7 +518,7 @@ It depends on the registration campaign:
 - Passkey registration campaigns are supported on mobile devices, including:
 
     - Browser-based experiences on mobile devices.
-    - Native iOS mobile apps. Native Android mobile app support isn't currently available.
+    - Native iOS and Android mobile apps. For supported Microsoft apps on Android, see [Microsoft app support without authentication broker](concept-fido2-compatibility.md?tabs=native#microsoft-app-support-without-authentication-broker).
 
 ### How long does the campaign run?
 

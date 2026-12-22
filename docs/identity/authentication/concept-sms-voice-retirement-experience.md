@@ -3,7 +3,7 @@ title: What happens when Microsoft-provided SMS and voice retire
 description: Understand the SMS and voice retirement experience for users and administrators, including sign-in, password reset, NPS, and apps that don't support passkeys.
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1026
-ms.date: 12/03/2026
+ms.date: 12/21/2026
 ai-usage: ai-generated
 # Customer intent: As an IT administrator, I want to understand retirement behavior so that I can prepare users, authentication policies, and recovery paths before enforcement.
 ---
@@ -27,6 +27,7 @@ The key distinction is whether the user has already registered an alternative au
 | The user has been migrated to a telephony provider through Microsoft Security Store. | The user can continue using SMS or voice in supported scenarios under your policies. The retirement doesn't require blocking passkey registration for those migrated users. | Configure the provider, migrate affected users, and test the complete experience. |
 | The user relies on SMS or voice for self-service password reset (SSPR). | SSPR follows a separate transition from sign-in. A working sign-in method doesn't necessarily provide a working password-reset method. | Review the user's eligible recovery methods separately. |
 | The user connects through the Network Policy Server (NPS) extension and RADIUS. | Microsoft-provided SMS and voice no longer complete multifactor authentication (MFA). NPS doesn't support passkeys or prompt users to register one. | Register and test a method supported by the connection, or configure and test a supported customer-managed telephony option. |
+| A Conditional Access policy requires a custom authentication strength that allows only SMS, voice, or both. | **The policy immediately blocks sign-in to protected resources for users in scope when retirement enforcement applies to them**, unless they have completed migration to a supported telephony provider. Registering a passkey doesn't resolve the policy block. | Before retirement, update the strength to allow a supported replacement method, or complete and test a supported telephony-provider migration. |
 | A required custom authentication strength allows SMS or voice but not passkeys (FIDO2). | Registering a passkey doesn't satisfy that strength. Without another available, permitted method, the user remains blocked. | Review the policies that use the strength, allow passkeys (FIDO2), and test access under your security requirements. |
 | The browser, device session, app, or protocol doesn't support passkeys. | The user can't complete passkey registration in an unsupported session. Registering a passkey elsewhere doesn't add support to that session. | Register and test a compatible alternative method, use a supported sign-in path, or configure supported customer-managed telephony. |
 
@@ -168,10 +169,14 @@ Screen 1 shows username entry and 2 shows password entry. Screen 3 offers Text a
 
 ## Custom authentication strengths can prevent passkey sign-in
 
+> [!WARNING]
+> **When retirement enforcement applies to a user, any Conditional Access policy that allows only SMS, voice, or both immediately becomes a blocking policy for that user.** This applies to users in scope of the policy who haven't completed migration to a supported telephony provider. The policy blocks access to the resources it protects because none of its permitted methods remain available for normal Microsoft-provided sign-in. Registering a passkey doesn't remove this block if the required authentication strength excludes passkeys (FIDO2).
+
 A passkey registration doesn't override Conditional Access. If a policy requires a custom authentication strength that allows SMS or voice but excludes passkeys (FIDO2), registering a passkey doesn't satisfy that policy. Users without another available method that meets the strength remain blocked and need administrator assistance.
 
 | Required custom authentication strength | Effect on passkey sign-in |
 | --- | --- |
+| Allows only SMS, voice, or both. | Immediately blocks sign-in for users in scope when retirement enforcement applies to them, unless they have completed migration to a supported telephony provider. A registered passkey can't satisfy this strength. |
 | Allows passkeys (FIDO2). | A passkey is permitted by the strength, subject to all other applicable policies and requirements. |
 | Doesn't allow passkeys (FIDO2). | A passkey doesn't satisfy the strength, even after successful registration. The user needs another available, permitted method or an administrator to update the policy. |
 

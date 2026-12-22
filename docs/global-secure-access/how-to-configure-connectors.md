@@ -1,18 +1,20 @@
 ---
-title: How to configure connectors for Microsoft Entra Private Access
-description: "Set up private network connectors that enable outbound connections from your private network to Global Secure Access. Includes installation, connector groups, and high availability."
+title: Configure Windows connectors for Microsoft Entra Private Access
+description: "Install and register Windows private network connectors for Microsoft Entra Private Access and application proxy. Configure connector groups and verify connectivity."
 ms.topic: how-to
-ms.date: 05/26/2026
+ms.date: 12/22/2026
 ms.subservice: entra-private-access
 ms.reviewer: katabish
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
 ---
-# How to configure private network connectors for Microsoft Entra Private Access and Microsoft Entra application proxy
+# Configure Windows private network connectors for Microsoft Entra Private Access and application proxy
 
 ## Overview
 
 Connectors are lightweight agents that run on a server in a private network and facilitate outbound connections to the Global Secure Access service. Connectors must be installed on a Windows Server that has access to the backend resources and applications. You can organize connectors into connector groups, with each group handling traffic to specific applications. To learn more about connectors, see [Microsoft Entra private network connectors](concept-connectors.md).
+
+This article covers Windows connectors. To deploy the container-based Linux connector for Microsoft Entra Private Access, see [Configure Linux connectors (preview)](how-to-configure-linux-connectors.md).
 
 ## Prerequisites
 
@@ -179,7 +181,7 @@ To use Private Access, install a connector on each Windows server you're using f
 
 ## Things to know
 
-If you've previously installed a connector, reinstall it to get the latest version. When upgrading, uninstall the existing connector and delete any related folders. To see information about previously released versions and what changes they include, see [Application Proxy: Version Release History](/azure/active-directory/app-proxy/application-proxy-release-version-history).
+If you've previously installed a connector, reinstall it to get the latest version. When upgrading, uninstall the existing connector and delete any related folders. To see information about previously released Windows versions and what changes they include, see [Windows connector version release history](reference-version-history.md).
 
 If you choose to have more than one Windows server for your on-premises applications, you need to install and register the connector on each server. You can organize the connectors into connector groups. For more information, see [connector groups](concept-connector-groups.md).
 
