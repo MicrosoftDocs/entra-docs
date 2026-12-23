@@ -73,7 +73,7 @@ For administrators not explicitly assigned at the restricted management administ
 | Assign licenses and update the usage location of users in a restricted management administrative unit |  | :white_check_mark: |
 
 > [!IMPORTANT]
-> Certain Microsoft first-party applications, including the cross-tenant synchronization service, are exempt from restricted management administrative unit checks in app-only flows. Authorized operations by these applications can include deleting protected users and changing the membership of protected groups. For details, see [Microsoft first-party application exceptions](#microsoft-first-party-application-exceptions).
+> The cross-tenant synchronization service, `Microsoft.Azure.SyncFabric`, is exempt from restricted management administrative unit checks in app-only flows. Its authorized synchronization operations can include deleting protected users and removing users from protected security groups. For details, see [Cross-tenant synchronization](#cross-tenant-synchronization).
 
 ## Who can modify objects?
 
@@ -152,17 +152,17 @@ Here are some of the limits and constraints for restricted management administra
 
 ## Programmability
 
-Applications can't modify objects in restricted management administrative units by default. Except for the Microsoft first-party application exceptions described in the following section, you must assign a Microsoft Entra role to the application at the scope of the restricted management administrative unit to grant it access to manage those objects. Assigning [Microsoft Graph application permissions](/graph/permissions-reference) alone doesn't grant access to restricted objects.
+Applications can't modify objects in restricted management administrative units by default. To grant an application access to manage those objects, you must assign a Microsoft Entra role to the application at the scope of the restricted management administrative unit. Assigning [Microsoft Graph application permissions](/graph/permissions-reference) alone doesn't grant access to restricted objects. Cross-tenant synchronization has the exception described in the following section.
 
-### Microsoft first-party application exceptions
+### Cross-tenant synchronization
 
-Certain Microsoft first-party applications are explicitly exempt from restricted management administrative unit checks when they operate in an app-only flow, without a signed-in user. This exception is by design and doesn't apply to all Microsoft first-party applications.
+The cross-tenant synchronization service, `Microsoft.Azure.SyncFabric`, is exempt from restricted management administrative unit checks when it operates in an app-only flow, without a signed-in user. This exception is by design.
 
-The cross-tenant synchronization service, `Microsoft.Azure.SyncFabric`, is one of these applications. It can perform authorized synchronization operations, including deleting users and removing users from security groups, even when both the users and the groups are members of restricted management administrative units.
+The service can perform authorized synchronization operations, including deleting users and removing users from security groups, even when both the users and the groups are members of restricted management administrative units.
 
-For exempt applications, standard authorization checks still apply, but an additional role assignment at the restricted management administrative unit scope isn't required. The exception doesn't grant permissions that the application doesn't otherwise have, and it doesn't change the restrictions on administrators or delegated access.
+Standard authorization checks still apply to the service, but an additional role assignment at the restricted management administrative unit scope isn't required. The exception doesn't grant permissions that the service doesn't otherwise have, and it doesn't change the restrictions on administrators or delegated access.
 
-Don't rely on restricted management administrative unit membership alone to prevent changes by these services. Review your cross-tenant synchronization scope and provisioning configuration to control which users the service manages.
+Don't rely on restricted management administrative unit membership alone to prevent changes by cross-tenant synchronization. Review your cross-tenant synchronization scope and provisioning configuration to control which users the service manages.
 
 ## License requirements
 
