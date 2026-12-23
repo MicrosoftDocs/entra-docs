@@ -100,6 +100,14 @@ For users and devices, this message appears on the **Overview** page. For groups
 
 :::image type="content" source="./media/admin-units-restricted-management/user-restricted-message.png" alt-text="Screenshot of a message that indicates that user is a member of a restricted management administrative unit and management rights are limited." lightbox="./media/admin-units-restricted-management/user-restricted-message.png":::
 
+### Cross-tenant synchronization
+
+The cross-tenant synchronization service, `Microsoft.Azure.SyncFabric` (app ID: `00000014-0000-0000-c000-000000000000`), is exempt from restricted management administrative unit checks when it operates in an app-only flow, without a signed-in user. This exception is by design.
+
+The service can perform authorized synchronization operations that delete users in restricted management administrative units. It can also change the membership of security groups in restricted management administrative units, including removing users from those groups. For group membership changes, protection depends on whether the group is in a restricted management administrative unit, not whether an individual member is in one.
+
+Don't rely on restricted management administrative unit membership alone to prevent changes by cross-tenant synchronization. Review your cross-tenant synchronization scope and provisioning configuration to control which users the service manages.
+
 ## Who can manage restricted management administrative units?
 
 The following roles at tenant scope **cannot** modify objects in restricted management administrative units, but they **can** manage the restricted management administrative units themselves.
@@ -152,17 +160,7 @@ Here are some of the limits and constraints for restricted management administra
 
 ## Programmability
 
-Applications can't modify objects in restricted management administrative units by default. To grant an application access to manage those objects, you must assign a Microsoft Entra role to the application at the scope of the restricted management administrative unit. Assigning [Microsoft Graph application permissions](/graph/permissions-reference) alone doesn't grant access to restricted objects. Cross-tenant synchronization has the exception described in the following section.
-
-### Cross-tenant synchronization
-
-The cross-tenant synchronization service, `Microsoft.Azure.SyncFabric`, is exempt from restricted management administrative unit checks when it operates in an app-only flow, without a signed-in user. This exception is by design.
-
-The service can perform authorized synchronization operations, including deleting users and removing users from security groups, even when both the users and the groups are members of restricted management administrative units.
-
-Standard authorization checks still apply to the service, but an additional role assignment at the restricted management administrative unit scope isn't required. The exception doesn't grant permissions that the service doesn't otherwise have, and it doesn't change the restrictions on administrators or delegated access.
-
-Don't rely on restricted management administrative unit membership alone to prevent changes by cross-tenant synchronization. Review your cross-tenant synchronization scope and provisioning configuration to control which users the service manages.
+Applications can't modify objects in restricted management administrative units by default. To grant an application access to manage those objects, you must assign a Microsoft Entra role to the application at the scope of the restricted management administrative unit. Assigning [Microsoft Graph application permissions](/graph/permissions-reference) alone doesn't grant access to restricted objects. For the cross-tenant synchronization exception, see [Cross-tenant synchronization](#cross-tenant-synchronization).
 
 ## License requirements
 
