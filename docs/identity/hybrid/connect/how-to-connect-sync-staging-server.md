@@ -89,8 +89,7 @@ The export.csv file contains all changes that are about to be exported. Each row
 
 > [!NOTE]
 > In certain scenarios, such as when a Microsoft Entra hybrid joined device is deprovisioned from Microsoft Intune, a Delta Import or Full Import in Microsoft Entra Connect Sync may retain a previously imported `mdmAppId` attribute value in the connector space after the corresponding value becomes null in Microsoft Entra ID.
-> > This behavior can result in different connector-space attribute values between existing and newly installed Microsoft Entra Connect servers, affecting device synchronization-rule evaluation and potentially resulting in different pending `displayName` updates.
-> 
+> This behavior can result in different connector-space attribute values between existing and newly installed Microsoft Entra Connect servers, affecting device synchronization-rule evaluation and potentially resulting in different pending `displayName` updates.
 > If the affected devices are retired or residual device objects, administrators can either accept these `displayName` differences or, preferably, [exclude the obsolete device objects from synchronization scope](how-to-connect-sync-configure-filtering.md) if they're no longer required in Microsoft Entra ID.
 
 #### Switch active server
