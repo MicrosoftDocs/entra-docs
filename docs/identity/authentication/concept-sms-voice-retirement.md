@@ -18,6 +18,8 @@ Starting September 1, 2026, passkeys become the default authentication experienc
 
 If your organization uses SMS-based single-factor authentication (SMS 1F), where users sign in with an SMS code instead of a password, plan to migrate those users to passkeys. If passkeys aren't suitable, choose another supported authentication method that meets your organization's security and sign-in requirements.
 
+For organizations that choose passwordless phone sign-in as an alternative, see [Migrate SMS and voice users to Microsoft Authenticator passwordless phone sign-in](how-to-migrate-sms-voice-passwordless-phone-sign-in.md).
+
 Users who already sign in with passkeys, Windows Hello for Business, or another phishing-resistant method can continue using those methods. However, users who remain enabled for SMS or voice might still receive prompts to register passkeys on eligible devices. The July 1, 2027 retirement date applies to Global Administrators and external users. Internal guest users aren't included in that July 1 group and still follow the February 1, 2027 retirement date. To check who in your tenant still uses SMS or Voice, see [Find active SMS or Voice users in your tenant](#1-find-users-enabled-for-sms-or-voice).
 
 ## Retirement timeline

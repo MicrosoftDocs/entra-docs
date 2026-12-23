@@ -361,6 +361,10 @@
       href: concept-sms-voice-retirement-experience.md
     - name: SMS/Voice retirement FAQ
       href: concept-sms-voice-retirement-faq.yml
+    - name: Moving to other authentication methods
+      items:
+      - name: Migrate to Authenticator passwordless phone sign-in
+        href: how-to-migrate-sms-voice-passwordless-phone-sign-in.md
   - name: Security info registration
     items:
     - name: Combined MFA and SSPR registration
