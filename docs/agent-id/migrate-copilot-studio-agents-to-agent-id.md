@@ -3,7 +3,7 @@ title: Recreate Copilot Studio agents with Microsoft Entra Agent ID
 titleSuffix: Microsoft Entra Agent ID
 description: Plan a manual recreation of Microsoft Copilot Studio agents with Microsoft Entra Agent ID, validate the replacements, and safely retire legacy identities.
 ms.topic: how-to
-ms.date: 11/05/2026
+ms.date: 12/20/2026
 ms.custom: msecd-doc-authoring-1013
 ai-usage: ai-assisted
 #customer intent: As an IT admin or Copilot Studio maker, I want to understand how to recreate my Copilot Studio agents with Microsoft Entra Agent ID so that I can take advantage of agent-specific governance, Conditional Access, and audit capabilities.
@@ -25,7 +25,7 @@ This article describes the manual process of recreating Copilot Studio agents wi
 Before you begin, make sure you meet the following requirements:
 
 - One or more Copilot Studio agents that use legacy service principals and that you've selected for manual recreation after reviewing the platform migration options.
-- Access to the **Copilot Studio admin center** and the **Microsoft Entra admin center**.
+- Access to the **Power Platform admin center** and the **Microsoft Entra admin center**.
 - **Agent ID Developer** or **Agent ID Administrator** role in Microsoft Entra to manage agent identities.
 - Permission to create and configure replacement agents in the relevant Copilot Studio environment.
 - Familiarity with [Microsoft Entra Agent ID key concepts](key-concepts.md).
@@ -70,7 +70,7 @@ The recreate-and-deprecate process follows four phases, each building on the pre
 Copilot Studio agents leave specific fingerprints on their service principals. Use the following signals to identify them:
 
 - **Tag patterns:** Copilot Studio applies specific tag patterns to service principals during provisioning. The most reliable discovery signal is the `AgentCreatedBy:CopilotStudio` tag. Other consistent tags include `AgenticApp`, `AIAgentBuilder`, `AgenticInstance`, and a `power-virtual-agents-{agent-id}` tag that links the service principal to the specific agent in Copilot Studio.
-- **Copilot Studio admin center:** Cross-reference discovered service principals with the **Copilot Studio admin center** to find the associated agent name and ID, last published date, and agent status.
+- **Power Platform admin center:** Cross-reference discovered service principals with the [agent inventory](/microsoft-copilot-studio/admin-agent-inventory) under **Manage** > **Copilot Studio** to find the associated agent name and ID, environment, and last published date. The last published date is empty for an agent that's still a draft.
 
 Copilot Studio configures platform-managed credentials (federated identity credentials) on the agent's app registration to authenticate on behalf of the agent. Copilot Studio manages these credentials. You don't need to inspect or manage them directly.
 
@@ -119,7 +119,7 @@ For **medium-usage** Copilot Studio agents, complete the following seven-step re
 
 ### Step 1: Identify the agent
 
-Find the corresponding agent in Copilot Studio for the service principal (SP) that you're replacing. Match the SP's display name and application ID with the agent listing in the **Copilot Studio admin center**.
+Find the corresponding agent in Copilot Studio for the service principal (SP) that you're replacing. Match the SP's display name with the agent inventory in the **Power Platform admin center**. Then open the agent in Copilot Studio and confirm the application ID under **Settings** > **Advanced** > **Metadata**.
 
 ### Step 2: Document the current configuration
 
@@ -142,7 +142,7 @@ Confirm with the agent owner that manual recreation, rather than a supported pla
 In Copilot Studio, create a new agent. This new agent receives a native agent identity during provisioning. Recreate the agent's topics, knowledge sources, and configuration to match the legacy agent.
 
 > [!NOTE]
-> Republishing or re-registering an existing agent does **not** create a Microsoft Entra agent identity. You must create a new agent to get a Microsoft Entra Agent ID-native agent identity.
+> Republishing or re-registering an existing agent does **not** create a Microsoft Entra agent identity. To keep the existing agent, use the [platform migration (preview)](/microsoft-copilot-studio/govern-migrate-api-entra-agent-identity) instead of this procedure. It converts the agent's identity in place and keeps its application (client) ID.
 
 ### Step 5: Validate the new agent identity
 
