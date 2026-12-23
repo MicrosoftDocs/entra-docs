@@ -4,7 +4,7 @@ description: Use restricted management administrative units for more sensitive r
 ms.service: entra-id
 ms.topic: concept-article
 ms.subservice: role-based-access-control
-ms.date: 12/07/2026
+ms.date: 12/23/2026
 ms.custom: oldportal, it-pro;, sfi-ga-nochange
 ai-usage: ai-assisted
 ---
@@ -72,9 +72,12 @@ For administrators not explicitly assigned at the restricted management administ
 | Add or remove a group as a site owner in SharePoint |  | :white_check_mark: |
 | Assign licenses and update the usage location of users in a restricted management administrative unit |  | :white_check_mark: |
 
+> [!IMPORTANT]
+> Certain Microsoft first-party applications, including the cross-tenant synchronization service, are exempt from restricted management administrative unit checks in app-only flows. Authorized operations by these applications can include deleting protected users and changing the membership of protected groups. For details, see [Microsoft first-party application exceptions](#microsoft-first-party-application-exceptions).
+
 ## Who can modify objects?
 
-Only administrators with an explicit assignment at the scope of a restricted management administrative unit can change the Microsoft Entra properties of objects in the restricted management administrative unit.
+Administrators must have an explicit assignment at the scope of a restricted management administrative unit to change the Microsoft Entra properties of objects in the restricted management administrative unit. For application access, see [Programmability](#programmability).
 
 | Role | Scope | Blocked | Allowed |
 | --- | --- | :---: | :---: |
@@ -149,7 +152,17 @@ Here are some of the limits and constraints for restricted management administra
 
 ## Programmability
 
-Applications can't modify objects in restricted management administrative units by default. To grant an application access to manage objects in a restricted management administrative unit, you must assign a Microsoft Entra role to the application at the scope of the restricted management administrative unit. If you assign [Microsoft Graph application permissions](/graph/permissions-reference) to the application, those permissions won't apply because it's restricted.
+Applications can't modify objects in restricted management administrative units by default. Except for the Microsoft first-party application exceptions described in the following section, you must assign a Microsoft Entra role to the application at the scope of the restricted management administrative unit to grant it access to manage those objects. Assigning [Microsoft Graph application permissions](/graph/permissions-reference) alone doesn't grant access to restricted objects.
+
+### Microsoft first-party application exceptions
+
+Certain Microsoft first-party applications are explicitly exempt from restricted management administrative unit checks when they operate in an app-only flow, without a signed-in user. This exception is by design and doesn't apply to all Microsoft first-party applications.
+
+The cross-tenant synchronization service, `Microsoft.Azure.SyncFabric`, is one of these applications. It can perform authorized synchronization operations, including deleting users and removing users from security groups, even when both the users and the groups are members of restricted management administrative units.
+
+For exempt applications, standard authorization checks still apply, but an additional role assignment at the restricted management administrative unit scope isn't required. The exception doesn't grant permissions that the application doesn't otherwise have, and it doesn't change the restrictions on administrators or delegated access.
+
+Don't rely on restricted management administrative unit membership alone to prevent changes by these services. Review your cross-tenant synchronization scope and provisioning configuration to control which users the service manages.
 
 ## License requirements
 
