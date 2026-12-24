@@ -214,7 +214,7 @@ After you acquire an access token, pass it the HTTP `Authorization` header. To o
     |`client_secret`|The **Client Secret** of your application.|
     |`scope`| The **Application ID URI** of your application, then add `.default`. For example, `api://contoso.azurewebsites.net/aaaabbbb-0000-cccc-1111-dddd2222eeee/.default`|
 
-1. Run the HTTP query and copy the `access_token` into the <https://jwt.ms> web app.
+1. Run the HTTP query and decode the `access_token`.
 1. Compare the `iss` with the issuer name you [configured in your API](custom-extension-tokenissuancestart-configuration.md#step-4-protect-your-azure-function).
 1. Compare the `aud` with the client ID you [configured in your API](custom-extension-tokenissuancestart-configuration.md#step-4-protect-your-azure-function).
 
