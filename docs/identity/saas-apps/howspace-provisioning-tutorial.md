@@ -2,7 +2,8 @@
 title: Configure Howspace for automatic user provisioning with Microsoft Entra ID
 description: Learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to Howspace.
 ms.topic: how-to
-ms.date: 04/09/2026
+ms.date: 12/15/2026
+ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to Howspace so that I can streamline the user management process and ensure that users have the appropriate access to Howspace.
 --- 
@@ -11,14 +12,13 @@ ms.custom: sfi-image-nochange
 
 This article describes the steps you need to perform in both Howspace and Microsoft Entra ID to configure automatic user provisioning. When configured, Microsoft Entra ID automatically provisions and deprovisions users and groups to [Howspace](https://www.howspace.com/) using the Microsoft Entra provisioning service. For important details on what this service does, how it works, and frequently asked questions, see [Automate user provisioning and deprovisioning to SaaS applications with Microsoft Entra ID](~/identity/app-provisioning/user-provisioning.md). 
 
-
 ## Supported capabilities
 > [!div class="checklist"]
 > * Create users in Howspace.
 > * Remove users in Howspace when they don't require access anymore.
 > * Keep user attributes synchronized between Microsoft Entra ID and Howspace.
 > * Provision groups and group memberships in Howspace.
-> * [Single sign-on](~/identity/enterprise-apps/add-application-portal-setup-oidc-sso.md) to Howspace (recommended).
+> * [Single Sign-On](~/identity/enterprise-apps/add-application-portal-setup-oidc-sso.md) to Howspace (recommended).
 
 ## Prerequisites
 
@@ -26,8 +26,8 @@ The scenario outlined in this article assumes that you already have the followin
 
 * [A Microsoft Entra tenant](~/identity-platform/quickstart-create-new-tenant.md) 
 * One of the following roles: [Application Administrator](/entra/identity/role-based-access-control/permissions-reference#application-administrator), [Cloud Application Administrator](/entra/identity/role-based-access-control/permissions-reference#cloud-application-administrator), or [Application Owner](/entra/fundamentals/users-default-permissions#owned-enterprise-applications).
-* A Howspace subscription with single sign-on and SCIM features enabled.
-* A user account in Howspace with Main User Dashboard privileges.
+* A Howspace subscription with the Single Sign-On, SCIM, and shared groups features enabled.
+* A user account in Howspace with access to the Howspace Account Manager.
 
 ## Step 1: Plan your provisioning deployment
 1. Learn about [how the provisioning service works](~/identity/app-provisioning/user-provisioning.md).
@@ -37,55 +37,57 @@ The scenario outlined in this article assumes that you already have the followin
 <a name='step-2-configure-howspace-to-support-provisioning-with-azure-ad'></a>
 
 ## Step 2: Configure Howspace to support provisioning with Microsoft Entra ID
-### Single sign-on configuration
-1. Sign in to the Howspace Main User Dashboard, then select **Settings** from the menu.
-1. In the settings list, select **single sign-on**.
+### Single Sign-On configuration
+1. Sign in to the Howspace Account Manager, and select **Settings** in the left menu.
+1. Select the **Integrations** tab, expand **Single Sign-On (SSO)**, and select **Add SSO configuration**.
 
-   ![Screenshot of the single sign-on section in the settings list.](media/howspace-provisioning-tutorial/settings-sso.png)
-
-1. Select the **Add SSO configuration** button.
-
-   ![Screenshot of the Add SSO configuration menu in the single sign-on section.](media/howspace-provisioning-tutorial/settings-sso-2.png)
+   ![Screenshot of the Add SSO configuration menu on the Single Sign-On (SSO) card of the Integrations tab.](media/howspace-provisioning-tutorial/settings-sso.png)
 
 1. Select either **Microsoft Entra ID (Multi-Tenant)** or **Microsoft Entra ID** based on your organization's Microsoft Entra topology.
+1. Optionally, change the **Name**. Enter your Microsoft Entra tenant ID, and select **Create**. A **Microsoft Entra ID (Multi-Tenant)** configuration takes several tenant IDs. Select **Add** for each additional tenant.
 
-   ![Screenshot of the Microsoft Entra ID (Multi-Tenant) dialog.](media/howspace-provisioning-tutorial/settings-azure-ad-multi-tenant.png)
-   ![Screenshot of the Microsoft Entra dialog.](media/howspace-provisioning-tutorial/settings-azure-ad-single-tenant.png)
+   ![Screenshot of the Create SSO configuration dialogue for Microsoft Entra ID, with the Tenant ID field.](media/howspace-provisioning-tutorial/settings-azure-ad-single-tenant.png)
 
-1. Enter your Microsoft Entra tenant ID, and select **OK** to save the configuration.
+   ![Screenshot of the Create SSO configuration dialogue for Microsoft Entra ID (Multi-Tenant), with the Tenant IDs list.](media/howspace-provisioning-tutorial/settings-azure-ad-multi-tenant.png)
 
 ### Provisioning configuration
-1. In the settings list, select **System for Cross-domain Identity Management**.
+1. On the **Integrations** tab, expand **System for Cross-domain Identity Management (SCIM)**.
+1. Select the **Enable user synchronization** checkbox, and select **Save** at the bottom of the page. Check that **Provisioning** shows **Shared groups**.
 
-   ![Screenshot of the System for Cross-domain Identity Management section in the settings list.](media/howspace-provisioning-tutorial/settings-scim.png)
+   ![Screenshot of the SCIM card with user synchronisation enabled and Shared groups provisioning.](media/howspace-provisioning-tutorial/settings-scim.png)
 
-1. Check the **Enable user synchronization** checkbox.
-1. Copy the Tenant URL and Secret Token for later use in Microsoft Entra ID.
-1. Select **Save** to save the configuration.
+1. Under **Secret token**, select **Generate token**. In the dialogue that opens, select **Generate token** again.
 
-### Main user dashboard access control configuration
-1. In the settings list, select **Main User Dashboard Access Control**
+   ![Screenshot of the Generate token dialogue.](media/howspace-provisioning-tutorial/settings-scim-generate-token.png)
 
-   ![Screenshot of the Main User Dashboard Access Control section in the settings list.](media/howspace-provisioning-tutorial/settings-access-control.png)
+1. Copy the **Tenant URL** and the **Secret token** for later use in Microsoft Entra ID. The token is shown only once. If you lose it, select **Rotate token** on the SCIM card to get a new one.
 
-1. Check the **Enable single sign-on for main users** checkbox.
-1. Select the SSO configuration you created in the previous step.
-1. Enter the object IDs of the Microsoft Entra user groups that should have access to the Main User Dashboard to the **Limit to following user groups** field. You can specify multiple groups by separating the object IDs with a comma.
-1. Select **Save** to save the configuration.
+   ![Screenshot of the new token with the Tenant URL, the Secret token, and the I have stored the token checkbox.](media/howspace-provisioning-tutorial/settings-scim-token.png)
+
+1. Select the **I have stored the token** checkbox, and select **Close**.
+
+Provisioned groups appear in [Shared groups](https://help.howspace.com/en/articles/830194-shared-groups) in Howspace, where workspace admins connect them to their workspaces.
+
+> [!NOTE]
+> If the SCIM card shows **Users and sign-in groups (older setup)** under **Provisioning**, your account provisions users and sign-in groups, the setup where group object IDs are pasted into workspace settings. For how it works and how to move to Shared groups, see [SCIM (System for Cross-domain Identity Management)](https://help.howspace.com/en/articles/272183-scim-system-for-cross-domain-identity-management) in the Howspace Help Center.
+
+### Account Manager access configuration
+1. Select the **Organization** tab, expand **Login**, and turn on **Single Sign-On (SSO)**.
+1. In **SSO configuration**, select the configuration you created in [Single Sign-On configuration](#single-sign-on-configuration).
+1. Optionally, to let only members of certain Microsoft Entra groups sign in, enter the object IDs of the groups in **Limit to specified user groups**. Separate multiple object IDs with a comma.
+
+   ![Screenshot of the Login card on the Organization tab, with Single Sign-On (SSO) turned on.](media/howspace-provisioning-tutorial/settings-access-control.png)
+
+1. Select **Save**.
 
 ### Workspace default access control configuration
-1. In the settings list, select **Workspace default settings**
+1. Select the **Workspaces** tab, expand **Login and registration**, and under **Authentication methods**, turn on **Single Sign-On (SSO)**.
+1. In **SSO configuration**, select the configuration you created in [Single Sign-On configuration](#single-sign-on-configuration).
+1. Optionally, to let only members of certain Microsoft Entra groups sign in to workspaces, expand **Advanced settings** under **Single Sign-On (SSO)**, and enter the object IDs of the groups in **Limit to specified user groups**. Separate multiple object IDs with a comma. This setting only limits who can sign in. It doesn't add people to workspaces.
 
-   ![Screenshot of the Workspace default settings in the settings list.](media/howspace-provisioning-tutorial/settings-workspace-default.png)
+   ![Screenshot of the Login and registration card on the Workspaces tab, with Single Sign-On (SSO) turned on.](media/howspace-provisioning-tutorial/settings-workspace-sso.png)
 
-1. In the Workspace default settings list, select **Login, registration and SSO**
-
-   ![Screenshot of the Login, registration and SSO section in the Workspace default settings list.](media/howspace-provisioning-tutorial/settings-workspace-sso.png)
-
-1. Check the **Users can login using single sign-on** checkbox.
-1. Select the SSO configuration you created in the previous step.
-1. Enter the object IDs of the Microsoft Entra user groups that should have access to workspaces to the **Limit to following user groups** field. You can specify multiple groups by separating the object IDs with a comma.
-1. You can modify the user groups for each workspace individually after creating the workspace.
+1. Select **Save**. New workspaces start with these settings, and workspace admins can change them for each workspace.
 
 <a name='step-3-add-howspace-from-the-azure-ad-application-gallery'></a>
 
@@ -99,7 +101,7 @@ Add Howspace from the Microsoft Entra application gallery to start managing prov
 
 ## Step 5: Configure automatic user provisioning to Howspace 
 
-This section guides you through the steps to configure the Microsoft Entra provisioning service to create, update, and disable users and/or groups in TestApp based on user and/or group assignments in Microsoft Entra ID.
+This section guides you through the steps to configure the Microsoft Entra provisioning service to create, update, and disable users and/or groups in Howspace based on user and/or group assignments in Microsoft Entra ID.
 
 <a name='to-configure-automatic-user-provisioning-for-howspace-in-azure-ad'></a>
 
@@ -122,7 +124,7 @@ This section guides you through the steps to configure the Microsoft Entra provi
 
 	![Screenshot of the New configuration option on the Provisioning page.](common/application-provisioning.png)
 
-1. In the **Tenant URL** field, enter your Howspace Tenant URL and Secret Token. Select **Test Connection** to ensure Microsoft Entra ID can connect to Howspace. If the connection fails, ensure your Howspace account has the required admin permissions and try again.
+1. In the **Tenant URL** field, enter your Howspace Tenant URL. In the **Secret Token** field, enter your Howspace secret token. Select **Test Connection** to ensure Microsoft Entra ID can connect to Howspace. If the connection fails, check that **Enable user synchronization** is selected and saved on the Howspace SCIM card, and that you copied the current token. If you lost the token, select **Rotate token** on the SCIM card to get a new one, and try again.
 
    ![Screenshot of Provisioning test connection.](common/provisioning-test-connection.png)
 
@@ -148,6 +150,8 @@ This section guides you through the steps to configure the Microsoft Entra provi
    |name.familyName|String|||
    |phoneNumbers[type eq "mobile"].value|String|||
    |externalId|String|||
+
+   Keep **externalId** mapped from **objectId**, as in the default mapping. When a user is deleted, Microsoft Entra ID changes their **userName**, and Howspace uses **externalId** to keep the user's email address.
 
 1. Under the **Mappings** section, select **Synchronize Microsoft Entra groups to Howspace**.
 
