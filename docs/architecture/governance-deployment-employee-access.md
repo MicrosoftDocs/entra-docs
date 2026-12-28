@@ -87,7 +87,7 @@ To extend governance workflows, integrate Logic Apps with entitlement management
 * Get user information from applications
 * Write back user information to external systems
 * Call an external web API to trigger actions on external systems
-* Create task sets in [Microsoft Planner](/office365/servicedescriptions/project-online-service-description/microsoft-planner-service-description)
+* Create task sets in [Microsoft Planner](/office365/servicedescriptions/microsoft-planner-service-description)
 * Generate a temporary access pass (TAP)
 
 ## Deploy access package custom extensions
