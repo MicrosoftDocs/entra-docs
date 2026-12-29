@@ -2,7 +2,7 @@
 title: Configure Lexmark Cloud Services (OIDC) for automatic user provisioning with Microsoft Entra ID
 description: Learn how to automatically provision and de-provision user accounts from Microsoft Entra ID to Lexmark Cloud Services (OIDC).
 ms.topic: how-to
-ms.date: 03/25/2025
+ms.date: 12/21/2026
 # Customer intent: As an IT administrator, I want to learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to Lexmark Cloud Services (OIDC) so that I can streamline the user management process and ensure that users have the appropriate access to Lexmark Cloud Services (OIDC).
 --- 
 
@@ -87,26 +87,22 @@ This section guides you through the steps to configure the Microsoft Entra provi
 
     ![Screenshot shows the provisioning tab.](common/provisioning.png "Tab")
 
-1. Set **+ New configuration**.
+1. For new provisioning jobs, select **+ New configuration**. For existing provisioning jobs, navigate to the **Connectivity** tab.
 
     ![Screenshot of Provisioning tab automatic.](common/application-provisioning.png)
 
-1. In the Tenant URL field, input your Lexmark Cloud Services (OIDC) Tenant URL. Select **Test Connection**  to ensure Microsoft Entra ID can connect to Lexmark Cloud Services (OIDC). If the connection fails, ensure your Lexmark Cloud Services (OIDC) account has the required permissions and try again.
-    
-    ![Screenshot of Provisioning test connection.](media/lexmark-cloud-services-provisioning-saml-tutorial/provisioning-test-connection.png)
-
-1. In connectivity tab, paste the Tenant URL, Token endpoint, Client identifier, and Client secret which you have copied from Lexmark Cloud Services (OIDC) provisioning page and Select **Test Connection**.
+1. Paste the Tenant URL, Token endpoint, Client identifier, and Client secret which you have copied from Lexmark Cloud Services (OIDC) provisioning page and select **Test Connection**.
 
     ![Screenshot of Connectivity test connection.](media/lexmark-cloud-services-provisioning-saml-tutorial/provisioning-connectivity.png)
 
 1. Select **Create** to create your configuration.  
 
-1. Select **Properties** in the **Overview** page.  
+1. Select **Properties** in the **Overview** page.  
 
 1. Select the pencil to edit the properties: 
     1. Enable notification emails and provide an email to receive quarantine emails. 
     1. Enable accidental deletions prevention.
-    1. Select  **Apply**  to save the changes.  
+    1. Select  **Apply**  to save the changes.  
 
    ![Screenshot of Provisioning properties.](common/provisioning-properties.png)
 
