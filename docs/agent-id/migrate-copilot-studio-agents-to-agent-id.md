@@ -3,7 +3,7 @@ title: Recreate Copilot Studio agents with Microsoft Entra Agent ID
 titleSuffix: Microsoft Entra Agent ID
 description: Plan a manual recreation of Microsoft Copilot Studio agents with Microsoft Entra Agent ID, validate the replacements, and safely retire legacy identities.
 ms.topic: how-to
-ms.date: 12/20/2026
+ms.date: 12/29/2026
 ms.custom: msecd-doc-authoring-1013
 ai-usage: ai-assisted
 #customer intent: As an IT admin or Copilot Studio maker, I want to understand how to recreate my Copilot Studio agents with Microsoft Entra Agent ID so that I can take advantage of agent-specific governance, Conditional Access, and audit capabilities.
@@ -119,7 +119,7 @@ For **medium-usage** Copilot Studio agents, complete the following seven-step re
 
 ### Step 1: Identify the agent
 
-Find the corresponding agent in Copilot Studio for the service principal (SP) that you're replacing. Match the SP's display name with the agent inventory in the **Power Platform admin center**. Then open the agent in Copilot Studio and confirm the application ID under **Settings** > **Advanced** > **Metadata**.
+Find the corresponding agent in Copilot Studio for the service principal (SP) that you're replacing. Don't rely on the display name, because it can change and isn't unique. Instead, query the [agent inventory](/microsoft-copilot-studio/admin-agent-inventory) through the Power Platform API or Azure Resource Graph, and select the agent whose `entraAppId` property matches the SP's application ID. Note the agent's environment and owner. Then open the agent in Copilot Studio and confirm the application ID under **Settings** > **Advanced** > **Metadata**.
 
 ### Step 2: Document the current configuration
 
