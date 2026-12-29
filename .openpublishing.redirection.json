@@ -1,6 +1,16 @@
 {
   "redirections": [
     {
+      "source_path": "docs/id-governance/privileged-identity-management/pim-resource-roles-discover-resources.md",
+      "redirect_url": "/entra/id-governance/privileged-identity-management/pim-resource-roles-assign-roles",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/id-governance/privileged-identity-management/groups-discover-groups.md",
+      "redirect_url": "/entra/id-governance/privileged-identity-management/concept-pim-for-groups#groups-enabled-in-privileged-identity-management",
+      "redirect_document_id": false
+    },
+    {
       "source_path": "docs/identity/hybrid/connect/how-to-connect-sso-channel-binding.md",
       "redirect_url": "/entra/identity/authentication/kerberos-channel-binding",
       "redirect_document_id": true

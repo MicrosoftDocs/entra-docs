@@ -2,8 +2,9 @@
 title: Privileged Identity Management (PIM) for Groups
 description: How to manage Microsoft Entra Privileged Identity Management (PIM) for Groups.
 ms.topic: overview
-ms.date: 04/23/2026
-ms.custom: pim, sfi-ga-nochange
+ms.date: 12/23/2026
+ms.custom: pim, sfi-ga-nochange, msecd-doc-authoring-1034
+ai-usage: ai-assisted
 #Customer Intent: As an IT administrator, I want to understand how to use PIM for Groups to provide just-in-time group membership and ownership for controlling access to resources.
 ---
 # Privileged Identity Management (PIM) for Groups
@@ -23,6 +24,14 @@ With PIM for Groups you can use policies similar to ones you use in PIM for Micr
 ## PIM for Groups and ownership deactivation
 
 [!INCLUDE [groups-deactivation-include](../includes/groups-deactivation-include.md)]
+
+## Groups enabled in Privileged Identity Management
+
+Groups are automatically enabled in PIM when you add a role assignment through PIM interfaces or modify the group's PIM policy.
+
+Enabling a group in PIM is a one-way operation. After a group is enabled in PIM, you can't change its status back to not enabled.
+
+Enabling a group in PIM doesn't prevent it from having active (standing) members. If you accidentally enable a group in PIM, you can continue using the group as before. The only change is that the group now appears when **Show only PIM enabled groups** is turned on.
 
 <a name='what-are-entra-id-role-assignable-groups'></a>
 
@@ -98,7 +107,6 @@ Provisioning configuration depends on the application. Generally, it's recommend
 
 ## Next steps
 
-- [Bring groups into Privileged Identity Management](groups-discover-groups.md)
 - [Assign eligibility for a group in Privileged Identity Management](groups-assign-member-owner.md)
 - [Activate your group membership or ownership in Privileged Identity Management](groups-activate-roles.md)
 - [Approve activation requests for group members and owners](groups-approval-workflow.md)

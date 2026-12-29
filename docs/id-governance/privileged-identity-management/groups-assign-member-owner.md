@@ -2,11 +2,11 @@
 title: Assign eligibility for a group in Privileged Identity Management
 description: Learn how to assign eligibility for a group in Privileged Identity Management.
 ms.topic: how-to
-ms.date: 11/17/2026
+ms.date: 12/23/2026
 ms.reviewer: ilyal
-ms.custom: pim, sfi-image-nochange, msecd-doc-authoring-1032
+ms.custom: pim, sfi-image-nochange, msecd-doc-authoring-1034
 #Customer Intent: As an administrator, I want to assign eligible membership or ownership for groups in PIM to enable just-in-time access for users who need temporary group permissions.
-ms.author: tamimsangrar
+ms.author: ilyal
 ai-usage: ai-assisted
 ---
 # Assign eligibility for a group in Privileged Identity Management
@@ -49,9 +49,7 @@ Follow these steps to make a user an eligible member or owner of a group.
 
 1. Browse to **ID Governance** > **Privileged Identity Management** > **Groups**. 
 
-1. Here you can view groups that are already enabled for PIM for Groups.
-
-    :::image type="content" source="media/pim-for-groups/pim-group-1.png" alt-text="Screenshot of where to view groups that are already enabled for PIM for Groups." lightbox="media/pim-for-groups/pim-group-1.png":::
+1. (Optional) Turn on **Show only PIM enabled groups** to view only [groups enabled in PIM](concept-pim-for-groups.md#groups-enabled-in-privileged-identity-management).
 
 1. Select the group you need to manage.
 
@@ -110,9 +108,7 @@ Follow these steps to update or remove an existing role assignment.
 
 1. Browse to **ID Governance** > **Privileged Identity Management** > **Groups**. 
 
-1. Here you can view groups that are already enabled for PIM for Groups.
-
-    :::image type="content" source="media/pim-for-groups/pim-group-1.png" alt-text="Screenshot of where to view groups that are already enabled for PIM for Groups." lightbox="media/pim-for-groups/pim-group-1.png":::
+1. (Optional) Turn on **Show only PIM enabled groups** to view only [groups enabled in PIM](concept-pim-for-groups.md#groups-enabled-in-privileged-identity-management).
 
 1. Select the group you need to manage.
 

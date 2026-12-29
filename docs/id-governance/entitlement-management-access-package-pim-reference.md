@@ -1,14 +1,14 @@
 ---
-title: Using groups managed by Privileged Identity Management with access packages
+title: Using groups enabled in Privileged Identity Management with access packages
 description: This article serves as a reference for Microsoft Entra ID behavior when assignment periods of an access package and PIM policy don't align.
 ms.topic: concept-article
 ms.date: 06/26/2025
 #Customer Intent: As a customer, I want to become informed on what happens in the different scenarios when PIM expiration dates differ from the access package expiration date.
 ---
 
-# Using groups managed by Privileged Identity Management with access packages
+# Using groups enabled in Privileged Identity Management with access packages
 
-This article contains information about Microsoft Entra ID behavior in scenarios where a group managed by PIM, and the access package expiration periods, differ. By assigning a group managed by PIM to an access package, you're able to assign eligible roles when an access package is requested. If you’re looking for a guide on setting up a group to assign eligible roles via access packages, see: [Assign eligible group membership and ownership in access packages via Privileged Identity Management for Groups (Preview)](entitlement-management-access-package-eligible.md).
+This article contains information about Microsoft Entra ID behavior in scenarios where a group enabled in Privileged Identity Management (PIM), and the access package expiration periods, differ. By assigning a group enabled in PIM to an access package, you're able to assign eligible roles when an access package is requested. If you’re looking for a guide on setting up a group to assign eligible roles via access packages, see: [Assign eligible group membership and ownership in access packages via Privileged Identity Management for Groups (Preview)](entitlement-management-access-package-eligible.md).
 
 
 ## Shorter access package expiration

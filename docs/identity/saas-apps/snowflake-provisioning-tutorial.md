@@ -204,7 +204,6 @@ To set up persistent, non-admin access in Snowflake, complete these steps:
 To grant just-in-time admin access, complete these steps:
 
 1. Create a second group in Microsoft Entra ID. This group provides access to admin permissions in Snowflake.
-1. Bring the group under [management in Microsoft Entra PIM](/azure/active-directory/privileged-identity-management/groups-discover-groups).
 1. Assign your test user as [eligible for the group in PIM](/azure/active-directory/privileged-identity-management/groups-assign-member-owner) with the role set to member.
 1. Assign the second group to the Snowflake application.
 1. Use on-demand provisioning to create the group in Snowflake.

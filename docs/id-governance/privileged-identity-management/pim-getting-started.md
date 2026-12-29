@@ -56,7 +56,6 @@ Here are the recommended tasks to prepare Privileged Identity Management to mana
 
 Here are the recommended tasks to prepare Privileged Identity Management to manage Azure roles for a subscription:
 
-1. [Discover Azure resources](pim-resource-roles-discover-resources.md)
 1. [Configure Azure role settings](pim-resource-roles-configure-role-settings.md)
 1. [Give eligible assignments](pim-resource-roles-assign-roles.md)
 1. [Allow eligible users to activate their Azure roles just-in-time](pim-resource-roles-activate-your-roles.md)
@@ -88,7 +87,7 @@ Once Privileged Identity Management is set up, you can learn your way around.
 | **Approve requests** | Displays a list of requests to activate eligible roles by users in your directory that you can approve. |
 | **Review access** | Lists active access reviews you're assigned to complete, whether you're reviewing access for yourself or someone else. |
 | **Microsoft Entra roles** | Displays a dashboard and settings for Privileged Role Administrators to manage Microsoft Entra role assignments. This dashboard is disabled for anyone who isn't a Privileged Role Administrator. These users have access to a special dashboard titled **My view**. The **My view** dashboard only displays information about the user accessing the dashboard, not the entire organization. |
-| **Groups** | Manage just-in-time membership in the group or just-in-time ownership of the group. Groups can be used to provide access to Microsoft Entra roles, Azure roles, and various other scenarios. To manage a Microsoft Entra group in PIM, you must bring it under management in PIM. |
+| **Groups** | Manage just-in-time membership in the group or just-in-time ownership of the group. Groups can be used to provide access to Microsoft Entra roles, Azure roles, and various other scenarios. |
 | **Azure resources** | Displays a dashboard and settings for Privileged Role Administrators to manage Azure resource role assignments. This dashboard is disabled for anyone who isn't a Privileged Role Administrator. These users have access to a special dashboard titled **My view**. The **My view** dashboard only displays information about the user accessing the dashboard, not the entire organization. |
 | **App Roles (Preview)** | Displays a list of applications. Select an application to work with its app roles. Available management and self-service tasks depend on your permissions and assignments. |
 | **My audit history** | View your PIM audit history, including all role activations and assignments. |
@@ -98,5 +97,5 @@ Once Privileged Identity Management is set up, you can learn your way around.
 ## Next steps
 
 - [Assign Microsoft Entra roles in Privileged Identity Management](pim-how-to-add-role-to-user.md)
-- [Manage Azure resource access in Privileged Identity Management](pim-resource-roles-discover-resources.md)
+- [Assign Azure resource roles in Privileged Identity Management](pim-resource-roles-assign-roles.md)
 - [Learn about PIM for app roles (preview)](concept-pim-for-app-roles.md).
