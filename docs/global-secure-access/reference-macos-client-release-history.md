@@ -2,9 +2,9 @@
 title: Global Secure Access Client for macOS Release Notes
 description: This article tracks the release notes and download instructions for the Global Secure Access client for macOS.
 ms.topic: reference
-ms.date: 08/21/2026
+ms.date: 12/29/2026
 ms.reviewer: lirazbarak
-ms.custom: msecd-doc-authoring-1024
+ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-assisted
 # customer intent: As an IT admin, I want to review Global Secure Access client changes for macOS so that I can plan client deployments and upgrades.
 ---
@@ -19,6 +19,23 @@ You can download the current version of the Global Secure Access client from the
 1. Select the **macOS** tab.
 1. Select **Download Client**.
 :::image type="content" source="media/reference-macos-client-release-history/macos-client-download-screen.png" alt-text="Screenshot of the client download screen with the Download Client button highlighted.":::
+
+## Version 1.1.26090806
+
+Released for download on December 29, 2026.
+
+### Functional changes
+
+- Added support for internal source IP addresses in Cloud Firewall scenarios.
+- Added Intelligent Local Access (ILA) private network configuration details to the **Forwarding Profile** tab of the Advanced Diagnostics tool.
+- Added the traffic forwarding profile name and ID to the **Forwarding Profile** tab of the Advanced Diagnostics tool.
+
+### Other changes
+
+- Security improvements.
+- Accessibility improvements.
+- Enhanced telemetry for better supportability and monitoring.
+- Miscellaneous bug fixes and improvements.
 
 ## Version 1.1.26060207
 Released for download on August 24, 2026.
