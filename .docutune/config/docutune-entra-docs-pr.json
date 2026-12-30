@@ -1,36 +1,13 @@
 {
-  "BaseConfiguration": "docutune-default.json",
-  "DocSets": [
+  "Docsets": [
     {
       "DocsetName": "entra-docs",
-      "BasePath": "/entra"
+      "BuildSourceFolder": "docs"
     }
   ],
   "MetadataDelimiter": "\"",
   "Exclude": [],
-  "RemoveTermSets": [
-    "*au-administrative-unit*",
-    "*guest-user*",
-    "*microsoft-brands-microsoft*",
-    "*right-click*",
-    "*and-then-click*",
-    "*had-had*",
-    "*single-backtick*",
-    "*incorrect-backtick-spacing*",
-    "*-caution-*",
-    "*cloudsimple*",
-    "*-crm-*",
-    "*-crud-*",
-    "*-mdm-*",
-    "*-mvc-*",
-    "*-mvp-*",
-    "*september-october-november*",
-    "product-azure-app-service",
-    "invalid-product-microsoft-visual-studio-vs",
-    "casing-prefixes-0026"
-  ],
-  "PreloadTOCFiles": [
-  ],
+  "PreloadTOCFiles": [],
   "TermFiles": [
     "Dictionary-Onboard.ps1",
     "Bundle-EverGreen.txt",
