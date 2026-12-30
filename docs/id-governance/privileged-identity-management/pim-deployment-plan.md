@@ -282,8 +282,6 @@ Someone could have five or six eligible assignments to Microsoft Entra roles thr
 
 In this case, you should use PIM for Groups. Create a PIM for Groups and grant it permanent active access to multiple roles. See [Privileged Identity Management (PIM) for Groups (preview)](concept-pim-for-groups.md).
 
-To manage a Microsoft Entra role-assignable group as a PIM for Groups, you must [bring it under management in PIM](groups-discover-groups.md).
-
 ### Configure PIM settings for PIM for Groups
 
 [Draft and configure settings](groups-role-settings.md) for the PIM for Groups that you plan to protect with PIM.

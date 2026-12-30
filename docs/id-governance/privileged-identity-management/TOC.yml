@@ -33,12 +33,6 @@
     href: privileged-identity-management-custom-extensions.md
   - name: Configure PIM-only mode for Azure (preview)
     href: pim-how-to-enable-pim-only-mode.md
-  - name: Bring under management
-    items:
-    - name: Azure resources
-      href: pim-resource-roles-discover-resources.md
-    - name: Groups
-      href: groups-discover-groups.md
   - name: Assign
     items:
     - name: Microsoft Entra roles

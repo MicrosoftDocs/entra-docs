@@ -3,7 +3,7 @@ title: Change resource roles for an access package in entitlement management
 description: Learn how to change the resource roles for an existing access package in entitlement management.
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 06/25/2025
+ms.date: 12/28/2026
 #Customer Intent: As an IT admin, I want to change the resource roles for an access package so that I can update which resources are included in an access package.
 ---
 # Change resource roles for an access package in entitlement management
@@ -125,7 +125,7 @@ For more information, see [Compare groups](/office365/admin/create-groups/compar
     | Microsoft 365 | Microsoft 365 Group that isn't Teams-enabled. Used for collaboration between identities, both inside and outside your company. |
     | Team | Microsoft 365 Group that is Teams-enabled. Used for collaboration between identities, both inside and outside your company. |
 
-1. In the **Role** list, select the role you want to assign. If the [group is managed by Privileged Identity Management](./privileged-identity-management/groups-discover-groups.md), eligible memberships such as **Eligible Owner** and **Eligible Member** are also options that can be selected.
+1. In the **Role** list, select the role you want to assign. For [groups enabled in Privileged Identity Management (PIM)](privileged-identity-management/concept-pim-for-groups.md#groups-enabled-in-privileged-identity-management), eligible memberships/ownerships such as **Eligible Owner** and **Eligible Member** are also options that can be selected. The group must be enabled in PIM before you add these roles.
 
     You typically select the Member role. If you select the Owner role, then identities become an owner of the group, which allows those identities to add or remove other members or owners.
 
@@ -136,7 +136,7 @@ For more information, see [Compare groups](/office365/admin/create-groups/compar
     Any identity with existing assignments to the access package will automatically become members (or owners) of this group or team after it's added. For more information, see [when changes are applied](#when-changes-are-applied).
 
 > [!NOTE]
-> If an Access Package expiration period exceeds the "*Expire eligible assignments after*" policy setting in the PIM managed group, it can cause discrepancies between Entitlement Management and Privileged Identity Management, leading to identities losing access while EM shows they're still assigned. For more information, see: [Using groups managed by Privileged Identity Management with access packages reference](entitlement-management-access-package-pim-reference.md).
+> If an Access Package expiration period exceeds the "*Expire eligible assignments after*" setting in the group's PIM policy, it can cause discrepancies between Entitlement Management and Privileged Identity Management, leading to identities losing access while EM shows they're still assigned. For more information, see: [Using eligible group memberships/ownerships with Privileged Identity Management in access packages](entitlement-management-access-package-pim-reference.md).
 
 ## Add an application resource role
 

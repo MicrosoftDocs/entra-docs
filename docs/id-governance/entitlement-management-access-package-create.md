@@ -4,7 +4,7 @@ description: Learn how to create an access package of resources that you want to
 ms.subservice: entitlement-management
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1032
-ms.date: 08/25/2024
+ms.date: 12/28/2026
 #Customer Intent: As an IT admin, I want to create an access package so that I can share resources with users who need access.
 ---
 # Create an access package in entitlement management
@@ -93,7 +93,7 @@ If you're not sure which resource roles to include, you can skip adding them whi
     ![Screenshot that shows resource role selection for a new access package.](./media/entitlement-management-access-package-create/resource-roles-role.png)
 
     For SharePoint Online sites with a large number of roles, use the search box to find the role you want to add to the access package. Search returns matching SharePoint roles even when all available roles aren't initially displayed in the list.
-1. For [groups managed by Privileged Identity Management](./privileged-identity-management/groups-discover-groups.md), both active and eligible roles are available as options.
+1. For [groups enabled in Privileged Identity Management (PIM)](privileged-identity-management/concept-pim-for-groups.md#groups-enabled-in-privileged-identity-management), both active and eligible memberships/ownerships are available as options. The group must be enabled in PIM before you add eligible roles to an access package.
     :::image type="content" source="media/entitlement-management-access-package-create/pim-for-groups-roles.png" alt-text="Screenshot of available roles to be assigned to PIM for groups resource in an access package.":::
 1. For [assigning Microsoft Entra roles](entitlement-management-roles.md), both active and eligible member assignments are available as options.
 1. For [including API permissions](entitlement-management-access-package-resources.md#add-an-api-permission) as a resource role of an access package for service principals or agent IDs, select one or more API permissions from the list. API permissions can be either delegated or application permissions, depending on whether the agent is working alongside the user or operating autonomously on its own.
