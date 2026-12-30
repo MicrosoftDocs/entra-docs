@@ -3,6 +3,10 @@
     {
       "DocsetName": "entra-docs",
       "BuildSourceFolder": "docs"
+    },
+    {
+      "DocsetName": "entra-docs-saas-apps",
+      "BuildSourceFolder": "docs/identity/saas-apps"
     }
   ],
   "MetadataDelimiter": "\"",
