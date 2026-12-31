@@ -2,7 +2,7 @@
 title: What are Microsoft Entra recommendations?
 description: Provides a general overview of Microsoft Entra recommendations so you can keep your tenant secure and healthy.
 ms.topic: overview
-ms.date: 04/28/2026
+ms.date: 12/04/2026
 ms.reviewer: jadedsouza
 ms.custom: sfi-ga-nochange
 # Customer intent: As a Microsoft Entra administrator, I want guidance to so that I can keep my Microsoft Entra tenant in a healthy state.
@@ -114,4 +114,4 @@ Microsoft Entra recommendations use similar data to support you with the roll-ou
 
 Microsoft Entra recommendations now generate email notifications when a new recommendation is generated. This new preview feature sends emails to a predetermined set of roles for each recommendation. For example, recommendations that are associated with the health of your tenant's applications are sent to users who have the Application Administrator role.
 
-If your organization is using Privileged Identity Management (PIM), the recipients must be elevated to the role indicated in order to receive the email notification. If no one is actively assigned to the role, no emails are sent. For this reason, we recommend checking the recommendations regularly to ensure that you're aware of any new recommendations.
+If your organization is using Privileged Identity Management (PIM), the recipients must be elevated to the role indicated in order to receive the email notification. If no one is actively assigned to the role, the email notification might be sent to users who have the Global Administrator role instead. For this reason, we recommend checking the recommendations regularly to ensure that you're aware of any new recommendations.
