@@ -35,12 +35,12 @@ Create two or more emergency access accounts. These accounts should be cloud-onl
 1. Choose one of these passwordless authentication methods for your emergency access accounts. These methods satisfy the [mandatory multifactor authentication requirements](../authentication/concept-mandatory-multifactor-authentication.md).
 
     - [Passkey (FIDO2)](../authentication/concept-authentication-passkeys-fido2.md) (Recommended)
-    - [Certificate-based authentication](../authentication/concept-authentication-passkeys-fido2.md) if your organization already has a Public Key Infrastructure (PKI) setup
+    - [Certificate-based authentication](../authentication/concept-certificate-based-authentication.md) if your organization already has a Public Key Infrastructure (PKI) setup
 
 1. Register credentials for the authentication method you chose in the previous step.
 
     - **Passkey (FIDO2)**: [Enable passkeys (FIDO2) for your organization](../authentication/how-to-authentication-passkeys-fido2.md), then [register a passkey (FIDO2)](../authentication/how-to-register-passkey-with-security-key.md)
-    - **Certificate-based authentication**: [Configure certificate-based authentication](../authentication/concept-certificate-based-authentication.md)
+    - **Certificate-based authentication**: [Configure certificate-based authentication](../authentication/how-to-certificate-based-authentication.md)
 
 1. Verify that emergency access accounts are excluded from any Conditional Access policy that blocks or restricts sign-in. The phishing-resistant authentication method registered in the previous step protects the account; an enforced Conditional Access policy could prevent sign-in during the exact emergency the account is designed for. Report-only policies don't block access and don't require an exclusion. For details, see [Conditional Access considerations](#conditional-access-considerations).
 
