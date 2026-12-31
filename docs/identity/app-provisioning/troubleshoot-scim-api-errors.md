@@ -31,7 +31,7 @@ The request does not include a valid access token in the HTTP `Authorization` he
 ### Resolution
 
 1. Confirm that the request includes a Bearer token in the HTTP `Authorization` header.
-2. Validate the access token by using https://jwt.ms/
+2. Decode the access token.
 3. Verify the following token claims:
    - `iat`
    - `exp`
