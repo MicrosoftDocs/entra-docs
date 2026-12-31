@@ -2,7 +2,7 @@
 title: Security alerts for Microsoft Entra roles in PIM
 description: Configure security alerts for Microsoft Entra roles in Privileged Identity Management.
 ms.topic: how-to
-ms.date: 04/23/2026
+ms.date: 12/07/2026
 ms.reviewer: shaunliu
 ms.custom: pim, sfi-ga-nochange, sfi-image-nochange
 #Customer Intent: As an administrator, I want to configure and monitor security alerts for suspicious privileged role activity to protect my organization.
@@ -91,6 +91,9 @@ Severity: **High**
 | **How to fix?** | Review the users in the list and remove them from privileged roles assigned outside of Privileged Identity Management. You can also enable or disable both the alert and its accompanying email notification in the alert settings. |
 | **Prevention** | Investigate where users are being assigned privileged roles outside of Privileged Identity Management and prohibit future assignments from there. |
 | **In-portal mitigation action** | Removes the user from their privileged role. |
+
+> [!NOTE]
+> This alert might not list role assignments that were made before the organization had Microsoft Entra ID P2. To review all active role assignments, including those, use [List roleAssignmentSchedules](/graph/api/rbacapplication-list-roleassignmentschedules).
 
 > [!NOTE]
 > PIM sends email notifications for the **Role assigned outside of PIM** alert when the alert is enabled from [alert settings](#customize-security-alert-settings). For Microsoft Entra roles in PIM, emails are sent to **Privileged Role Administrators**, **Security Administrators**, and **Global Administrators** that have enabled Privileged Identity Management. For Azure resources in PIM, emails are sent to **Owners** and **User Access Administrators**.
