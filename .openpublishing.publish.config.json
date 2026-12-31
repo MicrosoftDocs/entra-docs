@@ -14,18 +14,6 @@
       },
       "build_entry_point": "docs",
       "template_folder": "_themes"
-    },
-    {
-      "docset_name": "entra-docs-saas-apps",
-      "build_source_folder": "docs/identity/saas-apps",
-      "build_output_subfolder": "entra-docs-saas-apps",
-      "locale": "en-us",
-      "monikers": [],
-      "open_to_public_contributors": false,
-      "type_mapping": {
-        "Conceptual": "Content"
-      },
-      "build_entry_point": "docs"
     }
   ],
   "notification_subscribers": [],
