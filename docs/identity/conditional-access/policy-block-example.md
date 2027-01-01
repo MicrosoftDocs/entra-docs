@@ -43,7 +43,7 @@ The first policy blocks access to all apps except for Microsoft 365 applications
    1. Under **Client apps**, set **Configure** to **Yes**, and select **Done**.
 1. Under **Access controls** > **Grant**, select **Block access**, then select **Select**.
 1. Confirm your settings and set **Enable policy** to **Report-only**.
-1. Select **Create** to enable your policy.
+1. Select **Create** to save the policy in **Report-only** mode. This evaluates the policy without enforcing its access controls.
 
 [!INCLUDE [conditional-access-report-only-mode](../../includes/conditional-access-report-only-mode.md)]
 
@@ -56,11 +56,11 @@ The following policy is created to require multifactor authentication or a compl
    1. Under **Exclude**, select **Users and groups** and choose your organization's emergency access or break-glass accounts. 
 1. Under **Target resources** > **Resources (formerly cloud apps)** > **Include** > **Select resources**, choose **Office 365**, and select **Select**.
 1. Under **Access controls** > **Grant**, select **Grant access**.
-   1. Select **Require multifactor authentication** and **Require device to be marked as compliant** select **Select**.
+   1. Select **Require multifactor authentication** and **Require device to be marked as compliant**.
    1. Ensure **Require one of the selected controls** is selected.
    1. Select **Select**.
 1. Confirm your settings and set **Enable policy** to **Report-only**.
-1. Select **Create** to enable your policy.
+1. Select **Create** to save the policy in **Report-only** mode. This evaluates the policy without enforcing its access controls.
 
 [!INCLUDE [conditional-access-report-only-mode](../../includes/conditional-access-report-only-mode.md)]
 
