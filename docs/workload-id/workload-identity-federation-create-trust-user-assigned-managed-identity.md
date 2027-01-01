@@ -373,81 +373,81 @@ Make sure that any kind of automation creates federated identity credentials und
 ```json
 {
 
-    "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
-    "contentVersion": "1.0.0.0",
-    "variables": {},
-    "parameters": {
-        "location": {
-            "type": "string",
-            "defaultValue": "westcentralus",
-            "metadata": {
-                "description": "Location for identities resources. FIC should be enabled in this region."
-            }
-        },
-        "userAssignedIdentityName": {
-            "type": "string",
-            "defaultValue": "FIC_UA",
-            "metadata": {
-                "description": "Name of the User Assigned identity (parent identity)"
-            }
-        },
-        "federatedIdentityCredential": {
-            "type": "string",
-            "defaultValue": "testCredential",
-            "metadata": {
-                "description": "Name of the Federated Identity Credential"
-            }
-        },
-        "federatedIdentityCredentialIssuer": {
-            "type": "string",
-            "defaultValue": "https://aks.azure.com/issuerGUID",
-            "metadata": {
-                "description": "Federated Identity Credential token issuer"
-            }
-        },
-        "federatedIdentityCredentialSubject": {
-            "type": "string",
-            "defaultValue": "system:serviceaccount:ns:svcaccount",
-            "metadata": {
-                "description": "Federated Identity Credential token subject"
-            }
-        },
-        "federatedIdentityCredentialAudience": {
-            "type": "string",
-            "defaultValue": " api://AzureADTokenExchange",
-            "metadata": {
-                "description": "Federated Identity Credential audience. Single value is only supported."
-            }
-        }
-    },
-    "resources": [
-        {
-            "type": "Microsoft.ManagedIdentity/userAssignedIdentities",
-            "apiVersion": "2018-11-30",
-            "name": "[parameters('userAssignedIdentityName')]",
-            "location": "[parameters('location')]",
-            "tags": {
-                "firstTag": "ficTest"
-            },
-            "resources": [
-                {
-                    "type": "Microsoft.ManagedIdentity/userAssignedIdentities/federatedIdentityCredentials",
-                    "apiVersion": "2022-01-31-PREVIEW",
-                    "name": "[concat(parameters('userAssignedIdentityName'), '/', parameters('federatedIdentityCredential'))]",
-                    "dependsOn": [
-                      "[resourceId('Microsoft.ManagedIdentity/userAssignedIdentities', parameters('userAssignedIdentityName'))]"
-                    ],
-                    "properties": {
-                        "issuer": "[parameters('federatedIdentityCredentialIssuer')]",
-                        "subject": "[parameters('federatedIdentityCredentialSubject')]",
-                        "audiences": [
-                            "[parameters('federatedIdentityCredentialAudience')]"
-                        ]
-                    }
-                }
-            ]
-        }
-    ]
+    "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+    "contentVersion": "1.0.0.0",
+    "variables": {},
+    "parameters": {
+        "location": {
+            "type": "string",
+            "defaultValue": "westcentralus",
+            "metadata": {
+                "description": "Location for identities resources. FIC should be enabled in this region."
+            }
+        },
+        "userAssignedIdentityName": {
+            "type": "string",
+            "defaultValue": "FIC_UA",
+            "metadata": {
+                "description": "Name of the User Assigned identity (parent identity)"
+            }
+        },
+        "federatedIdentityCredential": {
+            "type": "string",
+            "defaultValue": "testCredential",
+            "metadata": {
+                "description": "Name of the Federated Identity Credential"
+            }
+        },
+        "federatedIdentityCredentialIssuer": {
+            "type": "string",
+            "defaultValue": "https://aks.azure.com/issuerGUID",
+            "metadata": {
+                "description": "Federated Identity Credential token issuer"
+            }
+        },
+        "federatedIdentityCredentialSubject": {
+            "type": "string",
+            "defaultValue": "system:serviceaccount:ns:svcaccount",
+            "metadata": {
+                "description": "Federated Identity Credential token subject"
+            }
+        },
+        "federatedIdentityCredentialAudience": {
+            "type": "string",
+            "defaultValue": "api://AzureADTokenExchange",
+            "metadata": {
+                "description": "Federated Identity Credential audience. Single value is only supported."
+            }
+        }
+    },
+    "resources": [
+        {
+            "type": "Microsoft.ManagedIdentity/userAssignedIdentities",
+            "apiVersion": "2018-11-30",
+            "name": "[parameters('userAssignedIdentityName')]",
+            "location": "[parameters('location')]",
+            "tags": {
+                "firstTag": "ficTest"
+            },
+            "resources": [
+                {
+                    "type": "Microsoft.ManagedIdentity/userAssignedIdentities/federatedIdentityCredentials",
+                    "apiVersion": "2022-01-31-PREVIEW",
+                    "name": "[concat(parameters('userAssignedIdentityName'), '/', parameters('federatedIdentityCredential'))]",
+                    "dependsOn": [
+                      "[resourceId('Microsoft.ManagedIdentity/userAssignedIdentities', parameters('userAssignedIdentityName'))]"
+                    ],
+                    "properties": {
+                        "issuer": "[parameters('federatedIdentityCredentialIssuer')]",
+                        "subject": "[parameters('federatedIdentityCredentialSubject')]",
+                        "audiences": [
+                            "[parameters('federatedIdentityCredentialAudience')]"
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
 }
 ```
 
