@@ -145,7 +145,7 @@ let today = SigninLogs
 | sort by TimeGenerated desc
 | serialize rowNumber = row_number();
 let yesterday = SigninLogs
-| where TimeGenerated between((ago(1h) – totimespan(1d))..(now() – totimespan(1d))) // Query failure rate at the same time yesterday
+| where TimeGenerated between((ago(1h) - totimespan(1d))..(now() - totimespan(1d))) // Query failure rate at the same time yesterday
 | project TimeGenerated, UserPrincipalName, AppDisplayName, status = case(Status.errorCode == "0", "success", "failure")
 // Optionally filter by a specific application
 //| where AppDisplayName == **APP NAME**
@@ -162,7 +162,7 @@ today
 | where day != time(6.00:00:00) // exclude Sat
 | where day != time(0.00:00:00) // exclude Sun
 | where day != time(1.00:00:00) // exclude Mon
-| where abs(failureRate – failureRateYesterday) > 0.5
+| where abs(failureRate - failureRateYesterday) > 0.5
 ```
 
 ### Kusto query for drop in usage
@@ -172,7 +172,7 @@ In the following query, we compare traffic in the last hour to yesterday's traff
 As necessary, you can adjust the ratio at the bottom. It represents the percent change in traffic in the last hour as compared to yesterday's traffic at same time. A 0.5 result indicates a 50% difference in the traffic. Adjust these values to fit your business operation model.
 
 ```kusto
-Let today = SigninLogs // Query traffic in the last hour
+let today = SigninLogs // Query traffic in the last hour
 | where TimeGenerated > ago(1h)
 | project TimeGenerated, AppDisplayName, UserPrincipalName
 // Optionally filter by AppDisplayName to scope query to a single application
@@ -181,7 +181,7 @@ Let today = SigninLogs // Query traffic in the last hour
 | sort by TimeGenerated desc
 | serialize rn = row_number();
 let yesterday = SigninLogs // Query traffic at the same hour yesterday
-| where TimeGenerated between((ago(1h) – totimespan(1d))..(now() – totimespan(1d))) // Count distinct users in the same hour yesterday
+| where TimeGenerated between((ago(1h) - totimespan(1d))..(now() - totimespan(1d))) // Count distinct users in the same hour yesterday
 | project TimeGenerated, AppDisplayName, UserPrincipalName
 // Optionally filter by AppDisplayName to scope query to a single application
 //| where AppDisplayName contains "Office 365 Exchange Online"
@@ -195,7 +195,7 @@ yesterday
 )
 on rn
 // Calculate the difference in number of users in the last hour compared to the same time yesterday
-| project TimeGenerated, users, usersYesterday, difference = abs(users – usersYesterday), max = max_of(users, usersYesterday)
+| project TimeGenerated, users, usersYesterday, difference = abs(users - usersYesterday), max = max_of(users, usersYesterday)
 | extend ratio = (difference * 1.0) / max // Ratio is the percent difference in traffic in the last hour as compared to the same time yesterday
 // Day variable is the number of days since the previous Sunday. Optionally ignore results on Sat, Sun, and Mon because large variability in traffic is expected.
 | extend day = dayofweek(now())
